@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "a3": {
       "8V": {
@@ -91,6 +91,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ]
@@ -198,6 +212,20 @@
               "url": "https://www.ynet.co.il/articles/0,7340,L-5363446,00.html"
             },
             "scope": "1.2 / 1.8 TFSI, 2010–2012"
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
           }
         ]
       }
@@ -279,6 +307,20 @@
               "url": "https://www.ynet.co.il/articles/0,7340,L-5363446,00.html"
             },
             "scope": "1.8–2.0 TFSI, 2010–2012"
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A4 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
           }
         ]
       },
@@ -321,7 +363,23 @@
           "year": 2015,
           "url": "https://www.autocarpro.in/news-international/euro-ncap-awards-star-safety-rating-audi-a4-2015-9630",
           "note": "5 כוכבים (Euro NCAP, 2015); מקור: Autocar Professional"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A4 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       }
     },
     "q3": {
@@ -371,7 +429,23 @@
           "stars": 5,
           "year": 2011,
           "url": "https://www.euroncap.com/en/results/audi/q3/10957"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "F3": {
         "issues": [
@@ -436,7 +510,23 @@
           "stars": 5,
           "year": 2018,
           "url": "https://www.euroncap.com/assessments/audi/q3/0745/"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -510,7 +600,23 @@
           "year": 2009,
           "url": "https://www.autoblog.it/post/20784/audi-5-stelle-per-a4-e-q5-nei-test-euroncap-nhtsa-e-iihs",
           "note": "5 כוכבים (Euro NCAP, מאי 2009: 92% מבוגרים, 84% ילדים); מקור: Autoblog.it המצטט את Euro NCAP; דף התוצאה: https://euroncap.com/es/results/audi/q5/11032"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "FY": {
         "issues": [
@@ -560,7 +666,23 @@
           "year": 2017,
           "url": "https://www.caradvice.com.au/news/2017-audi-q5-gets-five-star-euroncap-rating-others-fare-worse/",
           "note": "5 כוכבים (Euro NCAP, 2017); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -652,7 +774,23 @@
           "year": 2016,
           "url": "https://www.caradvice.com.au/news/euro-ncap-audi-q2-a5-ford-edge-hyundai-ioniq-peugeot-3008-score-five-stars-for-safety/",
           "note": "5 כוכבים (Euro NCAP, 2016); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q2 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       }
     },
     "q7": {
@@ -965,7 +1103,23 @@
           "year": 2016,
           "url": "https://www.caradvice.com.au/news/euro-ncap-audi-q2-a5-ford-edge-hyundai-ioniq-peugeot-3008-score-five-stars-for-safety/",
           "note": "5 כוכבים (Euro NCAP, 2016); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "B8 (8T)": {
         "issues": [
@@ -1036,6 +1190,22 @@
             "source": {
               "title": "AutoCentrum.pl — צריכת דלק בפועל, Audi A5 8T 2.0 TFSI 211 כ״ס (34 דיווחים, כל סוגי המרכב)",
               "url": "https://www.autocentrum.pl/spalanie/audi/a5/8t/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ]
@@ -1569,6 +1739,20 @@
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
             }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A1 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
           }
         ]
       },
@@ -1642,6 +1826,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A1 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ]

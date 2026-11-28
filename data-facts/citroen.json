@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "models": {
     "c3": {
       "Gen3": {
@@ -1269,7 +1269,23 @@
           "year": 2012,
           "url": "https://news.euroncap.com/safercars/citro%C3%ABn%20c1-%20%20euro%20ncap%20results%202012/s/0ab2988b-6a8e-484b-aa2c-c89e050e610f",
           "note": "Euro NCAP החיל על ה-C1 את דירוג טויוטה אייגו; 3 כוכבים לפי דף הנתונים של התאומה פיג'ו 107 2012 ולפי FDM (\"עלו משלושה לארבעה\" ב-2014)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Citroën C1 ₪449 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F"
+            }
+          }
+        ]
       },
       "C1 II": {
         "issues": [
@@ -1319,7 +1335,23 @@
             "title": "cartube — סיטרואן C1 החדשה 2014 בישראל – מחיר החל מ-66,990 שקל",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F-c1-%D7%94%D7%97%D7%93%D7%A9%D7%94-2014-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%E2%80%93-%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%97%D7%9C-%D7%9E-66,990-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Citroën C1 ₪449 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F"
+            }
+          }
+        ]
       }
     },
     "c3-picasso": {

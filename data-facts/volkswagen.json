@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "models": {
     "golf": {
       "Mk7": {
@@ -124,6 +124,46 @@
               "title": "ynet (01.11.2019) — used guide VW Golf 7th gen (2013–2019): DSG mechatronic unit ₪4,000–8,000; clutch pair ₪3,000–5,000",
               "url": "https://www.ynet.co.il/articles/0,7340,L-5613756,00.html"
             }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Golf ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          },
+          {
+            "he": "החלפת זוג המצמדים בתיבת ה-DSG — המצמדים נשחקים עם הזמן; בקנייה לבדוק זעזועים/רעידות בזחילה ובהחלפת הילוכים ולברר אם הוחלפו",
+            "kind": "risk",
+            "costIls": [
+              3000,
+              5000
+            ],
+            "scope": "תיבת DSG",
+            "source": {
+              "title": "ynet (01.11.2019) — VW Golf 7th gen (2013–2019) used guide: DSG clutch pair replacement ₪3,000–5,000",
+              "url": "https://www.ynet.co.il/articles/0,7340,L-5613756,00.html"
+            }
+          },
+          {
+            "he": "החלפת יחידת הבקרה של התיבה (מכטרוניק) — תקלה מוכרת בתיבות DSG; ברכבי 2013–2016 בדקו אם חלה הארכת האחריות מהתביעה הייצוגית",
+            "kind": "risk",
+            "costIls": [
+              4000,
+              8000
+            ],
+            "scope": "תיבת DSG",
+            "source": {
+              "title": "ynet (01.11.2019) — VW Golf 7th gen (2013–2019) used guide: DSG mechatronic (gearbox computer) replacement ₪4,000–8,000; class action extended warranty to 4 years / 200,000 km for 2013–2016 cars",
+              "url": "https://www.ynet.co.il/articles/0,7340,L-5613756,00.html"
+            }
           }
         ]
       },
@@ -236,6 +276,20 @@
               "url": "https://www.ynet.co.il/articles/0,7340,L-5363446,00.html"
             },
             "scope": "1.2 TSI / 1.8–2.0 TSI, 2010–2012"
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Golf ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
           }
         ]
       },
@@ -314,6 +368,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Golf ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
           }
         ]
@@ -398,6 +466,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Polo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%95%D7%9C%D7%95"
             }
           }
         ]
@@ -490,6 +572,20 @@
               "url": "https://www.ynet.co.il/articles/0,7340,L-5363446,00.html"
             },
             "scope": "1.2 TSI, 2010–2012"
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Polo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%95%D7%9C%D7%95"
+            }
           }
         ]
       }
@@ -723,7 +819,23 @@
             "title": "auto.co.il — פולקסווגן טיגואן הגיע לארץ (30.01.2017)",
             "url": "https://www.auto.co.il/articles/car-news/128629/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Tiguan (model years up to 2021; diesel +₪100) ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%98%D7%99%D7%92%D7%95%D7%90%D7%9F"
+            }
+          }
+        ]
       },
       "5N": {
         "issues": [
@@ -799,7 +911,23 @@
             "title": "וואלה! רכב — טיגואן. יותר מטוארג? (24.3.2008)",
             "url": "https://cars.walla.co.il/item/1254527"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Tiguan (model years up to 2021; diesel +₪100) ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%98%D7%99%D7%92%D7%95%D7%90%D7%9F"
+            }
+          }
+        ]
       },
       "Mk3": {
         "issues": [
@@ -935,7 +1063,23 @@
             "title": "auto.co.il — פולקסווגן פאסאט: יש מחיר (3.2.2011)",
             "url": "https://www.auto.co.il/articles/car-news/117418/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Passat (model years up to 2021; diesel +₪100) ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%90%D7%A1%D7%90%D7%98"
+            }
+          }
+        ]
       },
       "B8": {
         "issues": [
@@ -1033,7 +1177,23 @@
             "title": "Cartube — פולקסווגן פאסאט החדשה 2015 בישראל (05.05.2015)",
             "url": "https://www.cartube.co.il/חדשות-רכב/פולקסווגן-פאסאט-החדשה-2015-בישראל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Passat (model years up to 2021; diesel +₪100) ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%90%D7%A1%D7%90%D7%98"
+            }
+          }
+        ]
       },
       "B9": {
         "issues": [
@@ -1168,6 +1328,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000; most clutch/wear problems on the dry-clutch DQ200 (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Jetta ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
           }
         ]
@@ -1883,7 +2057,23 @@
             "title": "וואלה! רכב — הדור השישי לגולף והשירוקו החדשה הושקו בישראל (14.12.2008)",
             "url": "https://cars.walla.co.il/item/1397309"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              649,
+              649
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Scirocco ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          }
+        ]
       }
     },
     "up": {
@@ -1982,6 +2172,20 @@
             "source": {
               "title": "Walla Cars (updated 25.10.2024) — 10 used small cars under ₪20,000: Citigo / Mii / up! (2012–2016) clutch ≈ ₪6,000 importer, ₪3,500 private",
               "url": "https://cars.walla.co.il/item/3699788"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW up! ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
           }
         ]

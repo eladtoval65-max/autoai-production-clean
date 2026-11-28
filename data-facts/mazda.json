@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "mazda3": {
       "BL": {
@@ -67,7 +67,23 @@
             "title": "auto.co.il — מאזדה 3 2009 החדשה הגיעה לישראל (29.06.2009)",
             "url": "https://www.auto.co.il/articles/car-news/120000/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              500,
+              500
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Mazda 3 model years 2004–2013 (2014+ costs ₪100 more) ₪500 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%943"
+            }
+          }
+        ]
       },
       "BM": {
         "issues": [

@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "sportage": {
       "NQ5": {
@@ -163,6 +163,20 @@
             "source": {
               "title": "auto.co.il (01.07.2024) — used family cars under ₪60,000: Kia Sportage 2016 — dashboard cracks; importer allows full dashboard replacement at a discounted ≈ ₪2,500",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/137256/"
+            }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Sportage petrol (turbo-diesel +₪100); synthetic oil, original Kia oil filter, air filter; price incl. VAT ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96"
             }
           }
         ]
@@ -1905,7 +1919,23 @@
           "year": 2015,
           "url": "https://press.kia.com/ie/en/home/corporate/awards/2015/15_12_03_43---five-star-euro-ncap-sportage--optima.html",
           "note": "5 כוכבים (Euro NCAP, דצמבר 2015) — הודעת קיה"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Optima ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          }
+        ]
       }
     },
     "venga": {
@@ -2015,7 +2045,23 @@
             "title": "auto.co.il — קיה סול יוצא לדרך בישראל",
             "url": "https://www.auto.co.il/articles/car-news/117496/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Soul ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          }
+        ]
       },
       "דור 2": {
         "issues": [
@@ -2073,7 +2119,23 @@
             "title": "cartube.co.il — קיה סול החדשה 2014 בישראל – מחיר החל מ-119,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/קיה-סול-החדשה-2014-בישראל-–-מחיר-החל-מ-119,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Soul (combustion versions only) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          }
+        ]
       },
       "דור 3": {
         "issues": [

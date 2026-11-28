@@ -1,6 +1,6 @@
 {
   "make": "dacia",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "duster": {
       "Gen2": {
@@ -265,7 +265,23 @@
             "title": "cartube.co.il — דאצ'יה סנדרו סטפווי החדש בישראל - מחיר החל מ-119,990 שקל (09.09.2024)",
             "url": "https://www.cartube.co.il/חדשות-רכב/דאצ-יה-סנדרו-סטפווי-החדש-בישראל-מחיר-119990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Dacia Sandero ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Sandero I": {
         "engines": [
@@ -703,7 +719,23 @@
             "title": "cartube.co.il — דאצ'יה לוגאן החדשה 2023 בישראל - מחיר החל מ-114,990 שקל (05.07.2023)",
             "url": "https://www.cartube.co.il/חדשות-רכב/דאצ-יה-לוגאן-החדשה-2023-בישראל-מחיר-114990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Dacia Logan ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       }
     },
     "bigster": {

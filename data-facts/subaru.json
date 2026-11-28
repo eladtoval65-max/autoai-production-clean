@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-11-15",
+  "updated": "2026-11-29",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -65,7 +65,23 @@
             "title": "Wheel — סובארו אימפרזה החדשה בישראל – החל מ-127 אלף שקל (10.6.2013)",
             "url": "https://wheel.co.il/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95-%D7%90%D7%99%D7%9E%D7%A4%D7%A8%D7%96%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Impreza ('new Impreza') ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "GK/GT": {
         "issues": [
@@ -115,7 +131,23 @@
             "title": "iCar — סובארו אימפרזה החדשה בישראל: מ-128,000 שקל (13.03.2017)",
             "url": "https://www.icar.co.il/חדשות_רכב/סובארו_אימפרזה_החדשה_בישראל:_מ-128,000_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Impreza ('new Impreza') ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "GU": {
         "issues": [
@@ -350,7 +382,23 @@
             "title": "iCar — סובארו XV החדש בישראל: מ-139,000 שקל (18.12.2017)",
             "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95_XV_%D7%94%D7%97%D7%93%D7%A9_%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C:_%D7%9E-139,000_%D7%A9%D7%A7%D7%9C/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru XV ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "GU (Crosstrek)": {
         "issues": [
@@ -451,7 +499,23 @@
           "year": 2012,
           "url": "https://media.subaru.com/pressrelease/398/all-new-subaru-forester-awarded-top-five-star",
           "note": "5 כוכבים (Euro NCAP, 2012) — מקור: הודעת Subaru"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Forester ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "דור 5": {
         "issues": [
@@ -500,7 +564,23 @@
             "title": "iCar — סובארו פורסטר החדש בישראל: מ-180,000 שקלים (17.12.2018)",
             "url": "https://www.icar.co.il/חדשות_רכב/סובארו_פורסטר_החדש_בישראל:_מ-180,000_שקלים/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Forester ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "דור 3": {
         "issues": [
@@ -551,6 +631,22 @@
             "source": {
               "title": "HonestJohn Real MPG — Subaru Forester (2008–2013) 2.0 D: real-world average 45.1 mpg (≈6.3 L/100km)",
               "url": "https://www.dev.honestjohn.co.uk/realmpg/subaru/forester-2008/20-automatic"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Forester ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           }
         ]
@@ -665,7 +761,23 @@
             "title": "וואלה! רכב — בארץ: סובארו B4 ואאוטבק החדשות (08.03.2015)",
             "url": "https://cars.walla.co.il/item/2835903"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Outback ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "BR": {
         "issues": [
@@ -740,6 +852,22 @@
               "url": "https://www.dev.honestjohn.co.uk/realmpg/subaru/legacy-outback-2009"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Outback ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
         ]
       },
       "BT": {
@@ -781,7 +909,23 @@
             "title": "cartube.co.il — סובארו אאוטבק החדש בישראל - מחיר 229,900 שקל (10.10.2021)",
             "url": "https://www.cartube.co.il/חדשות-רכב/סובארו-אאוטבק-החדש-2022-בישראל-מחיר-229900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Outback ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ]
       },
       "BU": {
         "launchPrice": {
@@ -949,6 +1093,22 @@
               "url": "https://www.fuelly.com/car/subaru/legacy/2012"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru B4 (Legacy sedan) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
         ]
       },
       "BN/BS": {
@@ -981,6 +1141,22 @@
             "source": {
               "title": "Fuelly — 2016 Subaru Legacy: combined avg 26.62 mpg US (≈8.8 l/100 km) from 142 vehicles / 13,030 fuel-ups (all engines, mostly 2.5)",
               "url": "https://www.fuelly.com/car/subaru/legacy/2016"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru B4 (Legacy sedan) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           }
         ]

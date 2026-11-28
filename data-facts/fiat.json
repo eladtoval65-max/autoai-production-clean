@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "models": {
     "500": {
       "312": {
@@ -476,7 +476,23 @@
             "title": "CarTube — פיאט טיפו סדאן החדשה בישראל (14.3.2016)",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/2016-%D7%A4%D7%99%D7%90%D7%98-%D7%98%D7%99%D7%A4%D7%95-%D7%A1%D7%93%D7%90%D7%9F-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 29.11.2026; no model years stated): Fiat Tipo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%90%D7%98%D7%98%D7%99%D7%A4%D7%95"
+            }
+          }
+        ]
       }
     },
     "punto": {

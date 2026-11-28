@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "swift": {
       "AZ": {
@@ -923,7 +923,23 @@
             "title": "וואלה! רכב — השקת סוזוקי SX4 בישראל (23.9.2007)",
             "url": "https://cars.walla.co.il/item/1172336"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Suzuki SX4 ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99"
+            }
+          }
+        ]
       }
     },
     "grand-vitara": {
@@ -1070,6 +1086,20 @@
               "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara 3rd gen (2006–2015) used buying guide: transfer/diff-lock actuator motor wears, new ≈ ₪3,000, refurbishment ≈ ₪1,000",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
             }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Suzuki Grand Vitara ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99"
+            }
           }
         ]
       }
@@ -1185,7 +1215,23 @@
           "year": 2008,
           "url": "https://carkeys.co.uk/car-reviews/suzuki-splash-12-glsplus-2008",
           "note": "4 כוכבים (Euro NCAP, 2008); מקור: CarKeys המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Suzuki Splash ₪449 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99"
+            }
+          }
+        ]
       }
     }
   }

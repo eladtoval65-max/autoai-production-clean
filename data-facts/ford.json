@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -326,7 +326,23 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/kuga-assessment-with-ford-kuga---euro-ncap-2019-results---5-stars/s/2c059269-2c61-4c7d-b15b-88a9eacdf68e"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Kuga (combustion/hybrid) ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          }
+        ]
       },
       "Gen1": {
         "issues": [
@@ -358,7 +374,23 @@
           "year": 2008,
           "url": "https://autocar.co.uk/node/33366",
           "note": "5 כוכבים להגנת נוסעים בוגרים (Euro NCAP, 2008); מקור: Autocar"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Kuga ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          }
+        ]
       }
     },
     "puma": {
@@ -568,7 +600,23 @@
           "year": 2017,
           "url": "https://internationalfleetworld.com/five-euro-ncap-stars-for-fiesta-cx-5-and-grandland-x/",
           "note": "5 כוכבים (Euro NCAP, 2017); מקור: International Fleet World המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Fiesta ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          }
+        ]
       }
     },
     "ranger": {
@@ -1207,6 +1255,22 @@
             "source": {
               "title": "ADAC Autotest/Ecotest — Ford Mondeo Turnier 1.5 EcoBoost Titanium (118 kW, ידני 6), מבחן 12/2014 — 6.4 ל׳/100 ק״מ ב-Ecotest",
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/242589"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪549 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              549,
+              549
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Mondeo ₪549 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
             }
           }
         ]

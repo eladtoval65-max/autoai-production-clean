@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "models": {
     "clio": {
       "Clio IV": {
@@ -90,6 +90,20 @@
               "title": "auto.co.il (30.05.2019) — Renault Clio 4th gen (Israel 2013+) used buying guide: 1.2 petrol timing belt every 5 yrs/120,000 km ≈ ₪1,600 incl. belt and tensioners; 1.5 dCi injectors ≈ ₪2,000 refurbished – ₪4,000 new per injector (2019 prices)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/132242/"
             }
+          },
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Renault Clio ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A8%D7%A0%D7%95"
+            }
           }
         ]
       },
@@ -150,7 +164,23 @@
             "title": "cartube.co.il — רנו קליאו החדשה 2020 בישראל - מחיר החל מ-84,990 שקל (09.01.2020)",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%A8%D7%A0%D7%95-%D7%A7%D7%9C%D7%99%D7%90%D7%95-%D7%94%D7%97%D7%93%D7%A9%D7%94-2020-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-84990-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Renault Clio ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A8%D7%A0%D7%95"
+            }
+          }
+        ]
       },
       "Clio III": {
         "issues": [
