@@ -2632,6 +2632,35 @@
               "url": "https://www.autocentrum.pl/spalanie/hyundai/accent/iii/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              682,
+              1056
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not a Hyundai importer garage) — 'Hyundai 1.6, all years': small service ₪682, large (incl. air filter + spark plugs) ₪1,056, incl. labour & VAT; annual service (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent) — 'Hyundai 1.6, all years': brake fluid ₪179 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
         ]
       },
       "RB": {
@@ -2997,6 +3026,35 @@
             "source": {
               "title": "Fuelly — Hyundai Veloster model years 2019–2020 (US), all engines combined: 29.1 mpg (43 vehicles) / 27.5 mpg (13 vehicles), weighted and converted to L/100km",
               "url": "https://fuelly.com/car/hyundai/veloster/all"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              682,
+              1056
+            ],
+            "scope": "1.6 טורבו",
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not a Hyundai importer garage) — 'Hyundai 1.6, all years': small service ₪682, large (incl. air filter + spark plugs) ₪1,056, incl. labour & VAT; annual service (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent) — 'Hyundai 1.6, all years': brake fluid ₪179 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
         ]

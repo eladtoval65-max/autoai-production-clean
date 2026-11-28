@@ -1,6 +1,6 @@
 {
   "make": "chery",
-  "updated": "2026-11-09",
+  "updated": "2026-11-28",
   "models": {
     "tiggo-7": {
       "T1E": {
@@ -303,6 +303,54 @@
             "source": {
               "title": "auto.co.il (03.09.2026) — used Chery FX petrol: service ≈ ₪1,000 on average, 2nd service ≈ ₪2,000 (spark plugs every 25,000 km)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/chery-fx-used/"
+            }
+          }
+        ]
+      }
+    },
+    "lepas-l8": {
+      "Gen1": {
+        "engines": [
+          {
+            "name": "1.5 טורבו פלאג-אין, סוללה 18.4 קוט\"ש",
+            "pt": "phev",
+            "cons": 6.3,
+            "unit": "L",
+            "source": {
+              "title": "Top Gear (18.11.2026) — Lepas L8 driving review: 'we saw mid 40s mpg' (≈45 mpg UK ≈ 6.3 L/100km; charge state not stated)",
+              "url": "https://www.topgear.com/car-reviews/lepas/l8/driving"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/lepas/l8+phev/1247/"
+        },
+        "launchPrice": {
+          "ils": 210000,
+          "year": 2026,
+          "note": "רמת גימור יחידה; פריסבי",
+          "source": {
+            "title": "auto.co.il (20.08.2026) — Lepas L8 launch drive: one trim at ₪210,000",
+            "url": "https://www.auto.co.il/articles/test-drives/first-drives/lepas-l8/"
+          }
+        },
+        "issues": [
+          {
+            "he": "מתלים רכים ושליטת מרכב חלשה — נטייה מורגשת בפניות וקפיצות בכביש משובש; לבדוק בנסיעת מבחן בכביש לא אחיד ובפניות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Top Gear (18.11.2026) — Lepas L8 driving review: ride 'floaty, fidgety', 'plenty of lean through corners'; also Auto Express (26.08.2026)",
+              "url": "https://www.topgear.com/car-reviews/lepas/l8/driving"
+            }
+          },
+          {
+            "he": "מערכות סיוע לנהג מתריעות בלי הפסקה ואין דרך מהירה לכבות אותן; ידית ההילוכים בהגה עוברת לניוטרל בלי התראה — להתנסות בנסיעת מבחן ולשאול על עדכוני תוכנה (OTA)",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Express (26.08.2026) — new Lepas L8 review: lane-keep struggles, gear selector goes to neutral with 'no warning', ADAS hard to switch off (fix promised via OTA); Top Gear concurs on ADAS",
+              "url": "https://www.autoexpress.co.uk/road-tests/369465/new-lepas-l8-2026-review-big-space-and-value-short-polish"
             }
           }
         ]

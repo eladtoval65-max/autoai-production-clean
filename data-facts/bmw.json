@@ -316,7 +316,36 @@
             "title": "auto.co.il — ב.מ.וו סדרה 1 החדשה בישראל - החל מ-199 אלף שקל (06.11.2019)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/132890/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              687,
+              1352
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series up to 2.5 engine, all years': small service ₪687, large service (incl. air filter + spark plugs) ₪1352, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
+        ]
       },
       "F20": {
         "issues": [
@@ -395,7 +424,36 @@
           "stars": 5,
           "year": 2011,
           "url": "https://news.euroncap.com/images-and-videos/bmw-1-series---crash-tests-2011/s/73e3d2a5-5ffc-4972-8191-2cf207ad1ed0"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              687,
+              1352
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series up to 2.5 engine, all years': small service ₪687, large service (incl. air filter + spark plugs) ₪1352, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
+        ]
       },
       "E87": {
         "issues": [
@@ -456,7 +514,36 @@
           "year": 2004,
           "url": "https://cdn.euroncap.com/media/10028/euroncap_bmw_1_series_2004_5stars.pdf",
           "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP 2004, 116i) — הגנת הולכי רגל חלשה מאוד"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              687,
+              1352
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series up to 2.5 engine, all years': small service ₪687, large service (incl. air filter + spark plugs) ₪1352, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 1 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a2%d7%93-%d7%9e%d7%a0%d7%95%d7%a2-2-5-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
+        ]
       },
       "F70": {
         "issues": [
@@ -993,7 +1080,36 @@
           "stars": 5,
           "year": 2017,
           "url": "https://news.euroncap.com/safercars/all/latest-bimmer-works-5-star-magic/s/d93cf70e-90c5-4efa-8448-b967e1e5a9b5"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              986,
+              1956
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series': small service ₪986, large service (incl. air filter + spark plugs) ₪1956, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
+            }
+          }
+        ]
       },
       "F10": {
         "issues": [
@@ -1025,7 +1141,36 @@
           "year": 2010,
           "url": "https://www.caradvice.com.au/news/2010-bmw-5-series-achieves-five-star-euro-ncap-rating/",
           "note": "5 כוכבים (Euro NCAP, 2010); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              986,
+              1956
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series': small service ₪986, large service (incl. air filter + spark plugs) ₪1956, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
+            }
+          }
+        ]
       },
       "G60": {
         "issues": [
@@ -1920,6 +2065,35 @@
               "url": "https://www.fuelly.com/car/bmw/750i/2012"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              1140,
+              2355
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series, all years': small service ₪1140, large service (incl. air filter + spark plugs) ₪2355, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
         ]
       },
       "G11": {
@@ -1953,6 +2127,35 @@
             "source": {
               "title": "Fuelly — 2017 BMW 740i: 18.7 mpg US average, 3 vehicles, 131 fuel-ups (converted)",
               "url": "https://www.fuelly.com/car/bmw/740i/2017"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי, לא אצל היבואן",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              1140,
+              2355
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series, all years': small service ₪1140, large service (incl. air filter + spark plugs) ₪2355, incl. labour & VAT (viewed 11/2026) — interval: BMW USA MY26 maintenance booklet, spark plugs 'every 3rd engine oil service (approx. 30,000 mi)' ⇒ oil service ≈10,000 mi / 16,000 km",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
         ]
@@ -2259,6 +2462,36 @@
             }
           }
         ]
+      }
+    },
+    "ix5": {
+      "G65": {
+        "engines": [
+          {
+            "name": "חשמלי 141 קוט\"ש נטו, הנעה כפולה (iX5 60 xDrive)",
+            "pt": "ev",
+            "hp": 570,
+            "cons": 21,
+            "unit": "kWh",
+            "source": {
+              "title": "EV Database — BMW iX5 60 xDrive (MY27): vehicle consumption 210 Wh/km (real-world estimate, 425 kW)",
+              "url": "https://ev-database.org/car/3664/BMW-iX5-60-xDrive"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested (Euro NCAP 2026 X5 rating does not cover the iX5)"
+        },
+        "launchPrice": {
+          "ils": 759900,
+          "year": 2026,
+          "note": "M Expressive (M Superior ‏829,900 ₪)",
+          "source": {
+            "title": "Carzone (10.11.2026) — 2026 BMW iX5 in Israel: from ₪759,900",
+            "url": "https://www.carzone.co.il/news/2026-במוו-iX5-החדשה-מחיר-החל-מ-759900-שח"
+          }
+        }
       }
     }
   }
