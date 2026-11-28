@@ -533,7 +533,22 @@
             "title": "icar — ניסאן מיקרה החדשה בישראל: מ-80,000 שקלים",
             "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/%D7%A0%D7%99%D7%A1%D7%90%D7%9F_%D7%9E%D7%99%D7%A7%D7%A8%D7%94_%D7%94%D7%97%D7%93%D7%A9%D7%94_%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C:_%D7%9E-80,000_%D7%A9%D7%A7%D7%9C%D7%99%D7%9D"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Micra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%9E%D7%99%D7%A7%D7%A8%D7%94"
+            }
+          }
+        ]
       },
       "K13": {
         "issues": [
@@ -620,7 +635,22 @@
             "title": "וואלה! רכב — ניסאן מיקרה החדשה בישראל (16.1.2011)",
             "url": "https://cars.walla.co.il/item/1780680"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Micra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%9E%D7%99%D7%A7%D7%A8%D7%94"
+            }
+          }
+        ]
       }
     },
     "x-trail": {
@@ -878,7 +908,22 @@
             "title": "auto.co.il — ניסאן נוט החדש מושק בישראל (26.10.2014)",
             "url": "https://www.auto.co.il/articles/car-news/112368/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Note' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A0%D7%95%D7%98"
+            }
+          }
+        ]
       },
       "E11": {
         "issues": [
@@ -934,7 +979,22 @@
           "year": 2006,
           "url": "https://latter-cars.blogspot.com/2006/07/weaknesses-in-two-best-selling-cars.html",
           "note": "4 כוכבים להגנת נוסעים מבוגרים, 3 לילדים, 2 להולכי רגל (Euro NCAP, 2006, שיטת הדירוג הישנה); מקור: סיכום הודעת Euro NCAP. Sicurauto מציג 31 נקודות למבוגרים (טווח 4 כוכבים)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Note' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A0%D7%95%D7%98"
+            }
+          }
+        ]
       }
     },
     "leaf": {
@@ -1202,6 +1262,21 @@
               "url": "https://www1.fuelly.com/car/nissan/sentra/2016?page=3"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Sentra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A1%D7%A0%D7%98%D7%A8%D7%94"
+            }
+          }
         ]
       },
       "B18": {
@@ -1246,7 +1321,22 @@
             "title": "cartube — ניסאן סנטרה החדשה 2020 בישראל: מחיר החל מ-134,990 שקל (11.10.2020)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ניסאן-סנטרה-החדשה-2020-בישראל-מחיר-134990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Sentra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A1%D7%A0%D7%98%D7%A8%D7%94"
+            }
+          }
+        ]
       },
       "B19": {
         "issues": [
@@ -1327,7 +1417,22 @@
             "title": "icar – ניסאן אלמרה 2015: החל מ-109,000 שקל",
             "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/%D7%A0%D7%99%D7%A1%D7%90%D7%9F_%D7%90%D7%9C%D7%9E%D7%A8%D7%94_2015:_%D7%94%D7%97%D7%9C_%D7%9E-109,000_%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Almera' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%90%D7%9C%D7%9E%D7%A8%D7%94"
+            }
+          }
+        ]
       }
     },
     "tiida": {
@@ -1375,6 +1480,21 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Nissan-Tiida"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Tiida' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%98%D7%99%D7%93%D7%94"
+            }
+          }
         ]
       },
       "C12": {
@@ -1398,6 +1518,21 @@
             "source": {
               "title": "8891 (Taiwan) — Tiida 5D owner-reported average 13.2 km/L, 1.6 CVT (mixed model years 2009–2019, few reports)",
               "url": "https://c.8891.com.tw/nissan/tiida-5d/FuelEconomy.html?nk=109"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): ₪499 כולל מע״מ — שמן סינתטי, מסנן שמן מקורי ומסנן אוויר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Tiida' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%98%D7%99%D7%93%D7%94"
             }
           }
         ]
