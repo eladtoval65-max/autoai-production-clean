@@ -1,6 +1,6 @@
 {
   "make": "dacia",
-  "updated": "2026-11-15",
+  "updated": "2026-11-28",
   "models": {
     "duster": {
       "Gen2": {
@@ -355,7 +355,23 @@
           "year": 2008,
           "url": "https://www.euroncap.com/nl/pers/persberichten/the-last-time-best-selling-cars-score-five-stars",
           "note": "3 כוכבים להגנת נוסעים בוגרים (Euro NCAP, 2008) — גרסת בסיס; עם חבילת בטיחות אופציונלית שווה ערך ל-4"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Sandero ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Sandero II": {
         "issues": [
@@ -426,7 +442,23 @@
           "stars": 4,
           "year": 2013,
           "url": "https://news.euroncap.com/safercars/euro-ncap-publishes-four-new-results/s/ea98fd7b-0efd-4a0c-9f8a-498dd933e319"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Sandero ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       }
     },
     "jogger": {
@@ -547,7 +579,23 @@
           "year": 2005,
           "url": "https://www.motonews.pl/dacia/news-789-logan-zdobyl-3-gwiazdki-w-testach-euroncap.html",
           "note": "3 כוכבים (Euro NCAP, יוני 2005; 3 כוכבים גם להגנת ילדים); מקור: motonews.pl המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Logan ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Logan II": {
         "issues": [
@@ -599,7 +647,23 @@
           "year": 2014,
           "url": "https://www.vibilagare.se/nyheter/tre-stjarnor-dacia-i-euroncap",
           "note": "3 כוכבים (Euro NCAP, דצמבר 2014); מקור: Vi Bilägare המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Logan ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "Logan III": {
         "issues": [

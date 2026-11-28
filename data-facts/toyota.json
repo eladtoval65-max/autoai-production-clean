@@ -1215,7 +1215,23 @@
           "stars": null,
           "url": "https://www.autoexpress.co.uk/toyota/camry/reliability",
           "note": "לא נבחן ב-Euro NCAP (לפי Auto Express, דגם 2019-2022)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Camry ₪599 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "XV50": {
         "issues": [
@@ -1343,6 +1359,22 @@
             "source": {
               "title": "CarsGuide — Used Toyota Camry review 2006–2011: owner of a 2.4 petrol Altise reports 10.5 L/100km (single owner report; Consumer Guide testers measured 19.0–26.2 mpg US ≈ 12.4–9.0 L/100km for the 2.4)",
               "url": "https://www.carsguide.com.au/car-reviews/toyota-camry-used-review-2006-2011-56751"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              599,
+              599
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Camry ₪599 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ]
@@ -2087,7 +2119,23 @@
           "year": 2006,
           "url": "https://media.toyota.co.uk/?p=23394",
           "note": "5 כוכבים (Euro NCAP, 2006) — מבחן לדגם לפני מתיחת הפנים; מקור: הודעת יצרן (Toyota UK)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Auris ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
       },
       "E180": {
         "issues": [
@@ -2325,6 +2373,22 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso/ar2/218053/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Verso ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
         ]
       }
     },
@@ -2392,7 +2456,23 @@
           "year": 2005,
           "url": "https://www.fleetnews.co.uk/news/2005/6/3/aygo-stars/19540",
           "note": "4 כוכבים להגנת נוסעים בוגרים (Euro NCAP 2005; לפי Fleet News). דירוג לפי פרוטוקול 2005"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Aygo' page (viewed 28.11.2026; no model years stated): ₪449 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%90%D7%99%D7%99%D7%92%D7%95"
+            }
+          }
+        ]
       },
       "AB40": {
         "issues": [
@@ -2452,7 +2532,23 @@
             "title": "icar — טויוטה אייגו החדשה בישראל: מ-64,900 שקל (06.01.16)",
             "url": "https://www.icar.co.il/חדשות_רכב/טויוטה_אייגו_החדשה_בישראל:_מ-64,900_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Aygo' page (viewed 28.11.2026; no model years stated): ₪449 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%90%D7%99%D7%99%D7%92%D7%95"
+            }
+          }
+        ]
       }
     },
     "gt86": {
