@@ -1811,6 +1811,23 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf/233845/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך (מחירון 2012, כולל מע״מ): ₪568 לטיפול 15,000 ועד ₪1,649 לטיפול 90,000; המחירים היום גבוהים יותר",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              568,
+              1649
+            ],
+            "scope": "1.7 דיזל",
+            "source": {
+              "title": "Walla Cars road test (16.12.2012) — Kia Optima diesel: service costs incl. VAT 15k ₪568, 30k ₪948, 45k ₪667, 60k ₪948, 90k ₪1,649, 120k ₪948 (2012 prices; price supplier not stated). Interval: Kia Israel every 15,000 km or 1 year (ynet 08.04.2020 importer service comparison)",
+              "url": "https://cars.walla.co.il/item/2596271"
+            }
+          }
         ]
       },
       "Gen4": {

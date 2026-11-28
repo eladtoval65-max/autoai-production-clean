@@ -1031,6 +1031,45 @@
               "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara (gen 3) used buying guide: transfer-case/differential combo unit wears; rebuild ≈ ₪1,000, new ≈ ₪3,000",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
             }
+          },
+          {
+            "he": "סדק אפשרי בבלוק מנוע 2.4 (מנועים מסדרה 100–108, ייצור 6/2008–2/2010): סוזוקי נותנת בלוק חדש באחריות ל-20 שנה בתנאי היסטוריית טיפולים, אבל הרכבת המנוע עולה ₪6,000–7,000. בקנייה: לבדוק את מספר המנוע ותיעוד טיפולים.",
+            "kind": "risk",
+            "costIls": [
+              6000,
+              7000
+            ],
+            "scope": "2.4 בנזין, ייצור 6/2008–2/2010",
+            "source": {
+              "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara 3rd gen (2006–2015) used buying guide: 2.4 engine-block crack (engine numbers 100–108, built 06/2008–02/2010), block replaced under a 20-year warranty, engine build ₪6,000–7,000 at Suzuki",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
+            }
+          },
+          {
+            "he": "דיפרנציאל קדמי מתבלה: חדש כ-₪10,000 (משופץ זול רק בכ-15%). בקנייה: לשמוע רעשי זמזום/נקישות מקדימה בנסיעה ובפניות.",
+            "kind": "risk",
+            "costIls": [
+              10000,
+              10000
+            ],
+            "scope": "4X4",
+            "source": {
+              "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara 3rd gen (2006–2015) used buying guide: front differential wears; new ≈ ₪10,000, refurbished only ~15% cheaper",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
+            }
+          },
+          {
+            "he": "מנוע שילוב הדיפרנציאל/תיבת ההעברה מתבלה, דווקא ברכבים שלא ירדו לשטח: חדש כ-₪3,000, שיפוץ כ-₪1,000. בקנייה: לבדוק שמעבר ל-4H/4L ונעילת הדיפרנציאל עובדים.",
+            "kind": "risk",
+            "costIls": [
+              1000,
+              3000
+            ],
+            "scope": "4X4",
+            "source": {
+              "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara 3rd gen (2006–2015) used buying guide: transfer/diff-lock actuator motor wears, new ≈ ₪3,000, refurbishment ≈ ₪1,000",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
+            }
           }
         ]
       }

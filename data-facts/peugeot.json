@@ -67,7 +67,23 @@
           "stars": 3,
           "year": 2012,
           "url": "https://cdn.euroncap.com/media/6338/euroncap_peugeot_107_2012_3stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירי 2012): ₪867 לטיפול רגיל ועד ₪1,317 לטיפול 60,000 (מסנן אוויר ומצתים), כולל מע״מ; המחירים היום גבוהים יותר",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              867,
+              1317
+            ],
+            "source": {
+              "title": "Walla Cars road test (24.06.2012) — Peugeot 107 facelift: service every 15,000 km or 1 year ₪747 + VAT, 60,000 km service ₪1,135 + VAT (labour ₪230/h); +16% VAT (June 2012) added → ₪867 / ₪1,317 (2012 prices; garage not named)",
+              "url": "https://cars.walla.co.il/item/2544039"
+            }
+          }
+        ]
       }
     },
     "108": {

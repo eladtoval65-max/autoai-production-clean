@@ -576,12 +576,12 @@
       "דור 9": {
         "issues": [
           {
-            "he": "קריאת שירות: המותחן האוטומטי של רצועת האביזרים עלול להיסדק, הרצועה נופלת, ההגה מתכבד, המצבר מתרוקן והמנוע עלול להתחמם. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה.",
+            "he": "קריאת שירות: המותחן האוטומטי של רצועת האביזרים עלול להיסדק, הרצועה נופלת, המצבר מתרוקן, הרכב מאבד כוח וסיוע ההגה. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה.",
             "level": "recall",
-            "scope": "2008–2012",
+            "scope": "2009–2012 (מנועי 4B11/4B12)",
             "source": {
-              "title": "car-recalls.eu — Mitsubishi Lancer (2008 – 2012), R30355 / RAPEX 46/2018",
-              "url": "https://car-recalls.eu/recall/mitsubishi-lancer-2008-2012/"
+              "title": "Transport Canada recall 2018052 — 2009–2012 Mitsubishi Lancer / Lancer Sportback (also Outlander, RVR): drive-belt auto-tensioner flange may crack, belt detaches → battery depletion, loss of motive power and power-steering assist",
+              "url": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2018052-mitsubishi"
             }
           },
           {
