@@ -1792,7 +1792,23 @@
             "title": "וואלה! רכב — ב.מ.וו סדרה 4 קופה הגיעה לישראל (29.7.2013)",
             "url": "https://cars.walla.co.il/item/2665009"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מחשב הרכב, לפחות פעם בשנה (חבילת שירות בסיסית של היבואן האוסטרלי ל-5 שנים/80,000 ק\"מ: שמן, מסננים, מצתים, נוזל בלמים; מומר לשקלים, לייחוס בלבד): כ-₪580 לשנה בממוצע. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              576,
+              576
+            ],
+            "scope": "420i",
+            "source": {
+              "title": "CarsGuide Australia (18.08.2016) — BMW 420i Coupe (F32) review: service at least once a year (condition-based); five-year/80,000 km service plan AUD 1,340 incl. oil, filters, spark plugs and brake fluid (≈ AUD 268 a year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/luxury/bmw-420i-coupe-review-42177"
+            }
+          }
+        ]
       },
       "G22": {
         "issues": [
