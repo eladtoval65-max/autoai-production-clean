@@ -12,6 +12,7 @@ import { PageShell } from "../../shared/ui/PageShell";
 import LeadRequestModal from "../leads/LeadRequestModal";
 import { OfferCta } from "../home/components/OfferCta";
 import { BUDGETS, budgetLabel, budgetPicks, KM, type Pick } from "./model/budgetPicks";
+import { yad2UrlFor } from "./model/yad2Link";
 
 const nf = new Intl.NumberFormat("he-IL");
 const money = (n: number) => `₪${nf.format(Math.round(n))}`;
@@ -20,6 +21,8 @@ const money = (n: number) => `₪${nf.format(Math.round(n))}`;
 function PickRow({ pick, rank }: { pick: Pick; rank: number }) {
   const { car, monthly } = pick;
   const used = car.condition === "used";
+  const yad2 = yad2UrlFor(car);
+  const year = Number.parseInt(car.years, 10);
   return (
     <li className="min-w-0">
       <Link href={`${car.href ?? "/cars"}#cost`} className={`${card} flex items-center gap-4 p-3 no-underline hover:ring-2 hover:ring-go/30`}>
@@ -31,6 +34,11 @@ function PickRow({ pick, rank }: { pick: Pick; rank: number }) {
         </span>
         <span className="shrink-0 text-end"><span className="num block text-[1.35rem] text-go">{money(monthly)}</span><span className="block text-[12px] text-muted">בחודש</span></span>
       </Link>
+      {yad2 && (
+        <a href={yad2} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-11 items-center px-3 text-[14px] font-bold text-go underline">
+          מודעות {shortName(car.make)} {year} ביד2 ↗
+        </a>
+      )}
     </li>
   );
 }
