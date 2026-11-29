@@ -83,7 +83,52 @@
             "title": "cartube — פורשה 911 החדשה בישראל: החל מ-879,000 שקל (29.02.2012)",
             "url": "https://www.cartube.co.il/חדשות-רכב/פורשה-911-החדשה-בישראל-–-החל-מ-879,000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פורשה (מחירון רשמי של פורשה הולנד, מומר לשקלים, לייחוס בלבד): כ-₪4,690 לטיפול קטן ועד כ-₪5,420 לטיפול הגדול, כל שנתיים/30 אלף ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              4691,
+              5419
+            ],
+            "scope": "Carrera / Carrera S",
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 991 Gen.1 ('12–'16): klein onderhoud €1,289, groot onderhoud €1,489; 991 Gen.2 ('17–'19): onderhoud €1,379; interval every 2 years/30,000 km per Porsche maintenance schedule 991 (storyblok-hosted 'Wartung durch Porsche Service' PDFs); FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          },
+          {
+            "he": "החלפת מצתים (יחד עם טיפול): כ-₪1,490 בדגמי 2012–2016 ועד כ-₪2,690 בדגמי 2017–2019 (מחירון פורשה הולנד, מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              1488,
+              2689
+            ],
+            "scope": "Carrera / Carrera S",
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 991: spark plugs with service €409 (Gen.1) / €739 (Gen.2); interval 4 years/60,000 km (991.2; 991.1 non-Turbo 4 years/90,000 km) per Porsche maintenance schedule PDFs; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים (יחד עם טיפול): כ-₪720 (מחירון פורשה הולנד, מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              724,
+              724
+            ],
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 991 Gen.1/Gen.2: brake fluid with service €199; every 2 years per Porsche maintenance schedule PDFs; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          }
+        ]
       },
       "992": {
         "issues": [
@@ -143,6 +188,51 @@
             "source": {
               "title": "Top Gear long-term test 911 Carrera (992) PDK, report 8 — 27.7 UK mpg average over ~10,000 miles/8 months, trip computer (L/100km = 282.481/27.7 ≈ 10.2)",
               "url": "https://www.topgear.com/long-term-car-reviews/porsche/911/2dr-pdk/report-8"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פורשה (מחירון רשמי של פורשה הולנד, מומר לשקלים, לייחוס בלבד): כ-₪4,910 לטיפול בדגמי 2020–2024 ועד כ-₪6,110 בדגמי 2025 ואילך, כל שנתיים/30 אלף ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              4909,
+              6110
+            ],
+            "scope": "Carrera / Carrera S",
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 992 Gen.1 ('20–'24): onderhoud €1,349; 992 Gen.2 ('25–): €1,679; interval every 2 years/30,000 km per Porsche maintenance schedule 992 (storyblok-hosted 'Wartung durch Porsche Service' PDF); FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          },
+          {
+            "he": "החלפת מצתים (יחד עם טיפול): כ-₪2,360–3,090 (מחירון פורשה הולנד, מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              2362,
+              3090
+            ],
+            "scope": "Carrera / Carrera S",
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 992: spark plugs with service €809 / S €849 (Gen.1), €819 / S €649 (Gen.2); interval 4 years/60,000 km per Porsche maintenance schedule 992 PDF; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים (יחד עם טיפול): כ-₪980–1,230 (מחירון פורשה הולנד, מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              979,
+              1234
+            ],
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 992: brake fluid with service €339 (Gen.1) / €269 (Gen.2); every 2 years per Porsche maintenance schedule 992 PDF; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
             }
           }
         ]

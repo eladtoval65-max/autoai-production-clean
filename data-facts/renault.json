@@ -1739,7 +1739,24 @@
             "title": "auto.co.il (11.12.2019) — רנו גרנד סניק בישראל - החל מ-165 אלף שקל",
             "url": "https://www.auto.co.il/articles/car-news/local-news/133053/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של רנו בריטניה לדגמי בנזין מעל גיל 3, מומר לשקלים, לייחוס בלבד): כ-₪750 לטיפול A, כ-₪1,120 לטיפול B. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              748,
+              1118
+            ],
+            "scope": "1.3 TCe בנזין",
+            "source": {
+              "title": "Renault UK fixed service prices (prices valid from 29.01.2024, page viewed 29.11.2026) — Petrol & E-Tech Hybrid (all petrol models, Scenic not named), vehicles over 3 years: A £180, B £269; interval 15,000 km/1 year for Scenic IV 1.3 TCe (auto-abc.eu); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://renault.co.uk/service"
+            }
+          }
+        ]
       }
     },
     "laguna": {

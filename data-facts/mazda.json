@@ -1501,6 +1501,22 @@
               "url": "https://fuelly.com/car/mazda/mx-5/all"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪970–1,180 לטיפול. במוסך פרטי זול בערך בשליש; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              968,
+              1184
+            ],
+            "scope": "1.8 / 2.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mazda MX-5 full service: franchise-dealer estimate £233–285 (1.8 / 2.0, model years 2005–2013 = NC), independent £134–178; annual service 'an absolute must' (MX5 Parts UK routine servicing page); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/mazda/mx-5/full-service"
+            }
+          }
         ]
       }
     },

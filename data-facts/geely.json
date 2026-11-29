@@ -61,6 +61,23 @@
               "url": "https://www.autodeal.com.ph/articles/car-reviews/2020-geely-coolray-review"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במרכז השירות של היבואן הסעודי (מומר לשקלים, לייחוס בלבד): כ-₪745 לטיפול רגיל ועד כ-₪1,270 לטיפול 40 אלף; טיפולי 90–120 אלף ק״מ יקרים יותר (עד כ-₪2,340). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              744,
+              1272
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "Geely Saudi Arabia — periodic maintenance cost page (prices incl. VAT; page last modified 12.03.2026, viewed 29.11.2026), 'Coolray': SAR 839 (10k/20k/50k), 986 (30k), 1,434 (40k/80k), 1,843–2,642 (90k/100k), every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 SAR = 0.8870 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://geelyksa.com/service-cost/"
+            }
+          }
         ]
       }
     },
@@ -284,6 +301,23 @@
               "url": "https://www.autonews.ru/amp/news/66e2cf9e9a794765c5128c49"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במרכז השירות של היבואן הסעודי (מומר לשקלים, לייחוס בלבד): כ-₪610 לטיפול רגיל ועד כ-₪1,530 לטיפול 40 אלף; טיפול 100 אלף ק״מ כ-₪2,870. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              612,
+              1529
+            ],
+            "scope": "2.0 טורבו",
+            "source": {
+              "title": "Geely Saudi Arabia — periodic maintenance cost page (prices incl. VAT; page last modified 12.03.2026, viewed 29.11.2026), 'Preface': SAR 690 (10k/30k/50k), 1,093 (20k/60k), 1,724 (40k/80k), 3,232 (100k), every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 SAR = 0.8870 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://geelyksa.com/service-cost/"
+            }
+          }
         ]
       }
     },
@@ -317,6 +351,23 @@
             "source": {
               "title": "ZigWheels PH — Winning combination: 2022 Geely Okavango Urban Plus",
               "url": "https://www.zigwheels.ph/car-expert-reviews/winning-combination-2022-geely-okavango-urban-plus"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במרכז השירות של היבואן הסעודי (מומר לשקלים, לייחוס בלבד): כ-₪780 לטיפול רגיל ועד כ-₪1,310 לטיפול 40 אלף; טיפולי 90–120 אלף ק״מ יקרים יותר (עד כ-₪2,380). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              781,
+              1307
+            ],
+            "scope": "1.5 טורבו מיילד-היברידי",
+            "source": {
+              "title": "Geely Saudi Arabia — periodic maintenance cost page (prices incl. VAT; page last modified 12.03.2026, viewed 29.11.2026), 'Okavango': SAR 880 (10k/20k/50k), 1,026 (30k), 1,474 (40k/80k), 1,883–2,685 (90k/100k), every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 SAR = 0.8870 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://geelyksa.com/service-cost/"
             }
           }
         ]
