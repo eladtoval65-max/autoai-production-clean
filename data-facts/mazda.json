@@ -1369,7 +1369,23 @@
           "year": 2010,
           "url": "https://www.carsguide.com.au/car-news/ncap-stars-prestige-euros-17494",
           "note": "4 כוכבים (Euro NCAP, יוני 2010 — לפי שיטת הניקוד החדשה שמחמירה בהגנת צוואר); מקור: CarsGuide המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך מורשה עצמאי (הצעות מחיר באוסטרליה מומרות לשקלים, לייחוס בלבד): כ-₪630–1,400 לטיפול, פעם בשנה או 20 אלף ק\"מ.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              631,
+              1399
+            ],
+            "source": {
+              "title": "AutoGuru Australia — Mazda CX-7 (2007–2011 listings) logbook service 20,000 km/12 months: independent-workshop quotes AUD 285.00–632.30 incl. GST (quotes dated 08–11/2025; not the importer); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoguru.com.au/car-service/mazda/cx-7/20000-kms-12-months"
+            }
+          }
+        ]
       }
     },
     "mx-5": {

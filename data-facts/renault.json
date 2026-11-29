@@ -760,7 +760,23 @@
             "title": "auto.co.il — רנו אוסטרל החדש בארץ – מחיר החל מ-175,000 שקלים (14.02.2023)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/135904/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של רנו בריטניה לדגמי בנזין והיברידי עד גיל 3, מומר לשקלים, לייחוס בלבד): כ-₪870 לטיפול A, כ-₪1,300 לטיפול B, כ-₪1,660 לשניהם יחד. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 38600,
+            "intervalYears": 2,
+            "costIls": [
+              869,
+              1658
+            ],
+            "source": {
+              "title": "Renault UK fixed service prices (prices valid from 29.01.2024, page viewed 29.11.2026) — Petrol & E-Tech Hybrid, vehicles under 3 years: A £209, B £314, A&B £399 (Austral named in the page's brake footnote), on a 2-year/24,000-mile regime; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.renault.co.uk/service.html"
+            }
+          }
+        ]
       }
     },
     "renault-5": {
@@ -813,7 +829,23 @@
             "title": "וואלה רכב — רנו 5 החשמלית בישראל (26.10.2025)",
             "url": "https://cars.walla.co.il/item/3789713"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של רנו בריטניה מומר לשקלים, לייחוס בלבד): כ-₪600–1,080 לטיפול, כל שנתיים או כ-38 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 38600,
+            "intervalYears": 2,
+            "costIls": [
+              603,
+              1081
+            ],
+            "source": {
+              "title": "Renault UK fixed service prices (prices valid from 29.01.2024, page viewed 29.11.2026) — Megane/Scenic E-Tech Electric/Renault 5/Renault 4: A £185–205, B £145–160, A&B £235–260, on a 2-year/24,000-mile regime; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.renault.co.uk/service.html"
+            }
+          }
+        ]
       }
     },
     "symbioz": {
@@ -1010,6 +1042,23 @@
             "source": {
               "title": "ADAC — מבחן Kangoo E-Tech Electric EV45 Techno (45 kWh), Ecotest כולל הפסדי טעינה",
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/renault-kangoo-e-tech-electric/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לבנזין 1.3 טורבו (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,050 לטיפול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "1.3 TCe בנזין",
+            "costIls": [
+              1046,
+              1046
+            ],
+            "source": {
+              "title": "CarExpert Australia (05.01.2025) — 2025 Renault Kangoo 1.3 turbo-petrol review: servicing every 12 months/15,000 km, 5-year/75,000 km maintenance plan average AUD 473 per service; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-renault-kangoo-review"
             }
           }
         ]
@@ -1367,7 +1416,23 @@
           "year": 2021,
           "url": "https://www.euroncap.com/en/results/renault/zoe/44206",
           "note": "הדגם המחודש קיבל 0 כוכבים בבדיקת 12/2021 (הגנה חלשה ומערכות בטיחות אקטיביות חלשות)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של רנו בריטניה ל-Zoe, מומר לשקלים, לייחוס בלבד): כ-₪770–890 לטיפול, כל שנתיים. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 38600,
+            "intervalYears": 2,
+            "costIls": [
+              769,
+              894
+            ],
+            "source": {
+              "title": "Renault UK fixed service prices (prices valid from 29.01.2024, page viewed 29.11.2026) — Zoe E-Tech Electric: A £185–205, B £195–215 (over / under 3 years), on a 2-year/24,000-mile regime; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.renault.co.uk/service.html"
+            }
+          }
+        ]
       }
     },
     "koleos": {
@@ -1751,7 +1816,23 @@
           "year": 2022,
           "url": "https://www.euroncap.com/press-media/pressmeddelanden/euro-ncap-twenty-five-years-on-new-polo-taigo-megane-and-nx-earn-highest-accolades/"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪510 לטיפול קטן, עד כ-₪1,150 לטיפול הגדול, פעם בשנה או 30 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              509,
+              1150
+            ],
+            "source": {
+              "title": "CarExpert Australia (16.02.2024) — Renault Megane E-Tech service pricing AUD 230.04 / 292.91 / 316 / 519.62 / 230.04 (years 1–5), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2024-renault-megane-e-tech-review"
+            }
+          }
+        ]
       }
     }
   }

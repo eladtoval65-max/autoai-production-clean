@@ -787,6 +787,22 @@
               "url": "https://ev-database.org/car/2203/MG-Cyberster-GT"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,110 לטיפול, פעם בשנה או 25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1114,
+              1114
+            ],
+            "source": {
+              "title": "CarExpert Australia (20.11.2024) — 2025 MG Cyberster review: servicing every 12 months/25,000 km, 10-year capped-price total AUD 5,034 (= AUD 503.4 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mg-cyberster-review"
+            }
+          }
         ]
       }
     },

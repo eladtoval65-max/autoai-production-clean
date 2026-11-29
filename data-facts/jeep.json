@@ -98,7 +98,23 @@
           "stars": 2,
           "year": 2012,
           "url": "https://news.euroncap.com/safercars/euro-ncap-announces-new-crash-tests-results--jeep-compass-disappoints--honda-civic-impresses/s/7c769ae3-910a-4fe4-8e5d-023f7dd62c1d"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪770 לטיפול בגרסת הבנזין, כ-₪880 בפלאג-אין 4xe, פעם בשנה או 12 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              772,
+              883
+            ],
+            "source": {
+              "title": "Jeep Australia capped-price servicing (vehicles before 1.7.2026, viewed 29.11.2026) — M6 Compass 2.4 petrol AUD 349, Compass 4xe 1.3 PHEV AUD 399 per service (first five), petrol every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
+            }
+          }
+        ]
       },
       "Gen3": {
         "ncap": {
@@ -283,7 +299,23 @@
           "year": 2011,
           "url": "https://www.caradvice.com.au/news/jaguar-xf-jeep-grand-cherokee-renault-fluence-z-e-miss-top-safety-rating/",
           "note": "4 כוכבים (Euro NCAP, סבב סוף 2011); מקור: CarAdvice המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪880 לטיפול בבנזין 3.6, כ-₪1,325 בדיזל 3.0, פעם בשנה או 12 אלף ק\"מ (דיזל 20 אלף). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              883,
+              1325
+            ],
+            "source": {
+              "title": "Jeep Australia capped-price servicing (vehicles before 1.7.2026, viewed 29.11.2026) — Grand Cherokee 3.6 petrol AUD 399, 3.0 diesel AUD 599 per service (first five), petrol every 12 months/12,000 km, diesel 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
+            }
+          }
+        ]
       },
       "WL": {
         "issues": [
@@ -354,6 +386,22 @@
               "url": "https://www.autocentrum.pl/spalanie/jeep/grand-cherokee/v/silnik-hybrydowy-2.0-4xe-plug-in-381km-od-2023/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪880 לטיפול (3.6 בנזין וגם 4xe), פעם בשנה או 12 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              883,
+              883
+            ],
+            "source": {
+              "title": "Jeep Australia capped-price servicing (vehicles before 1.7.2026, viewed 29.11.2026) — Grand Cherokee (5 and 7 seat) 3.6 petrol and Summit Reserve 4xe AUD 399 per service (first five), petrol every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
+            }
+          }
         ]
       }
     },
@@ -414,7 +462,24 @@
             "title": "auto.co.il — ג'יפ אוונג'ר החדש בישראל – מחיר החל מ-190,000 שקלים (01.01.2024)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/136793/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסה החשמלית (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪550 לטיפול, פעם בשנה או 12,500 ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12500,
+            "intervalYears": 1,
+            "scope": "חשמלי",
+            "costIls": [
+              553,
+              553
+            ],
+            "source": {
+              "title": "CarExpert Australia (02.01.2026) — 2026 Jeep Avenger (EV) review: servicing every 12 months/12,500 km, capped-price AUD 250 per service for 5 years; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-jeep-avenger-review"
+            }
+          }
+        ]
       }
     },
     "renegade": {
@@ -617,7 +682,23 @@
             "title": "cartube — ג'יפ צ'ירוקי החדש 2014 בישראל – מחיר החל מ-269,900 שקל",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%92-%D7%99%D7%A4-%D7%A6-%D7%99%D7%A8%D7%95%D7%A7%D7%99-%D7%94%D7%97%D7%93%D7%A9-2014-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%E2%80%93-%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%97%D7%9C-%D7%9E-269,900-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪880 לטיפול, פעם בשנה או 12 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              883,
+              883
+            ],
+            "source": {
+              "title": "Jeep Australia capped-price servicing (vehicles before 1.7.2026, viewed 29.11.2026) — Cherokee 2.4 / 3.2 petrol AUD 399 per service (first five), petrol every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
+            }
+          }
+        ]
       }
     }
   }

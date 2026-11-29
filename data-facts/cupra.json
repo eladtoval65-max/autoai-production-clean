@@ -395,6 +395,23 @@
               "url": "https://de.motor1.com/reviews/748000/tats%C3%A4chlicher-verbrauchstest-cupra-terramar-pluginhybrid/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,100 לטיפול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "1.5 טורבו מיילד-היברידי",
+            "costIls": [
+              1099,
+              1146
+            ],
+            "source": {
+              "title": "CarExpert Australia (19.12.2025) — 2026 Cupra Terramar 1.5 turbo MHEV: servicing every 12 months/15,000 km, capped-price totals AUD 1,490 (3 years) / 2,590 (5 years) = AUD 497 / 518 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-cupra-terramar-review"
+            }
+          }
         ]
       }
     },

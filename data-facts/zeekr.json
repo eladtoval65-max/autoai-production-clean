@@ -189,6 +189,22 @@
               "url": "https://www.chasingcars.com.au/reviews/midsize-suvs/zeekr-7x-rwd-2026-review/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪730 לטיפול קל, ממוצע כ-₪1,055 לטיפול, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              730,
+              1055
+            ],
+            "source": {
+              "title": "CarExpert Australia (07.01.2026) — 2026 Zeekr 7X review: servicing every 12 months/20,000 km, 5-year capped-price total AUD 2,385 (average AUD 477 per year; optional 3rd and 5th services AUD 330 each); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-zeekr-7x-review"
+            }
+          }
         ]
       }
     },

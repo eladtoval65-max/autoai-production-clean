@@ -1,6 +1,6 @@
 {
   "make": "smart",
-  "updated": "2026-11-15",
+  "updated": "2026-11-29",
   "models": {
     "1": {
       "HX11": {
@@ -70,7 +70,23 @@
             "title": "Carzone — סמארט #1 משווק בישראל, מחיר החל מ-174,900 ש״ח",
             "url": "https://www.carzone.co.il/news/2023-סמארט-1-משווק-בישראל-מחיר-החל-מ-174900-שח/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,350–1,730 לטיפול לפי גרסה, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1352,
+              1726
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.09.2024) — 2025 Smart #1 review: servicing every 12 months/20,000 km, 4-year capped-price totals AUD 2,445 (Pro+) / 2,495 (Premium) / 3,120 (Brabus) = AUD 611–780 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-reviews/2025-smart-1-review"
+            }
+          }
+        ]
       }
     },
     "3": {
@@ -121,7 +137,23 @@
             "title": "Carzone — סמארט #3 החדשה בישראל, מחיר החל מ-204,900 ש״ח",
             "url": "https://www.carzone.co.il/news/סמארט-3-החדשה-2024-בישראל-מחיר-החל-מ-204900-שח/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,350–1,730 לטיפול לפי גרסה, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1352,
+              1726
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.09.2024) — 2025 Smart #3 review: servicing every 12 months/20,000 km, 4-year capped-price totals AUD 2,445 (Pro+) / 2,495 (Premium) / 3,120 (Brabus) = AUD 611–780 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-smart-3-review"
+            }
+          }
+        ]
       }
     },
     "5": {

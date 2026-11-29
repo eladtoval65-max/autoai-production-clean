@@ -205,7 +205,24 @@
             "title": "ice — אלפא רומיאו ג'וניור הושקה בישראל (15.12.2024)",
             "url": "https://www.ice.co.il/auto/news/article/1042457"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסה ההיברידית (מחשבון השירות של אלפא רומיאו אוסטרליה מומר לשקלים, לייחוס בלבד): כ-₪1,030 לטיפול קטן, כ-₪1,890 לטיפול הגדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "היברידי (Ibrida)",
+            "costIls": [
+              1031,
+              1890
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.10.2025) — 2026 Alfa Romeo Junior Ibrida review: servicing every 12 months/15,000 km; Alfa Romeo online service calculator AUD 465.84 / 854.16 alternating (5-year total AUD 3,105.84); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-alfa-romeo-junior-ibrida-review"
+            }
+          }
+        ]
       }
     },
     "giulietta": {
@@ -397,7 +414,23 @@
             "title": "auto.co.il (18.07.2022) — Alfa Romeo Tonale in Israel from ₪229,000",
             "url": "https://www.auto.co.il/articles/car-news/local-news/135241/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪1,110 לטיפול רגיל, כ-₪2,210 לטיפול הגדול בשנה הרביעית, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1106,
+              2212
+            ],
+            "source": {
+              "title": "CarExpert Australia (31.10.2025) — 2026 Alfa Romeo Tonale review: servicing every 12 months/15,000 km, capped-price AUD 500 / 600 / 500 / 1,000 / 500 (years 1–5, total AUD 3,100); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-alfa-romeo-tonale-review"
+            }
+          }
+        ]
       },
       "Gen1 (2026 מחודש)": {
         "ncap": {

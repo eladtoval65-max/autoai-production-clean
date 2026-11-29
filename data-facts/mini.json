@@ -209,7 +209,22 @@
             "title": "Carzone — מיני קופר החשמלית החדשה 2024: מחיר החל מ-239,900 ש\"ח",
             "url": "https://www.carzone.co.il/news/מיני-קופר-החשמלית-החדשה-2024-מחיר-החל-מ-239900-שח"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת שירות אוסטרלית מומרת לשקלים, לייחוס בלבד): ממוצע כ-₪650–665 לשנה; מועד הטיפול נקבע לפי מחשב הרכב. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              646,
+              665
+            ],
+            "source": {
+              "title": "CarExpert Australia (30.07.2024) — 2025 Mini Cooper review: electric Cooper E/SE condition-based servicing, capped-price totals AUD 1,202 (4 years) / 1,753 (6 years) = AUD 292–300 per year; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mini-cooper-review"
+            }
+          }
+        ]
       },
       "F66 / F65": {
         "issues": [
@@ -270,7 +285,23 @@
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/choose-a-car/mini-cooper---euro-ncap-2025-results---5-stars/s/3f6b4be6-fafc-40cb-b4ff-095fd103db8a",
           "note": "5 כוכבים (Euro NCAP, ספטמבר 2025) — חל על Cooper C / S / JCW בנזין 3 דלתות (F66); הגרסה החשמלית דורגה בנפרד"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת שירות אוסטרלית מומרת לשקלים, לייחוס בלבד): ממוצע כ-₪1,000 לטיפול שנתי; מועד הטיפול נקבע לפי מחשב הרכב. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              1007,
+              1007
+            ],
+            "source": {
+              "title": "CarExpert Australia (30.07.2024) — 2025 Mini Cooper review: petrol Cooper C/S condition-based servicing, 5-year/80,000 km capped-price total AUD 2,275 (= AUD 455 per year); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mini-cooper-review"
+            }
+          }
+        ]
       }
     },
     "countryman": {
@@ -477,7 +508,23 @@
             "title": "carzone — מיני קאנטרימן החדש 2024: מחיר החל מ-265,000 ש\"ח",
             "url": "https://www.carzone.co.il/news/מיני-קאנטרימן-החדש-2024-מחיר-החל-מ-265000-שח"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת שירות אוסטרלית מומרת לשקלים, לייחוס בלבד): ממוצע כ-₪1,000 לטיפול שנתי; מועד הטיפול נקבע לפי מחשב הרכב. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              996,
+              996
+            ],
+            "source": {
+              "title": "CarExpert Australia (27.07.2025) — 2025 Mini Countryman S All4 review: condition-based servicing (roughly yearly), 5-year/80,000 km servicing package AUD 2,250 (average AUD 450 per year; consumables extra); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mini-countryman-s-all4-review"
+            }
+          }
+        ]
       }
     },
     "aceman": {

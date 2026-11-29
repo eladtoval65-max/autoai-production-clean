@@ -2464,7 +2464,23 @@
           "year": 2025,
           "url": "https://www.euroncap.com/en/results/kia/pv5+passenger/58928"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,240 לטיפול, כל שנתיים או 30 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1242,
+              1242
+            ],
+            "source": {
+              "title": "CarExpert Australia (19.06.2026) — 2026 Kia PV5 Cargo review: servicing every 24 months/30,000 km, 8-year prepaid total AUD 2,246 (4 services = AUD 561.5 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-kia-pv5-cargo-review"
+            }
+          }
+        ]
       }
     },
     "forte": {

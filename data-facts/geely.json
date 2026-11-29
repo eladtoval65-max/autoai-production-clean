@@ -1,6 +1,6 @@
 {
   "make": "geely",
-  "updated": "2026-11-14",
+  "updated": "2026-11-29",
   "models": {
     "coolray": {
       "Gen1": {
@@ -169,6 +169,20 @@
               "title": "Calcalist (25.07.2026) — official importer spare-parts price lists, new part, excl. labour and discounts: Geely EX5 battery ₪128,550",
               "url": "https://www.calcalist.co.il/local_news/car/article/hkvjb8jvgx"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪380–670 לטיפול רגיל, וכ-₪1,490 לטיפול הגדול בשנה הרביעית. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              378,
+              1485
+            ],
+            "source": {
+              "title": "CarExpert Australia (03.08.2026) — 2026 Geely EX5 review: servicing every 12 months/20,000 km, capped-price AUD 171–303 per visit, AUD 671 at 4 years (7-year total AUD 2,052); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-geely-ex5-review-1"
+            }
           }
         ]
       }
@@ -217,6 +231,22 @@
             "source": {
               "title": "Chasing Cars — Geely Starray EM-i long-term review (10.6.2026)",
               "url": "https://www.chasingcars.com.au/reviews/midsize-suvs/geely-starray-em-i-long-term-review/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪860 לטיפול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              855,
+              855
+            ],
+            "source": {
+              "title": "CarExpert Australia (24.09.2025) — 2026 Geely Starray EM-i review: servicing every 12 months/15,000 km, 5-year/75,000 km capped-price total AUD 1,932 (= AUD 386.4 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-geely-starray-em-i-review"
             }
           }
         ]

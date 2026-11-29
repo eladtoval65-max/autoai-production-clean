@@ -658,6 +658,20 @@
               "title": "Calcalist (25.07.2026) — official importer spare-parts price lists, new part, excl. labour and discounts: BYD Sealion 7 battery ₪118,000",
               "url": "https://www.calcalist.co.il/local_news/car/article/hkvjb8jvgx"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,000 לטיפול, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1004,
+              1004
+            ],
+            "source": {
+              "title": "CarExpert Australia (23.12.2025) — 2026 BYD Sealion 7 review: servicing every 12 months/20,000 km, 10-year capped-price total AUD 4,538 (= AUD 453.8 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-byd-sealion-7-review"
+            }
           }
         ]
       }

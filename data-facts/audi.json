@@ -1082,7 +1082,23 @@
             "title": "auto.co.il — אודי Q4 e-tron בארץ – מחיר החל מ-290,000 שקלים",
             "url": "https://www.auto.co.il/article/134757-local-news-audi-q4-e-tron"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,510 לטיפול, כל שנתיים או 24 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 24000,
+            "intervalYears": 2,
+            "costIls": [
+              1512,
+              1512
+            ],
+            "source": {
+              "title": "CarExpert Australia (20.02.2025) — 2025 Audi Q4 e-tron review: servicing every 2 years/24,000 km, 6-year service plan AUD 2,050 (3 services = AUD 683 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-audi-q4-e-tron-review"
+            }
+          }
+        ]
       }
     },
     "a5": {

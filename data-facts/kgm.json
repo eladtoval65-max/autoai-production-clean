@@ -39,7 +39,24 @@
           "stars": null,
           "note": "לא נמצאה בדיקת Euro NCAP לדגם"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת הדיזל (מחירון היבואן באוסטרליה מומר לשקלים, לייחוס בלבד): כ-₪805 לטיפול קטן, כ-₪1,045 לטיפול גדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "1.6 דיזל",
+            "costIls": [
+              805,
+              1046
+            ],
+            "source": {
+              "title": "KGM Australia — Tivoli / Tivoli XLV Diesel (D16DTF) capped-price servicing (page viewed 29.11.2026): AUD 364 / 473 alternating, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://kgm.com.au/owners-and-service/servicing/tivoli-diesel"
+            }
+          }
+        ]
       }
     },
     "torres": {
@@ -260,6 +277,23 @@
             "source": {
               "title": "Motor1 Deutschland — KGM Musso Q300 Test: לפי מחשב הדרך כ-8.5 ל' בכביש בינעירוני, 10.5–11 בכביש מהיר, כ-10 בעיר (ממוצע משוער 10)",
               "url": "https://de.motor1.com/reviews/808472/kgm-musso-q300-2026-test/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון היבואן באוסטרליה מומר לשקלים, לייחוס בלבד): כ-₪970 לטיפול קטן, כ-₪1,210 לטיפול גדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "2.2 דיזל",
+            "costIls": [
+              971,
+              1210
+            ],
+            "source": {
+              "title": "KGM Australia — Musso / Musso XLV Diesel (D22DTR) service pricing (page viewed 29.11.2026): AUD 439 / 547 alternating, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://kgm.com.au/owners-and-service/servicing/musso-diesel"
             }
           }
         ]

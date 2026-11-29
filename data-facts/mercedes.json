@@ -1004,7 +1004,24 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/mercedes-benz-cla---euro-ncap-2025-results---5-stars/s/6752a166-3101-4619-be06-3fa6334bc65e"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסה החשמלית (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,900 לטיפול, פעם בשנה או 25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "scope": "חשמלי",
+            "costIls": [
+              1900,
+              1900
+            ],
+            "source": {
+              "title": "CarExpert Australia (06.08.2026) — 2026 Mercedes-Benz CLA electric review: servicing every 12 months/25,000 km, 5-year capped-price total AUD 4,295 (average AUD 859 per year); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-mercedes-benz-cla-electric-review"
+            }
+          }
+        ]
       }
     },
     "glb": {
@@ -1840,7 +1857,23 @@
           "stars": 5,
           "year": 2023,
           "url": "https://news.euroncap.com/safercars/safety-must-come-first-as-big-and-bold-suvs-continue-to-hit-the-market/s/406f5446-2a99-45ff-adc8-b4b6d2cb7403"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,440–1,570 לטיפול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1438,
+              1573
+            ],
+            "source": {
+              "title": "CarExpert Australia (10.10.2023) — 2024 Mercedes-Benz EQE SUV review: servicing every 12 months/15,000 km, prepaid plans AUD 1,950 (3 years) / 3,555 (5 years) = AUD 650–711 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2024-mercedes-benz-eqe-suv-review"
+            }
+          }
+        ]
       }
     },
     "eqs-suv": {
@@ -1940,7 +1973,23 @@
           "year": 2025,
           "note": "CLE קופה",
           "url": "https://news.euroncap.com/safercars/euro-ncap-announces-test-results-for-23-new-cars/s/c4c236e3-3a8b-4079-8d5f-93c2a02a4ddd"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות אוסטרלית מומר לשקלים, לייחוס בלבד): ממוצע כ-₪2,450–3,010 לטיפול, פעם בשנה או 25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2452,
+              3009
+            ],
+            "source": {
+              "title": "CarExpert Australia (06.08.2024) — 2024 Mercedes-Benz CLE review: servicing every 12 months/25,000 km, capped-price plans AUD 3,325 (3 years) / 6,800 (5 years) = AUD 1,108–1,360 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-reviews/2024-mercedes-benz-cle-review"
+            }
+          }
+        ]
       }
     },
     "g-class": {
