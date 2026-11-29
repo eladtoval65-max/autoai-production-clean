@@ -849,6 +849,21 @@
               "title": "auto.co.il (12.04.2023) — Mitsubishi Pajero 4th gen used guide: sunroof-area rust repair ₪600–1,500",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/136079/"
             }
+          },
+          {
+            "he": "טיפול תקופתי בדיזל 3.2 (מחיר יבואן אוסטרלי לדגמי 2017 ואילך, מומר לשקלים, לייחוס בלבד): כ-₪1,030 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1030,
+              1030
+            ],
+            "scope": "3.2 DI-D (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (23.03.2020) — 2020 Mitsubishi Pajero 3.2 diesel: servicing every 12 months/15,000 km; capped-price servicing since 2017, first three services AUD 479 each; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2020-mitsubishi-pajero-pricing-and-specs"
+            }
           }
         ]
       }

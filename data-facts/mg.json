@@ -733,7 +733,23 @@
             "title": "auto.co.il — MG S5 בארץ – המחיר החל מ-148,888 שקלים (23.12.2025)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/mg-s05/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪440 לטיפול קטן, עד כ-₪1,090 לטיפול הגדול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              443,
+              1090
+            ],
+            "source": {
+              "title": "CarExpert Australia (07.03.2026) — 2026 MG S5 EV review: capped-price servicing every 12 months/25,000 km, AUD 206 / 272 / 441 / 479 / 206 / 507 / 206 (7 years, total AUD 2,317); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-mg-s5-ev-review"
+            }
+          }
+        ]
       }
     },
     "cyberster": {

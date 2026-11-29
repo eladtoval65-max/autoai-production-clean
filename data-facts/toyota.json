@@ -2744,7 +2744,23 @@
           "stars": null,
           "note": "לא נבחנה ב-Euro NCAP לאורך כל שנות הייצור (לפי The Car Expert)",
           "url": "https://www.thecarexpert.co.uk/toyota-gt86-2012/"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול; היצרן דורש טיפול כל 9 חודשים או 15,000 ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              419,
+              419
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.07.2020) — 2020 Toyota 86 GTS: maintenance every 9 months/15,000 km, each of the first four visits AUD 195; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-reviews/2020-toyota-86-gts-apollo-blue-review"
+            }
+          }
+        ]
       }
     },
     "bz4x": {

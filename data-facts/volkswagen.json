@@ -691,6 +691,21 @@
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000; most clutch/wear problems on the dry-clutch DQ200 (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות של היבואן האוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪970 לטיפול ב-1.4 וכ-₪1,120 ב-2.0. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              968,
+              1118
+            ],
+            "scope": "1.4 / 2.0 TSI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (updated 06.02.2023) — 2023 VW T-Roc: servicing every 12 months/15,000 km; 5-year Care Plan AUD 2,250 (Style 1.4) / 2,600 (R-Line 2.0) = AUD 450 / 520 per visit (prepaid plan); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2023-volkswagen-t-roc-price-and-specs"
+            }
           }
         ]
       },
@@ -1433,6 +1448,21 @@
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000; most clutch/wear problems on the dry-clutch DQ200 (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2024, מומר לשקלים, לייחוס בלבד): כ-₪950 לטיפול קטן, עד כ-₪2,220 בטיפול ה-60,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              950,
+              2219
+            ],
+            "scope": "1.0 TSI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (21.08.2024) — VW T-Cross 1.0 TSI (MY2024) capped-price servicing every 12 months/15,000 km: AUD 442 / 647 / 550 / 1,032 / 550; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-volkswagen-t-cross-price-and-specs"
+            }
           }
         ]
       }
@@ -1705,7 +1735,24 @@
             "title": "cartube.co.il — 2019 פולקסווגן טוארג החדש בישראל - מחיר החל מ-499,900 שקל (12.11.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2019-פולקסווגן-טוארג-החדש-בישראל-מחיר-499900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי בדיזל V6 (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,380 בתוכנית מראש, כ-₪1,700 בתשלום לפי טיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1376,
+              1695
+            ],
+            "scope": "3.0 V6 TDI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (04.06.2023) — 2023 VW Touareg 170TDI: servicing every 12 months/15,000 km; 5-year Care Plan AUD 3,200, saving AUD 743 vs pay-per-service (= AUD 640 / 789 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2023-volkswagen-touareg-170tdi-review"
+            }
+          }
+        ]
       }
     },
     "id-buzz": {
@@ -1840,7 +1887,23 @@
             "title": "carzone — פולקסווגן טיירון 2026 מחיר החל מ-259,900 ש\"ח",
             "url": "https://www.carzone.co.il/news/פולקסווגן-טיירון-2026-מחיר-החל-מ-259900-שח"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,250 לטיפול ב-1.5 וכ-₪1,530 ב-2.0 טורבו. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1251,
+              1527
+            ],
+            "source": {
+              "title": "CarExpert Australia (11.09.2025) — 2026 VW Tayron review: servicing every 12 months/15,000 km, 5-year capped-price total AUD 2,910 (110TSI 1.5) / 3,550 (150TSI, 195TSI 2.0) = AUD 582 / 710 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-volkswagen-tayron-review"
+            }
+          }
+        ]
       }
     },
     "touran": {
@@ -2256,7 +2319,24 @@
           "stars": 5,
           "year": 2017,
           "url": "https://www.fleetnews.co.uk/news/manufacturer-news/2017/07/06/five-star-euro-ncap-safety-rating-awarded-to-alfa-romeo-stelvio-hyundai-i30-vauxhall-insignia-seat-ibiza-and-volkswagen-arteon"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות של היבואן האוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,080–1,150 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1075,
+              1147
+            ],
+            "scope": "2.0 TSI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (14.12.2021) — 2022 VW Arteon: servicing every year/15,000 km; Care Plan AUD 1,600 (3 yrs) / 2,500 (5 yrs) = AUD 500–533 per visit (prepaid); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2022-volkswagen-arteon-review"
+            }
+          }
+        ]
       }
     },
     "beetle": {

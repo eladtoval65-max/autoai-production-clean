@@ -1794,6 +1794,20 @@
               "title": "Calcalist (25.07.2026) — official importer spare-parts price lists, new part, excl. labour and discounts: Hyundai KONA EV battery ₪180,768 (generation not specified)",
               "url": "https://www.calcalist.co.il/local_news/car/article/hkvjb8jvgx"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪1,120 לטיפול, אחת לשנתיים או 30,000 ק״מ. מחירון היבואן בישראל ומרווח הטיפולים כאן עשויים להיות שונים.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1118,
+              1118
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.01.2024) — 2024 Hyundai Kona Electric: logbook servicing every 24 months/30,000 km, first three services capped at AUD 520 each; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-hyundai-kona-electric-price-and-specs-lower-base-price-more-range"
+            }
           }
         ]
       }
@@ -3245,7 +3259,23 @@
             "title": "auto.co.il — יונדאי אלנטרה N בישראל",
             "url": "https://www.auto.co.il/articles/car-news/local-news/138252/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי ל-i30 Sedan N, שהיא האלנטרה N, מומר לשקלים, לייחוס בלבד): כ-₪720–850 לטיפול; מרווח קצר — כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              720,
+              849
+            ],
+            "source": {
+              "title": "CarExpert Australia (01.03.2024) — 2024 Hyundai i30 Sedan N (= Elantra N): logbook servicing every 12 months/10,000 km, first five services capped at AUD 335 / 335 / 395 / 395 / 335; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2024-hyundai-i30-sedan-n-review"
+            }
+          }
+        ]
       }
     },
     "ioniq-6-n": {
@@ -3274,11 +3304,6 @@
             }
           }
         ],
-        "ncap": {
-          "stars": null,
-          "note": "not tested — גרסת N לא נבחנה בנפרד; איוניק 6 הרגילה קיבלה 5 כוכבים ב-2022",
-          "url": "https://www.euroncap.com/en/results/hyundai/ioniq 6/47747"
-        },
         "launchPrice": {
           "ils": 400000,
           "year": 2026,
@@ -3288,7 +3313,23 @@
             "url": "https://www.auto.co.il/articles/car-news/local-news/hyundai-ioniq-6-n-israel/"
           }
         },
-        "issues": []
+        "issues": [],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪1,390–1,430 לטיפול, אחת לשנתיים או 30,000 ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1387,
+              1434
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.05.2026) — 2026 Hyundai Ioniq 6 N: servicing every 24 months/30,000 km, first two services AUD 645 and 667; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-hyundai-ioniq-6-n-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "getz": {

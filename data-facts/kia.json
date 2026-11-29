@@ -1553,7 +1553,23 @@
             "title": "auto.co.il — קיה EV3 בישראל: המחיר החל מ-164,900 שקלים (08.09.2025)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/kia-ev3-in-israel/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית שירות מראש של היבואן האוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪480–580 לשנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              483,
+              583
+            ],
+            "source": {
+              "title": "CarExpert Australia (05.01.2026) — 2026 Kia EV3 review: servicing every 12 months/15,000 km; prepaid plans AUD 674 (3 yrs) / 1,285 (5 yrs) / 1,897 (7 yrs) = AUD 225–271 per year; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-kia-ev3-review"
+            }
+          }
+        ]
       }
     },
     "carnival": {

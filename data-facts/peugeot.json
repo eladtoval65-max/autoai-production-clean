@@ -615,6 +615,21 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.2 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪840 עד כ-₪1,350 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              841,
+              1352
+            ],
+            "scope": "1.2 PureTech (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (28.09.2020) — 2020 Peugeot 308 GT Line 1.2 turbo: servicing every 12 months/15,000 km, AUD 391 to 629 per service (5-year total AUD 2,504); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2020-peugeot-308-gt-line-review"
+            }
           }
         ]
       },
@@ -870,7 +885,24 @@
             "title": "auto.co.il — פיג'ו 408 2023 החדשה בישראל: מחיר החל מ-169,000 שקלים (3.8.2023)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/136445/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי בגרסת הפלאג-אין (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪910 לטיפול קטן, עד כ-₪1,940 לטיפול הגדול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              914,
+              1935
+            ],
+            "scope": "פלאג-אין (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (20.03.2024) — 2024 Peugeot 408 GT PHEV: servicing every 12 months/20,000 km, first five capped services AUD 425 / 771 / 425 / 900 / 439; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-peugeot-408-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "508": {
@@ -1191,6 +1223,21 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2017, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,170 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1170,
+              1170
+            ],
+            "scope": "1.2 PureTech (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide Australia (29.05.2017) — Peugeot 2008 Allure 1.2 PureTech review: servicing every 12 months/15,000 km, average AUD 544.20 per year over five years (2017 prices); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-reviews/peugeot-2008-allure-52946"
+            }
           }
         ]
       }
@@ -1273,6 +1320,21 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.6 טורבו, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,140–1,190 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1135,
+              1190
+            ],
+            "scope": "1.6 טורבו (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 3008 121kW petrol avg AUD 553.40 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km (same 5-year totals in CarExpert 2021 3008 review); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
+            }
           }
         ]
       },
@@ -1341,7 +1403,24 @@
             "title": "אוטו — יש מחיר לסיטרואן C3 ופיג'ו 3008 (13.4.2010)",
             "url": "https://www.auto.co.il/articles/car-news/118671/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2016, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,330 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1329,
+              1329
+            ],
+            "scope": "1.6 בנזין / 2.0 HDi (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide Australia (08.07.2016) — Peugeot 3008 (2016) review: service interval 12 months/15,000 km, capped servicing AUD 1,855 over three years (= AUD 618 per visit; 2016 prices); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carsguide.com.au/car-reviews/peugeot-3008-2016-review-road-test-43426"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -1408,7 +1487,24 @@
             "title": "auto.co.il — פיג'ו 3008 החדש בארץ: המחיר החל מ-187,000 שקלים (11.12.2024)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/137732/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר תוכנית שירות של היבואן האוסטרלי לגרסה ההיברידית, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪810 לטיפול. בישראל מרווח הטיפולים בהיברידית 15,000 ק״מ או שנה; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              813,
+              813
+            ],
+            "scope": "1.2 היברידי (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (12.12.2024) — 2025 Peugeot 3008 Hybrid: 5-year service plan AUD 1,890 (= AUD 378 per yearly visit), AU interval 12 months/25,000 km; Israeli interval 15,000 km/1 year per Walla Cars (11.12.2024, cars.walla.co.il/item/3711169); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-peugeot-3008-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "5008": {
@@ -1490,6 +1586,21 @@
             "source": {
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+            }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.6 טורבו, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,140–1,210 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1135,
+              1205
+            ],
+            "scope": "1.6 טורבו (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 5008 121kW petrol avg AUD 560.60 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
             }
           }
         ]
@@ -1596,7 +1707,24 @@
             "title": "auto.co.il — פיג'ו 5008 החדש בישראל: המחיר החל ב-209 אלף שקלים (06.03.2025)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/137953/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי בגרסה ההיברידית (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪810–860 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              810,
+              858
+            ],
+            "scope": "1.2 היברידי (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (22.07.2025) — 2025 Peugeot 5008 1.2 mild hybrid: servicing every 12 months/25,000 km, average AUD 399 per year (5-year capped total AUD 1,995); 3-year prepaid plan AUD 1,130; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-peugeot-5008-review"
+            }
+          }
+        ]
       }
     },
     "rifter": {

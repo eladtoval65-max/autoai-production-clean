@@ -178,7 +178,24 @@
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/chery-tiggo-4---euro-ncap-2025-results---4-stars/s/9498fdb8-ba2e-4ee3-964c-21dc851f4918",
           "note": "4 כוכבים (Euro NCAP, דצמבר 2025) לטיגו 4 האירופי — הדירוג מבוסס על מבחן התאום EBRO s400 בגרסה ההיברידית; הגרסה הישראלית (1.5 אטמוספרי) עשויה להיות שונה באבזור הבטיחות"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסה ההיברידית, מומר לשקלים, לייחוס בלבד): כ-₪640 לטיפול, עד כ-₪1,580 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              643,
+              1584
+            ],
+            "scope": "1.5 היברידי (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (07.08.2025) — 2025 Chery Tiggo 4 Hybrid capped-price servicing AUD 299 (services 1–5), 736.62 (72 months/90,000 km), 287.84 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-chery-tiggo-4-hybrid-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "tiggo-9": {
