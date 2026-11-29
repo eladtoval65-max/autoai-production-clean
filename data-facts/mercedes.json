@@ -2358,6 +2358,35 @@
               "url": "https://www.autocentrum.pl/spalanie/mercedes/sl/r231/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): טיפול קטן כ-₪1,097–1,247, טיפול גדול כ-₪1,874–3,774 (לפי מנוע), לסירוגין פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              1097,
+              3774
+            ],
+            "source": {
+              "title": "Auto Express (14.01.2020) — Used Mercedes SL (R231) review: service every 12 months/10,000 miles regardless of engine, alternating minor £264–300 and major £451–908 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/sl/108839/used-mercedes-sl-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (כל שנתיים, לא כלול בטיפול): כ-₪391 (מחיר בריטי מומר, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              391,
+              391
+            ],
+            "source": {
+              "title": "Auto Express (14.01.2020) — Used Mercedes SL (R231) review: fresh brake fluid £94, needed every two years, not included in the major service price ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/sl/108839/used-mercedes-sl-review"
+            }
+          }
         ]
       },
       "R230": {

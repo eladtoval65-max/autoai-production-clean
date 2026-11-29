@@ -289,6 +289,23 @@
               "url": "https://www.autocentrum.pl/spalanie/porsche/911/997/coupe/silnik-benzynowy-3.8-355km-2005-2010/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פורשה (מחירון רשמי של פורשה הולנד לדגמי 2009–2012, מומר לשקלים, לייחוס בלבד): כ-₪4,145 לטיפול קטן ועד כ-₪4,763 לטיפול הגדול (Carrera / S). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              4145,
+              4763
+            ],
+            "scope": "Carrera / Carrera S",
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), 911 997 Gen.2 ('09–'12) Standard/S: klein onderhoud €1,139, groot onderhoud €1,309 (incl. BTW); interval: 911 oil change/inspection every 10,000 miles (Porsche Livermore, 18.07.2025) ; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/911/"
+            }
+          }
         ]
       }
     },
@@ -388,7 +405,23 @@
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/porsche-macan---euro-ncap-2024-results---5-stars/s/12ab99bd-081e-45c8-92f8-25fecaa04721",
           "note": "5 כוכבים (Euro NCAP, נובמבר 2024 — Macan החשמלי)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פורשה (מחירון רשמי של פורשה הולנד, מומר לשקלים, לייחוס בלבד): כ-₪3,453 לטיפול, וכ-₪4,178 כשמוחלף גם נוזל בלמים — כל שנתיים או 32 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              3453,
+              4178
+            ],
+            "source": {
+              "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), Macan Electric (4 / Turbo): onderhoud €949, brake fluid with maintenance €199 (incl. BTW); interval: intermediate service incl. brake fluid every 20,000 miles/2 years (Porsche Milwaukee North, Macan Electric maintenance schedule, © 2026) ; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/macan/"
+            }
+          }
+        ]
       }
     },
     "cayenne": {

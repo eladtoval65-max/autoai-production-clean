@@ -1750,7 +1750,36 @@
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/bmw-2-series-gran-coup----euro-ncap-2019-results---5-stars/s/2fd3acf2-9d56-4e0f-9a27-cccd3f274c8b",
           "note": "5 כוכבים (Euro NCAP, 2019); מקור: Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מצב (Condition Based Service, עד שנתיים או 32 אלף ק\"מ): החלפת שמן כ-₪1,401, עם מסנני אוויר ודלק כ-₪2,319 (מחיר בריטי מומר לשקלים, לייחוס בלבד). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1401,
+              2319
+            ],
+            "source": {
+              "title": "Auto Express (21.02.2025) — Used BMW 2 Series Gran Coupe Mk1 (F44, 2020–) buyer's guide: condition-based servicing up to two years/20,000 miles; oil change £337, with air and fuel filters £558 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/2-series/365973/used-bmw-2-series-gran-coupe-mk1-2020-date-buyers-guide-classy-flawed"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (כל שנתיים): כ-₪644 (מחיר בריטי מומר, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              644,
+              644
+            ],
+            "source": {
+              "title": "Auto Express (21.02.2025) — Used BMW 2 Series Gran Coupe Mk1 buyer's guide: fresh brake fluid every two years £155 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/2-series/365973/used-bmw-2-series-gran-coupe-mk1-2020-date-buyers-guide-classy-flawed"
+            }
+          }
+        ]
       },
       "F74": {
         "issues": [
@@ -2852,6 +2881,21 @@
           }
         },
         "maintenance": [
+          {
+            "he": "גרסת REx (מאריך טווח בנזין): החלפת שמן ומסנן כל שנתיים או כ-19 אלף ק\"מ — כ-₪877 (מחיר בריטי מומר, לייחוס בלבד). בגרסה החשמלית המלאה נדרשת בעיקר בדיקה תקופתית ובלמים.",
+            "kind": "service",
+            "intervalKm": 19300,
+            "intervalYears": 2,
+            "costIls": [
+              877,
+              877
+            ],
+            "scope": "REx",
+            "source": {
+              "title": "Auto Express (26.02.2019) — Used BMW i3 review: i3 REx chain-driven engine needs an oil and filter change every two years/12,000 miles at £211; electric i3 generally needs only brake attention ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/i3/106128/used-bmw-i3-review"
+            }
+          },
           {
             "he": "סוללת ההנעה: אם נכשלת מחוץ לאחריות — מחיר סוללה חדשה (94Ah) והתקנה. בקנייה: בדיקת תקינות סוללה ובדיקה שאין איבוד טעינה בלילה",
             "kind": "risk",

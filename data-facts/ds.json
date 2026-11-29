@@ -76,7 +76,38 @@
             "title": "cartube — DS3 קרוסבק בישראל: מחיר 178,990 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/ds3-קרוסבק-בישראל-מחיר-178990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,056 לטיפול הקטן וכ-₪1,704 לגדול, לסירוגין פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1056,
+              1704
+            ],
+            "source": {
+              "title": "Auto Express (07.02.2025) — Used DS 3 (Crossback) Mk1 (2019–) buyer's guide: all DS 3s serviced every 12 months/12,500 miles, alternating Minor £254 / Major £410 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/3/65197/used-ds-3-mk1-2019-date-buyers-guide-smart-stylish-far-perfect"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנועי הבנזין 1.2 PureTech (כל 6 שנים או 100 אלף ק\"מ): כ-₪3,117 (מחיר בריטי מומר, לייחוס בלבד). חשוב במיוחד לבצע בזמן; בדיזל יש שרשרת.",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 6,
+            "costIls": [
+              3117,
+              3117
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "Auto Express (07.02.2025) — Used DS 3 (Crossback) Mk1 buyer's guide: petrol engines have a cambelt to replace every six years/62,500 miles, around £750 (diesel is chain-driven) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/3/65197/used-ds-3-mk1-2019-date-buyers-guide-smart-stylish-far-perfect"
+            }
+          }
+        ]
       },
       "DS3 (האצ'בק)": {
         "issues": [
@@ -410,7 +441,37 @@
           "year": 2022,
           "note": "4 כוכבים באבזור סטנדרטי, 5 עם חבילת בטיחות אופציונלית",
           "url": "https://news.euroncap.com/safercars/next-to-best--honda-hr-v-and-ds-4-go-for-four--while-dacia-struggles-again/s/94a99733-7738-4fdf-a28e-d051830ed8d6"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪765 לטיפול הקטן וכ-₪1,492 לגדול, לסירוגין פעם בשנה או כ-25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25700,
+            "intervalYears": 1,
+            "costIls": [
+              765,
+              1492
+            ],
+            "source": {
+              "title": "Auto Express (13.09.2025) — Used DS 4 Mk2 (2021–) buyer's guide: service every year/16,000 miles, alternating Minor £184 / Major £359 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/4/367771/used-ds-4-mk2-2021-date-buyers-guide-great-blend-value-and-style"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (כל 10 שנים או 180 אלף ק\"מ לפי היצרן): כ-₪2,489 (מחיר בריטי מומר, לייחוס בלבד). במנוע 1.2 PureTech עם \"רצועה רטובה\" מומחים ממליצים להחליף מוקדם יותר.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              2489,
+              2489
+            ],
+            "source": {
+              "title": "Auto Express (13.09.2025) — Used DS 4 Mk2 buyer's guide: all engines have a cambelt to replace every 10 years/112,000 miles at £599; experts advise changing 1.2 'wet belt' engines sooner ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/4/367771/used-ds-4-mk2-2021-date-buyers-guide-great-blend-value-and-style"
+            }
+          }
+        ]
       }
     },
     "ds-5": {
