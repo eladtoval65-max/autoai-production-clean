@@ -1,7 +1,6 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadAllFacts } from "../data/facts";
 import { budgetPicks } from "../features/budget/model/budgetPicks";
-import { yad2UrlFor } from "../features/budget/model/yad2Link";
 import { compareLease, defaultsFor, usedAlternative } from "../features/leasing/model/leasing";
 
 beforeAll(() => loadAllFacts());
@@ -15,19 +14,6 @@ describe("budget picks", () => {
       expect(new Set(list.map((p) => p.car.make.split(" · ")[0])).size).toBe(list.length);
     }
     expect(fresh.length + used.length).toBeGreaterThan(0);
-  });
-});
-
-describe("yad2 link for used picks", () => {
-  it("used cars get a model+year link; new cars get none", () => {
-    const { fresh, used } = budgetPicks(100000);
-    expect(used.length).toBeGreaterThan(0);
-    for (const p of used) {
-      const url = yad2UrlFor(p.car);
-      expect(url).toMatch(/^https:\/\/www\.yad2\.co\.il\/vehicles\/cars\?text=.+&year=(\d{4})-\1$/);
-      expect(url).toContain(`year=${Number.parseInt(p.car.years, 10)}-`);
-    }
-    for (const p of fresh) expect(yad2UrlFor(p.car)).toBeNull();
   });
 });
 

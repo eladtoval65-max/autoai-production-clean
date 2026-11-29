@@ -1834,6 +1834,6 @@ export const MAKES: Make[] = [
   ]},
 ];
 
-/** Yad2 vehicles search URL for a make/model (free-text). With `year` it also pre-filters that model year, so the visitor lands on the exact listings. */
-export const yad2Search = (make: Make, m: ModelLine, year?: number) =>
-  `https://www.yad2.co.il/vehicles/cars?text=${encodeURIComponent(`${make.he} ${m.he}`)}${year ? `&year=${year}-${year}` : ""}`;
+/** Yad2 vehicles search URL for a make/model (free-text; the user filters by year there). */
+export const yad2Search = (make: Make, m: ModelLine) =>
+  `https://www.yad2.co.il/vehicles/cars?text=${encodeURIComponent(`${make.he} ${m.he}`)}`;
