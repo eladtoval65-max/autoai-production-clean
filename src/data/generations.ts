@@ -11,7 +11,7 @@
  *    The site instead links to live Yad2 searches and computes monthly cost from the price the user is offered.
  */
 /** Date the current list prices were last checked against the importers' price lists (updated by the daily market agent). */
-export const PRICES_VERIFIED = "2026-11-28";
+export const PRICES_VERIFIED = "2026-11-29";
 
 export type Powertrain = "petrol" | "diesel" | "hybrid" | "phev" | "ev";
 export type Generation = {
@@ -1751,8 +1751,8 @@ export const MAKES: Make[] = [
     { id: "giulia", make: "alfa-romeo", model: "Giulia", he: "ג'וליה", body: "sedan", segment: "premium", price: [339990, 339990], status: "on_sale", gens: [
       T("952", 2016, null, "2.0 טורבו בנזין / 2.2 דיזל / 2.9 V6 (Quadrifoglio)", "134–533", ["petrol", "diesel"], 8.5, 5, 2016, [C.history, C.recalls], "במחירון: Veloce 2.0 4x4 (ב-cartube ‏₪339,990–369,990); Quadrifoglio ‏₪729,900 בנפרד. מתיחת פנים 2024"),
     ]},
-    { id: "stelvio", make: "alfa-romeo", model: "Stelvio", he: "סטלביו", body: "suv", segment: "premium", price: null, status: "discontinued", gens: [
-      T("949", 2017, null, "2.0 טורבו בנזין / 2.2 דיזל / 2.9 V6 (Quadrifoglio)", "148–513", ["petrol", "diesel"], 9.5, 5, 2017, [C.history, C.recalls], "הופסק בישראל: לא מופיע בעמוד המותג ב-carzone, ו-cartube מסמן \"לא משווק יותר\" (14/11/2026). מתיחת פנים 2023"),
+    { id: "stelvio", make: "alfa-romeo", model: "Stelvio", he: "סטלביו", body: "suv", segment: "premium", price: [369990, 369990], status: "on_sale", gens: [
+      T("949", 2017, null, "2.0 טורבו בנזין / 2.2 דיזל / 2.9 V6 (Quadrifoglio)", "148–513", ["petrol", "diesel"], 9.5, 5, 2017, [C.history, C.recalls], "במחירון 2026: Veloce 2.0 טורבו 280 כ\"ס 4x4 ‏₪369,990 (ב-cartube עד Tributo Italiano ‏₪399,990). מתיחת פנים 2023"),
     ]},
     { id: "giulietta", make: "alfa-romeo", model: "Giulietta", he: "ג'ולייטה", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
       T("940", 2010, 2020, "1.4 טורבו / MultiAir, 1750 TBi בנזין, 1.6 / 2.0 JTDM דיזל", "105–240", ["petrol", "diesel"], 7.0, 5, 2010, [C.history, C.inspect, "תיבה רובוטית TCT (כפולת מצמד): " + C.dct], "מתיחות פנים 2013, 2016. בבדיקה חוזרת ב-2017: 3 כוכבים (פג תוקף)"),
@@ -1777,6 +1777,15 @@ export const MAKES: Make[] = [
   { id: "voyah", name: "Voyah", he: "וויה", models: [
     { id: "courage", make: "voyah", model: "Courage", he: "קורג'", body: "suv", segment: "mass", price: [175900, 190900], status: "on_sale", gens: [
       T("Gen1", 2024, null, "חשמלי, סוללה 77–109 קוט\"ש", "288–543", ["ev"], 18.5, 5, 2025, [C.ev, C.newBrand], "מותג של Dongfeng. במחירון Elegant RWD ‏₪175,900, Ultimate AWD ‏₪190,900"),
+    ]},
+  ]},
+
+  { id: "exlantix", name: "Exlantix", he: "אקסלנטיקס", models: [
+    { id: "es", make: "exlantix", model: "ES", he: "ES", body: "sedan", segment: "premium", price: null, status: "unverified", gens: [
+      T("Gen1", 2025, null, "חשמלי, סוללה 77/100 קוט\"ש (לפי גרסה), הנעה אחורית או 4x4", "312–480", ["ev"], 17.0, 5, 2025, [C.ev, C.newBrand], "מותג פרימיום של צ'רי (בסין: Exeed), יבואן כלמוביל. carzone מציג שנת 2025: Momentum ‏₪229,990 עד Performance 4x4 ‏₪249,990; אין מחירון ב-cartube — מחיר לא אומת בשני מקורות"),
+    ]},
+    { id: "et", make: "exlantix", model: "ET", he: "ET", body: "suv", segment: "premium", price: null, status: "unverified", gens: [
+      T("Gen1", 2025, null, "חשמלי, סוללה 77/100 קוט\"ש (לפי גרסה), הנעה אחורית או 4x4", "312–480", ["ev"], 19.5, 5, 2025, [C.ev, C.newBrand], "מותג פרימיום של צ'רי (בסין: Exeed), יבואן כלמוביל. carzone מציג שנת 2025: Momentum ‏₪259,990 עד Performance 4x4 ‏₪274,990; אין מחירון ב-cartube — מחיר לא אומת בשני מקורות"),
     ]},
   ]},
 

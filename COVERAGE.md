@@ -161,7 +161,7 @@ The daily market agent works through this list top to bottom and ticks items off
 - [x] Citroën C4 X → on sale ₪129,990 (both sources agree)
 
 ## Queue — seen 2026-11-01, not yet covered
-- [ ] Exeed (new make?) — "Exeed G6" #17 Jan–Sep 2026 (cartube September 2026 sales report); not on the site
+- [x] Exeed: the "#17" in the sales report is the XPENG G6 (already covered). Chery's premium brand is sold here as Exlantix (אקסלנטיקס, importer Kalmobil) — make + ES / ET added 2026-11-29 (price null / unverified: carzone MY2025 only, no cartube list)
 - [ ] Chevrolet Blazer EV (₪389,990, both), Colorado ZR2 (₪433,000, both), Traverse (sources differ), Tahoe / Silverado / Corvette (cartube only)
 - [ ] Toyota ProAce City (cartube 177,990–185,990 vs carzone 180,990–189,990); Genesis GV80 Coupé (₪599,990–725,000, both)
 - [ ] Mercedes C-Class EQ (cartube 429,900–619,900), GLE Coupé, S-Class Maybach, AMG GT 4-door; BMW i5, iX, 8 Series, XM, M2/M3/M4/M5
@@ -312,3 +312,12 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] Omoda 4 (carzone 165,000, not on cartube); Audi Q8 e-tron (cartube 609,700–730,200) / A1 Sportback (carzone) reappear on one source
 - [ ] MINI Countryman catalog trim: cartube names the ₪269,000 base "1.5 Turbo 156" — our row says 170 hp; verify
 - [ ] Catalog data: Dacia Duster Hybrid row "Adventure ₪159,990" — cartube Adventure 2X4 149,990 / Ultimate 159,990 (label or price wrong); Skoda Octavia row trim "115hp" vs powerHp 150
+
+## Queue — seen 2026-11-29
+- [x] Alfa Romeo Stelvio back on both price lists (₪369,990) → on sale (2026-11-29)
+- [ ] Exlantix ES / ET: set a price once a second source (cartube) lists them; Exlantix E05 (EREV) expected 2026
+- [ ] Toyota ProAce Verso (both 284,990–289,990), ProAce (van, both 276,990), Highlander (carzone only); Nissan Z (carzone only); Volvo S90 (cartube, no price)
+- [ ] Audi Q3 / Q4 e-tron / Q5 Sportback (Q4 SB both 334,900–397,800), A8 / e-tron GT (sources differ), Q8 e-tron (cartube only 609,700–730,200) — owner: separate lines?
+- [ ] Mercedes GLS / EQE / EQE SUV / G-Class / EQS SUV / SL still price null — sources differ widely (carzone round placeholders, cartube incl. AMG)
+- [ ] Land Rover Range Rover / Range Rover Sport, Porsche Taycan / Panamera / 911 still price null — sources differ
+- [ ] Catalog: no additions this run (time spent on the full two-source sweep + Exlantix research)

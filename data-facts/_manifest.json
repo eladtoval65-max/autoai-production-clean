@@ -13742,8 +13742,11 @@
     "id": "stelvio",
     "model": "Stelvio",
     "he": "סטלביו",
-    "status": "discontinued",
-    "price": null,
+    "status": "on_sale",
+    "price": [
+     369990,
+     369990
+    ],
     "gens": [
      {
       "code": "949",
@@ -13891,6 +13894,54 @@
        "ev"
       ],
       "cons": 18.5,
+      "ncap": 5,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "exlantix",
+  "name": "Exlantix",
+  "models": [
+   {
+    "id": "es",
+    "model": "ES",
+    "he": "ES",
+    "status": "unverified",
+    "price": null,
+    "gens": [
+     {
+      "code": "Gen1",
+      "from": 2025,
+      "to": null,
+      "engines": "חשמלי, סוללה 77/100 קוט\"ש (לפי גרסה), הנעה אחורית או 4x4",
+      "pt": [
+       "ev"
+      ],
+      "cons": 17,
+      "ncap": 5,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "et",
+    "model": "ET",
+    "he": "ET",
+    "status": "unverified",
+    "price": null,
+    "gens": [
+     {
+      "code": "Gen1",
+      "from": 2025,
+      "to": null,
+      "engines": "חשמלי, סוללה 77/100 קוט\"ש (לפי גרסה), הנעה אחורית או 4x4",
+      "pt": [
+       "ev"
+      ],
+      "cons": 19.5,
       "ncap": 5,
       "checks": 2
      }
