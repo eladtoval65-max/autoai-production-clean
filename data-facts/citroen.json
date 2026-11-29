@@ -923,6 +923,22 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4-picasso/1generation/209477/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪906–1,130 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              906,
+              1130
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Citroen C4 Picasso full service: franchise-dealer estimate £218–272 (1.6/1.8/2.0 engines, model years 2006–2013; independent garage £134–173); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/citroen/c4-picasso/full-service"
+            }
+          }
         ]
       },
       "Gen2 (EMP2)": {

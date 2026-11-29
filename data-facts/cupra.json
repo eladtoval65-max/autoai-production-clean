@@ -473,7 +473,23 @@
             "title": "iCar (18.12.2024) — קופרה טווסקאן בישראל: המחיר מתחיל ב-243 אלף שקל",
             "url": "https://www.icar.co.il/חדשות_רכב/byipablbkl/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל שנתיים או 30,000 ק\"מ (מחיר תוכנית שירות של היבואן האוסטרלי, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪940 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              942,
+              942
+            ],
+            "source": {
+              "title": "CarExpert Australia (26.03.2025, modified 15.12.2025) — 2025 Cupra Tavascan review: servicing every 24 months/30,000 km; 10-year capped-price servicing total AUD 2,190 = 5 visits ≈ AUD 438 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-cupra-tavascan-review-2"
+            }
+          }
+        ]
       }
     }
   }

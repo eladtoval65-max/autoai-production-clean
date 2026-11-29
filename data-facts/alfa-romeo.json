@@ -354,7 +354,23 @@
             "title": "Walla! רכב — אלפא רומיאו ג'ולייטה מגיעה לישראל (30.8.2010)",
             "url": "https://cars.walla.co.il/item/1727577"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,122–1,396 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1122,
+              1396
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Alfa Romeo Giulietta full service: franchise-dealer estimate £270–336 (1.4/1.6/2.0 engines, model years 2010–2016; independent garage £144–195); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/giulietta/full-service"
+            }
+          }
+        ]
       }
     },
     "tonale": {

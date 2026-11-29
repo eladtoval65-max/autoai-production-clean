@@ -1878,6 +1878,22 @@
               "url": "https://www.spritmonitor.de/en/overview/49-Toyota/445-Hilux.html?fueltype=1&vehicletype=1&constyear_s=2009&constyear_e=2013&power_s=121&power_e=131&gearing=2"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,039–1,380 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1039,
+              1380
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Toyota Hi-Lux full service: franchise-dealer estimate £250–332 (2.5/3.0 diesel, model years 2005–2015; independent garage £152–219); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/toyota/hi-lux/full-service"
+            }
+          }
         ]
       }
     },

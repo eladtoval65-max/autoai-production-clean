@@ -2050,7 +2050,23 @@
           "year": 2011,
           "url": "https://news.euroncap.com/safercars/euro-ncap-releases-crash-tests-results-for-14-cars/s/818c8c95-63dd-4a2f-96d8-d210c8461a03",
           "note": "5 כוכבים בבדיקה חוזרת (הודעת Euro NCAP, נובמבר 2011); בבדיקה המקורית ב-2010 קיבל 4 כוכבים בגלל חגורת נהג שנחתכה בהתנגשות חזיתית"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪852–1,022 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              852,
+              1022
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Kia Venga full service: franchise-dealer estimate £205–246 (1.4/1.6 engines, model years 2009–2014; independent garage £126–160); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/venga/full-service"
+            }
+          }
+        ]
       }
     },
     "soul": {
@@ -2299,7 +2315,23 @@
           "year": 2007,
           "url": "https://www.fleetnews.co.uk/news/2007/5/29/kia-and-nissan-shine-at-crash-tests/24890/",
           "note": "4 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, מאי 2007; 3 ילדים, 1 הולכי רגל); מקור: Fleet News"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪819–1,147 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              819,
+              1147
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Kia Carens full service: franchise-dealer estimate £197–276 (1.6/1.8/2.0 engines, model years 2006–2013; independent garage £120–185); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/carens/full-service"
+            }
+          }
+        ]
       },
       "RP": {
         "issues": [

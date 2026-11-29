@@ -68,7 +68,23 @@
           "stars": 5,
           "year": 2009,
           "url": "https://cdn.euroncap.com/media/7495/euroncap_mercedes-benz_c_class_2009_5stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,288–1,970 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1288,
+              1970
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mercedes-Benz C-Class full service: franchise-dealer estimate £310–474 (1.6–3.5 engines excl. AMG 6.2, model years 2008–2013 (first table page); independent garage £141–236); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/c-class/full-service"
+            }
+          }
+        ]
       },
       "W205": {
         "issues": [

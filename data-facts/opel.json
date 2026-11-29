@@ -1304,7 +1304,23 @@
             "title": "auto.co.il – אופל זפירה חוזר עם תג מחיר של 168,000 שקלים",
             "url": "https://www.auto.co.il/articles/car-news/115348/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪894–1,168 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              894,
+              1168
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Vauxhall (Opel) Zafira Tourer full service: franchise-dealer estimate £215–281 (1.4–2.0 engines, model years 2011–2016; independent garage £135–189); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/zafira-tourer/full-service"
+            }
+          }
+        ]
       }
     },
     "adam": {

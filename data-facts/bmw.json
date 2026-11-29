@@ -59,7 +59,23 @@
           "year": 2005,
           "url": "https://australiancar.reviews/?p=1115",
           "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, 320d סדאן — שיטת הדירוג הישנה); מקור: australiancar.reviews המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,380–1,999 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1380,
+              1999
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — BMW 3 Series full service: franchise-dealer estimate £332–481 (2.0–3.0 engines, model years 2006–2011 (first table page); independent garage £142–266); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/bmw/3-series/full-service"
+            }
+          }
+        ]
       },
       "F30": {
         "engines": [
@@ -863,7 +879,23 @@
           "year": 2009,
           "url": "https://www.bimmertoday.de/2009/11/26/bmw-x1-e84-erhalt-funf-sterne-im-euro-ncap-crashtest",
           "note": "5 כוכבים (Euro NCAP, 2009); מקור: BimmerToday"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,509–1,716 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1509,
+              1716
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — BMW X1 full service: franchise-dealer estimate £363–413 (2.0 engines, model years 2009–2013; independent garage £168–208); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/bmw/x1/full-service"
+            }
+          }
+        ]
       },
       "U11": {
         "issues": [

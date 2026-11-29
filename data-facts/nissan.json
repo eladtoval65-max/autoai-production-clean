@@ -871,7 +871,23 @@
           "year": 2007,
           "url": "https://www.fleetnews.co.uk/news/2007/12/4/four-star-x-trail/26433/",
           "note": "4 כוכבים — Euro NCAP, דצמבר 2007 (לפי Fleet News)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,002–1,775 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1002,
+              1775
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Nissan X-Trail full service: franchise-dealer estimate £241–427 (2.0/2.2/2.5 engines, model years 2007–2013; independent garage £150–305); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/nissan/x-trail/full-service"
+            }
+          }
+        ]
       }
     },
     "note": {

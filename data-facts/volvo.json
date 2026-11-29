@@ -348,7 +348,23 @@
           "year": 2003,
           "url": "https://www.autozine.nl/volvo/xc90-2002-2014/nieuws/euroncap-beloont-volvo-xc90-met-5-ster",
           "note": "5 כוכבים (Euro NCAP, יוני 2003, לפי שיטת הבדיקה של אז) — לפי Autozine"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,176–1,712 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1176,
+              1712
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Volvo XC90 full service: franchise-dealer estimate £283–412 (2.4/2.9/3.2/4.4 engines, model years 2003–2013; independent garage £149–252); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/volvo/xc90/full-service"
+            }
+          }
+        ]
       },
       "Gen2": {
         "issues": [

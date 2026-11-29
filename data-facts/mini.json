@@ -69,7 +69,23 @@
           "year": 2007,
           "url": "https://www.goauto.com.au/news/mini/hatch/five-star-super-minis/2007-04-27/25719.html",
           "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, אפריל 2007; 3 ילדים, 2 הולכי רגל); מקור: GoAuto המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,255–1,629 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1255,
+              1629
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — MINI hatch full service: franchise-dealer estimate £302–392 (1.4/1.6/2.0 engines, model years 2007–2013; independent garage £128–188); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/mini/mini/full-service"
+            }
+          }
+        ]
       },
       "F56 / F55": {
         "issues": [
@@ -370,7 +386,23 @@
           "stars": 5,
           "year": 2010,
           "url": "https://www.euroncap.com/en/results/mini/countryman/11005"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,293–1,629 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1293,
+              1629
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — MINI Countryman full service: franchise-dealer estimate £311–392 (1.6/2.0 engines, model years 2010–2013; independent garage £139–187); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/mini/mini-countryman/full-service"
+            }
+          }
+        ]
       },
       "F60": {
         "issues": [

@@ -918,6 +918,22 @@
               "url": "https://www.whatcar.com/audi/q7/4x4/used-review/n245/reliability"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,380–1,887 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1380,
+              1887
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Audi Q7 full service: franchise-dealer estimate £332–454 (3.0/3.6/4.2 engines, model years 2006–2014; independent garage £168–269); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/audi/q7/full-service"
+            }
+          }
         ]
       }
     },

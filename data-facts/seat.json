@@ -868,7 +868,23 @@
           "year": 2004,
           "url": "https://www.autozine.nl/seat/altea/nieuws/seat-altea-succesvol-bij-crashtests",
           "note": "5 כוכבים (Euro NCAP, 2004); מקור: Autozine המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪931–1,164 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              931,
+              1164
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — SEAT Altea full service: franchise-dealer estimate £224–280 (1.2–2.0 engines, model years 2004–2013; independent garage £133–178); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/seat/altea/full-service"
+            }
+          }
+        ]
       }
     },
     "toledo": {
