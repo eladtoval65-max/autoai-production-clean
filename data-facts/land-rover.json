@@ -76,7 +76,22 @@
             "title": "auto.co.il — יש מחיר לריינג' רובר אווק (13.07.2011)",
             "url": "https://www.auto.co.il/articles/car-news/116710/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,371–1,829. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1371,
+              1829
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): Range Rover Evoque (2011–present) 2.0 Si4: interim service £330, major service £440; no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
+            }
+          }
+        ]
       },
       "L551": {
         "issues": [
@@ -335,7 +350,22 @@
             "title": "Cartube — ריינג' רובר ספורט החדש בישראל: מחיר החל מ-705,000 שקל (25.07.2013)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ריינג-רובר-ספורט-החדש-בישראל-–-מחיר-החל-מ-705,000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,579–2,244. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1579,
+              2244
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): Range Rover Sport (2013–present): 3.0 TDV6/SDV6 interim £380 / major £540; 3.0 V6 SC £380 / £450; 5.0 V8 SC £400 / £470; no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
+            }
+          }
+        ]
       },
       "L320": {
         "issues": [
@@ -385,6 +415,21 @@
             "source": {
               "title": "Fuelly — Range Rover Sport, model year 2012 row (US spec, 5.0 V8 / supercharged): 15.6 mpg US average, 30 vehicles, 922 fuel-ups (converted)",
               "url": "https://www.fuelly.com/car/land_rover/range_rover_sport/all"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,538–2,203. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1538,
+              2203
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): Range Rover Sport (2005–2013): 3.0 TDV6 interim £370 / major £530; 5.0 V8 interim £395 / major £460; no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
             }
           }
         ]
@@ -623,6 +668,21 @@
               "url": "https://www.fuelly.com/car/land_rover/lr4/2013"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,496–2,057. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1496,
+              2057
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): Land Rover Discovery (2004–2017): 2.7 / 3.0 TDV6 interim £360 / major £495 (4.4 V8 £360 / £470); no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
+            }
+          }
         ]
       }
     },
@@ -768,7 +828,22 @@
             "title": "auto.co.il — מנוע V8 חדש ללנד רובר ריינג' רובר (17.01.2011)",
             "url": "https://www.auto.co.il/articles/car-news/117499/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,559–2,203. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1559,
+              2203
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): Range Rover (2002–2013): 4.4 TDV8 interim £385 / major £530; 5.0 V8 interim £375 / major £450; no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
+            }
+          }
+        ]
       },
       "L405": {
         "issues": [
@@ -838,6 +913,21 @@
             "source": {
               "title": "AutoCentrum.pl — Range Rover IV fuel reports: 5.0 V8 S/C 510 KM, 10.9 L/100km, 3 owner reports",
               "url": "https://www.autocentrum.pl/spalanie/land-rover/range-rover/iv/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/טיפול גדול במחיר קבוע אצל סוכנות לנד רובר בבריטניה (מחיר בריטי מומר לשקלים, לייחוס בלבד; מחירון ישן): כ-₪1,642–2,265. במוסך מורשה בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1642,
+              2265
+            ],
+            "source": {
+              "title": "What Car? UK — 'Used car running costs: Land Rover fixed price servicing' (undated; its tables call 2011 Evoque / 2013 Range Rover Sport 'present', i.e. written c. 2014–2018; prices from Land Rover's UK site for cars over 3 years old, 'correct as of published date'): last table, after Range Rover (2002–2013), with 2013-era engines (heading not shown in the text we read; taken as Range Rover 2013–present): 3.0 TDV6/SDV6 interim £395 / major £545; 3.0 V6 SC £395 / £455; 4.4 TDV8 £415 / £545; 5.0 V8 SC £415 / £465; no service interval stated in the article (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
             }
           }
         ]

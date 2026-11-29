@@ -614,6 +614,22 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/fiat-grande-punto"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — Fiat category page, 'annual service for Fiat Punto' ₪499 (viewed 29.11.2026; no model years or engines stated; engine oil + filters)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
+            }
+          }
         ]
       },
       "Punto Evo (199)": {
@@ -667,6 +683,22 @@
             "source": {
               "title": "auto-abc.eu — Fiat Punto 1.4 T-Jet MultiAir 135 HP, real consumption from owner reports (listed under 2012 Punto; sample size not stated)",
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Fiat-Punto"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — Fiat category page, 'annual service for Fiat Punto' ₪499 (viewed 29.11.2026; no model years or engines stated; engine oil + filters)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
             }
           }
         ]
@@ -729,7 +761,23 @@
           "stars": 0,
           "year": 2017,
           "url": "https://www.euroncap.com/press-media/fading-stars/"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — Fiat category page, 'annual service for Fiat Punto' ₪499 (viewed 29.11.2026; no model years or engines stated; engine oil + filters)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
+            }
+          }
+        ]
       }
     },
     "panda": {

@@ -1147,7 +1147,22 @@
             "title": "cartube.co.il — סיטרואן C4X בישראל - מחיר 163,990 שקל (01.05.2023)",
             "url": "https://www.cartube.co.il/חדשות-רכב/סיטרואן-c4x-בישראל-מחיר-163990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנה 1 / שנה 2 במחיר קבוע ברשת השירות של סיטרואן בבריטניה, קבוצת C4 (מחיר בריטי מומר לשקלים, לייחוס בלבד; לגרסאות הבנזין): כ-₪1,080–1,260. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1076,
+              1263
+            ],
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group 'C4, C5, C6, C5 Aircross, Berlingo' (C4 X not named separately; it is the C4 fastback): OE Year 1 £259 / OE Year 2 £304 ('from' prices); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "c5": {

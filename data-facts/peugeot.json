@@ -1913,7 +1913,22 @@
           "year": 2014,
           "url": "https://cdn.euroncap.com/media/4791/euroncap_peugeot_partner_2014_3stars.pdf",
           "note": "3 כוכבים (Euro NCAP 2014) — נבדק על התאום Citroën Berlingo; Peugeot הצהירה שהפרטנר זהה מבחינת בטיחות"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול קטן/גדול במחיר קבוע ברשת השירות של פיג'ו בבריטניה לרכבים מבוגרים (Eurorepar; מחיר בריטי מומר לשקלים, לייחוס בלבד): כ-₪990 לטיפול קטן, כ-₪1,600 לטיפול גדול (כולל מסנן אוויר ומצתים/מסנן סולר). במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              993,
+              1596
+            ],
+            "source": {
+              "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), van group 'Partner': Eurorepar Minor £239 / Main £284 / Major £384, incl. parts, labour, oil and VAT (Major adds air filter and spark plugs or diesel filter); interval not stated on the page (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "traveller": {

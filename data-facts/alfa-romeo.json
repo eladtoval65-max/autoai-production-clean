@@ -446,7 +446,23 @@
             "title": "auto.co.il (04.11.2026) — facelifted Alfa Romeo Tonale in Israel from ₪249,900",
             "url": "https://www.auto.co.il/articles/car-news/local-news/alfa-romeo-tonale/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪970 לטיפול רגיל, כ-₪1,190 לטיפול השני. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              968,
+              1187
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.07.2026) — 2026 Alfa Romeo Tonale (facelift) price and specs: Ibrida 1.5 mild-hybrid first three services capped at AUD 450.13 / 552.06 / 450.13, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-alfa-romeo-tonale-price-and-specs"
+            }
+          }
+        ]
       }
     }
   },
