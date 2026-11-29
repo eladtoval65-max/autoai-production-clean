@@ -704,7 +704,22 @@
             "title": "cartube — שברולט קפטיבה החדשה – החל מ-199,900 שקל (4.5.2011)",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98-%D7%A7%D7%A4%D7%98%D7%99%D7%91%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-%E2%80%93-%D7%94%D7%97%D7%9C-%D7%9E-199,900-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל 15,000 ק\"מ או 9 חודשים (מחיר יבואן אוסטרלי להולדן קפטיבה מומר לשקלים, לייחוס בלבד): כ-₪815–945 לטיפול רגיל; הטיפול ב-120,000 ק\"מ יקר יותר (כ-₪2,060).",
+            "kind": "service",
+            "intervalKm": 15000,
+            "costIls": [
+              815,
+              944
+            ],
+            "source": {
+              "title": "CarsGuide Australia (13.04.2017) — Holden Captiva LTZ 2.2 diesel review: service every 9 months/15,000 km, capped-price AUD 379 for the first services, AUD 439 for the fifth, AUD 960 at 120,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-reviews/holden-captiva-ltz-54291"
+            }
+          }
+        ]
       }
     },
     "colorado": {

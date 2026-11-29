@@ -716,6 +716,23 @@
               "url": "https://www.caradvice.com.au/reviews/2012-mitsubishi-challenger-4wd-xls-review/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לצ'לנג'ר = פג'רו ספורט דור 2, מומר לשקלים, לייחוס בלבד): כ-₪680 לטיפול הראשון, כ-₪1,280 לטיפולים הבאים.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              677,
+              1279
+            ],
+            "scope": "טורבו דיזל",
+            "source": {
+              "title": "Mitsubishi Motors Australia — Capped Price Servicing summary for vehicles sold before 31.12.2016 (MMA0117, 2013MY / 2014MY tables): Challenger 4x4 (= Pajero Sport 2nd gen) AUD 315 / 595 / 595 / 595 at 15,000 km/12 months intervals; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.mitsubishi-motors.com.au/content/dam/mmal/pdfs/cps-updates/CPS-Pricing-Summary-prior-311216-June-2019.pdf"
+            }
+          }
         ]
       },
       "KR/KS (דור 3)": {
@@ -924,7 +941,23 @@
             "title": "Carzone — מיצובישי I-MIEV 2011",
             "url": "https://www.carzone.co.il/Mitsubishi/I-MIEV"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי ברכב חשמלי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪600 לטיפול קטן, כ-₪1,030 לטיפול גדול (כל שני טיפולים).",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              602,
+              1032
+            ],
+            "source": {
+              "title": "Mitsubishi Motors Australia — Capped Price Servicing summary for vehicles sold before 31.12.2016 (MMA0117, 2013MY table): i-MiEV AUD 280 / 480 / 280 / 480 at 15,000 km/12 months intervals; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.mitsubishi-motors.com.au/content/dam/mmal/pdfs/cps-updates/CPS-Pricing-Summary-prior-311216-June-2019.pdf"
+            }
+          }
+        ]
       }
     },
     "colt": {
@@ -992,7 +1025,23 @@
           "year": 2005,
           "url": "https://cdn.euroncap.com/media/8676/euroncap_mitsubishi_colt_2005_4stars.pdf"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול, אחיד בארבעת הטיפולים הראשונים.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              419,
+              419
+            ],
+            "source": {
+              "title": "Mitsubishi Motors Australia — Capped Price Servicing summary for vehicles sold before 31.12.2016 (MMA0117, 2011MY table): Colt AUD 195 per service (services 1–4, every 15,000 km/12 months); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.mitsubishi-motors.com.au/content/dam/mmal/pdfs/cps-updates/CPS-Pricing-Summary-prior-311216-June-2019.pdf"
+            }
+          }
+        ]
       }
     }
   }

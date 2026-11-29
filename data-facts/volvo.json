@@ -1076,7 +1076,23 @@
             "title": "icar — וולוו V40 החדשה בישראל: החל מ-182,900 שקל",
             "url": "https://www.icar.co.il/חדשות_רכב/וולוו_V40_החדשה_בישראל:_החל_מ-182,900_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית שירות של היבואן האוסטרלי, מומרת לשקלים, לייחוס בלבד): כ-₪1,150 לשנה בממוצע. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1147,
+              1147
+            ],
+            "scope": "T4 2.0 טורבו",
+            "source": {
+              "title": "CarsGuide Australia (21.02.2018) — Volvo V40 T4 review: Volvo Smartcare capped-price plan AUD 1,600 for three years (≈ AUD 533 a year; interval not stated, one service a year assumed); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-reviews/volvo-v40-67437"
+            }
+          }
+        ]
       }
     }
   }

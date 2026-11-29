@@ -1,0 +1,24 @@
+{
+  "make": "exlantix",
+  "models": {
+    "es": {
+      "Gen1": {
+        "ncap": {
+          "stars": 5,
+          "year": 2025,
+          "url": "https://www.euroncap.com/en/results/exlantix/es/56169"
+        }
+      }
+    },
+    "et": {
+      "Gen1": {
+        "ncap": {
+          "stars": 5,
+          "year": 2025,
+          "url": "https://www.euroncap.com/en/results/exlantix/et/57076"
+        }
+      }
+    }
+  },
+  "updated": "2026-11-29"
+}

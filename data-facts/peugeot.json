@@ -1952,6 +1952,21 @@
               "url": "https://car-recalls.eu/recall/peugeot-traveller-2022-2024-electronic-emissions/amp/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול ביניים/גדול במחיר קבוע ברשת השירות של פיג'ו בבריטניה (קבוצת אקספרט, שעליה בנוי הטראוולר; מחיר בריטי מומר לשקלים, לייחוס בלבד): כ-₪1,180 לטיפול ביניים, כ-₪1,760 לטיפול גדול. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1180,
+              1762
+            ],
+            "source": {
+              "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), van group 'Expert' (Traveller is the passenger version of the Expert): OE Interim £284 / Main £324 / Major £424; interval not stated on the page (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
+            }
+          }
         ]
       }
     }

@@ -1,6 +1,6 @@
 {
   "make": "tesla",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "model-3": {
       "Gen1": {
@@ -568,6 +568,21 @@
             "source": {
               "title": "ArenaEV — Edmunds real-world range test, Cybertruck AWD: 45.1 kWh/100 mi (≈28.0 kWh/100 km)",
               "url": "https://www.arenaev.com/tesla_cybertruck_range_test_reveals_some_surprises-news-3194.php"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "תחזוקה שנתית (מסנן מזגן, מגבים, רוטציית צמיגים) — אין טיפול תקופתי חובה; הערכה כללית לטסלה: עד כ-700 ₪ בשנה",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              700,
+              700
+            ],
+            "source": {
+              "title": "auto.co.il (10.02.2026) — Tesla maintenance in Israel: standard annual upkeep estimated at under ₪700 a year (industry sources; Tesla in general, Cybertruck not mentioned)",
+              "url": "https://www.auto.co.il/articles/car-news/local-news/tesla-maintenance/"
             }
           }
         ]

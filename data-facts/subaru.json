@@ -1053,6 +1053,21 @@
               "url": "https://www.dev.honestjohn.co.uk/realmpg/subaru/brz-2012/20i"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל 15,000 ק\"מ או 9 חודשים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,010 לטיפול.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "costIls": [
+              1011,
+              1011
+            ],
+            "source": {
+              "title": "CarExpert Australia (23.03.2020) — 2020 Subaru BRZ pricing and specs: servicing every 9 months/15,000 km, first seven services AUD 3,291 under capped-price plan (≈ AUD 470 per service); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2020-subaru-brz-pricing-and-specs"
+            }
+          }
         ]
       },
       "ZD8": {

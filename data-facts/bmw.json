@@ -1050,7 +1050,22 @@
           "year": 2017,
           "url": "https://www.bimmertoday.de/2017/11/30/euro-ncap-crashtest-2017-bmw-x3-g01-holt-5-sterne",
           "note": "5 כוכבים (Euro NCAP, 2017); מקור: BimmerToday"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מחשב הרכב (חבילת שירות בסיסית של היבואן האוסטרלי ל-5 שנים/80,000 ק\"מ: שמן, מסננים, מצתים, נוזל בלמים; מומר לשקלים, לייחוס בלבד): כ-₪640 לשנה בממוצע. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              643,
+              643
+            ],
+            "source": {
+              "title": "CarsGuide Australia (30.01.2018) — BMW X3 xDrive20d (G01) review: condition-based servicing; Basic service package AUD 1,495 for five years/80,000 km (≈ AUD 299 a year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-reviews/bmw-x3-xdrive20d-59998"
+            }
+          }
+        ]
       },
       "G45": {
         "issues": [
