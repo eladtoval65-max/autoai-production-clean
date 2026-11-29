@@ -1,6 +1,6 @@
 {
   "make": "mg",
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "models": {
     "zs": {
       "ZS (Gen1)": {
@@ -42,7 +42,24 @@
             "title": "Cartube — MG ZS 2018 בישראל: מחיר 99,999 שקל (28.02.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/mg-zs-2018-בישראל-מחיר-99999-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 1.5 (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–760 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              536,
+              757
+            ],
+            "scope": "1.5",
+            "source": {
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG ZS 1.5L capped-price servicing AUD 243–343 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
+            }
+          }
+        ]
       },
       "ZS Hybrid+": {
         "engines": [
@@ -80,6 +97,22 @@
             "source": {
               "title": "Inverell Times (Drive) — MG ZS getting update to fix performance issue (Jan 2025)",
               "url": "https://www.inverelltimes.com.au/story/8872621/mg-zs-getting-update-to-fix-performance-issue/?cs=34616"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪320 לטיפול קטן, עד כ-₪950 בטיפול ה-60,000 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              318,
+              953
+            ],
+            "source": {
+              "title": "CarExpert Australia (22.11.2024) — 2025 MG ZS Hybrid+ capped-price servicing AUD 144–432 per visit (first five), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-mg-zs-price-and-specs-hybrids-arriving-first"
             }
           }
         ]
@@ -316,6 +349,23 @@
               "url": "https://www.spritmonitor.de/de/uebersicht/29-MG/1970-EHS.html?fueltype=6&vehicletype=1&constyear_s=2019&constyear_e=2023&power_s=185&power_e=195&gearing=2"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 1.5 טורבו (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול קטן, עד כ-₪1,800 בטיפול ה-60,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              622,
+              1807
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG HS 1.5L capped-price servicing AUD 282–819 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
+            }
+          }
         ]
       },
       "Gen2": {
@@ -365,6 +415,23 @@
             "source": {
               "title": "What Car? — MG HS long-term test (9.7.2025)",
               "url": "https://www.whatcar.com/news/mg-hs-long-term-test/n27538"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 1.5 טורבו: כ-₪600 לטיפול קטן, עד כ-₪2,070 בטיפול ה-60,000 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              604,
+              2065
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "CarExpert Australia (03.09.2024) — 2025 MG HS (1.5T) capped-price servicing AUD 274–936 per visit over the first five services (8th service AUD 1,647), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2025-mg-hs-price-and-specs-new-suv-gets-more-tech-for-more-money"
             }
           }
         ]
@@ -427,7 +494,23 @@
           "year": 2014,
           "url": "https://news.euroncap.com/safercars/euro-ncap-latest-round-of-crash-tests/s/fbf01042-e1d7-4aef-9c8f-60e6aea4c9c3",
           "note": "3 כוכבים (Euro NCAP, יוני 2014)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–730 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              536,
+              728
+            ],
+            "source": {
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG3 (1.5) capped-price servicing AUD 243–330 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -468,7 +551,23 @@
             "title": "auto.co.il — MG3 ההיברידית החדשה בארץ – המחיר החל מ-127,000 שקלים (15.10.2024)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/137576/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪1,100 לטיפול בממוצע (בנזין והיברידי) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              1105,
+              1125
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.04.2025) — MG3 Essence petrol / Hybrid+ capped-price servicing, average AUD 501 / 510 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-comparisons/2025-mg-3-vs-mg-3-hybrid-comparison"
+            }
+          }
+        ]
       }
     },
     "mg5": {

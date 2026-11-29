@@ -795,7 +795,23 @@
             "title": "cartube — סוזוקי ג׳ימני החדש בישראל: מחיר 124,990 שקל (11.2.2019)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2019-סוזוקי-ג׳ימני-החדש-בישראל-מחיר-124990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪950–1,300 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              946,
+              1299
+            ],
+            "source": {
+              "title": "CarExpert Australia (24.04.2026) — Suzuki Jimny capped-price servicing AUD 429–589 per visit (first five), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-suzuki-jimny-review"
+            }
+          }
+        ]
       }
     },
     "celerio": {

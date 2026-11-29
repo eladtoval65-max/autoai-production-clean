@@ -1,6 +1,6 @@
 {
   "make": "lexus",
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "models": {
     "nx": {
       "AZ10": {
@@ -433,7 +433,23 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/lexus-ux---euro-ncap-2019-results---5-stars/s/a6bdf36e-3e03-4fe6-abcd-c38032639832"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪1,090 לטיפול בשלושת הטיפולים הראשונים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1092,
+              1092
+            ],
+            "source": {
+              "title": "CarExpert Australia (27.08.2023) — 2023 Lexus UX capped-price servicing AUD 495 for each of the first three services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2023-lexus-ux-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "lbx": {

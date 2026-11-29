@@ -678,7 +678,24 @@
           "stars": 5,
           "year": 2011,
           "url": "https://news.euroncap.com/safercars/euro%20ncap%20awards%20first%205%20star%20rating%20for%20a%20pick-up/s/e44bbad7-ff48-4a64-b3f2-c24e4b2b77f8"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (דיזל): כ-₪660 לטיפול בארבעת הטיפולים הראשונים, הטיפול החמישי כ-₪870 (מחירון 2021) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              660,
+              871
+            ],
+            "scope": "2.0 / 3.2 דיזל",
+            "source": {
+              "title": "CarExpert Australia (08.08.2021; final model year of this generation) — 2021 Ford Ranger capped-price servicing: first four services up to AUD 299, fifth AUD 390 (2.0 bi-turbo) / 395 (3.2), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2021-ford-ranger-pricing-and-specs"
+            }
+          }
+        ]
       },
       "P703": {
         "issues": [

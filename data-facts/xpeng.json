@@ -75,7 +75,23 @@
           "stars": 5,
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/xpeng-g6---euro-ncap-2024-results---5-stars/s/5900bc79-e81d-4299-b6ed-3a2fd7523889"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪530 לטיפול קטן, עד כ-₪1,590 בטיפול ה-80,000 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              525,
+              1586
+            ],
+            "source": {
+              "title": "CarExplore Australia (11.11.2024), quoting XPeng's service price list (valid 1.11.2024–30.06.2025) — G6 AUD 238–719 per visit to 100,000 km, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexplore.com.au/xpeng-g6-servicing-costs-and-pricing-your-full-guide"
+            }
+          }
+        ]
       }
     },
     "g9": {
@@ -190,5 +206,5 @@
       }
     }
   },
-  "updated": "2026-11-07"
+  "updated": "2026-11-29"
 }

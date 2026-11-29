@@ -1,6 +1,6 @@
 {
   "make": "byd",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "atto-3": {
       "Gen1": {
@@ -213,7 +213,23 @@
             "title": "מלכת הכביש — BYD דולפין בישראל, 2 רמות גימור מ-141,990 שקל",
             "url": "https://www.queenoftheroad.co.il/?p=76984"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול קטן, עד כ-₪990 לטיפול הגדול כל 4 שנים. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              417,
+              986
+            ],
+            "source": {
+              "title": "CarExpert Australia (21.06.2024) — BYD Dolphin capped-price servicing AUD 189–447 per visit, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2024-byd-dolphin-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "seal": {
@@ -289,7 +305,23 @@
             "title": "מלכת הכביש — BYD סיל נוחתת בישראל מ-216,990 ₪",
             "url": "https://www.queenoftheroad.co.il/?p=76709"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול קטן, עד כ-₪990 לטיפול הגדול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              417,
+              986
+            ],
+            "source": {
+              "title": "CarExpert Australia (20.12.2023) — BYD Seal capped-price servicing AUD 189–447 per visit, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-byd-seal-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "seal-u": {

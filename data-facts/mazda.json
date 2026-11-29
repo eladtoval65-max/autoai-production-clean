@@ -688,7 +688,24 @@
             "title": "carzone — מאזדה CX-60 2023: מחירון ומפרט",
             "url": "https://www.carzone.co.il/Mazda/CX-60/compare/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת הפלאג-אין: כ-₪910–1,360 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              907,
+              1363
+            ],
+            "scope": "2.5 פלאג-אין",
+            "source": {
+              "title": "CarExpert Australia (08.10.2023) — Mazda CX-60 P50e PHEV service prices AUD 411/618/532/618/411 for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-mazda-cx-60-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "mazda6": {
@@ -1402,7 +1419,24 @@
           "stars": 4,
           "year": 2015,
           "url": "https://www.euroncap.com/nl/pers/persberichten/tucson-tops-latest-euro-ncap-results"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪990–1,400 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              986,
+              1399
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "CarExpert Australia (30.05.2024) — Mazda MX-5 G20 capped-price servicing AUD 447–634 per visit (first five), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2024-mazda-mx-5-price-and-specs"
+            }
+          }
+        ]
       },
       "NC": {
         "issues": [

@@ -984,7 +984,24 @@
             "title": "Cartube — פולקסווגן טיגואן החדש 2024 בישראל: מחיר החל מ-217,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/פולקסווגן-טיגואן-החדש-2024-בישראל-מחיר-החל-מ-217,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לביקור): כ-₪1,470 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1465,
+              1465
+            ],
+            "scope": "2.0 TSI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (20.01.2026) — 2026 VW Tiguan 150TSI (2.0 turbo) 5-year Care Plan AUD 3,320 (≈ AUD 664 per yearly visit), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-volkswagen-tiguan-review"
+            }
+          }
+        ]
       }
     },
     "passat": {

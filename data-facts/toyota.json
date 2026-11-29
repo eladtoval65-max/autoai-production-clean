@@ -1458,7 +1458,23 @@
             "title": "icar — טויוטה קאמרי הדור התשיעי נחתה בישראל",
             "url": "https://icar.co.il/news/hkyafzucc"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪560 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              563,
+              563
+            ],
+            "source": {
+              "title": "CarExpert Australia (19.09.2024) — 2025 Toyota Camry hybrid service pricing AUD 255 per visit for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2025-toyota-camry-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "prius": {
@@ -1776,7 +1792,22 @@
             "title": "Cartube — 2015 טויוטה היילקס החדש בישראל: מחיר החל מ-226,900 שקל (20.9.2015)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2015-טויוטה-היילקס-החדש-בישראל-–-מחיר-החל-מ-226,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל 10,000 ק\"מ (או חצי שנה בלוח האוסטרלי): כ-₪490–550 לטיפול (מחירון 2021) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              485,
+              552
+            ],
+            "source": {
+              "title": "CarExpert Australia (12.08.2021; no newer per-visit list found) — 2022 Toyota HiLux capped-price servicing AUD 220–250 per visit (first four), every 6 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2022-toyota-hilux-price-and-specs"
+            }
+          }
+        ]
       },
       "AN10/AN20 (דור 7)": {
         "issues": [
@@ -1895,6 +1926,22 @@
               "url": "https://cars4starters.com.au/2019my-toyota-prado-gxl/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל 10,000 ק\"מ (או חצי שנה בלוח האוסטרלי): כ-₪570 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              574,
+              574
+            ],
+            "scope": "2.8 דיזל",
+            "source": {
+              "title": "CarExpert Australia (07.07.2021) — 2021 LandCruiser Prado (150 Series, 2.8 diesel) capped-price servicing AUD 260 for each of the first six services, every 6 months/10,000 km (still AUD 260 in CarExpert's 29.05.2024 comparison); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2021-toyota-prado-pricing-and-specs"
+            }
+          }
         ]
       },
       "J250": {
@@ -1944,7 +1991,22 @@
           "stars": null,
           "note": "לא נבדק ב-Euro NCAP; במבחן ANCAP האוסטרלי (2025) קיבל 5 כוכבים",
           "url": "https://www.motor1.com/news/746240/toyota-land-cruiser-2025-euro-ncap-crash-test/"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל 10,000 ק\"מ (או חצי שנה בלוח האוסטרלי): כ-₪860 לטיפול בממוצע (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              860,
+              860
+            ],
+            "source": {
+              "title": "CarExpert Australia (21.11.2024) — 2025 LandCruiser Prado 250 total capped-price servicing AUD 2,340 over 3 years at 6-month/10,000 km intervals (6 visits ≈ AUD 390 each); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-toyota-landcruiser-prado-price-and-specs-prices-rise-across-the-board"
+            }
+          }
+        ]
       }
     },
     "aygo-x": {

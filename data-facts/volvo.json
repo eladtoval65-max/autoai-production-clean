@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-11-14",
+  "updated": "2026-11-29",
   "models": {
     "xc60": {
       "Gen1": {
@@ -185,7 +185,23 @@
           "year": 2018,
           "url": "https://www.autocarindia.com/car-news-amp/volvo-xc40-gets-five-star-rating-in-euro-ncap-409081",
           "note": "5 כוכבים (Euro NCAP, 2018); מקור: Autocar India"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 שנים, ממוצע לביקור, מחירון 2020): כ-₪1,170 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1173,
+              1173
+            ],
+            "source": {
+              "title": "CarExpert Australia (13.10.2020; no newer figure found) — 2021 Volvo XC40 3-year/45,000 km service plan AUD 1,595 (≈ AUD 532 per yearly visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2021-volvo-xc40-pricing-and-specs"
+            }
+          }
+        ]
       },
       "EX40 (XC40 Recharge)": {
         "issues": [

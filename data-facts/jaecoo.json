@@ -1,6 +1,6 @@
 {
   "make": "jaecoo",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "jaecoo-7": {
       "J7": {
@@ -129,7 +129,24 @@
           "year": 2022,
           "url": "https://news.euroncap.com/safercars/chery-omoda5---euro-ncap-2022-results---5-stars/s/64edd79d-66f7-45fa-bf3b-ceffd1e1aeb2",
           "note": "5 כוכבים (Euro NCAP, דצמבר 2022); אומת ב-2024 שהדירוג חל גם על הגרסה החשמלית"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 1.5 טורבו: כ-₪620 לטיפול, עד כ-₪860 בטיפול השישי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              618,
+              863
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "CarExpert Australia (18.12.2023) — Chery Omoda 5 (1.5T) capped-price servicing AUD 280 (services 1–5), 391.04 (6th), 295.54 (7th), every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2024-chery-omoda-5-review"
+            }
+          }
+        ]
       }
     },
     "omoda-e5": {
@@ -163,7 +180,23 @@
           "year": 2024,
           "url": "https://omodaauto.co.uk/news/omoda-e5-earns-euro-ncap-five-star-safety-rating",
           "note": "5 כוכבים (Euro NCAP, נובמבר 2024: 87% מבוגרים, 87% ילדים, 68% משתמשי דרך פגיעים, 88% מערכות בטיחות); מקור: הודעת היבואן בבריטניה"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪280–620 לטיפול, טיפול השנה השישית כ-₪1,130 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              276,
+              1127
+            ],
+            "source": {
+              "title": "CarExpert Australia (09.09.2024) — Chery Omoda E5 capped-price servicing AUD 130 / 280 / 130 / 280 / 130 / 511 / 125 over seven years, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/chery-omoda-e5-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "omoda-7": {

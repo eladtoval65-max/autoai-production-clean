@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "3-series": {
       "E90": {
@@ -896,7 +896,23 @@
             "title": "cartube — ב.מ.וו X1 החדש 2023 בישראל: מחיר 275,000 שקל (14.11.2022)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-x1-החדש-2023-בישראל-מחיר-275000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה): כ-₪790 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              794,
+              794
+            ],
+            "source": {
+              "title": "CarExpert Australia (23.07.2023) — 2023 BMW X1 (U11) five-year 'Basic' service plan AUD 1,800 (≈ AUD 360 per year), condition-based servicing every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2023-bmw-x1-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "x3": {

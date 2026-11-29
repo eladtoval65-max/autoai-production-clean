@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-11-09",
+  "updated": "2026-11-29",
   "models": {
     "compass": {
       "Gen2": {
@@ -163,7 +163,23 @@
           "stars": 1,
           "year": 2018,
           "url": "https://news.euroncap.com/safercars/panda--wrangler-off-the-pace-in-latest-safety-ratings/s/33e7b559-4146-49d2-be40-d58c7d12a061"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪880–1,100 לטיפול בחמשת הטיפולים הראשונים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              880,
+              1101
+            ],
+            "source": {
+              "title": "CarExpert Australia (02.08.2026) — Jeep Wrangler (JL) capped-price servicing AUD 399 per visit (bought before 1.7.2026) / AUD 499 (from 1.7.2026) for the first five services, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/jeep-offering-free-wrangler-gladiator-servicing-after-increasing-service-prices"
+            }
+          }
+        ]
       },
       "JK": {
         "issues": [

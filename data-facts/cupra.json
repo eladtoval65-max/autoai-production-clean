@@ -1,6 +1,6 @@
 {
   "make": "cupra",
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "models": {
     "formentor": {
       "KM7": {
@@ -87,7 +87,23 @@
             "title": "Cartube — קופרה פורמנטור 2021 בישראל: מחיר 174,900 (15.03.2021)",
             "url": "https://www.cartube.co.il/חדשות-רכב/קופרה-פורמנטור-2021-בישראל-מחיר-174900"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים, ממוצע לביקור, לא כולל VZ5): כ-₪800–970 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              802,
+              966
+            ],
+            "source": {
+              "title": "CarExpert Australia (22.08.2026) — Cupra Formentor care plan AUD 1,090 (3 years) / 2,190 (5 years), all engines except VZ5 = AUD 363–438 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-cupra-formentor-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "cupra-leon": {
@@ -258,7 +274,23 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/cupra-born---euro-ncap-2025-results---5-stars/s/e878d999-0c1c-49e7-8670-955a04b8b649"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים, ממוצע לביקור): כ-₪700–730 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              702,
+              728
+            ],
+            "source": {
+              "title": "CarExpert Australia (31.08.2024) — Cupra Born service packs AUD 990 (3 years) / 1,590 (5 years) = AUD 318–330 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2024-cupra-born-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "terramar": {

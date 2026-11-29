@@ -1,6 +1,6 @@
 {
   "make": "ora",
-  "updated": "2026-11-06",
+  "updated": "2026-11-29",
   "models": {
     "03": {
       "ES11": {
@@ -41,7 +41,23 @@
             "title": "auto.co.il — אורה פאנקי קאט נוחת בארץ",
             "url": "https://www.auto.co.il/articles/car-news/local-news/135876/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪220 לטיפול בחמשת הטיפולים הראשונים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              218,
+              218
+            ],
+            "source": {
+              "title": "CarExpert Australia (06.04.2023) — GWM Ora capped-price servicing AUD 99 for each of the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/gwm-ora-electric-cars-service-pricing-detailed"
+            }
+          }
+        ]
       }
     },
     "07": {

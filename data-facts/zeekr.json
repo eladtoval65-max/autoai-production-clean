@@ -60,7 +60,23 @@
             "title": "cartube — זיקר X החשמלי בישראל - מחיר החל מ-184,990 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/זיקר-x-החשמלי-בישראל-מחיר-184990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪620 בשנים האי-זוגיות; בשנים הזוגיות יקר יותר, עד כ-₪3,200 (4X4) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              615,
+              3199
+            ],
+            "source": {
+              "title": "CarExpert Australia (10.04.2026) — 2026 Zeekr X servicing every 12 months/20,000 km: odd-year visits AUD 279, even-year visits up to AUD 1,450 (AWD); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-zeekr-x-price-and-specs-updated-ev-gets-massive-price-cuts-1"
+            }
+          }
+        ]
       }
     },
     "001": {
@@ -237,5 +253,5 @@
       }
     }
   },
-  "updated": "2026-11-01"
+  "updated": "2026-11-29"
 }

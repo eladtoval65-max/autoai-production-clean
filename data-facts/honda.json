@@ -852,7 +852,23 @@
           "year": 2024,
           "note": "4 כוכבים באבזור סטנדרטי, 5 כוכבים עם חבילת בטיחות אופציונלית",
           "url": "https://www.euroncap.com/en/results/honda/cr-v/51119"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (בנזין והיברידי): כ-₪440 לטיפול בחמשת הטיפולים הראשונים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              439,
+              439
+            ],
+            "source": {
+              "title": "CarExpert Australia (01.09.2023) — 2024 Honda CR-V (6th gen) capped-price servicing AUD 199 per visit for the first five services, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2024-honda-cr-v-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "zr-v": {
@@ -921,7 +937,23 @@
             "title": "auto.co.il — הונדה ZRV החדש בארץ – המחיר החל מ-225,000 שקלים (19.01.2026)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/honda-zrv-launch/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪440 לטיפול בחמשת הטיפולים הראשונים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              439,
+              439
+            ],
+            "source": {
+              "title": "CarExpert Australia (03.03.2025) — 2025 Honda ZR-V capped-price servicing AUD 199 for each of the first five services, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-honda-zr-v-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "accord": {

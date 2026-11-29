@@ -187,7 +187,23 @@
           "stars": 5,
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/stellar-safety-ratings--but-not-for-stellantis/s/815e31e7-3a91-4cdd-965c-8ab2841e72ea"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪760–1,700 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              764,
+              1703
+            ],
+            "source": {
+              "title": "CarExpert Australia (20.09.2023) — 2024 Subaru Impreza capped-price servicing AUD 346.25 / 473.47 / 420.60 / 771.74 / 361.13 for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-subaru-impreza-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "crosstrek": {
@@ -447,7 +463,24 @@
             "title": "cartube.co.il — סובארו קרוסטרק החדש 2023 בישראל - מחיר 159,900 שקל (04.06.2023)",
             "url": "https://www.cartube.co.il/חדשות-רכב/סובארו-קרוסטרק-החדש-2023-בישראל-מחיר-159900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 2.0: כ-₪1,050 לטיפול בממוצע (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1047,
+              1047
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "CarExpert Australia (30.11.2024) — Subaru Crosstrek 2.0S AWD 5-year capped-price service plan AUD 2,373.19 (≈ AUD 475 per yearly visit), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-reviews/2024-subaru-crosstrek-review"
+            }
+          }
+        ]
       }
     },
     "forester": {
@@ -718,7 +751,23 @@
             "title": "Cartube — סובארו פורסטר החדש 2024 בישראל, מחיר החל מ-205,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/סובארו-פורסטר-החדש-2024-בישראל-מחיר-החל-מ-205,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (זהה לבנזין ולהיברידי): כ-₪770–1,500 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              768,
+              1499
+            ],
+            "source": {
+              "title": "CarExpert Australia (21.07.2025) — 2026 Subaru Forester capped-price servicing AUD 347.95–679.30 per visit (first five), same for petrol and hybrid, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2026-subaru-forester-price-and-specs-base-price-up-almost-5000-for-new-gen-suv"
+            }
+          }
+        ]
       }
     },
     "outback": {
@@ -958,6 +1007,22 @@
             "source": {
               "title": "CarExpert — 2026 Subaru Outback review (18.2.2026): fuel economy as tested 10.1 L/100km, 2.5 non-turbo (Australian launch drive)",
               "url": "https://www.carexpert.com.au/car-reviews/2026-subaru-outback-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪770–1,550 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12500,
+            "intervalYears": 1,
+            "costIls": [
+              768,
+              1550
+            ],
+            "source": {
+              "title": "CarExpert Australia (28.11.2025) — 2026 Subaru Outback capped-price servicing AUD 347.92–702.60 per visit (first five), every 12 months/12,500 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-subaru-outback-price-and-specs-new-gen-suv-range-includes-rugged-wilderness"
             }
           }
         ]

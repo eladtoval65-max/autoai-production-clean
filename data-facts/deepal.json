@@ -25,6 +25,22 @@
               "url": "https://zecar.com/reviews/deepal-s07-australian-warranty-and-software-improved-after-customer-feedback"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪450–1,570 לטיפול (ראשון אחרי 5,000 ק\"מ, אחר כך כל 10,000 ק\"מ או שנה) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              454,
+              1566
+            ],
+            "source": {
+              "title": "CarExpert Australia (19.12.2024) — Deepal S07 capped-price servicing AUD 205.75–710.06 per visit to 75,000 km; first service at 6 months/5,000 km, then every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2025-deepal-s07-australian-deliveries-begin-service-pricing-announced"
+            }
+          }
         ]
       }
     },
@@ -78,5 +94,5 @@
       }
     }
   },
-  "updated": "2026-11-01"
+  "updated": "2026-11-29"
 }

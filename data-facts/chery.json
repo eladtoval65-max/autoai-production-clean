@@ -1,6 +1,6 @@
 {
   "make": "chery",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "tiggo-7": {
       "T1E": {
@@ -50,7 +50,24 @@
             "title": "מלכת הכביש — מותג צ'רי בישראל: מחירי השקה FX, טיגו 7 פרו, טיגו 8 פרו (08.11.2022)",
             "url": "https://www.queenoftheroad.co.il/%d7%9e%d7%95%d7%aa%d7%92-%d7%a6%d7%a8%d7%99-%d7%91%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%a7%d7%a8%d7%95%d7%a1%d7%90%d7%95%d7%91%d7%a8%d7%99%d7%9d-5-7-%d7%9e%d7%a7%d7%95%d7%9e%d7%95%d7%aa-%d7%91%d7%a0/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.5 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול, עד כ-₪810 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              618,
+              812
+            ],
+            "scope": "1.5 טורבו (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (03.02.2025) — Chery Tiggo 7 Pro (MY24 1.5T) capped-price servicing AUD 280 (services 1–5), 367.94 (6th), 287.84 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-chery-tiggo-7-pro-price-and-specs-suv-slides-under-30000"
+            }
+          }
+        ]
       }
     },
     "tiggo-8": {
@@ -93,7 +110,24 @@
           "year": 2025,
           "note": "נבדק דגם 2025",
           "url": "https://news.euroncap.com/safercars/euro-ncap-highlights-safety-flaws-in-new-models-as-five-cars-secure-top-ratings/s/11e11975-5013-48c4-bc36-58966018946a"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 2.0 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול, עד כ-₪1,030–1,350 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              618,
+              1355
+            ],
+            "scope": "2.0 טורבו (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (16.05.2024) — Chery Tiggo 8 Pro Max 2.0T capped-price servicing AUD 280 (services 1–5), 465.60 FWD / 614.07 AWD (6th), 295.09 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-chery-tiggo-8-pro-max-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "tiggo-4": {

@@ -1,6 +1,6 @@
 {
   "make": "isuzu",
-  "updated": "2026-10-21",
+  "updated": "2026-11-29",
   "models": {
     "d-max": {
       "Gen2": {
@@ -27,7 +27,10 @@
           { "name": "1.9 טורבו דיזל", "pt": "diesel", "hp": 163, "cons": 9.44, "unit": "L", "source": { "title": "Spritmonitor — Isuzu D-Max, diesel with AdBlue (1.9, 14 vehicles)", "url": "https://www.spritmonitor.de/en/overview/20-Isuzu/1097-D-Max.html" } }
         ],
         "ncap": { "stars": 5, "year": 2020, "url": "https://www.euroncap.com/en/results/isuzu/d-max/47129" },
-        "launchPrice": { "ils": 194990, "year": 2020, "note": "קבינה יחידה 2X4 ידנית, רמת גימור S", "source": { "title": "icar — איסוזו די-מקס החדש בישראל: מ-194,990 שקלים", "url": "https://www.icar.co.il/חדשות_רכב/איסוזו_די_מקס_החדש_בישראל:_מ-194,990_שקלים/" } }
+        "launchPrice": { "ils": 194990, "year": 2020, "note": "קבינה יחידה 2X4 ידנית, רמת גימור S", "source": { "title": "icar — איסוזו די-מקס החדש בישראל: מ-194,990 שקלים", "url": "https://www.icar.co.il/חדשות_רכב/איסוזו_די_מקס_החדש_בישראל:_מ-194,990_שקלים/" } },
+        "maintenance": [
+          {"he":"טיפול תקופתי: כ-₪990 לטיפול בחמש השנים הראשונות; טיפול 90,000 (1.9) כ-₪1,530 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)","kind":"service","intervalKm":15000,"intervalYears":1,"costIls":[991,1533],"scope":"1.9 טורבו דיזל","source":{"title":"CarExpert Australia (25.03.2024) — Isuzu D-Max capped-price servicing AUD 449 for each of the first five services, 6-year/90,000 km service AUD 695 (1.9L), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)","url":"https://carexpert.com.au/car-news/isuzu-cuts-d-max-and-mu-x-servicing-costs-and-also-coverage"}}
+        ]
       }
     }
   }

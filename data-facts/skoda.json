@@ -1287,7 +1287,24 @@
             "title": "Cartube — סקודה סופרב החדשה 2025 בישראל (22.12.2024)",
             "url": "https://www.cartube.co.il/חדשות-רכב/סקודה-סופרב-החדשה-2025-בישראל-מחיר-202490-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪1,040 לטיפול קטן, כ-₪2,060 בטיפול השני ועד כ-₪2,900 בטיפול ה-60,000 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1043,
+              2897
+            ],
+            "scope": "2.0 TSI (אוסטרליה)",
+            "source": {
+              "title": "CarExpert Australia (25.06.2025) — 2025 Skoda Superb 2.0 TSI capped-price servicing AUD 473 / 932 / 473 / 1,313 (to 60,000 km), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2025-skoda-superb-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "rapid": {
@@ -1730,6 +1747,22 @@
             "source": {
               "title": "CarWiki.de — Skoda Elroq Probleme",
               "url": "https://carwiki.de/skoda-elroq-probleme/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל שנתיים או 30,000 ק\"מ: כ-₪860 בחבילת טיפולים, כ-₪1,110 בתשלום לכל ביקור (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              860,
+              1107
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.09.2025) — Skoda Elroq servicing every 2 years/30,000 km: 10-year service pack AUD 1,950 (5 visits ≈ AUD 390 each) or AUD 502 per visit pay-as-you-go; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-skoda-elroq-review"
             }
           }
         ]

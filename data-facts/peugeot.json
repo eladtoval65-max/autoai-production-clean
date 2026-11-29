@@ -674,7 +674,24 @@
           "stars": 4,
           "year": 2022,
           "url": "https://news.euroncap.com/safercars/peugeot-308---euro-ncap-2022-results---4-stars/s/be79548e-0b6f-4e98-bc10-f0b2496ba796"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת 1.2 PureTech (חבילת טיפולים, ממוצע לביקור): כ-₪740–790 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              735,
+              794
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "CarExpert Australia (30.03.2023) — 2023 Peugeot 308 (1.2 PureTech) pre-paid servicing AUD 1,000 (3 years) / 1,800 (5 years) = AUD 333–360 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2023-peugeot-308-price-and-specs"
+            }
+          }
+        ]
       },
       "T7": {
         "issues": [
@@ -976,6 +993,22 @@
             "source": {
               "title": "ADAC Autotest/Ecotest — Peugeot 508 1.6 PureTech 180 Allure EAT8 (133 kW), מבחן 08/2018 — 7.0 ל׳/100 ק״מ ב-Ecotest",
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/508/2generation/292227/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול על פני 5 שנים): כ-₪1,160 בפלאג-אין, כ-₪1,500 בבנזין (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1164,
+              1497
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 508 average AUD 527.80 per service (PHEV) / 678.80 (petrol) over 5 years, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
             }
           }
         ]

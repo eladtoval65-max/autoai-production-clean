@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -757,6 +757,23 @@
             "source": {
               "title": "CarsGuide — Pajero Sport 2020 GLS 7-seat long-term review (2.4 diesel, 8AT): ממוצע חודשי במשאבה 10.4 ל׳/100 ק״מ",
               "url": "https://carsguide.com.au/family/mitsubishi-pajero-sport-gls-7-seat-79334"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (דיזל): כ-₪990–1,870 לטיפול, טיפולים גדולים (60,000 / 120,000) כ-₪1,870–2,200 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              991,
+              2204
+            ],
+            "scope": "2.4 דיזל",
+            "source": {
+              "title": "CarExpert Australia (01.05.2024) — Mitsubishi Pajero Sport (MY23, 2.4 diesel) capped-price servicing AUD 449–999 per visit to 150,000 km, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2024-mitsubishi-pajero-sport-price-and-specs"
             }
           }
         ]
