@@ -1,6 +1,6 @@
 {
   "make": "land-rover",
-  "updated": "2026-11-08",
+  "updated": "2026-11-29",
   "models": {
     "evoque": {
       "L538": {
@@ -143,7 +143,22 @@
             "title": "וואלה! רכב — החל שיווק ריינג' רובר איווק החדש (11.03.2019)",
             "url": "https://cars.walla.co.il/item/3223797"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪860 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Range Rover Evoque P250 / P300e AUD 1,950 for 5 years (≈ AUD 390 per year) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              863,
+              863
+            ]
+          }
+        ]
       }
     },
     "discovery-sport": {
@@ -232,7 +247,22 @@
             "title": "Cartube — לנד רובר דיסקברי ספורט החדש בישראל: מחיר החל מ-470 אלף שקל (23.03.2015)",
             "url": "https://www.cartube.co.il/חדשות-רכב/לנד-רובר-דיסקברי-ספורט-החדש-בישראל-–-מחיר-החל-מ-470-אלף-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪860 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Discovery Sport P250 AUD 1,950 for 5 years (≈ AUD 390 per year) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              863,
+              863
+            ]
+          }
+        ]
       }
     },
     "range-rover-sport": {
@@ -433,7 +463,22 @@
             "title": "icar — ריינג' רובר ספורט החדש בישראל: מ-758,000 שקלים (21.11.22)",
             "url": "https://www.icar.co.il/חדשות_רכב/ריינג%27_רובר_ספורט_החדש_בישראל:_מ-758,000_שקלים/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): ₪1,220–1,615 לשנה (פלאג-אין P510e עד דיזל) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Range Rover Sport (L461) P510e AUD 2,750, D250–D350 AUD 3,650 for 5 years (≈ AUD 550–730 per year) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              1217,
+              1615
+            ]
+          }
+        ]
       }
     },
     "discovery": {
@@ -512,7 +557,22 @@
           "year": 2017,
           "url": "https://www.caradvice.com.au/news/2017-land-rover-discovery-awarded-five-star-safety-rating-from-euro-ncap/",
           "note": "5 כוכבים (Euro NCAP 2017: 90% מבוגרים, 80% ילדים, 75% הולכי רגל, 73% מערכות בטיחות); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): ₪1,000–1,170 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Discovery P360 AUD 2,250 / D300 2,650 for 5 years (≈ AUD 450–530 per year) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              996,
+              1173
+            ]
+          }
+        ]
       },
       "L319": {
         "issues": [
@@ -641,7 +701,22 @@
             "title": "Cartube — לנד רובר דיפנדר 2020 החדש בישראל: מחיר 425,000 שקל (03.06.2020)",
             "url": "https://www.cartube.co.il/חדשות-רכב/לנד-רובר-דיפנדר-2020-החדש-בישראל-מחיר-425000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): ₪860–1,170 לשנה (P300 בנזין עד D300 דיזל; V8 P525 יקר יותר, כ-₪1,660) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Defender P300 AUD 1,950 / P400 2,250 / D250–D300 2,650 / P525 3,750 for 5 years (≈ AUD 390–530 per year excl. V8) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              863,
+              1173
+            ]
+          }
+        ]
       }
     },
     "range-rover": {
@@ -893,7 +968,22 @@
           "year": 2017,
           "url": "https://www.fleetnews.co.uk/news/manufacturer-news/2017/10/05/range-rover-velar-suv-gains-five-star-euro-ncap-safety-rating",
           "note": "5 כוכבים (Euro NCAP, אוקטובר 2017: 93% מבוגרים, 85% ילדים, 74% הולכי רגל); מקור: Fleet News"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים במחיר קבוע ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): ₪860–1,170 לשנה (בנזין/פלאג-אין עד דיזל) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (13.02.2023) — Land Rover 5-year service plans: Range Rover Velar P250/P400/P400e AUD 1,950, D300 AUD 2,650 for 5 years (≈ AUD 390–530 per year) (condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/land-rover-capped-price-servicing-cost-schedule-info-88957"
+            },
+            "costIls": [
+              863,
+              1173
+            ]
+          }
+        ]
       }
     }
   }

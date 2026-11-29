@@ -72,7 +72,23 @@
           "stars": 5,
           "year": 2022,
           "url": "https://news.euroncap.com/safercars/euro-ncap-twenty-five-years-on---new-polo--taigo--megane-and-nx-earn-highest-accolades/s/ea3c5aa5-0854-4822-b1b1-9f32274492be"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע): כ-₪1,095 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Lexus capped-price servicing: NX AUD 495 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
+            },
+            "costIls": [
+              1095,
+              1095
+            ]
+          }
+        ]
       }
     },
     "rx": {
@@ -167,7 +183,23 @@
           "year": 2015,
           "url": "https://www.autozine.nl/lexus/rx-2015-2022/nieuws/vijf-euroncap-sterren-voor-lexus-rx",
           "note": "5 כוכבים (Euro NCAP, דצמבר 2015): מבוגרים 91%, ילדים 82%"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע): כ-₪1,316 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Lexus capped-price servicing: RX AUD 595 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
+            },
+            "costIls": [
+              1316,
+              1316
+            ]
+          }
+        ]
       },
       "ALA10/ALH10": {
         "issues": [
@@ -236,7 +268,23 @@
             "title": "Cartube — 2023 לקסוס RX החדש בישראל, מחיר 399,990 שקל (דצמבר 2022)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2023-לקסוס-rx-החדש-בישראל-מחיר-399990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,538 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarExpert Australia (25.03.2024) — Lexus five-year capped-price servicing from 1 May 2024: RX AUD 695 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/lexus-ups-capped-price-servicing-coverage-to-five-years"
+            },
+            "costIls": [
+              1538,
+              1538
+            ]
+          }
+        ]
       }
     },
     "es": {
@@ -295,7 +343,23 @@
           "year": 2018,
           "url": "https://paultan.org/2018/10/29/lexus-es-mercedes-a-class-hyundai-nexo-mazda-6-score-five-stars-in-latest-euro-ncap-crash-safety-test",
           "note": "5 כוכבים (Euro NCAP, אוקטובר 2018: 91% מבוגרים, 87% ילדים, 90% הולכי רגל, 77% מערכות בטיחות — לפי גיליון הנתונים https://cdn.euroncap.com/media/85429/euroncap-2018-lexus-es-datasheet.pdf)"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע): כ-₪1,095 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Lexus capped-price servicing: ES AUD 495 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
+            },
+            "costIls": [
+              1095,
+              1095
+            ]
+          }
+        ]
       },
       "XV40": {
         "issues": [
@@ -482,7 +546,23 @@
           "stars": 5,
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/lexus-lbx---euro-ncap-2024-results---5-stars/s/0fb2ebf4-d86f-45c9-8512-ed2aac38f1a6"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,316 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarExpert Australia (25.03.2024) — Lexus five-year capped-price servicing from 1 May 2024: LBX AUD 595 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/lexus-ups-capped-price-servicing-coverage-to-five-years"
+            },
+            "costIls": [
+              1316,
+              1316
+            ]
+          }
+        ]
       }
     },
     "rz": {
@@ -516,7 +596,23 @@
           "year": 2023,
           "url": "https://lexus.eu/discover-lexus/safety/rz-awarded-five-star-euro-ncap-rating",
           "note": "5 כוכבים לפי פרוטוקול Euro NCAP 2023 (הודעת לקסוס אירופה, ספטמבר 2023)"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע ל-5 שנים): כ-₪874 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarExpert Australia (25.03.2024) — Lexus five-year capped-price servicing from 1 May 2024: RZ AUD 395 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/lexus-ups-capped-price-servicing-coverage-to-five-years"
+            },
+            "costIls": [
+              874,
+              874
+            ]
+          }
+        ]
       }
     },
     "lm": {
@@ -543,6 +639,22 @@
               "title": "GoAuto — 2025 Lexus LM 350h Sports Luxury review: indicated 7.0 L/100km on test",
               "url": "https://www.goauto.com.au/car-reviews/lexus/lm/350h-awd/2025-lexus-lm-350h-sports-luxury-review/2025-08-27/97207.html"
             }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,538 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarExpert Australia (25.03.2024) — Lexus five-year capped-price servicing from 1 May 2024: LM AUD 695 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/lexus-ups-capped-price-servicing-coverage-to-five-years"
+            },
+            "costIls": [
+              1538,
+              1538
+            ]
           }
         ]
       }
@@ -616,6 +728,20 @@
               "title": "Walla Cars (17.03.2024) — hybrid battery prices from the importers: Lexus CT200h 2011–2020 ₪15,475",
               "url": "https://cars.walla.co.il/item/3651117"
             }
+          },
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי בתוכנית מחיר קבוע): כ-₪1,095 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Lexus capped-price servicing: CT AUD 495 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
+            },
+            "costIls": [
+              1095,
+              1095
+            ]
           }
         ]
       }

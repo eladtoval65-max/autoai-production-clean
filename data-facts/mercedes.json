@@ -802,7 +802,23 @@
             "title": "Cartube — מרצדס GLC החדש 2023 בישראל: מחיר 470,000 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/מרצדס-glc-החדש-2023-בישראל-מחיר-470000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חבילת טיפולים מראש ל-3/5 שנים, ממוצע לטיפול): ₪2,360–2,875 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarExpert Australia (13.07.2023) — 2023 Mercedes-Benz GLC (X254) review: service every 12 months/25,000 km; prepaid plans AUD 3,200 (3 years) / 4,250 (4 years) / 6,500 (5 years) ≈ AUD 1,067–1,300 per service; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2023-mercedes-benz-glc-review"
+            },
+            "costIls": [
+              2360,
+              2876
+            ]
+          }
+        ]
       }
     },
     "cla": {
@@ -1150,7 +1166,23 @@
             "title": "icar — מרצדס EQA בישראל: מ-300,000 שקלים (12.4.2021)",
             "url": "https://www.icar.co.il/רכב-חשמלי/מרצדס_EQA_בישראל:_מ-300,000_שקלים/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים מראש ל-3 שנים, ממוצע לטיפול): כ-₪1,180 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarAdvice/Drive Australia (undated) — cheapest EVs to service: Mercedes-Benz EQA AUD 1,600 for 3 years/75,000 km (≈ AUD 533 per service), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/caradvice/cheapest-electric-cars-service-australia/"
+            },
+            "costIls": [
+              1180,
+              1180
+            ]
+          }
+        ]
       }
     },
     "eqb": {
@@ -1192,7 +1224,23 @@
             "title": "cartube — שבעה מושבים חשמלי: מרצדס EQB 2022 בישראל, מחיר 349,900 שקל (18.7.2022)",
             "url": "https://www.cartube.co.il/חדשות-רכב/שבעה-מושבים-חשמלי-2022-מרצדס-eqb-בישראל-מחיר-349900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (תוכנית טיפולים מראש ל-3 שנים, ממוצע לטיפול): כ-₪1,200 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarAdvice/Drive Australia (undated) — cheapest EVs to service: Mercedes-Benz EQB AUD 1,625 for 3 years (≈ AUD 542 per service), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/caradvice/cheapest-electric-cars-service-australia/"
+            },
+            "costIls": [
+              1198,
+              1198
+            ]
+          }
+        ]
       }
     },
     "gle": {

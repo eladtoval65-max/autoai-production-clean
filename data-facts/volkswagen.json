@@ -1814,7 +1814,23 @@
             "title": "auto.co.il — פולקסווגן ID. באז בארץ – המחיר החל מ-335,000 שקלים (28.04.2025)",
             "url": "https://www.auto.co.il/articles/general-articles/138115/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חשמלי, כל שנתיים/30 אלף ק״מ) במוסך מורשה: כ-₪1,480 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "source": {
+              "title": "RACV RoyalAuto Australia (24.01.2025) — 2025 Volkswagen ID. Buzz review: 24-month/30,000 km service schedule, AUD 670 per service at dealerships; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.racv.com.au/royalauto/car-reviews/volkswagen/2025-volkswagen-id-buzz-review.html"
+            },
+            "costIls": [
+              1482,
+              1482
+            ]
+          }
+        ]
       }
     },
     "tayron": {

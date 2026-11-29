@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-11-08",
+  "updated": "2026-11-29",
   "models": {
     "911": {
       "991": {
@@ -240,7 +240,23 @@
           "stars": null,
           "note": "הדור הזה לא נבחן ב-Euro NCAP"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי במרכז השירות: ₪1,760–3,320 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה; פורשה אינה מציעה מחיר קבוע)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (22.03.2023) — Porsche servicing costs: Macan (2.0 turbo and V6 same price) AUD 795–1,500 per visit; most Porsche models every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carsguide.com.au/car-advice/porsche-capped-price-servicing-cost-schedule-and-info-89289"
+            },
+            "costIls": [
+              1759,
+              3319
+            ]
+          }
+        ]
       },
       "Macan Electric": {
         "issues": [
@@ -589,7 +605,23 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/best-in-class-battle-heats-up-in-latest-batch-of-results/s/a78172da-4e74-49db-af29-f98c395f49ce"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (כל שנתיים/30 אלף ק״מ, ממוצע לטיפול בתוכנית מראש): ₪1,050–1,165 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "source": {
+              "title": "CarAdvice/Drive Australia (undated) — cheapest EVs to service: Porsche Taycan AUD 790 for 3 years / 1,185 for 5 years, every 24 months/30,000 km (≈ AUD 474–527 per service); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/caradvice/cheapest-electric-cars-service-australia/"
+            },
+            "costIls": [
+              1049,
+              1165
+            ]
+          }
+        ]
       }
     }
   }

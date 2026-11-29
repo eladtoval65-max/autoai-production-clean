@@ -80,6 +80,22 @@
               "url": "https://www.goulburnpost.com.au/story/8982881/leapmotor-tweaks-driver-assist-systems-for-australian-models-after-customer-feedback"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חשמלי, ממוצע בתוכנית מחיר קבוע ל-5 שנים): כ-₪885 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "source": {
+              "title": "RACV RoyalAuto Australia (26.03.2025) — 2025 Leapmotor C10 review: capped-price servicing AUD 2,000 for five years (≈ AUD 400 per service), every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.racv.com.au/royalauto/car-reviews/leapmotor/2025-leapmotor-c10-review.html"
+            },
+            "costIls": [
+              885,
+              885
+            ]
+          }
         ]
       }
     },
@@ -176,5 +192,5 @@
       }
     }
   },
-  "updated": "2026-11-09"
+  "updated": "2026-11-29"
 }

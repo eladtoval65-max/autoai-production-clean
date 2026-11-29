@@ -1,6 +1,6 @@
 {
   "make": "kgm",
-  "updated": "2026-11-01",
+  "updated": "2026-11-29",
   "models": {
     "tivoli": {
       "X100": {
@@ -91,6 +91,23 @@
               "url": "https://www.carexpert.com.au/car-reviews/2026-kgm-torres-hybrid-review"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (קטן/גדול לסירוגין, מנוע 1.5 טורבו בנזין): ₪790–1,030 לטיפול, ללא פריטי חובה נוספים כמו נוזל בלמים, מסנן אוויר ומצתים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "1.5 טורבו בנזין",
+            "source": {
+              "title": "KGM SsangYong Australia — Torres petrol (G15DTF) service pricing (viewed 29.11.2026): AUD 356 / 465 alternating, every 15,000 km/12 months; mandatory extra items charged separately; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://kgm.com.au/owners-and-service/servicing/torres-petrol"
+            },
+            "costIls": [
+              788,
+              1029
+            ]
+          }
         ]
       }
     },
@@ -132,7 +149,24 @@
             "title": "וואלה רכב — שטח אמיתי: סאנגיונג רקסטון החדש נחת בישראל (12.3.2018)",
             "url": "https://cars.walla.co.il/item/3141977"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (קטן/גדול לסירוגין, דיזל 2.2): ₪970–1,210 לטיפול, ללא פריטי חובה כמו מסנן סולר ושמני סרנים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "2.2 דיזל",
+            "source": {
+              "title": "KGM SsangYong Australia — Rexton diesel (D22DTR) service pricing (viewed 29.11.2026): AUD 439 / 547 alternating, every 15,000 km/12 months; fuel filter, axle oils etc. extra; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://kgm.com.au/owners-and-service/servicing/rexton-diesel"
+            },
+            "costIls": [
+              971,
+              1210
+            ]
+          }
+        ]
       }
     },
     "musso": {
@@ -169,7 +203,24 @@
             "title": "4X4 אתר השטח הישראלי — סאנגיונג מוסו: טנדר 4X4 חוזר לישראל בגרסה חדשה (22.3.2023)",
             "url": "https://www.4x4.co.il/article/16036"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (קטן/גדול לסירוגין, דיזל 2.2): ₪970–1,210 לטיפול, ללא פריטי חובה כמו מסנן סולר ושמן סרנים (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה; מחירון הדגם הנוכחי באוסטרליה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "2.2 דיזל",
+            "source": {
+              "title": "KGM SsangYong Australia — Musso diesel (D22DTR) service pricing (viewed 29.11.2026, current Australian Musso): AUD 439 / 547 alternating, every 15,000 km/12 months; fuel filter, axle oil extra; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://kgm.com.au/owners-and-service/servicing/musso-diesel"
+            },
+            "costIls": [
+              971,
+              1210
+            ]
+          }
+        ]
       },
       "Q300": {
         "launchPrice": {
@@ -238,6 +289,22 @@
               "title": "EV Database — KGM Musso EV 4WD: real-world 225 Wh/km (estimate)",
               "url": "https://ev-database.org/car/3227/KGM-Musso-EV-4WD"
             }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חשמלי): ₪510–1,155 לטיפול (הטיפול היקר — ב-80 אלף ק״מ), ללא נוזל בלמים ושמן תמסורת (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "source": {
+              "title": "KGM SsangYong Australia — Musso EV service pricing (viewed 29.11.2026): AUD 229 / 338 / 229 / 522 (80,000 km) …, every 20,000 km/12 months; brake fluid, reducer oil extra; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.kgm.com.au/owners-and-service/servicing/musso-ev"
+            },
+            "costIls": [
+              507,
+              1155
+            ]
           }
         ]
       }

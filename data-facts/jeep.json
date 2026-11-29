@@ -50,7 +50,24 @@
             "title": "ynet — ג'יפ קומפאס בישראל. המחיר: החל מ-210 אלף שקלים",
             "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-5278452,00.html"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי לכל אחד מ-5 הטיפולים הראשונים, מנוע 2.4 בנזין): כ-₪772 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "scope": "2.4 בנזין (אוסטרליה)",
+            "source": {
+              "title": "Jeep Australia — capped price servicing for vehicles purchased after 1 July 2026: Compass (M6) 2.4L petrol AUD 349 max per service (services 1–5), every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/after-1-july-2026.html"
+            },
+            "costIls": [
+              772,
+              772
+            ]
+          }
+        ]
       },
       "MK49": {
         "issues": [

@@ -149,7 +149,22 @@
           "stars": 4,
           "year": 2009,
           "url": "https://cdn.euroncap.com/media/7397/euroncap_citroen_c3_2009_4stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪810–₪1,490 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              806,
+              1492
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       },
       "Gen4": {
         "issues": [
@@ -225,7 +240,23 @@
             "title": "auto.co.il — סיטרואן C3 החדש בישראל – החל ב-99,990 שקלים (12.01.2026)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/citroen-c3-2026/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪950–₪1,200 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              952,
+              1201
+            ],
+            "intervalYears": 1,
+            "scope": "בנזין/היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "c4": {
@@ -355,7 +386,22 @@
           "year": 2010,
           "url": "https://cdn.carshowroom.com.au/news/five-star-safety-for-new-citroen-c4/",
           "note": "5 כוכבים (Euro NCAP, 2010); מקור: CarShowroom"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              931,
+              1534
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "c5-aircross": {
@@ -514,6 +560,22 @@
               "url": "https://ev-database.org/car/3230/Citroen-C5-Aircross-Comfort-Range"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪1,080–₪1,260 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1076,
+              1263
+            ],
+            "intervalYears": 1,
+            "scope": "היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
         ]
       }
     },
@@ -661,7 +723,23 @@
           "stars": null,
           "url": "https://www.autoexpress.co.uk/citroen/c3-aircross/362884/citroen-c3-aircross-review",
           "note": "טרם נבדק ב-Euro NCAP (לפי Auto Express, נכון לבדיקה)"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪950–₪1,200 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              952,
+              1201
+            ],
+            "intervalYears": 1,
+            "scope": "בנזין/היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "berlingo": {
@@ -715,7 +793,22 @@
           "year": 2008,
           "url": "https://australiancar.reviews/?p=1179",
           "note": "4 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, מאי 2008; לפי kolesa.ru: 4 מבוגרים, 4 ילדים, 2 הולכי רגל)"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              931,
+              1534
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       },
       "K9": {
         "issues": [
@@ -1188,7 +1281,22 @@
             "title": "icar – סיטרואן C5 החדשה בישראל",
             "url": "https://www.icar.co.il/חדשות_רכב/סיטרואן_C5_החדשה_בישראל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              931,
+              1534
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "c-elysee": {
@@ -1500,7 +1608,22 @@
             "title": "cartube (18.07.2010) — סיטרואן C3 פיקאסו – החל מ-100 אלף שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/סיטרואן-c3-פיקאסו-–-החל-מ100-אלף-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪810–₪1,490 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              806,
+              1492
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
       }
     }
   }

@@ -1106,7 +1106,23 @@
             "title": "Cartube — סובארו BRZ החדשה 2023 בישראל, מחיר 229,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/סובארו-brz-החדשה-2023-בישראל-מחיר-229900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי, 5 הטיפולים הראשונים): ₪805–1,825 לטיפול (היקר — טיפול 60 אלף באוטומטית) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "Subaru Australia — MY24 BRZ capped price servicing: AUD 364.03 / 586.06 / 459.43 / 739.82 (manual) or 824.07 (auto) / 379.14, every 15,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://docs.subaru.com.au/MY24_BRZ_Capped_Price_Servicing.pdf"
+            },
+            "costIls": [
+              805,
+              1823
+            ]
+          }
+        ]
       }
     },
     "legacy": {

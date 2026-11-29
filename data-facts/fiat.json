@@ -81,7 +81,22 @@
           "stars": 3,
           "year": 2017,
           "url": "https://www.euroncap.com/press-media/fiat-and-ford-fall-short-of-rivals-safety-ratings/"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪790–₪1,470 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              785,
+              1471
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
+            }
+          }
+        ]
       },
       "332 (500e)": {
         "issues": [
@@ -765,6 +780,21 @@
               "url": "https://www.autokostencheck.de/Fiat/Fiat-Panda/Panda/panda-1-2-169_8864/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪790–₪1,470 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              785,
+              1471
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
+            }
+          }
         ]
       },
       "319": {
@@ -830,6 +860,21 @@
             "source": {
               "title": "Autokostencheck — Fiat Panda 0.9 TwinAir (312) 2012–2014 86 PS: real-world avg 5.2 l/100 km (70 user reports)",
               "url": "https://www.autokostencheck.de/Fiat/Fiat-Panda/Panda/panda-0-9-312_36971/verbrauch/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪790–₪1,470 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              785,
+              1471
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
             }
           }
         ]

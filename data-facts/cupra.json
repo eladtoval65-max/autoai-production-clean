@@ -180,7 +180,23 @@
             "title": "auto.co.il — קופרה לאון 2021 החדשה מושקת בישראל (16.03.2021)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/134338/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חבילת טיפולים מראש ל-3/5 שנים, ממוצע לטיפול): ₪730–880 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "WhichCar Australia (2023) — Cupra fixed-price service packs from 1 April 2023: Leon AUD 990 (3 years) / 1,990 (5 years) ≈ AUD 330–398 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://whichcar.com.au/news/cupra-details-service-pricing-free-deal-reaches-end"
+            },
+            "costIls": [
+              730,
+              881
+            ]
+          }
+        ]
       }
     },
     "cupra-ateca": {
@@ -217,7 +233,23 @@
             "title": "Cartube — קופרה אטקה בישראל: מחיר 249,900 שקל (2.12.2019)",
             "url": "https://www.cartube.co.il/חדשות-רכב/קופרה-אטקה-בישראל-מחיר-249900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חבילת טיפולים מראש ל-3/5 שנים, ממוצע לטיפול): ₪730–880 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "source": {
+              "title": "WhichCar Australia (2023) — Cupra fixed-price service packs from 1 April 2023: Ateca AUD 990 (3 years) / 1,990 (5 years) ≈ AUD 330–398 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://whichcar.com.au/news/cupra-details-service-pricing-free-deal-reaches-end"
+            },
+            "costIls": [
+              730,
+              881
+            ]
+          }
+        ]
       }
     },
     "born": {

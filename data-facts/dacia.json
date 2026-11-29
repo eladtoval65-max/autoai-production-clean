@@ -222,7 +222,22 @@
             "title": "cartube.co.il — דאצ'יה דאסטר החדש 2025 בישראל - מחיר החל מ-139,990 שקל (24.02.2025)",
             "url": "https://www.cartube.co.il/חדשות-רכב/דאצ-יה-דאסטר-החדש-2025-בישראל-מחיר-139990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול A / B לסירוגין) אצל משווקי דאצ׳יה בבריטניה: ₪770–₪1,040 לטיפול; ללא מצתים, נוזל בלמים ומסנן אוויר כשהם נדרשים (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              769,
+              1039
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Dacia UK — fixed price retailer guide Q4 2026 (valid 1.10–31.12.2026), all ICE/hybrid models: A service (incl. cabin filter) £185, B service (incl. oil & filter) £250, alternating yearly; spark plugs, brake fluid, air filter extra; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cdn.group.renault.com/dac/gb/transversal-assets/brochures/owners/Dacia-fixed-price-retailer-guide-q4-2026.pdf.asset.pdf/345c8b6185.pdf"
+            }
+          }
+        ]
       }
     },
     "sandero": {
@@ -525,7 +540,22 @@
             "title": "auto.co.il — דאצ'יה ג'וגר 2023 החדש בארץ – מחיר החל מ-105,000 שקלים (29.06.2022)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/135200/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול A / B לסירוגין) אצל משווקי דאצ׳יה בבריטניה: ₪770–₪1,040 לטיפול; ללא מצתים, נוזל בלמים ומסנן אוויר כשהם נדרשים (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              769,
+              1039
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Dacia UK — fixed price retailer guide Q4 2026 (valid 1.10–31.12.2026), all ICE/hybrid models: A service (incl. cabin filter) £185, B service (incl. oil & filter) £250, alternating yearly; spark plugs, brake fluid, air filter extra; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cdn.group.renault.com/dac/gb/transversal-assets/brochures/owners/Dacia-fixed-price-retailer-guide-q4-2026.pdf.asset.pdf/345c8b6185.pdf"
+            }
+          }
+        ]
       }
     },
     "logan": {
@@ -777,7 +807,22 @@
             "title": "cartube — דאצ'יה ביגסטר נחת בישראל, מחיר 169,990 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/דאצ-יה-ביגסטר-נחת-בישראל-מחיר169990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול A / B לסירוגין) אצל משווקי דאצ׳יה בבריטניה: ₪770–₪1,040 לטיפול; ללא מצתים, נוזל בלמים ומסנן אוויר כשהם נדרשים (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              769,
+              1039
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Dacia UK — fixed price retailer guide Q4 2026 (valid 1.10–31.12.2026), all ICE/hybrid models: A service (incl. cabin filter) £185, B service (incl. oil & filter) £250, alternating yearly; spark plugs, brake fluid, air filter extra; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cdn.group.renault.com/dac/gb/transversal-assets/brochures/owners/Dacia-fixed-price-retailer-guide-q4-2026.pdf.asset.pdf/345c8b6185.pdf"
+            }
+          }
+        ]
       }
     },
     "spring": {
@@ -838,7 +883,22 @@
           "year": 2021,
           "url": "https://www.euroncap.com/es/results/dacia/spring/44197"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי לרכב חשמלי (טיפול A / B לסירוגין) אצל משווקי דאצ׳יה בבריטניה: ₪520–₪830 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              520,
+              831
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Dacia UK — fixed price retailer guide Q4 2026 (valid 1.10–31.12.2026), all EV models: B service £125, A service (incl. cabin filter) £200, alternating yearly; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cdn.group.renault.com/dac/gb/transversal-assets/brochures/owners/Dacia-fixed-price-retailer-guide-q4-2026.pdf.asset.pdf/345c8b6185.pdf"
+            }
+          }
+        ]
       },
       "Gen1 (2024 מחודש)": {
         "issues": [
@@ -869,7 +929,22 @@
           "stars": null,
           "note": "לא נמצא דירוג נפרד לגרסה המחודשת; הדגם הקודם קיבל כוכב אחד (2021)"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי לרכב חשמלי (טיפול A / B לסירוגין) אצל משווקי דאצ׳יה בבריטניה: ₪520–₪830 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              520,
+              831
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Dacia UK — fixed price retailer guide Q4 2026 (valid 1.10–31.12.2026), all EV models: B service £125, A service (incl. cabin filter) £200, alternating yearly; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cdn.group.renault.com/dac/gb/transversal-assets/brochures/owners/Dacia-fixed-price-retailer-guide-q4-2026.pdf.asset.pdf/345c8b6185.pdf"
+            }
+          }
+        ]
       }
     }
   }

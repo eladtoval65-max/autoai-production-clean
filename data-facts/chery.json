@@ -238,6 +238,38 @@
               "url": "https://www.autohled.cz/magazin/chery-tiggo-9-phev-recenze-2026-428-koni-za-119-milionu-ale-podvozek-a-brzdy-kazi-dojem/12015"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (פלאג-אין, מחיר מרבי ל-5 הטיפולים הראשונים): ₪660–770 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "scope": "Super Hybrid (PHEV)",
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 29.11.2026): Tiggo 9 Super Hybrid AUD 299 / 349 / 299 / 349 / 299 for services 1–5, every 15,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
+            },
+            "costIls": [
+              662,
+              772
+            ]
+          },
+          {
+            "kind": "scheduled",
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪2,860 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "scope": "Super Hybrid (PHEV)",
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 29.11.2026): Tiggo 9 Super Hybrid 6th service (90,000 km/72 months) AUD 1,291.31; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
+            },
+            "costIls": [
+              2857,
+              2857
+            ]
+          }
         ]
       }
     },

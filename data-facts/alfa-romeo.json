@@ -58,7 +58,23 @@
           "year": 2017,
           "url": "https://www.fleetnews.co.uk/news/manufacturer-news/2017/07/06/five-star-euro-ncap-safety-rating-awarded-to-alfa-romeo-stelvio-hyundai-i30-vauxhall-insignia-seat-ibiza-and-volkswagen-arteon",
           "note": "5 כוכבים (Euro NCAP, יולי 2017: 97% הגנת מבוגרים); מקור: Fleet News"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מנוע 2.0 טורבו בנזין, כל 9,000 מייל ≈ 14,500 ק״מ) במוסך מומחה עצמאי לאלפא רומיאו בבריטניה: ₪940–2,040 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; לא מוסך היבואן)",
+            "intervalKm": 14500,
+            "costIls": [
+              942,
+              2039
+            ],
+            "scope": "2.0 טורבו בנזין",
+            "source": {
+              "title": "Alfa Workshop (Jamie Porter Ltd, independent UK Alfa Romeo specialist, undated page) — Stelvio fixed-price service schedule, 2.0 petrol every 9,000 miles: £226.7–£490.7 incl. VAT (cheapest 9k service to largest 72k service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://alfaworkshop.co.uk/alfa_fixed_price_service_schedule_Stelvio.shtml"
+            }
+          }
+        ]
       }
     },
     "giulia": {
@@ -118,7 +134,23 @@
           "year": 2016,
           "url": "https://ca.marketscreener.com/quote/stock/STELLANTIS-N-V-117814143/news/Fiat-Alfa-Romeo-Giulia-earns-5-star-Euro-NCAP-rating-22558728/",
           "note": "5 כוכבים (Euro NCAP, יוני 2016: 98% הגנת מבוגרים); מקור: הודעת FCA דרך MarketScreener"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מנוע 2.0 טורבו בנזין, כל 9,000 מייל ≈ 14,500 ק״מ) במוסך מומחה עצמאי לאלפא רומיאו בבריטניה: ₪970–2,090 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; לא מוסך היבואן)",
+            "intervalKm": 14500,
+            "costIls": [
+              972,
+              2088
+            ],
+            "scope": "2.0 טורבו בנזין",
+            "source": {
+              "title": "Alfa Workshop (Jamie Porter Ltd, independent UK Alfa Romeo specialist, undated page; latest price-change note 18.06.2021) — Giulia fixed-price service schedule, 2.0 petrol every 9,000 miles: £233.99–£502.37 incl. VAT (cheapest 9k service to largest 72k service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.alfaworkshop.co.uk/alfa_giulia_servicing.shtml"
+            }
+          }
+        ]
       }
     },
     "junior": {
@@ -385,5 +417,5 @@
       }
     }
   },
-  "updated": "2026-11-22"
+  "updated": "2026-11-29"
 }

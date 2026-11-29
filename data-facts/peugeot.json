@@ -153,7 +153,22 @@
             "title": "cartube — פיג'ו 108 בישראל – מחיר החל מ-69,990 שקל (20.9.2014)",
             "url": "https://www.cartube.co.il/חדשות-רכב/פיג-ו-108-בישראל-–-מחיר-החל-מ-69,990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪810–₪1,490 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              806,
+              1492
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), group \"108, 208, 2008\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "207": {
@@ -968,6 +983,21 @@
             "source": {
               "title": "ADAC Autotest/Ecotest — Peugeot 508 155 THP Allure (115 kW, ידני 6), מבחן 05/2011 — 6.9 ל׳/100 ק״מ ב-Ecotest",
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/508/1generation/225503/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              931,
+              1534
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), group \"308, 408, 3008, 5008, 508\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
             }
           }
         ]

@@ -505,7 +505,23 @@
             "title": "auto.co.il — אופל אסטרה החדשה 2022 בישראל – המחיר החל מ-159,000 שקלים (12.09.2022)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/135406/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪1,080–₪1,260 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1076,
+              1263
+            ],
+            "intervalYears": 1,
+            "scope": "בנזין/היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "grandland": {
@@ -568,7 +584,23 @@
             "title": "cartube.co.il — 2018 אופל גרנדלנד X בישראל - מחיר 139,900 שקל (26.03.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2018-אופל-גרנדלנד-x-בישראל-מחיר-139900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪1,080–₪1,260 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1076,
+              1263
+            ],
+            "intervalYears": 1,
+            "scope": "בנזין/דיזל",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
       },
       "Gen2": {
         "issues": [
@@ -615,6 +647,22 @@
             "source": {
               "title": "ADAC Autotest/Ecotest Opel Grandland 1.2 DI Turbo Hybrid GS eDCT (145 PS) — measured 6.9 L/100km Ecotest average (WLTP 5.6)",
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/grandland/2generation/340193/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪1,080–₪1,260 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1076,
+              1263
+            ],
+            "intervalYears": 1,
+            "scope": "היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
             }
           }
         ]
@@ -804,7 +852,22 @@
             "title": "cartube.co.il — 2018 אופל קרוסלנד X בישראל - מחיר 114,900 שקל (26.03.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/2018-אופל-קרוסלנד-x-בישראל-מחיר-114900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪950–₪1,200 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              952,
+              1201
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Viva, Corsa, Adam, Mokka, Frontera, Crossland\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "frontera": {
@@ -875,7 +938,23 @@
           "stars": null,
           "url": "https://www.autoexpress.co.uk/vauxhall/frontera",
           "note": "טרם נבדק ב-Euro NCAP (לפי Auto Express, נכון לבדיקה)"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪950–₪1,200 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              952,
+              1201
+            ],
+            "intervalYears": 1,
+            "scope": "היברידי",
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Viva, Corsa, Adam, Mokka, Frontera, Crossland\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "meriva": {
@@ -1016,7 +1095,22 @@
           "stars": 5,
           "year": 2008,
           "url": "https://www.autozine.nl/opel/insignia-2008-2017/news/5-sterren-voor-opel-insignia-crashtest"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              931,
+              1534
+            ],
+            "intervalYears": 1,
+            "source": {
+              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
       },
       "B": {
         "issues": [

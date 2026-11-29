@@ -1,6 +1,6 @@
 {
   "make": "mini",
-  "updated": "2026-11-08",
+  "updated": "2026-11-29",
   "models": {
     "hatch": {
       "R56": {
@@ -145,7 +145,22 @@
           "year": 2014,
           "url": "https://www.bmwblog.com/2014/12/03/euro-ncap-4-stars-mini-cooper/",
           "note": "4 כוכבים (Euro NCAP, 2014); מקור: BMWBlog"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪894 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (14.03.2023) — Mini Service Inclusive Basic: Cooper hatch 3/5-door (combustion) AUD 2,020 for 5 years/80,000 km ≈ AUD 404 per year (condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mini-capped-price-servicing-cost-schedule-info-89188"
+            },
+            "costIls": [
+              894,
+              894
+            ]
+          }
+        ]
       },
       "J01 (חשמלי)": {
         "issues": [
@@ -389,7 +404,22 @@
             "title": "cartube — מיני קאנטרימן החדש 2017 בישראל, מחיר החל מ-195,000 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/2017-מיני-קאנטרימן-החדש-בישראל-מחיר-החל-מ-195000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪894 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "source": {
+              "title": "CarsGuide Australia (14.03.2023) — Mini Service Inclusive Basic: Countryman (combustion) AUD 2,020 for 5 years/80,000 km ≈ AUD 404 per year (condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mini-capped-price-servicing-cost-schedule-info-89188"
+            },
+            "costIls": [
+              894,
+              894
+            ]
+          }
+        ]
       },
       "U25": {
         "issues": [

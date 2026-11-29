@@ -1713,7 +1713,23 @@
           "stars": null,
           "note": "טרם נבדקה ב-Euro NCAP (נכון לספטמבר 2024, לפי Auto Express)",
           "url": "https://autoexpress.co.uk/toyota/prius/364272/toyota-prius-reliability-safety"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (ביניים / מלא) אצל טויוטה בבריטניה: ₪1,370–₪2,080 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1371,
+              2078
+            ],
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "source": {
+              "title": "Toyota UK — service pricing (viewed 29.11.2026), group \"Family Car & SUV (Corolla, Prius, C-HR, RAV4, Highlander)\": Intermediate £330 / Full £500 incl. VAT; interval every 12 months or 10,000 miles (≈16,000 km) per toyota.co.uk servicing page; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://toyota.co.uk/owners/servicing-and-aftercare/service-pricing"
+            }
+          }
+        ]
       }
     },
     "hilux": {
@@ -2067,7 +2083,23 @@
           "year": 2022,
           "url": "https://cdn.euroncap.com/media/70235/euroncap-2022-toyota-aygo-x-datasheet.pdf",
           "note": "4 כוכבים (Euro NCAP, יולי 2022; מבוגרים 78%, ילדים 78%) — מספר הכוכבים לפי La Tribune Auto"
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (ביניים / מלא) אצל טויוטה בבריטניה: ₪1,290–₪1,770 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              1288,
+              1766
+            ],
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "source": {
+              "title": "Toyota UK — service pricing (viewed 29.11.2026), group \"Small Car (Aygo X, Yaris, Yaris Cross, iQ)\": Intermediate £310 / Full £425 incl. VAT; interval every 12 months or 10,000 miles (≈16,000 km) per toyota.co.uk servicing page; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://toyota.co.uk/owners/servicing-and-aftercare/service-pricing"
+            }
+          }
+        ]
       }
     },
     "c-hr-plus": {
@@ -2131,7 +2163,23 @@
             "title": "auto.co.il — טויוטה C-HR+ 2026 Motion 2X4",
             "url": "https://www.auto.co.il/cars/toyota/plusch-r/2026/motion-2x4/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (ביניים / מלא) אצל טויוטה בבריטניה: ₪850–₪1,390 לטיפול (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "costIls": [
+              852,
+              1392
+            ],
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "source": {
+              "title": "Toyota UK — service pricing (viewed 29.11.2026), group \"Electric Range (bZ4X, Urban Cruiser, C-HR+)\": Intermediate £205 / Full £335 incl. VAT; interval every 12 months or 10,000 miles (≈16,000 km) per toyota.co.uk servicing page; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://toyota.co.uk/owners/servicing-and-aftercare/service-pricing"
+            }
+          }
+        ]
       }
     },
     "auris": {
