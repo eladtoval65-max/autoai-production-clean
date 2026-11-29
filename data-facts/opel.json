@@ -1083,7 +1083,23 @@
             "title": "Cartube — אופל אינסיגניה החדשה 2018 בישראל, מחיר 169,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/אופל-אינסיגניה-החדשה-2018-בישראל-מחיר-169900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע של הולדן קומודור ZB — אותו רכב כמו אינסיגניה B): כ-₪661 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              661,
+              661
+            ],
+            "source": {
+              "title": "CarsGuide Australia (10.08.2022) — Holden capped-price servicing: Commodore (ZB, the rebadged Opel Insignia B; 2.0 petrol/diesel, 3.6 petrol) average AUD 307.57 per service over 7 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carsguide.com.au/car-advice/holden-capped-price-servicing-69882"
+            }
+          }
+        ]
       }
     },
     "zafira-tourer": {

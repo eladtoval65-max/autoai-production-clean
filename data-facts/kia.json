@@ -2347,7 +2347,23 @@
             "title": "auto.co.il — קיה קארנס החדש יוצא לדרך בישראל",
             "url": "https://www.auto.co.il/articles/car-news/113969/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (כ-₪742 לשנה בממוצע — AUD 1,035 ל-3 השנים הראשונות, קיה רונדו 2.0) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              742,
+              742
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "CarAdvice Australia — 2017 Kia Rondo (Carens) range review: 2.0 petrol, AUD 1,035 to maintain to schedule over the first three years (≈ AUD 345 per year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/reviews/2017-kia-rondo-range-review/"
+            }
+          }
+        ]
       }
     },
     "ev5": {

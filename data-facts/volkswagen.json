@@ -2603,7 +2603,23 @@
             "title": "auto.co.il (23.05.2024) — פולקסווגן ID.5 בישראל: מחיר החל מ-257,000 שקלים",
             "url": "https://www.auto.co.il/articles/car-news/local-news/137126/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לרכב חשמלי (כל שנתיים, ממוצע לטיפול בתוכנית מחיר קבוע): ₪1,243–₪1,279 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1243,
+              1279
+            ],
+            "source": {
+              "title": "CarExpert Australia (10.04.2025) — 2025 VW ID.5 review: servicing every 2 years/30,000 km; capped-price totals AUD 1,785 for 6 years/90,000 km (AUD 595 per visit) and AUD 2,890 for 10 years/150,000 km (AUD 578 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-volkswagen-id-5-review"
+            }
+          }
+        ]
       }
     },
     "id-7": {

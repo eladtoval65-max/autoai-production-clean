@@ -976,7 +976,23 @@
           "year": 2017,
           "url": "https://paultan.org/2017/07/06/ford-mustang-gains-3-star-euro-ncap-safety-rating/",
           "note": "3 כוכבים לדגמי 2018 ואילך (Euro NCAP, יולי 2017 — אחרי שבלימה אוטונומית ושמירת נתיב הפכו לסטנדרט); דגמים מוקדמים יותר קיבלו 2 כוכבים בתחילת 2017"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: 2.3 טורבו כ-₪656, V8 5.0 כ-₪682 לטיפול (ממוצע בתוכנית מחיר קבוע) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              656,
+              682
+            ],
+            "source": {
+              "title": "CarsGuide Australia (09.08.2022) — Ford capped-price servicing: Mustang 2.3L average AUD 305.20, 5.0L AUD 317.20 per service (over 5 years), every 15,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/ford-capped-price-servicing-69884"
+            }
+          }
+        ]
       },
       "S197": {
         "issues": [
@@ -1074,6 +1090,23 @@
             "source": {
               "title": "CarExpert — 2026 Ford Mustang EcoBoost Fastback review, as tested 10.7 L/100km",
               "url": "https://www.carexpert.com.au/car-reviews/2026-ford-mustang-ecoboost-fastback-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-4 שנים): כ-₪815 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              815,
+              815
+            ],
+            "scope": "5.0 V8",
+            "source": {
+              "title": "CarExpert Australia (22.01.2025) — 2025 Ford Mustang GT 5.0 V8 review: servicing every 12 months/15,000 km, 4-year capped-price total AUD 1,516 (≈ AUD 379 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-ford-mustang-gt-fastback-review"
             }
           }
         ]
@@ -1429,7 +1462,23 @@
           "stars": 4,
           "year": 2013,
           "url": "https://news.euroncap.com/safercars/euro-ncap-publishes-the-results-of-eleven-vehicles/s/0ea4bee8-c69e-41e9-abf3-d6b9e88d8d89"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול על פני 5 שנים): כ-₪624 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              624,
+              624
+            ],
+            "source": {
+              "title": "CarExpert Australia (23.03.2020) — 2020 Ford EcoSport pricing and specs: servicing every 12 months/15,000 km, average service cost over five years AUD 290; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://carexpert.com.au/car-news/2020-ford-ecosport-pricing-and-specs"
+            }
+          }
+        ]
       }
     },
     "s-max": {

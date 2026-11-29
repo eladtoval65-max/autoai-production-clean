@@ -1649,7 +1649,23 @@
           "stars": 5,
           "year": 2009,
           "url": "https://cdn.euroncap.com/media/7534/euroncap_peugeot_5008_2009_5stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (כ-₪710 לשנה בממוצע — עד AUD 990 ל-3 שנים בתוכנית מחיר קבוע, מחירון 2013) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              710,
+              710
+            ],
+            "scope": "1.6 טורבו",
+            "source": {
+              "title": "GoAuto Australia (17.09.2013) — Peugeot 5008 1.6 turbo Active review: capped-price servicing no more than AUD 990 over three years (≈ AUD 330 per year; 2013 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://goauto.com.au/car-reviews/peugeot/5008/1-6-active/2013-09-17/32466.html"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [

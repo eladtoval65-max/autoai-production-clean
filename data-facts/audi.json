@@ -172,7 +172,23 @@
           "stars": 5,
           "year": 2020,
           "url": "https://www.euroncap.com/assessments/audi/a3/0786/"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לטיפול): כ-₪968 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              968,
+              968
+            ],
+            "source": {
+              "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: A3 AUD 2,250 (≈ AUD 450 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          }
+        ]
       },
       "8P": {
         "issues": [
@@ -841,7 +857,23 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/best-in-class-battle-heats-up-in-latest-batch-of-results/s/a78172da-4e74-49db-af29-f98c395f49ce"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לטיפול): כ-₪1,466 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1466,
+              1466
+            ],
+            "source": {
+              "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: Q7 AUD 3,410 (≈ AUD 682 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          }
+        ]
       },
       "4L": {
         "engines": [
@@ -952,7 +984,23 @@
           "year": 2018,
           "url": "https://www.carshowroom.com.au/news/five-star-euro-ncap-for-audi-a6",
           "note": "5 כוכבים (Euro NCAP, 2018); מקור: CarShowroom"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לטיפול): כ-₪1,372 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1372,
+              1372
+            ],
+            "source": {
+              "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: A6 AUD 3,190 (≈ AUD 638 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          }
+        ]
       },
       "C9": {
         "issues": [
@@ -1484,6 +1532,22 @@
               "url": "https://www.autocentrum.pl/spalanie/audi/a8/d5/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לטיפול): כ-₪1,647 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1647,
+              1647
+            ],
+            "source": {
+              "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: A8 AUD 3,830 (≈ AUD 766 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          }
         ]
       }
     },
@@ -1546,7 +1610,23 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/golf--puma-and-juke-join-the-ranks-of-top-performers--mg-surges-while-opel-zafira-life-tanks/s/dd5a705a-e03b-4d62-990f-d074f400b03f"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-5 שנים, ממוצע לטיפול): כ-₪1,367 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1367,
+              1367
+            ],
+            "source": {
+              "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: Q8 AUD 3,180 (≈ AUD 636 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          }
+        ]
       }
     },
     "e-tron-gt": {

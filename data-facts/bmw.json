@@ -257,6 +257,21 @@
               "url": "https://www.whatcar.com/bmw/3-series/saloon/used-review/n20393/reliability"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1064,
+              1064
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 3 Series AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
         ]
       }
     },
@@ -592,6 +607,21 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f70/335719/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,023 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1023,
+              1023
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 1 Series AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
         ]
       }
     },
@@ -687,7 +717,22 @@
             "title": "cartube.co.il — ב.מ.וו iX3 החשמלי 2021 בישראל: מחיר 429,900 שקל (19.04.2021)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-ix3-החשמלי-2021-בישראל-מחיר-429900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-6 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪824 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              824,
+              824
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): iX3 AUD 2,300 for 6 years/unlimited km (≈ AUD 383 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "x1": {
@@ -1045,7 +1090,22 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/bmw-x3---euro-ncap-2025-results---5-stars/s/1cf373d6-0d92-4e4a-a465-b7f375ee4361"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1064,
+              1064
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X3 AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "5-series": {
@@ -1226,7 +1286,22 @@
           "stars": 5,
           "year": 2023,
           "url": "https://news.euroncap.com/safercars/safety-must-come-first-as-big-and-bold-suvs-continue-to-hit-the-market/s/406f5446-2a99-45ff-adc8-b4b6d2cb7403"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,451 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1451,
+              1451
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 5 Series AUD 3,375 for 5 years/80,000 km (≈ AUD 675 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "x5": {
@@ -1330,7 +1405,22 @@
           "year": 2018,
           "url": "https://www.bmwblog.com/2018/12/05/bmw-x5-g05-five-stars-in-the-euro-ncap-crash-test/",
           "note": "5 כוכבים (Euro NCAP, 2018); מקור: BMWBlog"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,408 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1408,
+              1408
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X5 AUD 3,275 for 5 years/80,000 km (≈ AUD 655 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "x2": {
@@ -1425,7 +1515,22 @@
           "year": 2022,
           "url": "https://news.euroncap.com/safercars/bmw-x2---euro-ncap-2022-results---5-stars/s/556dcb0b-9131-43c9-b08b-f2ffe422eb74",
           "note": "5 כוכבים (Euro NCAP, 2022); מקור: Euro NCAP — הדירוג של ה-X1 (U11) מ-2022 הוחל על ה-X2"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,023 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1023,
+              1023
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X2 AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "i4": {
@@ -1476,7 +1581,22 @@
             "title": "cartube.co.il — ב.מ.וו i4 החשמלית בישראל: מחיר 339,000 שקל (15.03.2022)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-i4-החשמלית-בישראל-מחיר-339000-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-6 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪824 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              824,
+              824
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): i4 AUD 2,300 for 6 years/unlimited km (≈ AUD 383 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "2-series-gran-coupe": {
@@ -1557,6 +1677,21 @@
             "source": {
               "title": "NRMA — 2025 BMW M235 Gran Coupe review (AU-spec 233kW): 8.0 L/100km observed over a 500 km loan",
               "url": "https://www.mynrma.com.au/open-road/car-reviews/bmw/2025-bmw-m235-gran-coupe-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,023 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1023,
+              1023
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 2 Series AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
         ]
@@ -1679,6 +1814,21 @@
               "url": "https://www.autocentrum.pl/spalanie/bmw/seria-4/g22-23-26/coupe/silnik-benzynowy-3.0-m440i-374km-od-2020/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1064,
+              1064
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 4 Series AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
         ]
       }
     },
@@ -1767,6 +1917,21 @@
             "source": {
               "title": "AutoCentrum.pl — BMW 2 Series G42 Coupé 220i 184 KM: 7.0 L/100km, 2 owner reports",
               "url": "https://www.autocentrum.pl/spalanie/bmw/seria-2/g42-u06/coupe/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,023 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1023,
+              1023
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 2 Series AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
         ]
@@ -1897,6 +2062,21 @@
             "source": {
               "title": "AutoCentrum.pl — BMW X4 G02 20d 190 KM (2018–2021): 7.0 L/100km, 3 owner reports",
               "url": "https://www.autocentrum.pl/spalanie/bmw/x4/g02/suv/silnik-diesla-20d-190km-2018-2021/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1064,
+              1064
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X4 AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
         ]
@@ -2033,6 +2213,21 @@
             "source": {
               "title": "AutoCentrum.pl — BMW X6 G06 30d 286 KM (2020–2023): 9.8 L/100km, 5 owner reports",
               "url": "https://www.autocentrum.pl/spalanie/bmw/x6/g06/suv/silnik-diesla-3.0-30d-286km-2020-2023/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,408 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1408,
+              1408
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X6 AUD 3,275 for 5 years/80,000 km (≈ AUD 655 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
         ]
@@ -2276,7 +2471,22 @@
           "stars": 5,
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/seven-earn-safety-accolades-in-latest-round-of-euro-ncap-testing/s/d51d31c6-456c-4779-9c43-3b3586e25c76"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,038 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1038,
+              1038
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): Z4 AUD 2,415 for 5 years/80,000 km (≈ AUD 483 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     },
     "x7": {
@@ -2330,6 +2540,21 @@
             "source": {
               "title": "AutoCentrum.pl — BMW X7 40i 340 KM (2018–2020): 13.6 L/100km (only 1 owner report — indicative)",
               "url": "https://www.autocentrum.pl/spalanie/bmw/x7/suv/silnik-benzynowy-3.0-40i-340km-2018-2020/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,752 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1752,
+              1752
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X7 AUD 4,075 for 5 years/80,000 km (≈ AUD 815 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
         ]

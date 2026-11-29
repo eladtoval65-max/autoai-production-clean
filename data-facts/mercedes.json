@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "c-class": {
       "W204": {
@@ -193,7 +193,23 @@
             "title": "auto.co.il — מרצדס C קלאס 2022 החדשה בארץ – מחיר החל מ-330,000 שקלים (23.8.2021)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/134639/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,756 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1756,
+              1756
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: C-Class (W206, on sale in Australia at publication) average AUD 816.67 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       }
     },
     "a-class": {
@@ -340,7 +356,23 @@
           "stars": 5,
           "year": 2018,
           "url": "https://cdn.euroncap.com/media/85427/euroncap-2018-mercedes-benz-a-class-datasheet.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,720 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1720,
+              1720
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: A-Class average AUD 800.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       }
     },
     "e-class": {
@@ -460,7 +492,23 @@
           "year": 2016,
           "url": "https://www.carwale.com/news/euro-ncap-awards-5-star-rating-to-e-class/",
           "note": "5 כוכבים (Euro NCAP, 2016); מקור: CarWale"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,150 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2150,
+              2150
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: E-Class average AUD 1000.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       },
       "W214": {
         "issues": [
@@ -610,7 +658,23 @@
             "title": "icar — מרצדס משיקה בישראל GLA ו-GLB (13.7.2020)",
             "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_משיקה_בישראל_GLA_ו-GLB/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,828 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1828,
+              1828
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLA average AUD 850.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       }
     },
     "glc": {
@@ -653,7 +717,23 @@
           "year": 2015,
           "url": "https://www.autocarindia.com/car-news-amp/mercedes-glc-399155",
           "note": "5 כוכבים (Euro NCAP, 2015); מקור: Autocar India"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,935 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1935,
+              1935
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLC (X253, on sale in Australia at publication) average AUD 900.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       },
       "X254": {
         "issues": [
@@ -823,7 +903,23 @@
             "title": "cartube — מרצדס CLA החדשה 2019 בישראל, מחיר 252,900 שקל (10.6.2019)",
             "url": "https://www.cartube.co.il/חדשות-רכב/מרצדס-cla-החדשה-2019-בישראל-מחיר-252900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,828 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1828,
+              1828
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: CLA average AUD 850.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       },
       "C178 / C174": {
         "issues": [
@@ -952,7 +1048,23 @@
             "title": "icar — מרצדס משיקה בישראל GLA ו-GLB (13.7.2020)",
             "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_משיקה_בישראל_GLA_ו-GLB/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,899 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1899,
+              1899
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLB average AUD 883.33 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       },
       "Gen2": {
         "engines": [
@@ -1237,7 +1349,23 @@
             "title": "Cartube — מרצדס GLE החדש 2019 בישראל: מחיר 605,900 שקל",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%9E%D7%A8%D7%A6%D7%93%D7%A1-gle-%D7%94%D7%97%D7%93%D7%A9-2019-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-605900-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,365 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2365,
+              2365
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLE average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       }
     },
     "s-class": {
@@ -1434,6 +1562,22 @@
               "url": "https://www.autocentrum.pl/spalanie/mercedes/klasa-s/w223v223/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,437 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2437,
+              2437
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: S-Class average AUD 1133.33 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
         ]
       }
     },
@@ -1535,6 +1679,22 @@
             "source": {
               "title": "AutoCentrum.pl — Mercedes GLS X167 fuel reports: 400d 330 KM, 12.9 L/100km, 12 owner reports",
               "url": "https://www.autocentrum.pl/spalanie/mercedes/gls/x167/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,365 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2365,
+              2365
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLS average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
           }
         ]
@@ -1775,7 +1935,23 @@
           "year": 2019,
           "url": "https://news.euroncap.com/safercars/mercedes-benz-g-class---euro-ncap-2019-results---5-stars/s/bfe1fe80-3b1e-4ff1-abb9-34fece09da22",
           "note": "5 כוכבים (Euro NCAP, 2019); מקור: Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪3,046 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              3046,
+              3046
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: G-Class average AUD 1,416.67 per service (3-year plan), every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
       },
       "W463": {
         "issues": [

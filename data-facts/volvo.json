@@ -120,7 +120,23 @@
           "year": 2017,
           "url": "https://www.autocarindia.com/car-news-amp/new-volvo-xc60-gets-five-star-euro-ncap-rating-406520",
           "note": "5 כוכבים (Euro NCAP, 2017); מקור: Autocar India"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1254,
+              1290
+            ],
+            "source": {
+              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: XC60 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          }
+        ]
       }
     },
     "xc40": {
@@ -402,7 +418,23 @@
           "year": 2015,
           "url": "https://www.volvocars.com/uk/media/press-releases/FECFEA8B8DC39BC9/",
           "note": "5 כוכבים (Euro NCAP, 2015); מקור: הודעת Volvo UK"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1254,
+              1290
+            ],
+            "source": {
+              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: XC90 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          }
+        ]
       }
     },
     "ex30": {
@@ -605,7 +637,23 @@
             "title": "cartube — וולוו S60 החדשה 2019 בישראל: מחיר 248,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/וולוו-s60-החדשה-2019-בישראל-מחיר-248900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1254,
+              1290
+            ],
+            "source": {
+              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: S60 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          }
+        ]
       }
     },
     "v60": {
@@ -751,7 +799,23 @@
             "title": "cartube — וולוו סטיישן חוזרת לישראל: V60 החדשה ו-V60 קרוס קאנטרי (13.8.2020)",
             "url": "https://www.cartube.co.il/חדשות-רכב/וולוו-סטיישן-חוזרת-לישראל-v60-החדשה-v60-קרוס-קאנטרי"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1254,
+              1290
+            ],
+            "source": {
+              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: V60 Cross Country 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          }
+        ]
       }
     },
     "c40": {

@@ -348,7 +348,23 @@
             "title": "cartube.co.il — רנו קפצ'ור בישראל – מחיר החל מ-109,900 שקל (21.07.2013)",
             "url": "https://www.cartube.co.il/חדשות-רכב/רנו-קפצ-ור-בישראל-–-מחיר-החל-מ-109,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים, רכבים שנרכשו 2018–2020): כ-₪750 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              750,
+              750
+            ],
+            "source": {
+              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Captur 3-year plan (purchased 1.1.2018–30.6.2020, first-gen Captur in Australia) average AUD 349 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+            }
+          }
+        ]
       },
       "Gen2 (CMF-B)": {
         "issues": [
@@ -479,6 +495,21 @@
         },
         "maintenance": [
           {
+            "he": "טיפול תקופתי (מחיר קבוע לשנה ב-3 השנים הראשונות, מחירון 2014): כ-₪643 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              643,
+              643
+            ],
+            "scope": "1.2 טורבו",
+            "source": {
+              "title": "CarAdvice Australia — 2014 Renault Megane (1.2 turbo) review: capped-price servicing AUD 299 per year for the first three years, every 12 months/15,000 km (2014 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/reviews/2014-renault-megane-review/"
+            }
+          },
+          {
             "he": "מצמדי התיבה הכפולה (כ-₪10,000) וגלגל תנופה דו-מסה (כ-₪5,000), לרוב סביב 200 אלף ק\"מ.",
             "kind": "risk",
             "costIls": [
@@ -563,6 +594,20 @@
           }
         },
         "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים, רכבים שנרכשו 2018–2020): כ-₪750 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              750,
+              750
+            ],
+            "source": {
+              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Megane hatch/sedan 3-year plan (purchased 1.1.2018–30.6.2020) average AUD 349 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+            }
+          },
           {
             "he": "מצמד וגלגל תנופה דו-מסה בתיבה הכפולה: נשחקים לרוב סביב 150–200 אלף ק\"מ.",
             "kind": "risk",
@@ -891,7 +936,23 @@
           "year": 2008,
           "url": "https://australiancar.reviews/?p=1820",
           "note": "4 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, Kangoo X61 1.5 dCi 2008: 27.73 נק׳); מקור: australiancar.reviews המצטט את Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: בנזין כ-₪750, דיזל כ-₪987 לטיפול (ממוצע בתוכנית מחיר קבוע ל-3 שנים) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              750,
+              987
+            ],
+            "source": {
+              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kangoo 3-year plan (purchased 1.1.2018–30.6.2020) average AUD 349 (petrol) / 459 (diesel) per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -1133,6 +1194,22 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kadjar/1generation/248005"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,026 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              1026,
+              1026
+            ],
+            "source": {
+              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kadjar 5-year plan average AUD 477 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+            }
+          }
         ]
       }
     },
@@ -1213,7 +1290,23 @@
             "title": "icar — רנו חוזרת לחשמליות: רנו זואי תימכר ב-132 אלף (30.1.2017)",
             "url": "https://www.icar.co.il/חדשות_רכב/רנו_חוזרת_לחשמליות:_רנו_זואי_תימכר_ב-132_אלף/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לרכב חשמלי (מחיר קבוע לטיפול): כ-₪497 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              497,
+              497
+            ],
+            "source": {
+              "title": "CarAdvice Australia — 2019 Renault Zoe Intens review: servicing every 12 months/15,000 km at AUD 231 each (AUD 693 over three years); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/707274/2019-renault-zoe-intens-review/"
+            }
+          }
+        ]
       },
       "Phase 2": {
         "issues": [
@@ -1346,7 +1439,23 @@
             "title": "auto.co.il — רנו קולאוס הגיע לאולמות התצוגה בישראל (18.12.2008)",
             "url": "https://www.auto.co.il/articles/car-news/121105/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר קבוע לשנה ב-3 השנים הראשונות, מחירון 2014): כ-₪643 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              643,
+              643
+            ],
+            "source": {
+              "title": "CarAdvice Australia — 2014 Renault Koleos 2.0 dCi review: capped-price servicing AUD 299 per year for the first three years, every 12 months/15,000 km (2014 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.caradvice.com.au/285578/2014-renault-koleos-review-bose-2wd-diesel/"
+            }
+          }
+        ]
       },
       "Gen2": {
         "issues": [
