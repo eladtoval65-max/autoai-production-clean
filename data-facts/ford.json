@@ -1554,7 +1554,37 @@
           "stars": 5,
           "year": 2015,
           "url": "https://www.euroncap.com/nl/pers/persberichten/new-ratings-released-ahead-of-the-2015-frankfurt-motor-show"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסאות הבנזין (מחיר פורד בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪844–1,155 לטיפול, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              844,
+              1155
+            ],
+            "source": {
+              "title": "Auto Express (25.09.2020) — Used Ford S-MAX (2015–2023) review: routine maintenance every 12 months/12,500 miles; first 10 services £203–278 for petrol engines (diesel £213–364) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/s-max/96533/used-ford-s-max-2015-2023-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (עם משאבת מים ביוקר) — מחיר בבריטניה מומר לשקלים, לייחוס בלבד: כ-₪1,658–2,074, כל 10 שנים או 232 אלף ק\"מ.",
+            "kind": "scheduled",
+            "intervalKm": 232000,
+            "intervalYears": 10,
+            "costIls": [
+              1658,
+              2074
+            ],
+            "source": {
+              "title": "Auto Express (25.09.2020) — Used Ford S-MAX (2015–2023) review: all engines have a cambelt, £399 to replace (£499 with water pump), due at 10 years or 144,000 miles ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/s-max/96533/used-ford-s-max-2015-2023-review"
+            }
+          }
+        ]
       },
       "Mk1": {
         "issues": [
@@ -1684,7 +1714,37 @@
           "stars": 5,
           "year": 2015,
           "url": "https://www.euroncap.com/nl/pers/persberichten/new-ratings-released-ahead-of-the-2015-frankfurt-motor-show"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסאות הבנזין (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪894 לטיפול הקטן וכ-₪1,226 לגדול, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              894,
+              1226
+            ],
+            "source": {
+              "title": "Auto Express (07.05.2019) — Used Ford Galaxy (2015–) review: petrol serviced every 12 months/12,500 miles, minor/minor/major at £215 / £295 (diesel £245 / £335 every 2 years/18,500 miles) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,787 בדיזל ועד כ-₪2,286 בבנזין, כל 10 שנים או 200 אלף ק\"מ.",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              1787,
+              2286
+            ],
+            "source": {
+              "title": "Auto Express (07.05.2019) — Used Ford Galaxy (2015–) review: cambelt on all engines, every 10 years or 125,000 miles, about £430 diesel / £550 petrol ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review"
+            }
+          }
+        ]
       },
       "Mk3": {
         "issues": [

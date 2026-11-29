@@ -5,31 +5,156 @@
     "d-max": {
       "Gen2": {
         "issues": [
-          { "he": "סולר שנכנס לשמן המנוע במהלך ניקוי DPF (בעיקר בנסיעות קצרות) — לבדוק שמפלס השמן לא עולה ושהשמן לא דליל וריחו לא כסולר", "level": "widely_reported", "scope": "2.5 טורבו דיזל, 2012–2017", "source": { "title": "Farmers Weekly — Tips for buying a second-hand Isuzu D-Max", "url": "https://fwi.co.uk/machinery/4x4s/tips-for-buying-a-second-hand-pickup-isuzu-d-max" } },
-          { "he": "תקלות במסבי הטורבו (בעיקר הטורבו הגדול בגרסת הטווין-טורבו) — לבדוק עשן, שריקה ואובדן כוח, ולבקש היסטוריית טיפולים בטורבו", "level": "widely_reported", "scope": "2.5 טורבו דיזל", "source": { "title": "Farmers Weekly — Tips for buying a second-hand Isuzu D-Max", "url": "https://fwi.co.uk/machinery/4x4s/tips-for-buying-a-second-hand-pickup-isuzu-d-max" } },
-          { "he": "קריאות שירות על שבר אפשרי בקפיץ העלים האחורי בדאבל-קבינה — לוודא שהקריאה בוצעה ולבדוק את הקפיצים מתחת לרכב", "level": "recall", "scope": "דאבל-קבינה, 2018–2020 (קריאות S201910 / S202005, אוסטרליה)", "source": { "title": "australiancar.reviews — Isuzu D-Max RC (2012-20) recalls and faults", "url": "https://australiancar.reviews/?p=47104" } },
-          { "he": "חריקות מהמתלים בגלל שחיקת תותבי הבולמים — יצרן הוציא פינים ותותבים משופרים; להקשיב לחריקות במעבר על פסי האטה", "level": "manufacturer", "source": { "title": "australiancar.reviews — Isuzu D-Max RC (2012-20) recalls and faults", "url": "https://australiancar.reviews/?p=47104" } },
-          { "he": "הצטברות פחם במגוף EGR וסתימת DPF ברכבים שנוסעים בעיקר בעיר — לבדוק נורות אזהרה, אובדן כוח ותיעוד ניקוי/החלפה", "level": "widely_reported", "source": { "title": "Unsealed 4X4 — Isuzu D-Max & MU-X common problems", "url": "https://unsealed4x4.com.au/d-max-mu-x-common-problems-solutions/" } }
+          {
+            "he": "סולר שנכנס לשמן המנוע במהלך ניקוי DPF (בעיקר בנסיעות קצרות) — לבדוק שמפלס השמן לא עולה ושהשמן לא דליל וריחו לא כסולר",
+            "level": "widely_reported",
+            "scope": "2.5 טורבו דיזל, 2012–2017",
+            "source": {
+              "title": "Farmers Weekly — Tips for buying a second-hand Isuzu D-Max",
+              "url": "https://fwi.co.uk/machinery/4x4s/tips-for-buying-a-second-hand-pickup-isuzu-d-max"
+            }
+          },
+          {
+            "he": "תקלות במסבי הטורבו (בעיקר הטורבו הגדול בגרסת הטווין-טורבו) — לבדוק עשן, שריקה ואובדן כוח, ולבקש היסטוריית טיפולים בטורבו",
+            "level": "widely_reported",
+            "scope": "2.5 טורבו דיזל",
+            "source": {
+              "title": "Farmers Weekly — Tips for buying a second-hand Isuzu D-Max",
+              "url": "https://fwi.co.uk/machinery/4x4s/tips-for-buying-a-second-hand-pickup-isuzu-d-max"
+            }
+          },
+          {
+            "he": "קריאות שירות על שבר אפשרי בקפיץ העלים האחורי בדאבל-קבינה — לוודא שהקריאה בוצעה ולבדוק את הקפיצים מתחת לרכב",
+            "level": "recall",
+            "scope": "דאבל-קבינה, 2018–2020 (קריאות S201910 / S202005, אוסטרליה)",
+            "source": {
+              "title": "australiancar.reviews — Isuzu D-Max RC (2012-20) recalls and faults",
+              "url": "https://australiancar.reviews/?p=47104"
+            }
+          },
+          {
+            "he": "חריקות מהמתלים בגלל שחיקת תותבי הבולמים — יצרן הוציא פינים ותותבים משופרים; להקשיב לחריקות במעבר על פסי האטה",
+            "level": "manufacturer",
+            "source": {
+              "title": "australiancar.reviews — Isuzu D-Max RC (2012-20) recalls and faults",
+              "url": "https://australiancar.reviews/?p=47104"
+            }
+          },
+          {
+            "he": "הצטברות פחם במגוף EGR וסתימת DPF ברכבים שנוסעים בעיקר בעיר — לבדוק נורות אזהרה, אובדן כוח ותיעוד ניקוי/החלפה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Unsealed 4X4 — Isuzu D-Max & MU-X common problems",
+              "url": "https://unsealed4x4.com.au/d-max-mu-x-common-problems-solutions/"
+            }
+          }
         ],
         "engines": [
-          { "name": "2.5 טורבו דיזל", "pt": "diesel", "cons": 9.66, "unit": "L", "source": { "title": "Spritmonitor — Isuzu D-Max, diesel (68 vehicles, mostly 2.5)", "url": "https://www.spritmonitor.de/en/overview/20-Isuzu/1097-D-Max.html" } }
+          {
+            "name": "2.5 טורבו דיזל",
+            "pt": "diesel",
+            "cons": 9.66,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Isuzu D-Max, diesel (68 vehicles, mostly 2.5)",
+              "url": "https://www.spritmonitor.de/en/overview/20-Isuzu/1097-D-Max.html"
+            }
+          }
         ],
-        "ncap": { "stars": null, "note": "הדור הזה לא נבחן ב-Euro NCAP" },
-        "launchPrice": null
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,317–1,525 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1317,
+              1525
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Isuzu D-Max full service: franchise-dealer estimate £317–367 (2.5 diesel engine, model years 2012–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/isuzu/d-max/full-service"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
-          { "he": "קריאת שירות: בורג ציר ההגה התחתון עלול להיות מהודק בחוזק נמוך ולהשתחרר — לוודא לפי מספר שלדה שהקריאה בוצעה", "level": "recall", "scope": "2020–2022 (REC-005647, אוסטרליה)", "source": { "title": "Australian Vehicle Recalls — REC-005647 Isuzu D-Max & MU-X 2020-2022", "url": "https://vehiclerecalls.gov.au/recalls/rec-005647" } },
-          { "he": "קריאת שירות: צינור דלק עלול להשתפשף בתושבת מד השמן ולדלוף (סכנת שריפה) — לבדוק ריח סולר בתא המנוע ולוודא ביצוע הקריאה", "level": "recall", "scope": "2021–2023, דגמי 3.0 באוסטרליה — לבדוק התאמה לפי שלדה", "source": { "title": "CarsGuide — 2021-2023 Isuzu D-Max recalled for fire risk", "url": "https://carsguide.com.au/car-news/fire-risk-2021-2023-isuzu-d-max-ute-recalled-with-more-than-8000-units-of-the-dual-cab" } },
-          { "he": "סתימת DPF והצטברות פחם ב-EGR בנסיעות קצרות — לבדוק שאין נורות אזהרה ושהרכב עשה נסיעות בין-עירוניות", "level": "widely_reported", "source": { "title": "Unsealed 4X4 — Isuzu D-Max & MU-X common problems", "url": "https://unsealed4x4.com.au/d-max-mu-x-common-problems-solutions/" } }
+          {
+            "he": "קריאת שירות: בורג ציר ההגה התחתון עלול להיות מהודק בחוזק נמוך ולהשתחרר — לוודא לפי מספר שלדה שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2020–2022 (REC-005647, אוסטרליה)",
+            "source": {
+              "title": "Australian Vehicle Recalls — REC-005647 Isuzu D-Max & MU-X 2020-2022",
+              "url": "https://vehiclerecalls.gov.au/recalls/rec-005647"
+            }
+          },
+          {
+            "he": "קריאת שירות: צינור דלק עלול להשתפשף בתושבת מד השמן ולדלוף (סכנת שריפה) — לבדוק ריח סולר בתא המנוע ולוודא ביצוע הקריאה",
+            "level": "recall",
+            "scope": "2021–2023, דגמי 3.0 באוסטרליה — לבדוק התאמה לפי שלדה",
+            "source": {
+              "title": "CarsGuide — 2021-2023 Isuzu D-Max recalled for fire risk",
+              "url": "https://carsguide.com.au/car-news/fire-risk-2021-2023-isuzu-d-max-ute-recalled-with-more-than-8000-units-of-the-dual-cab"
+            }
+          },
+          {
+            "he": "סתימת DPF והצטברות פחם ב-EGR בנסיעות קצרות — לבדוק שאין נורות אזהרה ושהרכב עשה נסיעות בין-עירוניות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Unsealed 4X4 — Isuzu D-Max & MU-X common problems",
+              "url": "https://unsealed4x4.com.au/d-max-mu-x-common-problems-solutions/"
+            }
+          }
         ],
         "engines": [
-          { "name": "1.9 טורבו דיזל", "pt": "diesel", "hp": 163, "cons": 9.44, "unit": "L", "source": { "title": "Spritmonitor — Isuzu D-Max, diesel with AdBlue (1.9, 14 vehicles)", "url": "https://www.spritmonitor.de/en/overview/20-Isuzu/1097-D-Max.html" } }
+          {
+            "name": "1.9 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 163,
+            "cons": 9.44,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Isuzu D-Max, diesel with AdBlue (1.9, 14 vehicles)",
+              "url": "https://www.spritmonitor.de/en/overview/20-Isuzu/1097-D-Max.html"
+            }
+          }
         ],
-        "ncap": { "stars": 5, "year": 2020, "url": "https://www.euroncap.com/en/results/isuzu/d-max/47129" },
-        "launchPrice": { "ils": 194990, "year": 2020, "note": "קבינה יחידה 2X4 ידנית, רמת גימור S", "source": { "title": "icar — איסוזו די-מקס החדש בישראל: מ-194,990 שקלים", "url": "https://www.icar.co.il/חדשות_רכב/איסוזו_די_מקס_החדש_בישראל:_מ-194,990_שקלים/" } },
+        "ncap": {
+          "stars": 5,
+          "year": 2020,
+          "url": "https://www.euroncap.com/en/results/isuzu/d-max/47129"
+        },
+        "launchPrice": {
+          "ils": 194990,
+          "year": 2020,
+          "note": "קבינה יחידה 2X4 ידנית, רמת גימור S",
+          "source": {
+            "title": "icar — איסוזו די-מקס החדש בישראל: מ-194,990 שקלים",
+            "url": "https://www.icar.co.il/חדשות_רכב/איסוזו_די_מקס_החדש_בישראל:_מ-194,990_שקלים/"
+          }
+        },
         "maintenance": [
-          {"he":"טיפול תקופתי: כ-₪990 לטיפול בחמש השנים הראשונות; טיפול 90,000 (1.9) כ-₪1,530 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)","kind":"service","intervalKm":15000,"intervalYears":1,"costIls":[991,1533],"scope":"1.9 טורבו דיזל","source":{"title":"CarExpert Australia (25.03.2024) — Isuzu D-Max capped-price servicing AUD 449 for each of the first five services, 6-year/90,000 km service AUD 695 (1.9L), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)","url":"https://carexpert.com.au/car-news/isuzu-cuts-d-max-and-mu-x-servicing-costs-and-also-coverage"}}
+          {
+            "he": "טיפול תקופתי: כ-₪990 לטיפול בחמש השנים הראשונות; טיפול 90,000 (1.9) כ-₪1,530 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              991,
+              1533
+            ],
+            "scope": "1.9 טורבו דיזל",
+            "source": {
+              "title": "CarExpert Australia (25.03.2024) — Isuzu D-Max capped-price servicing AUD 449 for each of the first five services, 6-year/90,000 km service AUD 695 (1.9L), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://carexpert.com.au/car-news/isuzu-cuts-d-max-and-mu-x-servicing-costs-and-also-coverage"
+            }
+          }
         ]
       }
     }

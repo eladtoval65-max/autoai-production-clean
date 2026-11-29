@@ -1532,7 +1532,22 @@
             "title": "carzone — פולקסווגן ID.3 2021: מחירון ומפרט",
             "url": "https://www.carzone.co.il/Volkswagen/ID.3/2021/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לרכב חשמלי (מחיר פולקסווגן בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪810–914 לטיפול, פעם בשנתיים ללא תלות בקילומטראז'. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 2,
+            "costIls": [
+              810,
+              914
+            ],
+            "source": {
+              "title": "Auto Express (06.06.2023) — Used VW ID.3 Mk1 (2020–) review: two-year service schedule with no mileage limit; standard service about £220 before the car is three, then £195 incl. pollen filter (brake fluid about £60 every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/id3/360359/used-volkswagen-id3-mk1-2020-date-review"
+            }
+          }
+        ]
       }
     },
     "id-4": {
@@ -2107,7 +2122,37 @@
           "stars": 5,
           "year": 2015,
           "url": "https://www.euroncap.com/nl/pers/persberichten/new-ratings-released-ahead-of-the-2015-frankfurt-motor-show"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של פולקסווגן בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪744 לטיפול הקטן וכ-₪1,450 לגדול, לסירוגין פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              744,
+              1450
+            ],
+            "source": {
+              "title": "Auto Express (01.05.2019) — Used VW Touran Mk2 (2015–) review: fixed servicing every year/10,000 miles, fixed-price services after year three alternate minor £179 / major £349 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/touran/106736/used-volkswagen-touran-review"
+            }
+          },
+          {
+            "he": "החלפת שמן לתיבת DSG (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪827, כל 64 אלף ק\"מ.",
+            "kind": "scheduled",
+            "intervalKm": 64000,
+            "scope": "תיבת DSG",
+            "costIls": [
+              827,
+              827
+            ],
+            "source": {
+              "title": "Auto Express (01.05.2019) — Used VW Touran Mk2 (2015–) review: DSG transmission needs oil every 40,000 miles (£199) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/touran/106736/used-volkswagen-touran-review"
+            }
+          }
+        ]
       }
     },
     "scirocco": {
@@ -2614,6 +2659,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000; most clutch/wear problems on the dry-clutch DQ200 (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול תקופתי (מחיר פולקסווגן בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪997 לשמן ומסנן וכ-₪1,184 עם מסנן מזגן, פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              997,
+              1184
+            ],
+            "source": {
+              "title": "Auto Express (07.01.2026) — Used VW Taigo Mk1 (2021–) buyer's guide: service every 12 months/10,000 miles; oil and filter change £240, with pollen filter £285 (brake fluid every two years £89) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/taigo/368653/used-volkswagen-taigo-mk1-2021-date-buyers-guide-charming-t-cross"
             }
           }
         ]

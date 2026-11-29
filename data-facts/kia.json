@@ -2273,7 +2273,23 @@
           "stars": null,
           "note": "not tested",
           "url": "https://drivingelectric.com/kia/soul/1023/kia-soul-ev-reliability-safety"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסה החשמלית (מחירון בבריטניה מומר לשקלים, לייחוס בלבד): בין כ-₪465 לטיפול בסיסי לכ-₪2,340 לטיפול הגדול, פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              465,
+              2340
+            ],
+            "source": {
+              "title": "Auto Express (12.04.2026) — Used Kia Soul EV Mk3 (2019–2025) buyer's guide: service every 12 months/10,000 miles; second service £243, next five £430 / £243 / £112 / £563 / £112 (incl. brake fluid every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/kia/soul/369345/used-kia-soul-ev-mk3-2019-2025-buyers-guide-compelling-all-round-electric-car"
+            }
+          }
+        ]
       }
     },
     "carens": {

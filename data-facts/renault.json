@@ -1665,7 +1665,23 @@
             "title": "Walla Cars (15.08.2010) — בארץ: רנו סניק החדשה, מ-153 אלף שקל",
             "url": "https://cars.walla.co.il/item/1721933"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪856–1,176 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              856,
+              1176
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Renault Grand Scenic (long-wheelbase Scenic III) full service: franchise-dealer estimate £206–283 (1.4–2.0 engines, model years 2009–2014); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/grand-scenic/full-service?p=1"
+            }
+          }
+        ]
       },
       "Scenic IV": {
         "issues": [

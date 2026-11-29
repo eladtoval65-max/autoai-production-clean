@@ -268,7 +268,23 @@
           }
         ],
         "ncap": null,
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪898–1,060 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              898,
+              1060
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Smart fortwo full service: franchise-dealer estimate £216–255 (0.8 diesel/1.0 petrol engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/smart/fortwo/full-service"
+            }
+          }
+        ]
       },
       "W453": {
         "issues": [
@@ -334,7 +350,24 @@
             "title": "cartube (22.07.2015) — 2015 סמארט החדשה בישראל – מחיר החל מ-100,000 שקל",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/2015-%D7%A1%D7%9E%D7%90%D7%A8%D7%98-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%E2%80%93-%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%97%D7%9C-%D7%9E-100000-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת הבנזין (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪831 לטיפול הקטן וכ-₪1,247 לגדול, לסירוגין פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "scope": "בנזין",
+            "costIls": [
+              831,
+              1247
+            ],
+            "source": {
+              "title": "Auto Express (14.03.2023) — Used Smart ForTwo Mk3 (2015–) review: petrol models serviced every 12 months/12,500 miles, alternating minor/major at approx. £200 / £300 (Smart booking line) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/smart/fortwo/359793/used-smart-fortwo-mk3-2015-date-review"
+            }
+          }
+        ]
       },
       "W453 EQ (חשמלי)": {
         "issues": [

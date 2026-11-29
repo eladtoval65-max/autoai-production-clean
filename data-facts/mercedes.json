@@ -491,7 +491,23 @@
           "year": 2009,
           "url": "https://www.caradvice.com.au/50016/mercedes-benz-e-class-achieves-five-star-euroncap-rating/",
           "note": "5 כוכבים (Euro NCAP, 2009); מקור: CarAdvice"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,288–1,928 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1288,
+              1928
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — E-Class full service: franchise-dealer estimate £310–464 (1.8–3.5 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/e-class/full-service?p=1"
+            }
+          }
+        ]
       },
       "W213": {
         "issues": [
@@ -917,7 +933,37 @@
           "year": 2013,
           "url": "https://autoexpress.co.uk/mercedes/cla/66558/mercedes-cla-gets-five-star-euro-ncap-rating",
           "note": "5 כוכבים (Euro NCAP, 2013); מקור: Auto Express"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת הבנזין (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪997 לטיפול הקטן וכ-₪1,413 לגדול, לסירוגין פעם בשנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              997,
+              1413
+            ],
+            "source": {
+              "title": "Auto Express (03.12.2021) — Used Mercedes CLA Mk1 (2013–2019) review: service every 12 months/15,500 miles alternating minor/major; petrols about £240 / £340 (diesels £250 / £400; 4th service £700–750 incl. air and fuel filters) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/cla/used-mercedes-cla-mk1-2013-2019-review-prices-economy-emissions"
+            }
+          },
+          {
+            "he": "טיפול לתיבה האוטומטית (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,662, פעם בחמש שנים.",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "scope": "תיבה אוטומטית (7G-DCT)",
+            "costIls": [
+              1662,
+              1662
+            ],
+            "source": {
+              "title": "Auto Express (03.12.2021) — Used Mercedes CLA Mk1 (2013–2019) review: automatics need a £400 service every five years ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/cla/used-mercedes-cla-mk1-2013-2019-review-prices-economy-emissions"
+            }
+          }
+        ]
       },
       "C118": {
         "issues": [
@@ -1579,7 +1625,23 @@
             "title": "icar — מרצדס S קלאס החדשה בישראל: החל מ-870,000 שקל",
             "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_S_קלאס_החדשה_בישראל:_החל_מ-870,000_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר מרצדס בבריטניה לדיזל 3.0, מומר לשקלים, לייחוס בלבד): בין כ-₪1,538 לטיפול הראשון לכ-₪3,969 לטיפול הגדול, פעם בשנה או 25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1538,
+              3969
+            ],
+            "source": {
+              "title": "Auto Express (12.03.2026) — Used Mercedes S-Class Mk6 (W222, 2013–2020) review: service every 12 months/15,500 miles; 3.0 diesel guide prices £370, £833, £645, £833, £645, £955 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/s-class/352619/used-mercedes-s-class-review"
+            }
+          }
+        ]
       },
       "W221": {
         "issues": [
@@ -1628,6 +1690,22 @@
             "source": {
               "title": "Fuelly — 2011 Mercedes-Benz S550 (US name for S500, 5.5 V8, 4Matic): 20.1 mpg US average, 3 vehicles, 225 fuel-ups (converted)",
               "url": "https://www.fuelly.com/car/mercedes-benz/s550/2011"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,401–1,766 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1401,
+              1766
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — S-Class full service: franchise-dealer estimate £337–425 (3.0–4.7 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/s-class/full-service?p=1"
             }
           }
         ]
@@ -1763,6 +1841,22 @@
             "source": {
               "title": "car-recalls.eu — Power steering failure on older Mercedes-Benz models (GL/GLS incl.), KBA 14536R",
               "url": "https://car-recalls.eu/power-steering-failure-several-mercedes-benz-models-kba/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,467–2,070 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1467,
+              2070
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — GL-Class full service: franchise-dealer estimate £353–498 (3.0–5.5 engines, model year 2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/mercedes-benz/gl-class/full-service"
             }
           }
         ]
@@ -2195,7 +2289,23 @@
             "title": "icar — מרצדס ישראל משיקה את ליין ה-SUV החדש (20.09.2015)",
             "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_ישראל_משיקה_את_ליין_ה-SUV_החדש/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,662–1,870 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1662,
+              1870
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — G Wagen full service: franchise-dealer estimate £400–450 (3.0 diesel engine, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/g-wagen/full-service"
+            }
+          }
+        ]
       }
     },
     "sl": {
@@ -2284,6 +2394,22 @@
             "source": {
               "title": "Autokostencheck — Verbrauch Mercedes SL 63 AMG (230) 2008–2011, 525 PS: ממוצע מדווח ע\"י משתמשים 17.8 ל'/100 ק\"מ (290 דיווחים)",
               "url": "https://www.autokostencheck.de/Mercedes/Mercedes-SL-Klasse/SL-63/sl-63-amg-230_15276/verbrauch/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,405–2,012 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1405,
+              2012
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — SL-Class full service: franchise-dealer estimate £338–484 (3.0–5.5 engines, model years 2010–2011); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/sl-class/full-service?p=1"
             }
           }
         ]

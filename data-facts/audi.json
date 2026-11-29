@@ -968,7 +968,23 @@
           "year": 2011,
           "url": "https://cdn.euroncap.com/media/6437/euroncap_audi_a6_2011_5stars.pdf",
           "note": "5 כוכבים (Euro NCAP, 2011); מקור: גיליון הנתונים של Euro NCAP (A6 2011, 5 כוכבים)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,313–1,808 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1313,
+              1808
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — A6 full service: franchise-dealer estimate £316–435 (2.0–3.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/audi/a6/full-service?p=1"
+            }
+          }
+        ]
       },
       "C8": {
         "issues": [
@@ -1402,7 +1418,23 @@
             "title": "cartube — אודי e-tron בישראל: מחיר 392,500 שקל (15.11.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/אודי-e-tron-בישראל-מחיר-392500-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לרכב חשמלי (מחיר אאודי בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,247 לטיפול (כולל מסנן מזגן), וכ-₪1,496 כשמוחלף גם נוזל בלמים — פעם בשנתיים או 30 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1247,
+              1496
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2024) — Used Audi e-tron (2018–2022) buyer's guide: service every two years/18,600 miles, around £300 incl. pollen filter; add about £60 for brake fluid every other year ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q8-e-tron/364421/used-audi-e-tron-2018-2022-buyers-guide-dated-electric-suv-still-desirable"
+            }
+          }
+        ]
       },
       "GE (Q8 e-tron)": {
         "issues": [
@@ -1516,6 +1548,22 @@
             "source": {
               "title": "Fuelly — 2014 Audi A8 quattro, all engines (mostly 3.0 TDI and 3.0 TFSI): 26.3 mpg US average, 11 vehicles, 756 fuel-ups (converted)",
               "url": "https://www.fuelly.com/car/audi/a8_quattro/2014"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר אאודי בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,143 לטיפול שמן, כ-1,640 ₪ לביניים ועד כ-₪3,720 לטיפול הגדול; במסלול הקבוע פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1143,
+              3720
+            ],
+            "source": {
+              "title": "Auto Express (11.03.2020) — Used Audi A8 Mk3 (D4, 2011–2017) review: fixed servicing every 9k miles/one year or variable up to 19k miles/two years; minor £275, interim £395, major £895 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/a8/351851/used-audi-a8-review"
             }
           }
         ]
@@ -1693,6 +1741,22 @@
             "source": {
               "title": "EV Database — Audi e-tron GT quattro (2021–2024): vehicle consumption 202 Wh/km (estimate)",
               "url": "https://ev-database.org/car/1420/Audi-e-tron-GT-quattro"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לרכב חשמלי (מחיר אאודי בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,226 לבדיקה, ועד כ-₪2,182 עם נוזל בלמים ומסנן מזגן — פעם בשנתיים או 30 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30500,
+            "intervalYears": 2,
+            "costIls": [
+              1226,
+              2182
+            ],
+            "source": {
+              "title": "Auto Express (22.06.2025) — Used Audi e-tron GT Mk1 (2021–) buyer's guide: inspection service £295 every two years/19,000 miles, plus around £115 for brake fluid and the same again for a pollen filter ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/e-tron-gt/367139/used-audi-e-tron-gt-mk1-2021-date-buyers-guide-comfortable-porsche-taycan"
             }
           }
         ]

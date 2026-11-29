@@ -1006,6 +1006,22 @@
               "url": "https://carmagazine.co.uk/our-cars/2023/range-rover/month-6"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר לנד רובר בבריטניה מומר לשקלים, לייחוס בלבד): בין כ-₪3,765 לכ-₪10,211 לטיפול, פעם בשנתיים או 34 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 34000,
+            "intervalYears": 2,
+            "costIls": [
+              3765,
+              10211
+            ],
+            "source": {
+              "title": "Auto Express (01.03.2026) — Used Range Rover Mk5 (2021–) buyer's guide: service every two years/21,000 miles; first five check-ups £906, £1,309, £1,963, £1,261, £2,457 (oil change alone £394) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/land-rover/range-rover/369075/used-range-rover-mk5-2021-date-buyers-guide"
+            }
+          }
         ]
       }
     },

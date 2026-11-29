@@ -1215,7 +1215,23 @@
             "title": "Cartube — ניסאן ליף החשמלית בישראל – מחיר החל מ-139,900 שקל (12.02.2014)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ניסאן-ליף-החשמלית-בישראל-–-מחיר-החל-מ-139,900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪661 לטיפול הקטן וכ-₪869 לטיפול הגדול (כולל נוזל בלמים), לסירוגין פעם בשנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              661,
+              869
+            ],
+            "source": {
+              "title": "Auto Express (01.02.2022) — Used Nissan Leaf Mk1 (2011–2018) review: service every 12 months/12,000 miles, alternating minor £159 / major £209 (major includes brake fluid, every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk:443/used-car-tests/357222/used-nissan-leaf-mk1-2011-2018-review-prices-insurance-groups-economy-emissions"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [

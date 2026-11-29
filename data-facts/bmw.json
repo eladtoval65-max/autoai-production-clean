@@ -1032,7 +1032,23 @@
           "year": 2011,
           "url": "https://cdn.euroncap.com/media/6455/euroncap_bmw_x3_2011_5stars.pdf",
           "note": "5 כוכבים (Euro NCAP, 2011); מקור: גיליון הנתונים של Euro NCAP (X3 2011, 5 כוכבים)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,675–1,937 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1675,
+              1937
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X3 full service: franchise-dealer estimate £403–466 (2.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
+            }
+          }
+        ]
       },
       "G01": {
         "issues": [
@@ -1376,6 +1392,22 @@
               "url": "https://www.autokostencheck.de/BMW/BMW-X-Modelle/X5/x5-xdrive-35i-x5_34332/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,679–2,057 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1679,
+              2057
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X5 full service: franchise-dealer estimate £404–495 (3.0/4.8 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/x5/full-service"
+            }
+          }
         ]
       },
       "F15": {
@@ -1400,6 +1432,22 @@
             "source": {
               "title": "autokostencheck.de — BMW X5 xDrive30d (F15, 190 kW/258 PS, 2013–2018): real-world average from 3001 user reports",
               "url": "https://www.autokostencheck.de/BMW/BMW-X-Modelle/X5/x5-xdrive-30d-f15_38116/verbrauch/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר BMW בבריטניה מומר לשקלים, לייחוס בלבד): בין כ-₪582 לבדיקה קטנה לכ-₪2,261 לטיפול הגדול (גרסת הפלאג-אין 40e היא היקרה), לפי מחשב השירות — עד שנתיים או 29 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              582,
+              2261
+            ],
+            "source": {
+              "title": "Auto Express (08.12.2021) — Used BMW X5 Mk3 (2013–2018) review: longest gap between check-ups 24 months/18,000 miles; check-ups 25d £140–497, 30d £159–519, 40e plug-in hybrid £167–544 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/x5/20438/used-bmw-x5-mk3-2013-2018-review-prices-economy-emissions"
             }
           }
         ]
@@ -1530,7 +1578,23 @@
             "title": "cartube.co.il — ב.מ.וו X2 בישראל: מחיר 259,900 שקל (07.02.2018)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-x2-בישראל-מחיר-259900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסאות הבנזין (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪977 לשמן ומסנן ועד כ-₪1,870 לטיפול עם מסנן אוויר ומצתים, פעם בשנתיים או כ-29 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              977,
+              1870
+            ],
+            "source": {
+              "title": "Auto Express (19.11.2021) — Used BMW X2 Mk1 (2017–2023) review: petrol service usually every two years/18,000 miles; oil and filter change £235–245, with air filter and spark plugs £410–450 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/x2/356611/used-bmw-x2-mk1-2017-2023-review"
+            }
+          }
+        ]
       },
       "U10": {
         "issues": [
@@ -1956,7 +2020,23 @@
             "title": "icar — ב.מ.וו סדרה 2 בישראל: קופה ברבע מיליון שקל (30.4.2014)",
             "url": "https://www.icar.co.il/חדשות_רכב/ב.מ.וו_סדרה_2_בישראל:_קופה_ברבע_מיליון_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר BMW בבריטניה למנוע 1.5 בנזין, מומר לשקלים, לייחוס בלבד): כ-₪756 לטיפול קטן ועד כ-₪2,020 לטיפול המלא, לפי מחשב השירות — בערך פעם בשנתיים. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              756,
+              2020
+            ],
+            "source": {
+              "title": "Auto Express (09.02.2021) — Used BMW 2 Series Mk1 (2014–2021, incl. Coupe) review: variable servicing usually every 18,000 miles or two years; minor / intermediate / full check-ups for the 1.5 petrol £182 / £252 / £486 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/2-series/86131/used-bmw-2-series-mk1-2014-2021-review-prices-insurance-groups-economy-emissions"
+            }
+          }
+        ]
       },
       "G42": {
         "issues": [
@@ -2061,7 +2141,23 @@
             "title": "cartube — ב.מ.וו X4 בישראל: מחיר החל מ-340 אלף שקל (26.8.2014)",
             "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-x4-בישראל-–-מחיר-החל-מ-340-אלף-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר BMW בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,151 לטיפול הקטן וכ-₪2,045 לגדול, לסירוגין לפי מחשב השירות — עד שנתיים או 29 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              1151,
+              2045
+            ],
+            "source": {
+              "title": "Auto Express (01.10.2019) — Used BMW X4 Mk1 (F26, 2014–2018) review: variable servicing up to two years/18,000 miles alternating minor £277.33 / major £492.01 (cut-price for 3-year-old cars £203.77 / £386.23) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/bmw/x4/108051/used-bmw-x4-review"
+            }
+          }
+        ]
       },
       "G02": {
         "issues": [
@@ -2197,7 +2293,23 @@
             "title": "icar — ב.מ.וו X6 החדש: החל מ-590 אלף שקל (9.12.2014)",
             "url": "https://www.icar.co.il/חדשות_רכב/ב.מ.וו_X6_החדש:_החל_מ-590_אלף_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר BMW בבריטניה מומר לשקלים, לייחוס בלבד): בין כ-₪902 לבדיקה קטנה לכ-₪2,265 לטיפול הגדול (30d/40d), לפי מחשב השירות — עד שנתיים או 29 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              902,
+              2265
+            ],
+            "source": {
+              "title": "Auto Express (01.11.2025) — Used BMW X6 Mk2 (F16, 2014–2019) review: longest gap two years/18,000 miles; services £217–545 for 30d/40d, £219–569 for 50d, £261–661 for 50i (oil change only £129 once four years old) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/bmw/x6/105723/used-bmw-x6-review"
+            }
+          }
+        ]
       },
       "E71": {
         "issues": [
@@ -2230,6 +2342,22 @@
             "source": {
               "title": "Fuelly — 2011 BMW X6, all engines (35i / 50i / 40d mixed): 23.2 mpg US average, 8 vehicles, 199 fuel-ups (converted)",
               "url": "https://www.fuelly.com/car/bmw/x6/2011"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,575–2,057 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1575,
+              2057
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X6 full service: franchise-dealer estimate £379–495 (3.0 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/x6/full-service"
             }
           }
         ]

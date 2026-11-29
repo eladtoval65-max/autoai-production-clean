@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -777,7 +777,37 @@
           "year": 2019,
           "url": "https://www.euroncap.com/press-media/when-the-going-gets-tough-honda-mercedes-benz-and-seat-off-roaders-get-top-marks-for-safety/",
           "note": "5 כוכבים (Euro NCAP, מרץ 2019) — דירוג מרבי"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של סיאט בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪869 לטיפול הקטן וכ-₪1,534 לגדול, לסירוגין פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              869,
+              1534
+            ],
+            "source": {
+              "title": "Auto Express (15.02.2023) — Used SEAT Tarraco Mk1 (2018–) review: fixed schedule every 9,300 miles/12 months; first two services £215 / £269, after the third birthday alternating £209 / £369 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-mk1-2018-date-review"
+            }
+          },
+          {
+            "he": "החלפת שמן למצמד Haldex בגרסאות ההנעה הכפולה (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪453, כל שלוש שנים.",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "scope": "הנעה כפולה 4Drive",
+            "costIls": [
+              453,
+              453
+            ],
+            "source": {
+              "title": "Auto Express (15.02.2023) — Used SEAT Tarraco Mk1 review: four-wheel-drive models need a Haldex oil change every three years, £109 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-mk1-2018-date-review"
+            }
+          }
+        ]
       }
     },
     "altea": {
@@ -967,6 +997,20 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000; most clutch/wear problems on the dry-clutch DQ200 (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "טיפול תקופתי (מחירון קבוע של סיאט בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪785 לטיפול הקטן וכ-₪1,326 לגדול, לסירוגין פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              785,
+              1326
+            ],
+            "source": {
+              "title": "Auto Express (17.09.2021) — Used SEAT Toledo Mk4 (2012–2019) review: fixed regime every 12 months/9,300 miles alternating minor £189 / major £319 (flexible regime: major £319 every two years/18,600 miles) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/seat/toledo/64492/used-seat-toledo-review"
             }
           }
         ]

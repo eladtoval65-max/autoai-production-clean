@@ -176,7 +176,23 @@
             "title": "icar — שברולט סוניק הושקה בישראל (19.6.2011)",
             "url": "https://www.icar.co.il/חדשות_רכב/שברולט_סוניק_הושקה_בישראל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪923–1,164 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              923,
+              1164
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Chevrolet Aveo full service: franchise-dealer estimate £222–280 (1.2–1.4 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/chevrolet/aveo/full-service"
+            }
+          }
+        ]
       }
     },
     "cruze": {

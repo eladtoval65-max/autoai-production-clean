@@ -149,6 +149,22 @@
               "url": "https://australiancar.reviews/?p=47226"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר לקסוס בבריטניה לרכב מעל גיל חמש, מומר לשקלים, לייחוס בלבד): כ-₪977 לטיפול הקטן וכ-₪1,808 לגדול, לסירוגין פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              977,
+              1808
+            ],
+            "source": {
+              "title": "Auto Express (21.07.2019) — Used Lexus RX Mk3 (2008–2015, RX450h) review: service every 12 months/10,000 miles, alternating minor £235 / major £435 once over five years old ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/lexus/rx/107476/used-lexus-rx-review"
+            }
+          }
         ]
       },
       "AL20": {

@@ -614,7 +614,23 @@
             "title": "icar — MG מתחילה לשווק בישראל צמד משפחתיות (MG4 ו-MG5, 03.05.2023)",
             "url": "https://www.icar.co.il/רכב-חשמלי/MG_מתחילה_לשווק_בישראל_צמד_משפחתיות/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪399 לבדיקה הקטנה וכ-₪790 לטיפול הגדול (נוזל בלמים, מסנן מזגן), לסירוגין פעם בשנה או 24 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 24000,
+            "intervalYears": 1,
+            "costIls": [
+              399,
+              790
+            ],
+            "source": {
+              "title": "Auto Express (28.02.2025) — Used MG5 EV Mk1 (2020–) buyer's guide: service every 12 months/15,000 miles, alternating minor £96 / major £190; service five £240 (new coolant) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mg/mg5/366064/used-mg5-mk1-2020-date-buyers-guide-electric-estate-great-value"
+            }
+          }
+        ]
       }
     },
     "marvel-r": {

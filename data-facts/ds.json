@@ -1,6 +1,6 @@
 {
   "make": "ds",
-  "updated": "2026-11-20",
+  "updated": "2026-11-29",
   "models": {
     "ds-3": {
       "DS 3 Crossback": {
@@ -154,7 +154,23 @@
           "stars": 5,
           "year": 2009,
           "url": "https://news.euroncap.com/safercars/citro%C3%ABn%20ds3%20-%20%20euro%20ncap%20results%202009/s/95c38dc1-a3f3-48c6-aeb5-94e715bf58f0"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪931–1,126 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              931,
+              1126
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Citroen DS3 full service: franchise-dealer estimate £224–271 (1.4/1.6 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/citroen/ds3/full-service"
+            }
+          }
+        ]
       }
     },
     "ds-7": {
@@ -214,7 +230,38 @@
             "title": "cartube — DS 7 קרוסבק 2018 בישראל: מחיר 239,900 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/ds-7-קרוסבק-2018-בישראל-מחיר-239900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪935 לטיפול הקטן וכ-₪1,558 לגדול, לסירוגין פעם בשנה או 16 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              935,
+              1558
+            ],
+            "source": {
+              "title": "Auto Express (27.07.2022) — Used DS 7 Crossback Mk1 (2017–) review: service every 12 months/10,000 miles alternating minor/major; first two £249 / £299, from the third birthday £225 / £375 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/7-crossback/358520/used-ds-7-crossback-mk1-2017-date-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪2,057–2,473, כל 10 שנים או 193 אלף ק\"מ.",
+            "kind": "scheduled",
+            "intervalKm": 193000,
+            "intervalYears": 10,
+            "scope": "1.2 PureTech ודיזל (ל-1.6 שרשרת)",
+            "costIls": [
+              2057,
+              2473
+            ],
+            "source": {
+              "title": "Auto Express (27.07.2022) — Used DS 7 Crossback Mk1 review: PureTech 1.2 and diesels have cambelts, every 10 years or 120,000 miles, £595 genuine parts / £495 approved pattern parts; 1.6 petrol uses a chain ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/ds/7-crossback/358520/used-ds-7-crossback-mk1-2017-date-review"
+            }
+          }
+        ]
       }
     },
     "ds-4": {
@@ -275,7 +322,23 @@
           "year": 2011,
           "url": "https://cdn.euroncap.com/media/6527/euroncap_citroen_ds4_2011_5stars.pdf",
           "note": "5 כוכבים (Euro NCAP 2011: 90% מבוגרים, 80% ילדים, 43% הולכי רגל, 97% מערכות בטיחות)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪964–1,147 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              964,
+              1147
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Citroen DS4 full service: franchise-dealer estimate £232–276 (1.6/2.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/citroen/ds4/full-service"
+            }
+          }
+        ]
       },
       "Gen2": {
         "engines": [
@@ -416,7 +479,23 @@
             "title": "Walla Cars (04.06.2013) — Citroën DS5 road test: base version from ₪207,000",
             "url": "https://cars.walla.co.il/item/2647505"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪923–1,089 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              923,
+              1089
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Citroen DS5 full service: franchise-dealer estimate £222–262 (1.6/2.0 engines, model years 2012–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/citroen/ds5/full-service"
+            }
+          }
+        ]
       }
     }
   }

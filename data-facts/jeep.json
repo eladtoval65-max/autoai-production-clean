@@ -247,6 +247,22 @@
               "url": "https://www.autokostencheck.de/Jeep/Chrysler-Jeep/Jeep-Wrangler/jeep-wrangler-3-6-jk_36500/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,259–1,583 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1259,
+              1583
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Jeep Wrangler full service: franchise-dealer estimate £303–381 (2.8 diesel engine (UK; Israel mostly 3.6 petrol), model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://clickmechanic.com/price-estimates/jeep/wrangler/full-service"
+            }
+          }
         ]
       }
     },
@@ -570,7 +586,37 @@
             "title": "icar — ג'יפ רנגייד יימכר ב-170 אלף שקל (11.1.2016)",
             "url": "https://www.icar.co.il/חדשות_רכב/ג'יפ_רנגייד_יימכר_ב-170_אלף_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪702 לטיפול הקטן וכ-₪1,658 לגדול, לסירוגין פעם בשנה (בבנזין כל 14,500 ק\"מ). מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 14500,
+            "intervalYears": 1,
+            "costIls": [
+              702,
+              1658
+            ],
+            "source": {
+              "title": "Auto Express (29.10.2019) — Used Jeep Renegade review: serviced annually or every 9,000 miles (petrol) / 15,000 miles (diesel); services alternate minor £169 / major £399 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/jeep/renegade/108279/used-jeep-renegade-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪2,489, כל שש שנים.",
+            "kind": "scheduled",
+            "intervalYears": 6,
+            "scope": "כל המנועים מלבד 1.6 בנזין",
+            "costIls": [
+              2489,
+              2489
+            ],
+            "source": {
+              "title": "Auto Express (29.10.2019) — Used Jeep Renegade review: all engines bar the 1.6 petrol have a cambelt, replaced every six years for £599 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/jeep/renegade/108279/used-jeep-renegade-review"
+            }
+          }
+        ]
       }
     },
     "cherokee": {
