@@ -4,7 +4,6 @@ import { btnGhost, card } from "../../../../shared/styles";
 import { CarPhoto } from "../../../../shared/ui/CarPhoto";
 import { MonthlyTag } from "../../../../shared/ui/MonthlyTag";
 import { SaveBtn } from "../../../../shared/ui/SaveBtn";
-import { yad2UrlFor } from "../../../budget/model/yad2Link";
 import { monthlyFor } from "../../model/cost";
 import { FUEL_EN } from "../../model/fuel";
 import type { Ranked } from "../../types";
@@ -15,7 +14,6 @@ type Props = { car: Ranked; rank: number; km: number; saved: boolean; inCompare:
 /** One of the runner-up matches (#2…#7): photo, rank, powertrain, price, monthly cost and actions. */
 export function CarCard({ car, rank, km, saved, inCompare, onSave, onCompare, onDetails }: Props) {
   const { lang, t, nf } = useLang();
-  const yad2 = yad2UrlFor(car); // used cars only; null for new
   return (
     <article className={`${card} flex flex-col overflow-hidden transition-shadow hover:shadow-[var(--shadow-float)]`}>
       <div className="relative">
@@ -28,7 +26,6 @@ export function CarCard({ car, rank, km, saved, inCompare, onSave, onCompare, on
       <div className="flex min-w-0 flex-1 flex-col p-4">
         <h3 className="truncate text-[1.2rem] leading-tight">{shortName(car.make)}</h3>
         {car.condition === "used" && <p className="mt-0.5 text-[13px] font-semibold text-go"><bdi>{car.years.split(" · ")[0]}</bdi> · יד שנייה · מחיר משוער</p>}
-        {yad2 && <a href={yad2} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-11 items-center text-[14px] font-bold text-go underline">מודעות ביד2 ↗</a>}
         <p className="mt-0.5 text-[14px] text-muted">
           {lang === "he" ? car.fuel : FUEL_EN[car.fuel] ?? car.fuel} · <span className="num text-[15px]"><bdi>{car.marketRange ?? shekel(car.price, nf)}</bdi></span>
         </p>
