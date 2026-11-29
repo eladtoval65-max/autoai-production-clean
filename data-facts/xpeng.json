@@ -123,7 +123,23 @@
           "stars": 5,
           "year": 2023,
           "url": "https://news.euroncap.com/safercars/safety-must-come-first-as-big-and-bold-suvs-continue-to-hit-the-market/s/406f5446-2a99-45ff-adc8-b4b6d2cb7403"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לפי מחירון היצרן במקסיקו: ₪464–827 לטיפול, טיפול 120 אלף ק\"מ כ-₪1,375 (מחיר מקסיקני מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              464,
+              1375
+            ],
+            "source": {
+              "title": "XPENG México — Precios de Mantenimiento 2026 (valid from 01.04.2026, incl. 16% IVA, parts and labour): G9 MXN 2,625 (20/60/100/140/180k km), 3,445 (40k/200k), 4,685 (80k/160k), 7,785 (120k), every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 MXN = 0.1766 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.xpeng.com/mx/explore/mantenimiento"
+            }
+          }
+        ]
       }
     },
     "x9": {
@@ -222,5 +238,5 @@
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

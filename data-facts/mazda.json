@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "mazda3": {
       "BL": {
@@ -1543,7 +1543,23 @@
             "title": "auto.co.il (18.11.2026) — Mazda CX-6e in Israel from ₪180,000",
             "url": "https://www.auto.co.il/articles/car-news/local-news/mazda-cx-6e/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר קבוע ל-5 השנים הראשונות): ₪484–1,279 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              484,
+              1279
+            ],
+            "source": {
+              "title": "RACV RoyalAuto Australia (05.11.2026) — 2026 Mazda CX-6e review: servicing every 12 months/20,000 km, capped-price AUD 219–578 per service (AUD 1,860 over five years); FOREIGN price converted to ₪ at 1 AUD = 2.2121 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.racv.com.au/royalauto/car-reviews/mazda/2026-mazda-cx-6e-review.html"
+            }
+          }
+        ]
       }
     }
   }

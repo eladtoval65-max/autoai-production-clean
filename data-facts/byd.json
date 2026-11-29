@@ -1,6 +1,6 @@
 {
   "make": "byd",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "atto-3": {
       "Gen1": {
@@ -537,7 +537,23 @@
             "title": "CarTube — BYD דולפין סרף בישראל, מחיר 114,990 שקל",
             "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/byd-%D7%93%D7%95%D7%9C%D7%A4%D7%99%D7%9F-%D7%A1%D7%A8%D7%A3-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-114990-%D7%A9%D7%A7%D7%9C"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לפי מחירון BYD במקסיקו (הדגם נמכר שם כ-Dolphin Mini): בסיסי כ-₪271, עם נוזל בלמים ושמן תמסורת כ-₪704, עם נוזל קירור כ-₪876 (מחיר מקסיקני מומר לשקלים, לייחוס בלבד)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              271,
+              876
+            ],
+            "source": {
+              "title": "Expansión (14.10.2026) — BYD Mexico maintenance prices: Dolphin Mini (Dolphin Surf) basic MXN 1,535 (5k, 25k, 65k… km = every 20,000 km/12 months), + transmission oil & brake fluid MXN 3,988 (45k/125k), + coolant MXN 4,959 (85k/165k); FOREIGN price converted to ₪ at 1 MXN = 0.1766 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://expansion.mx/empresas/2026/10/14/cuanto-cuesta-mantenimiento-auto-electrico-byd"
+            }
+          }
+        ]
       }
     },
     "atto-2": {

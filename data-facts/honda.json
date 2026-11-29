@@ -1,6 +1,6 @@
 {
   "make": "honda",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "jazz": {
       "GK": {
@@ -1101,7 +1101,23 @@
             "title": "וואלה! רכב — השקת הונדה אינסייט בישראל (7.4.2009)",
             "url": "https://cars.walla.co.il/item/1465440"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מתחלף בין טיפול קטן לגדול): קטן כ-₪741, גדול כ-₪1,199 (מחיר בריטי מ-2019 מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              741,
+              1199
+            ],
+            "source": {
+              "title": "DrivingElectric (24.10.2019) — used Honda Insight Mk2 buying guide: services alternate minor £170 / major £275 (Oct 2019 prices), every 12 months/12,500 miles (article text says 'Mk1'); FOREIGN price converted to ₪ at 1 GBP = 4.3611 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.drivingelectric.com/honda/insight/1388/used-honda-insight-mk2-buying-guide"
+            }
+          }
+        ]
       }
     }
   }

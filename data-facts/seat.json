@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -1132,7 +1132,23 @@
           "url": "https://news.euroncap.com/safercars/seat-mii---euro-ncap-2019-results---3-stars/s/87ab08ec-f317-473c-9f1c-cbfad711b4c6",
           "note": "דירוג 2019 לפי פולקסווגן up! הזהה מבנית"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (שני הטיפולים הראשונים בתשלום מראש של כ-£393, כ-₪857 לטיפול; מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 1,
+            "costIls": [
+              857,
+              857
+            ],
+            "source": {
+              "title": "DrivingElectric (09.06.2021) — SEAT Mii electric running costs: service every 1 year/20,000 miles, first two services £393 up front (≈ £196.50 per service); FOREIGN price converted to ₪ at 1 GBP = 4.3611 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://drivingelectric.com/seat/mii/1823/seat-mii-electric-running-costs"
+            }
+          }
+        ]
       }
     }
   }
