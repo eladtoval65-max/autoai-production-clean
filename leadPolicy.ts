@@ -191,3 +191,8 @@ export function leadQuality(input: QualityInput): { score: number; reasons: stri
   if (input.isDuplicate) { score -= 40; reasons.push("פנייה חוזרת מאותו טלפון"); }
   return { score: Math.max(0, Math.min(100, score)), reasons };
 }
+
+/** Price tier from the quality score, so the owner can price hot / qualified / basic leads differently. Thresholds match the admin table's colours. */
+export type LeadTier = "hot" | "qualified" | "basic";
+export const leadTier = (score: number | null | undefined): LeadTier | null => (score == null ? null : score >= 70 ? "hot" : score >= 40 ? "qualified" : "basic");
+export const LEAD_TIER_HE: Record<LeadTier, string> = { hot: "חם", qualified: "מסונן", basic: "רגיל" };

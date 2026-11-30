@@ -1,3 +1,4 @@
+import { LEAD_TIER_HE, leadTier } from "@shared/leadPolicy";
 import { card } from "../../../../shared/styles";
 import { ContactButtons } from "../../components/ContactButtons";
 import { StatusPill } from "../../components/StatusPill";
@@ -10,10 +11,11 @@ const COLUMNS = ["#", "נוצר", "שם", "טלפון", "סוג ורכב", "אי
 /** Quality badge (0–100, see leadPolicy.ts) plus flags a partner cares about: opted in, repeat request. */
 function QualityCell({ lead }: { lead: Lead }) {
   const score = lead.qualityScore;
-  const tone = score == null ? "bg-mist text-muted" : score >= 70 ? "bg-go-soft text-go-deep" : score >= 40 ? "bg-[#fff4e8] text-[#8a5300]" : "bg-mist text-muted";
+  const tier = leadTier(score);
+  const tone = tier === "hot" ? "bg-go-soft text-go-deep" : tier === "qualified" ? "bg-[#fff4e8] text-[#8a5300]" : "bg-mist text-muted";
   return (
     <td className="p-3 text-[13px]">
-      <span className={`inline-block rounded-full px-2 py-0.5 font-bold ${tone}`}>{score ?? "—"}</span>
+      <span className={`inline-block rounded-full px-2 py-0.5 font-bold ${tone}`}>{tier ? `${LEAD_TIER_HE[tier]} · ` : ""}{score ?? "—"}</span>
       {Number(lead.partnerOptIn) === 1 && <span className="mt-1 block text-go-deep">✓ הסכים לעסק</span>}
       {lead.duplicateOfId && <span className="mt-1 block text-alert">כפול של #{lead.duplicateOfId}</span>}
     </td>

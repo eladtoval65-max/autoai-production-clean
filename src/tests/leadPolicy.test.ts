@@ -3,7 +3,7 @@
  */
 import { describe, expect, it } from "vitest";
 import { LEAD_CONSENT_TEXT } from "@shared/const";
-import { COLLECTION_NOTICE, CONSENT_VERSION, PARTNER_CATEGORY, PARTNER_TYPES_FOR, leadQuality, partnerConsentText, type LeadType } from "@shared/leadPolicy";
+import { COLLECTION_NOTICE, CONSENT_VERSION, PARTNER_CATEGORY, PARTNER_TYPES_FOR, leadQuality, leadTier, partnerConsentText, type LeadType } from "@shared/leadPolicy";
 import { handOffConsent } from "../../server/admin/handOff";
 import { consentCertificate } from "../../server/admin/consentProof";
 import { PARTNER_TYPES, LEAD_TYPES } from "../../server/admin/constants";
@@ -30,6 +30,9 @@ describe("lead quality", () => {
     expect(leadQuality({ purchaseTimeline: "now", budget: 120000, trimId: 3, city: "חיפה", matchScore: 90, partnerOptIn: true }).score).toBe(100);
   });
   it("a bare lead scores the base 20", () => expect(leadQuality({ purchaseTimeline: "unsure" }).score).toBe(20));
+  it("tiers: 70+ hot, 40+ qualified, below basic, none without a score", () => {
+    expect([leadTier(100), leadTier(70), leadTier(69), leadTier(40), leadTier(39), leadTier(null)]).toEqual(["hot", "hot", "qualified", "qualified", "basic", null]);
+  });
   it("a duplicate drops sharply and says why", () => {
     const q = leadQuality({ purchaseTimeline: "now", isDuplicate: true });
     expect(q.score).toBe(10);
