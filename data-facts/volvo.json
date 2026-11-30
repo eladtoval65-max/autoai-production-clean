@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "xc60": {
       "Gen1": {
@@ -274,7 +274,23 @@
             "title": "cartube — וולוו XC40 Recharge החשמלית בישראל: מחיר 299,900 שקל (9.8.2021)",
             "url": "https://www.cartube.co.il/חדשות-רכב/וולוו-xc40-recharged-החשמלית-בישראל-מחיר-299900-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים לרכב חשמלי ל-3 הטיפולים הראשונים, ממוצע לביקור): כ-₪1,090 לטיפול, פעם בשנתיים או כ-32 אלף ק״מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1091,
+              1091
+            ],
+            "source": {
+              "title": "Volvo Cars Australia — Volvo Electric Service Plan (viewed 30.11.2026): AUD 1,490 incl. GST for the first three scheduled services, \"applicable for all Electric models\" (≈ AUD 497 per service); interval from Volvo Car USA 2026 Fully Electric maintenance sheets (EX30/EX40/EX90): every 20,000 miles or 2 years; FOREIGN price converted to ₪ at 1 AUD = 2.1976 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.volvocars.com/au/l/service/bev-service-plans/"
+            }
+          }
+        ]
       }
     },
     "xc90": {
@@ -521,7 +537,23 @@
             "title": "icar — וולוו EX30: עדכון מחירים (אפריל 2024)",
             "url": "https://www.icar.co.il/חדשות_רכב/hy2ggr2k0/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים לרכב חשמלי ל-3 הטיפולים הראשונים, ממוצע לביקור): כ-₪1,090 לטיפול, פעם בשנתיים או כ-32 אלף ק״מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1091,
+              1091
+            ],
+            "source": {
+              "title": "Volvo Cars Australia — Volvo Electric Service Plan (viewed 30.11.2026): AUD 1,490 incl. GST for the first three scheduled services, \"applicable for all Electric models\" (≈ AUD 497 per service); interval from Volvo Car USA 2026 Fully Electric maintenance sheets (EX30/EX40/EX90): every 20,000 miles or 2 years; FOREIGN price converted to ₪ at 1 AUD = 2.1976 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.volvocars.com/au/l/service/bev-service-plans/"
+            }
+          }
+        ]
       }
     },
     "s60": {
@@ -994,7 +1026,23 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/volvo-ex90---euro-ncap-2025-results---5-stars/s/c8851bc2-f8e8-4caa-8a24-0aef8dca39f3"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (תוכנית טיפולים לרכב חשמלי ל-3 הטיפולים הראשונים, ממוצע לביקור): כ-₪1,090 לטיפול, פעם בשנתיים או כ-32 אלף ק״מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1091,
+              1091
+            ],
+            "source": {
+              "title": "Volvo Cars Australia — Volvo Electric Service Plan (viewed 30.11.2026): AUD 1,490 incl. GST for the first three scheduled services, \"applicable for all Electric models\" (≈ AUD 497 per service); interval from Volvo Car USA 2026 Fully Electric maintenance sheets (EX30/EX40/EX90): every 20,000 miles or 2 years; FOREIGN price converted to ₪ at 1 AUD = 2.1976 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.volvocars.com/au/l/service/bev-service-plans/"
+            }
+          }
+        ]
       }
     },
     "es90": {
