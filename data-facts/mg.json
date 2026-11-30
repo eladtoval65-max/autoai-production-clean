@@ -868,6 +868,22 @@
               "url": "https://mobilsiden.dk/nyheder/opkoblede-biler/test-af-elbiler/test-af-mgs6-ev-rummelig-familiebil-med-irriterende-fejl/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חשמלי): כ-₪575 (הנעה אחורית) עד כ-₪605 (4X4) לטיפול בממוצע — מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              573,
+              605
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.06.2026) — 2026 MG S6 EV review: service every 12 months/25,000 km, average capped-price service AUD 268 (RWD) / AUD 283 (AWD) per visit; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-mg-s6-ev-review"
+            }
+          }
         ]
       }
     },

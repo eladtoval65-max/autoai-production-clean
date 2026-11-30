@@ -1079,6 +1079,22 @@
               "url": "https://www.carwow.co.uk/volvo/es90/news/10992/volvo-es90-long-term-review-darren-cassey-first-impressions"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חשמלי, כל שנתיים): כ-₪1,060 בתוכנית השירות הבסיסית עד כ-₪2,130 בתוכנית המורחבת לטיפול — מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1062,
+              2131
+            ],
+            "source": {
+              "title": "CarExpert Australia (08.11.2026) — 2027 Volvo ES90 review: service every 24 months/30,000 km; 6-year Electric Service Plan AUD 1,490 total / Service Plan Plus AUD 2,990 total (3 visits ≈ AUD 497 / AUD 997 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2027-volvo-es90-review"
+            }
+          }
         ]
       }
     },
