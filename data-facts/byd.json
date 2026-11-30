@@ -476,7 +476,23 @@
             "title": "מלכת הכביש — BYD Tang 2023 חשמלי שבעה מקומות, מבחן דרכים",
             "url": "https://www.queenoftheroad.co.il/?p=77087"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירי סוכנות BYD בפיליפינים, מומרים לשקלים, לייחוס בלבד — עבודה בישראל יקרה יותר): כ-₪145 לטיפול שנתי רגיל ועד כ-₪550 בטיפול הגדול של 80 אלף ק״מ",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              145,
+              550
+            ],
+            "source": {
+              "title": "CarGuide.PH (04/2025) — BYD Tang EV service costs from one Philippine BYD dealership (verified by ACMobility): 20,000 km/12-month visits PHP 2,800, 40,000 km PHP 6,596.59, 80,000 km PHP 10,601.80 (first check at 5,000 km PHP 2,400) (version/battery not stated); FOREIGN price converted to ₪ at 1 PHP = 0.05192 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://carguide.ph/2025/04/heres-how-much-it-costs-to-service-byd.html"
+            }
+          }
+        ]
       },
       "Flagship (מתיחת פנים)": {
         "engines": [
@@ -506,7 +522,23 @@
             "url": "https://www.mako.co.il/news-sport/sports_others-2024_q3/Article-5d2c7d76b5d9191027.htm"
           }
         },
-        "issues": []
+        "issues": [],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירי סוכנות BYD בפיליפינים, מומרים לשקלים, לייחוס בלבד — עבודה בישראל יקרה יותר): כ-₪145 לטיפול שנתי רגיל ועד כ-₪550 בטיפול הגדול של 80 אלף ק״מ",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              145,
+              550
+            ],
+            "source": {
+              "title": "CarGuide.PH (04/2025) — BYD Tang EV service costs from one Philippine BYD dealership (verified by ACMobility): 20,000 km/12-month visits PHP 2,800, 40,000 km PHP 6,596.59, 80,000 km PHP 10,601.80 (first check at 5,000 km PHP 2,400) (version/battery not stated; applied to the facelifted Tang of the same model); FOREIGN price converted to ₪ at 1 PHP = 0.05192 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://carguide.ph/2025/04/heres-how-much-it-costs-to-service-byd.html"
+            }
+          }
+        ]
       }
     },
     "dolphin-surf": {

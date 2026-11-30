@@ -1259,6 +1259,22 @@
               "url": "https://gebrauchtwagenberater.de/mercedes-ruft-glb-und-cla-zurueck/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (מחיר תוכנית טיפולים מראש של מרצדס באוסטרליה, מומר לשקלים, לייחוס בלבד): כ-₪1,810 לטיפול בגרסה החשמלית ועד כ-₪2,710 בגרסת המיילד-היברידי",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1810,
+              2709
+            ],
+            "source": {
+              "title": "CarExpert Australia (14.10.2026) — 2027 Mercedes-Benz GLB (2nd gen, MHEV/EV) quick drive: service every 12 months/25,000 km; capped-price plans MHEV AUD 3,430 (3 yr) / 6,300 (5 yr), EV AUD 2,525 (3 yr) / 4,440 (5 yr) ≈ AUD 842–1,260 per service; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2027-mercedes-benz-glb-review-quick-drive"
+            }
+          }
         ]
       }
     },

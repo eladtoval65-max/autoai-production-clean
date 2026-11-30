@@ -1,6 +1,6 @@
 {
   "make": "smart",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "1": {
       "HX11": {
@@ -400,7 +400,23 @@
           "url": "https://cdn.euroncap.com/media/4846/euroncap_smart_fortwo_2014_4stars.pdf",
           "note": "דירוג גרסת הבנזין (אותו מבנה); הגרסה החשמלית לא נבדקה בנפרד"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול שנתי בסוכנות smart בבריטניה (מחיר מומר לשקלים, לייחוס בלבד), לסירוגין קטן וגדול: כ-₪865 / ₪1,300. אצל מומחה עצמאי זול בכ-25%",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              865,
+              1298
+            ],
+            "source": {
+              "title": "Auto Express (14.03.2023) — Used Smart ForTwo Mk3 (2015–) review: Smart booking line prices valid for all Mk3 ForTwos (incl. EQ), alternating minor ≈£200 / major ≈£300; interval stated for petrol cars 12 months/12,500 miles; FOREIGN price converted to ₪ at 1 GBP = 4.327 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://autoexpress.co.uk/smart/fortwo/359793/used-smart-fortwo-mk3-2015-date-review"
+            }
+          }
+        ]
       }
     }
   }

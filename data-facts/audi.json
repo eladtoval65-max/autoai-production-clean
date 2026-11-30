@@ -582,6 +582,22 @@
               "url": "https://www.autokostencheck.de/Audi/Audi-Q3/Q3/q3-1-5-tfsi-e-hybrid-200-kw-fj_52890/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (מחיר תוכנית טיפולים ל-5 שנים של אאודי באוסטרליה, מומר לשקלים, לייחוס בלבד): כ-₪1,430 לטיפול בממוצע",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1432,
+              1432
+            ],
+            "source": {
+              "title": "Chasing Cars Australia (13.05.2026) — Audi Q3 (3rd gen) TFSI 110kW review: five-year service plan AUD 3,330 (≈ AUD 666 per service), servicing every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.chasingcars.com.au/reviews/small-suvs/audi-q3-tfsi-110kw-2026-review/"
+            }
+          }
         ]
       }
     },

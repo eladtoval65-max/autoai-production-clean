@@ -1,6 +1,6 @@
 {
   "make": "mg",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "zs": {
       "ZS (Gen1)": {
@@ -696,6 +696,49 @@
             "source": {
               "title": "Fiches-Auto — avis propriétaire MG Marvel R RWD 180 ch (~60,000 ק\"מ): correcteur de trajectoire dangereux",
               "url": "https://www.fiches-auto.fr/avis-mg/avis-unique-712-106508-mg-marvel-r-rwd-propulsion-electrique-180-ch-60000.php"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "בדיקה שנתית במוסך (מחירי מוסכים בשוודיה, מומרים לשקלים, לייחוס בלבד): כ-₪615–1,230",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              615,
+              1229
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R service costs: annual inspection SEK 2,000–4,000 every year/15,000 km (Swedish workshop price lists; not an official MG list); FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mg/marvel-r/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור לסוללה ולמנוע (מחיר בשוודיה, מומר לשקלים): כ-₪615–1,230",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              615,
+              1229
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R: battery and motor coolant SEK 2,000–4,000 every 4 years/96,000 km; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mg/marvel-r/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר בשוודיה, מומר לשקלים): כ-₪245–460",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              246,
+              461
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R: brake fluid (DOT 4) SEK 800–1,500 every 2 years regardless of mileage; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mg/marvel-r/"
             }
           }
         ]
