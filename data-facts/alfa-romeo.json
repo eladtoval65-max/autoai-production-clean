@@ -478,9 +478,23 @@
               "url": "https://www.carexpert.com.au/car-news/2026-alfa-romeo-tonale-price-and-specs"
             }
           }
+        ],
+        "issues": [],
+        "engines": [
+          {
+            "name": "1.5 טורבו מיילד-היברידי 175 כ״ס",
+            "pt": "petrol",
+            "hp": 175,
+            "cons": 6.5,
+            "unit": "L",
+            "source": {
+              "title": "Auto Journal (11.11.2026) — Alfa Romeo Tonale 1.5 Turbo Ibrida 175 (2026 facelift) road test: measured 6.5 L/100km (175 hp per auto.co.il, 04.11.2026)",
+              "url": "https://www.autojournal.cz/?p=321472"
+            }
+          }
         ]
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

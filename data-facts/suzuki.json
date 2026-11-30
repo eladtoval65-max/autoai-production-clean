@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "swift": {
       "AZ": {
@@ -400,6 +400,22 @@
             "source": {
               "title": "Cars24 — Maruti e Vitara service campaign launched over power consumption display error (Aug 2026)",
               "url": "https://www.cars24.com/news/auto/maruti-e-vitara-service-campaign-launched-over-power-consumption-display-error/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪640 לטיפול הזול ועד כ-₪1,760 ליקר, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              638,
+              1763
+            ],
+            "source": {
+              "title": "CarsGuide Australia (28.06.2026) — Suzuki e Vitara Ultra review: service every 12 months/20,000 km, AUD 289–799 per visit (2026 prices); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11/2026)",
+              "url": "https://www.carsguide.com.au/ev/suzuki-e-vitara-ultra-101977"
             }
           }
         ]

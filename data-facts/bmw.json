@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "3-series": {
       "E90": {
@@ -838,7 +838,22 @@
           "stars": 5,
           "year": 2015,
           "url": "https://news.euroncap.com/safercars/choose-a-car/all/fiat/bmw-x1---euro-ncap-results-2015/s/0ffc807c-b78b-48b7-9a05-fd6cf0086798"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי לפי מחשב הרכב (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה): כ-₪615 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות גבוה יותר)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              615,
+              615
+            ],
+            "source": {
+              "title": "CarAdvice Australia ('2018 BMW X1 sweet spot' review, 2018 model year; 2018 prices) — X1 fixed service cost for five years/80,000 km AUD 1,395 (Basic) or AUD 4,150 (Plus); condition-based servicing (annual inspection or oil service when flagged); Basic ≈ AUD 279 per year; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 30.11.2026)",
+              "url": "https://www.caradvice.com.au/reviews/2018-bmw-x1-sweet-spot/"
+            }
+          }
+        ]
       },
       "E84": {
         "issues": [

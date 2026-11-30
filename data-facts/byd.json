@@ -505,7 +505,8 @@
             "title": "N12 (29.08.2024) — BYD Tang המחודש בישראל: ₪324,990",
             "url": "https://www.mako.co.il/news-sport/sports_others-2024_q3/Article-5d2c7d76b5d9191027.htm"
           }
-        }
+        },
+        "issues": []
       }
     },
     "dolphin-surf": {
@@ -620,7 +621,24 @@
             "title": "ביזפורטל — BYD Atto 2 בישראל (נובמבר 2025)",
             "url": "https://www.bizportal.co.il/car/news/article/20023992"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגרסת הפלאג-אין (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪600 לטיפול קטן ועד כ-₪2,050 לטיפול הגדול (80 אלף ק\"מ), פעם בשנה או 20 אלף ק\"מ. בגרסה החשמלית הטיפולים צפויים להיות זולים יותר; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              596,
+              2052
+            ],
+            "scope": "1.5 פלאג-אין (DM-i)",
+            "source": {
+              "title": "CarExpert Australia (01.10.2026) — 2027 BYD Atto 2 DM-i quick drive: service every 12 months/20,000 km, capped prices AUD 270 / 490 / 270 / 930 / 270 for the first five services (2026 prices; EV version not priced); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11/2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2027-byd-atto-2-dm-i-review-quick-drive"
+            }
+          }
+        ]
       }
     },
     "sealion-7": {
@@ -759,7 +777,23 @@
             "title": "icar — BYD משווקת סיליון 5 היברידי-נטען בישראל (10.09.2025)",
             "url": "https://www.icar.co.il/news/bkzv860cxx/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪630 לטיפול הזול ועד כ-₪2,050 ליקר, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              629,
+              2052
+            ],
+            "source": {
+              "title": "CarsGuide Australia (04.05.2026) — BYD Sealion 5 (PHEV, = Sealion 05 DM-i) Essential review: first five services AUD 285–930 per visit, total AUD 2,355 (2026 prices); interval 12 months/20,000 km per CarExpert Australia Sealion 5 cost-of-ownership page; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11/2026)",
+              "url": "https://www.carsguide.com.au/family/byd-sealion-5-essential-101481"
+            }
+          }
+        ]
       }
     },
     "seal-05": {
@@ -816,6 +850,24 @@
             "title": "cartube (17.11.2026) — BYD Dolphin G plug-in in Israel from ₪129,990",
             "url": "https://www.cartube.co.il/חדשות-רכב/byd-דולפין-g-פלאג-אין-נחתה-בישראל-מחיר-129990-שקל"
           }
+        },
+        "issues": [],
+        "engines": [
+          {
+            "name": "1.5 בנזין + חשמלי, פלאג-אין, סוללה 18.3 קוט״ש",
+            "pt": "phev",
+            "hp": 212,
+            "cons": 4,
+            "unit": "L",
+            "source": {
+              "title": "Senses.se (16.11.2026) — BYD Dolphin G Comfort (18.3 kWh) two-week test, 1,770 km: measured about 0.4 L per 10 km (≈4.0 L/100km), 80–95 km electric per charge; 212 hp system output",
+              "url": "https://www.senses.se/en/?p=6982"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested — no Euro NCAP result found on euroncap.com (searched 30.11.2026; not in the 2026 result releases of 08.07 and 18.11.2026)"
         }
       }
     }

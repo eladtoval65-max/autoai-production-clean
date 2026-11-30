@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "clio": {
       "Clio IV": {
@@ -896,7 +896,23 @@
             "title": "מלכת הכביש — רנו סימביוז, רכב היברידי חדש בישראל מ-159,990 ש\"ח",
             "url": "https://www.queenoftheroad.co.il/רנו-סימביוז-רכב-היברידי-חדש/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי פעם בשנה או 30 אלף ק\"מ: בהיברידי מלא כ-₪790–1,720, במיילד-היברידי כ-₪700–2,180 (טיפול 4 שנים) — מחירון יבואן אוסטרלי מומר לשקלים, לייחוס בלבד. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              704,
+              2182
+            ],
+            "source": {
+              "title": "CarExpert Australia (20.08.2026, 2026 prices) — 2026 Renault Symbioz capped-price servicing, every 12 months/30,000 km: Mild Hybrid AUD 319/669/399/989/319, Full Hybrid AUD 359/779/439/779/359 for years 1–5; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-renault-symbioz-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "kangoo": {

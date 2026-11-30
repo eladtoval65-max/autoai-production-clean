@@ -234,6 +234,35 @@
               "url": "https://www.electrive.com/2025/01/26/xpeng-p7-faces-a-winter-test-performs-well-despite-temporary-speech-impediment"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "בדיקה/טיפול קטן פעם בשנה או 15 אלף ק\"מ: כ-₪560–1,100 לפי מחירי מוסכים בשוודיה, מומר לשקלים, לייחוס בלבד. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              564,
+              1097
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Xpeng P7 (2021–2024 versions) service costs: inspection/small service SEK 1,800–3,500 every 15,000 km or yearly, based on Swedish workshop price lists; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/xpeng/p7/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪250–440 (מחירי מוסכים בשוודיה מומרים לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              251,
+              439
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Xpeng P7: brake fluid change SEK 800–1,400 every 2 years (Swedish workshop price lists); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/xpeng/p7/"
+            }
+          }
         ]
       }
     }

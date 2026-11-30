@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "107": {
       "Gen1": {
@@ -539,7 +539,37 @@
             "title": "icar — פיג'ו 301 בישראל: משפחתית ב-92 אלף שקל (18.12.2012)",
             "url": "https://www.icar.co.il/חדשות_רכב/פיג'ו_301_בישראל:_משפחתית_ב-92_אלף_שקל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פרטי בצרפת (טיפול ביניים / טיפול כללי): כ-₪470–750 לטיפול (מחיר צרפתי ממוצע מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              470,
+              747
+            ],
+            "source": {
+              "title": "idGarages France — Peugeot 301 average garage prices across all versions (undated, viewed 30.11.2026): révision intermédiaire €122, révision générale (diesel) €194 (independent-garage comparison averages, not the importer); interval 20,000 km or 1 year per auto-abc.eu (Peugeot 301 1.6 petrol); FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
+              "url": "https://www.idgarages.com/fr-fr/vehicules/peugeot/peugeot-301"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (ערכה מלאה) במנוע 1.6 בנזין: כ-₪2,100 (מחיר צרפתי ממוצע מומר לשקלים, לייחוס בלבד). היצרן ממליץ כל 120 אלף ק״מ — בקנייה לבקש הוכחת החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              2118,
+              2118
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "idGarages France — Peugeot 301 average price for a complete timing-belt kit replacement €550 (average across versions, undated, viewed 30.11.2026); interval: auto-abc.eu says maker's recommended timing-belt interval for Peugeot 301 1.6 petrol is 120,000 km; FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
+              "url": "https://www.idgarages.com/fr-fr/vehicules/peugeot/peugeot-301"
+            }
+          }
+        ]
       }
     },
     "308": {

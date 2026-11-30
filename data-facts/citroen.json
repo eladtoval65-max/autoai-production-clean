@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "c3": {
       "Gen3": {
@@ -1421,7 +1421,37 @@
           "year": 2014,
           "url": "https://cdn.euroncap.com/media/4585/euroncap_citroen_c-elysee_2014_3stars.pdf",
           "note": "3 כוכבים (Euro NCAP, יוני 2014: 71% מבוגרים, 33% מערכות בטיחות); אומת גם ב-automarket.ro"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך פרטי בצרפת (טיפול ביניים / טיפול כללי בנזין): כ-₪420–850 לטיפול (מחיר צרפתי ממוצע מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              420,
+              847
+            ],
+            "source": {
+              "title": "idGarages France — Citroën C-Elysée average garage prices across all versions (undated, viewed 30.11.2026): révision intermédiaire €109, révision générale essence €220 (diesel €197) (independent-garage comparison averages, not the importer); interval 20,000 km or 1 year per auto-abc.eu (C-Elysée 1.6 petrol 115 hp); FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
+              "url": "https://www.idgarages.com/fr-fr/vehicules/citroen/citroen-c-elyse"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע 1.6 בנזין: כ-₪1,600–2,400 (מחיר צרפתי מומר לשקלים, לייחוס בלבד). היצרן ממליץ כל 120 אלף ק״מ — בקנייה לבקש הוכחת החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1586,
+              2406
+            ],
+            "scope": "1.6 VTi בנזין",
+            "source": {
+              "title": "Mecazen France — Citroën C-Elysée maintenance booklet page (undated, viewed 30.11.2026): timing-belt replacement €412–625 (across C-Elysée engines); interval from auto-abc.eu: maker's recommended timing-belt interval for C-Elysée 1.6 petrol (115 hp) 120,000 km; FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
+              "url": "https://mecazen.fr/carnet-entretien-auto/citroen/c-elysee"
+            }
+          }
+        ]
       }
     },
     "c1": {

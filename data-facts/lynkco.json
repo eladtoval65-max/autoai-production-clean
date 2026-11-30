@@ -1,6 +1,6 @@
 {
   "make": "lynkco",
-  "updated": "2026-11-01",
+  "updated": "2026-11-30",
   "models": {
     "01": {
       "CX11": {
@@ -55,6 +55,38 @@
             "source": {
               "title": "Motor1 — Lynk & Co 01 PHEV real consumption test: 6.4 L/100km city-suburban with empty battery (5.0 L mixed route starting full)",
               "url": "https://de.motor1.com/reviews/578004/tatsachlicher-verbrauch-lynk6co01-pluginhybrid-test/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (טיפול גדול: שמן, מסנן ומצתים) פעם בשנה או 15 אלף ק\"מ: כ-₪1,100–1,720 לפי מחירי מוסכים בשוודיה, מומר לשקלים, לייחוס בלבד. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1097,
+              1724
+            ],
+            "scope": "1.5 טורבו פלאג-אין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Lynk & Co 01 PHEV service costs: major service (oil, filter, spark plugs) SEK 3,500–5,500 every 15,000 km or yearly, based on Swedish workshop price lists and BilKoll market data (not an official Lynk & Co list); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lynk-and-co/01/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור של המערכת ההיברידית כל 5 שנים או 100 אלף ק\"מ: כ-₪630–1,250 (מחירי מוסכים בשוודיה מומרים לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              627,
+              1254
+            ],
+            "scope": "1.5 טורבו פלאג-אין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Lynk & Co 01 PHEV: hybrid system coolant SEK 2,000–4,000 every 5 years or 100,000 km (Swedish workshop price lists); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lynk-and-co/01/"
             }
           }
         ]

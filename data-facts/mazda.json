@@ -1559,7 +1559,12 @@
               "url": "https://www.racv.com.au/royalauto/car-reviews/mazda/2026-mazda-cx-6e-review.html"
             }
           }
-        ]
+        ],
+        "issues": [],
+        "ncap": {
+          "stars": null,
+          "note": "not tested — CarExpert (06.10.2026) and auto.co.il (18.11.2026) say Euro NCAP/ANCAP have not assessed the CX-6e; no result found on euroncap.com (the Mazda 6e rating does not list the CX-6e)"
+        }
       }
     }
   }

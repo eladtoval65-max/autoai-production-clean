@@ -1,6 +1,6 @@
 {
   "make": "ora",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "03": {
       "ES11": {
@@ -99,6 +99,22 @@
             "source": {
               "title": "AUTO BILD — GWM Ora 07 AWD Test (19.10.2024); Auto Express first drive (24.4.2024): driver-assist sensitivity needs work",
               "url": "https://www.autobild.de/artikel/gwm-ora-07-awd-test-27548523.html"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי פעם בשנה או 15 אלף ק\"מ לפי מחירון היבואן במלזיה: כ-₪210 לטיפול קל, עד כ-₪750 בטיפול 45 אלף ק\"מ (כולל נוזל קירור ושמן תמסורת) — מחיר מלזי מומר לשקלים, לייחוס בלבד; שכר העבודה בישראל גבוה יותר ומחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              208,
+              752
+            ],
+            "source": {
+              "title": "GWM Malaysia — ORA 07 maintenance schedule (official price list, undated, 'valid until a new price list is issued', viewed 30.11.2026; incl. labour and 8% SST): RM 273.00 (12 mo/15,000 km) to RM 987.20 (36 mo/45,000 km, Long Range Ultra), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 MYR = 0.7622 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/exclusive-service/pdf/maintenance-ora07.pdf"
             }
           }
         ]

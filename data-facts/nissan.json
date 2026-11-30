@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "qashqai": {
       "J11": {
@@ -1436,7 +1436,23 @@
             "title": "icar — ניסאן סנטרה דור תשיעי (25.09.25)",
             "url": "https://icar.co.il/news/syrmiff3lg"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר ניסאן קנדה מומר לשקלים, לייחוס בלבד): כ-₪680–720 לטיפול שנתי (שמן, סיבוב צמיגים ומסנן מזגן), פעם בשנה או 16 אלף ק\"מ. מחירי השירות בישראל עשויים להיות שונים.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              680,
+              724
+            ],
+            "source": {
+              "title": "Nissan Canada — service pricing plans (viewed 30.11.2026): 2026 Sentra maintenance service CAD 309 / 329 (two price tables), every 12 months/16,000 km, oil change + tire rotation + cabin filter, excl. taxes (2026 prices); FOREIGN price converted to ₪ at 1 CAD = 2.201 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.nissan.ca/service/pricing-plans.html"
+            }
+          }
+        ]
       }
     },
     "almera": {

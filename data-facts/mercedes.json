@@ -2598,7 +2598,21 @@
               "url": "https://ev-database.org/car/3551/Mercedes-Benz-C-400-4MATIC"
             }
           }
-        ]
+        ],
+        "issues": [],
+        "ncap": {
+          "stars": null,
+          "note": "not tested — no Euro NCAP result for the electric C-Class found on euroncap.com (searched 30.11.2026; not in the Dec 2025, 08.07.2026 or 18.11.2026 releases)"
+        },
+        "launchPrice": {
+          "ils": 469900,
+          "year": 2026,
+          "note": "C 400 4MATIC EQ Icon (גאדג'טי מציין גם C 300 4MATIC חשמלית 85 קוט״ש מ-₪429,900)",
+          "source": {
+            "title": "Cartube new-car price list — 2026 Mercedes C-Class EQ 400 4Matic EQ Icon ₪469,900, 94 kWh, 489 hp (Israel launch 25.10.2026; Gadgety 25.10.2026 gives C 400 4Matic ₪469,900–619,900)",
+            "url": "https://www.cartube.co.il/מחירון-רכב-חדש/49-מרצדס/490-מרצדס-c-קלאס-eq/5825-400-4matic-eq-icon"
+          }
+        }
       }
     }
   }
