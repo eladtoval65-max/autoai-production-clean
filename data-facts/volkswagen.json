@@ -749,7 +749,16 @@
               "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/vw-t-roc-test/"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 180900,
+          "year": 2026,
+          "note": "Style 1.5 TSI (מחירון יבואן)",
+          "source": {
+            "title": "Capital Motors (VW dealer) — new VW T-Roc: Style 1.5L list price ₪180,900, Style Plus ₪189,900, 'according to the importer's price list' (viewed 30.11.2026)",
+            "url": "https://www.cmotors.co.il/cars/volkswagen/t-roc/"
+          }
+        }
       }
     },
     "tiguan": {

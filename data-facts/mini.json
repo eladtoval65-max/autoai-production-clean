@@ -762,6 +762,65 @@
             }
           }
         ]
+      },
+      "F67": {
+        "issues": [
+          {
+            "he": "קריאת שירות: מותחני חגורות הבטיחות הקדמיות עלולים להיות פגומים מייצור ולרסן פחות בתאונה — לוודא שהחגורות הוחלפו",
+            "level": "recall",
+            "scope": "יוצרו 26.6–31.7.2025 (ארה\"ב) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "NHTSA recall 25V616 (17.09.2025) — 2025–2026 MINI Cooper Convertible (Cooper, Cooper S, JCW) built Jun 26–Jul 31 2025: front seat-belt retractor torsion bars may be damaged; belts replaced free",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V616-8870.pdf"
+            }
+          },
+          {
+            "he": "עלון שירות של היצרן: שפשוף אפשרי בגג הבד מרכיב כוונון — לבדוק את הבד בקצוות כשהגג פתוח וסגור",
+            "level": "manufacturer",
+            "source": {
+              "title": "VehicleFlaws — 2025 MINI Cooper Convertible: technical service bulletin, structure/body — possible chafing on the convertible top from an adjusting element (viewed 30.11.2026)",
+              "url": "https://vehicleflaws.com/vehicle/mini/cooper-convertible/2025"
+            }
+          },
+          {
+            "he": "עלון שירות של היצרן: תקלת תקשורת בהתנעה והודעות תקלה לסירוגין בתאורה האחורית — לבדוק שאין הודעות תקלה ושבוצעו עדכוני תוכנה",
+            "level": "manufacturer",
+            "source": {
+              "title": "VehicleFlaws — 2025 MINI Cooper Convertible: technical service bulletins — start-up communication fault; intermittent rear lighting malfunction messages (viewed 30.11.2026)",
+              "url": "https://vehicleflaws.com/vehicle/mini/cooper-convertible/2025"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הקבריו לא נבחן ב-Euro NCAP; דירוג 2025 של קופר (5 כוכבים) חל על האצ'בק 3 דלתות בלבד",
+          "url": "https://www.euroncap.com/en/results/mini/cooper/56205"
+        },
+        "launchPrice": {
+          "ils": 239000,
+          "year": 2024,
+          "note": "Cooper C Classic",
+          "source": {
+            "title": "Cartube (21.11.2024) — new MINI Cabrio lands in Israel: Cooper C Classic ₪239,000, C Favorite ₪260,000, S Favorite ₪315,000, JCW ₪349,000",
+            "url": "https://www.cartube.co.il/חדשות-רכב/מיני-קבריולט-החדשה-נחתה-בישראל-מחיר-239000-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לפי מחשב הרכב (חבילת שירות אוסטרלית של מיני קופר עם אותם מנועים, מומרת לשקלים, לייחוס בלבד): ממוצע כ-₪1,000 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              1007,
+              1007
+            ],
+            "source": {
+              "title": "CarExpert Australia (30.07.2024) — 2025 Mini Cooper review: petrol Cooper C/S condition-based servicing, 5-year/80,000 km capped-price total AUD 2,275 (= AUD 455 per year); applied to the Convertible (same F66-family engines; no Convertible price found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mini-cooper-review"
+            }
+          }
+        ]
       }
     }
   }

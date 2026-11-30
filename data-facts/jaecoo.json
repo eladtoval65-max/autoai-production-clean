@@ -1,6 +1,6 @@
 {
   "make": "jaecoo",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "jaecoo-7": {
       "J7": {
@@ -237,6 +237,22 @@
             "source": {
               "title": "Auto Express — Omoda 7 SHS-P Noble Tech review (29.7.2026)",
               "url": "https://www.autoexpress.co.uk/omoda/7/370108/omoda-7-shs-p-noble-tech-review-buy-over-jaecoo-7"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של ג'יקו J7 SHS עם אותה מערכת פלאג-אין SHS של צ'רי, מומר לשקלים, לייחוס בלבד): כ-₪660 לטיפול רגיל ועד כ-₪1,720 לטיפול הגדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              662,
+              1723
+            ],
+            "source": {
+              "title": "Omoda Jaecoo Australia — capped price service (viewed 30.11.2026): Jaecoo J7 SHS 2WD MY25 AUD 299 / 299 / 299 / 499 / 499 / 399 / 299 / 779 for services A–H, every 15,000 km/12 months; applied to the Omoda 7 SHS (same Chery SHS 1.5 turbo + 204 hp motor plug-in system; no Omoda 7 SHS price list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
             }
           }
         ]

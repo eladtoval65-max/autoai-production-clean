@@ -869,6 +869,22 @@
               "url": "https://cnn.iprima.cz/test-byd-seal-5-dm-i-bez-tankovani-ujede-1000-kilometru-jen-kdyby-u-toho-tolik-nepipal-518725"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של BYD Sealion 5 עם אותה מערכת הנעה DM-i 1.5, מומר לשקלים, לייחוס בלבד): כ-₪630 לטיפול הזול ועד כ-₪2,050 ליקר, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              629,
+              2052
+            ],
+            "source": {
+              "title": "CarsGuide Australia (04.05.2026) — BYD Sealion 5 (1.5 DM-i PHEV) Essential review: first five services AUD 285–930 per visit, total AUD 2,355 (2026 prices); applied to the Seal 05 DM-i sedan (same BYD 1.5 DM-i plug-in powertrain; no Seal 05 DM-i sedan price list found); interval 12 months/20,000 km per CarExpert Australia Sealion 5 cost-of-ownership page (viewed 30.11.2026); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carsguide.com.au/family/byd-sealion-5-essential-101481"
+            }
+          }
         ]
       }
     },
@@ -900,7 +916,23 @@
         "ncap": {
           "stars": null,
           "note": "not tested — no Euro NCAP result found on euroncap.com (searched 30.11.2026; not in the 2026 result releases of 08.07 and 18.11.2026)"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של BYD Sealion 5 עם אותה מערכת הנעה DM-i 1.5, מומר לשקלים, לייחוס בלבד): כ-₪630 לטיפול הזול ועד כ-₪2,050 ליקר, פעם בשנה או 20 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              629,
+              2052
+            ],
+            "source": {
+              "title": "CarsGuide Australia (04.05.2026) — BYD Sealion 5 (1.5 DM-i PHEV) Essential review: first five services AUD 285–930 per visit, total AUD 2,355 (2026 prices); applied to the Dolphin G DM-i (same BYD 1.5 DM-i plug-in powertrain; no Dolphin G DM-i price list found); interval 12 months/20,000 km per CarExpert Australia Sealion 5 cost-of-ownership page (viewed 30.11.2026); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carsguide.com.au/family/byd-sealion-5-essential-101481"
+            }
+          }
+        ]
       }
     }
   }
