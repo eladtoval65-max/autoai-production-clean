@@ -1096,7 +1096,24 @@
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/audi-a6---euro-ncap-2024-results---5-stars/s/58f5ba6e-a2f0-4ca1-a844-5e71953bcbd1",
           "note": "5 כוכבים (Euro NCAP 2024, פורסם 04/2025) — דגם תאום מבנית ל-A5, הדירוג הוחל עליו אחרי בדיקות משלימות"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי בתוכנית השירות הרשמית של אאודי בבריטניה לרכב עד גיל 3 (מומר לשקלים, לייחוס בלבד): כ-₪1,500 לטיפול במנוע עד 2.0 וכ-₪1,800 מעל 2.0. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1496,
+              1795
+            ],
+            "scope": "2.0 / 3.0 TFSI",
+            "source": {
+              "title": "Audi UK — Standard Service Plan (viewed 30.11.2026): cars 0–3 years old, 2 services (1 oil service + 1 oil & inspection service with pollen filter) for £719.76 (2.0L and under) / £863.76 (over 2.0L) ≈ £360 / £432 per service; servicing every year or 9,300 miles; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.audi.co.uk/en/owners/service-and-maintenance/service-plans/standard/"
+            }
+          }
+        ]
       }
     },
     "q4-etron": {
@@ -1869,7 +1886,22 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/latest-news/for-safer-cars--size-isn-t-everything--mini-cooper-electric-and-audi-a6-e-tron-gain-five-star-rating/s/cf78fd72-0eda-43ae-8551-13b503edf441"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי כל שנתיים בתוכנית השירות הרשמית של אאודי בבריטניה לדגמי e-tron — בדיקה, מסנן מזגן ונוזל בלמים (מומר לשקלים, לייחוס בלבד): כ-₪2,000 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 2,
+            "costIls": [
+              1994,
+              1994
+            ],
+            "source": {
+              "title": "Audi UK — e-tron Service Plan Level 1 (viewed 30.11.2026): 1 inspection service + pollen filter + brake fluid change, \"all other e-tron models\" (not Q4) £479.88 upfront; \"Your car will be serviced every 2 years\" (Audi UK recommended schedules: fully electric e-tron models other than the original e-tron/Q8 e-tron every 2 years); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.audi.co.uk/en/owners/servicing/service-plans/e-tron/"
+            }
+          }
+        ]
       }
     },
     "q6-e-tron": {
