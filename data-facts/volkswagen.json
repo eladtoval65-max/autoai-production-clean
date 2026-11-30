@@ -2811,7 +2811,22 @@
             "title": "וואלה רכב (13.11.2024) — השקת פולקסווגן ID.7 בישראל",
             "url": "https://cars.walla.co.il/item/3704186"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (בדיקה כוללת + החלפת נוזל בלמים ומסנן מזגן) אחת לשנתיים: כ-₪1,320 לטיפול (מחיר ברשת מוסכי VW בבריטניה, מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 2,
+            "costIls": [
+              1323,
+              1323
+            ],
+            "source": {
+              "title": "Vertu Motors UK (VW dealer group, viewed 30.11.2026) — VW EV service plan 'Essentials' for ID.5 & ID.7: 2 years, 1 inspection (with battery health check) + 1 brake fluid change + 1 pollen filter, £306 upfront; services due every two years; FOREIGN price converted to ₪ at 1 GBP = 4.3229 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.vertumotors.com/service-repairs/car-servicing/volkswagen-service/volkswagen-all-in/"
+            }
+          }
+        ]
       }
     },
     "golf-gti": {

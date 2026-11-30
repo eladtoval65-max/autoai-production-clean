@@ -1279,10 +1279,26 @@
           }
         ],
         "ncap": {
-          "stars": null,
-          "note": "טרם נבדק ב-Euro NCAP (What Car?, עדכון 2.2026)",
-          "url": "https://www.whatcar.com/news/new-nissan-leaf-earns-five-star-euro-ncap-safety-rating/n16856"
-        }
+          "stars": 4,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/nissan/leaf/1280/",
+          "note": "4 כוכבים (Euro NCAP 2026, נבדקה Leaf 75 קוט״ש) — תוקן 30.11.2026; בעבר נרשם 'טרם נבדק'"
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי לרכב חשמלי (מסנן מזגן, נוזל שמשות; בטיפול הגדול גם נוזל בלמים): כ-₪1,016–1,297 לטיפול (מחיר רשת מוסכי ניסאן בבריטניה, מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1016,
+              1297
+            ],
+            "source": {
+              "title": "Lookers UK (Nissan dealer group, viewed 30.11.2026) — Nissan fixed price servicing, Electric: minor £234.99 (pollen filter, screenwash), major £299.99 (adds brake fluid); interval: annual servicing at Nissan dealers required for the all-new Leaf's warranty (electrive.com, 20.07.2026); FOREIGN price converted to ₪ at 1 GBP = 4.3229 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.lookers.co.uk/nissan/servicing-and-parts/nissan-fixed-price-servicing"
+            }
+          }
+        ]
       }
     },
     "sentra": {

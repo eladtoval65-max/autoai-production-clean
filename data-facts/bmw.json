@@ -2645,6 +2645,35 @@
               "url": "https://www.autocentrum.pl/spalanie/bmw/seria-7/g70/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (קטן/גדול) — מחיר מוסך עצמאי בירושלים, לא אצל היבואן; הגדול כולל מצתים ומסנן אוויר. לגרסאות בנזין/דיזל; ב-i7 החשמלית הטיפול שונה",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1140,
+              2355
+            ],
+            "scope": "740i / 740d / 750e",
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series service (all years)': small ₪1,140 (oil, original oil filter, washer), large ₪2,355 (adds original air filter + spark plugs), incl. labour & VAT (viewed 30.11.2026); the same garage's service guide says a car is serviced once a year regardless of mileage",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 7 Series (all years)': brake fluid replacement ₪187 every two years, incl. labour & VAT (viewed 30.11.2026)",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-7-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
         ]
       }
     },
