@@ -11,7 +11,7 @@
  *    The site instead links to live Yad2 searches and computes monthly cost from the price the user is offered.
  */
 /** Date the current list prices were last checked against the importers' price lists (updated by the daily market agent). */
-export const PRICES_VERIFIED = "2026-11-29";
+export const PRICES_VERIFIED = "2026-11-30";
 
 export type Powertrain = "petrol" | "diesel" | "hybrid" | "phev" | "ev";
 export type Generation = {
@@ -717,6 +717,11 @@ export const MAKES: Make[] = [
       T("Mk6", 2010, 2012, "1.4 / 1.2 TSI / 1.4 TSI", "80–160", ["petrol"], 7.4, 5, 2008, [C.history, C.inspect, C.tsiChain, C.dsgDry]),
       T("Mk7", 2013, 2019, "1.2/1.4 TSI, 1.0 TSI", "105–150", ["petrol"], 6.5, 5, 2012, [C.history, C.inspect, C.dsgDry]),
       T("Mk8", 2020, null, "1.0/1.5 eTSI", "110–150", ["petrol", "hybrid"], 6.2, 5, 2019, [C.history, C.dsgDry, "מערכת המולטימדיה: לבדוק עדכוני תוכנה"], "Golf GTI: ₪304,900"),
+    ]},
+    { id: "golf-gti", make: "volkswagen", model: "Golf GTI", he: "גולף GTI", body: "hatch", segment: "mass", price: [304900, 304900], status: "on_sale", gens: [
+      T("Mk6 GTI", 2010, 2012, "2.0 TSI טורבו בנזין", "210", ["petrol"], 8.6, 5, 2008, [C.history, C.inspect, C.ea888, C.dct]),
+      T("Mk7 GTI", 2013, 2019, "2.0 TSI טורבו בנזין", "220–230", ["petrol"], 8.2, 5, 2012, [C.history, C.inspect, C.dct], "230 כ\"ס בגרסת Performance; Clubsport / TCR נדירות"),
+      T("Mk8 GTI", 2020, null, "2.0 TSI טורבו בנזין (EA888 evo4)", "245–265", ["petrol"], 7.9, 5, 2019, [C.history, C.dct, "מערכת המולטימדיה: לבדוק עדכוני תוכנה"], "מתיחת פנים 2024: 265 כ\"ס (לפני כן 245). דירוג Euro NCAP של הגולף 8"),
     ]},
     { id: "tiguan", make: "volkswagen", model: "Tiguan", he: "טיגואן", body: "suv", segment: "mass", price: [209900, 249900], status: "on_sale", gens: [
       T("5N", 2010, 2016, "1.4 TSI / 2.0 TSI", "150–200", ["petrol"], 9.2, 5, 2007, [C.history, C.inspect, C.tsiChain]),
@@ -1597,7 +1602,12 @@ export const MAKES: Make[] = [
       T("R56", 2010, 2013, "1.6 בנזין / 1.6 טורבו (Cooper S)", "120–211", ["petrol"], 7.0, null, undefined, [C.history, C.inspect]),
       T("F56 / F55", 2014, 2024, "1.2/1.5 טורבו 3 צילינדרים / 2.0 טורבו", "75–306", ["petrol"], 6.8, null, undefined, [C.history, C.inspect]),
       T("J01 (חשמלי)", 2023, null, "חשמלי", "218", ["ev"], 15.5, 5, 2025, [C.ev], "Cooper Electric: ₪234,900"),
-      T("F66 / F65", 2024, null, "1.5 טורבו בנזין / 2.0 טורבו", "156–204", ["petrol"], 6.8, 5, 2025, [C.history], "Cabrio: ₪266,900–321,900"),
+      T("F66 / F65", 2024, null, "1.5 טורבו בנזין / 2.0 טורבו", "156–204", ["petrol"], 6.8, 5, 2025, [C.history], "הקבריו — שורה נפרדת"),
+    ]},
+    { id: "cabrio", make: "mini", model: "Cooper Cabrio", he: "קופר קבריו", body: "hatch", segment: "premium", price: null, status: "on_sale", gens: [
+      T("R57", 2010, 2015, "1.6 בנזין / 1.6 טורבו (Cooper S, JCW)", "98–211", ["petrol"], 7.2, null, undefined, [C.history, C.inspect, "מנועי 1.6: רעש שרשרת תזמון בהנעה קרה וצריכת שמן", "גג בד: לבדוק פתיחה/סגירה מלאה וחדירת מים לתא המטען"]),
+      T("F57", 2016, 2024, "1.5 טורבו 3 צילינדרים / 2.0 טורבו", "136–231", ["petrol"], 7.0, null, undefined, [C.history, C.inspect, "גג בד: לבדוק פתיחה/סגירה מלאה וחדירת מים"]),
+      T("F67", 2024, null, "2.0 טורבו בנזין, תיבה כפולת מצמד 7", "163–231", ["petrol"], 7.0, null, undefined, [C.history, C.dct], "מחירון: carzone ‏₪245,900–321,900 (JCW ‏₪350,000–353,000), cartube ‏₪243,000–353,000 — המקורות לא תואמים"),
     ]},
     { id: "countryman", make: "mini", model: "Countryman", he: "קאנטרימן", body: "suv", segment: "premium", price: [269000, 339000], status: "on_sale", gens: [
       T("R60", 2010, 2016, "1.6 בנזין / 1.6 טורבו", "98–218", ["petrol"], 7.8, 5, 2010, [C.history, C.inspect]),

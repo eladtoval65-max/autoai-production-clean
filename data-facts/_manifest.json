@@ -5205,6 +5205,54 @@
     ]
    },
    {
+    "id": "golf-gti",
+    "model": "Golf GTI",
+    "he": "גולף GTI",
+    "status": "on_sale",
+    "price": [
+     304900,
+     304900
+    ],
+    "gens": [
+     {
+      "code": "Mk6 GTI",
+      "from": 2010,
+      "to": 2012,
+      "engines": "2.0 TSI טורבו בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8.6,
+      "ncap": 5,
+      "checks": 4
+     },
+     {
+      "code": "Mk7 GTI",
+      "from": 2013,
+      "to": 2019,
+      "engines": "2.0 TSI טורבו בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8.2,
+      "ncap": 5,
+      "checks": 3
+     },
+     {
+      "code": "Mk8 GTI",
+      "from": 2020,
+      "to": null,
+      "engines": "2.0 TSI טורבו בנזין (EA888 evo4)",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7.9,
+      "ncap": 5,
+      "checks": 3
+     }
+    ]
+   },
+   {
     "id": "tiguan",
     "model": "Tiguan",
     "he": "טיגואן",
@@ -12523,6 +12571,51 @@
       "cons": 6.8,
       "ncap": 5,
       "checks": 1
+     }
+    ]
+   },
+   {
+    "id": "cabrio",
+    "model": "Cooper Cabrio",
+    "he": "קופר קבריו",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "R57",
+      "from": 2010,
+      "to": 2015,
+      "engines": "1.6 בנזין / 1.6 טורבו (Cooper S, JCW)",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7.2,
+      "ncap": null,
+      "checks": 4
+     },
+     {
+      "code": "F57",
+      "from": 2016,
+      "to": 2024,
+      "engines": "1.5 טורבו 3 צילינדרים / 2.0 טורבו",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "F67",
+      "from": 2024,
+      "to": null,
+      "engines": "2.0 טורבו בנזין, תיבה כפולת מצמד 7",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7,
+      "ncap": null,
+      "checks": 2
      }
     ]
    },

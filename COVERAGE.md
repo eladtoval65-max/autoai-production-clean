@@ -321,3 +321,13 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] Mercedes GLS / EQE / EQE SUV / G-Class / EQS SUV / SL still price null — sources differ widely (carzone round placeholders, cartube incl. AMG)
 - [ ] Land Rover Range Rover / Range Rover Sport, Porsche Taycan / Panamera / 911 still price null — sources differ
 - [ ] Catalog: no additions this run (time spent on the full two-source sweep + Exlantix research)
+
+## Done 2026-11-30
+- [x] generations.ts (2): VW Golf GTI (separate line, ₪304,900 both); MINI Cooper Cabrio (separate line, price null — sources differ: carzone 245,900–321,900 + JCW 350,000–353,000, cartube 243,000–353,000)
+
+## Seen 2026-11-30, not yet covered
+- [ ] Geely: carzone shows separate cards E5 (161,990–169,490 = ours) and EX5 (161,990–167,990); cartube "E5 (EX5)" 161,990–167,990 — which is ours? (owner/next run)
+- [ ] Grouping (owner): Leapmotor B10 incl. plug-in (cartube 139,900–164,900), Genesis GV70 incl. Electrified (cartube 359,990–609,900); Fiat Doblò from 168,990 = Cargo (both) — passenger 169,990 kept
+- [ ] On both lists, not yet lines: Porsche 718 Cayman / Boxster, Cayenne Coupé; Chevrolet Traverse / Tahoe / Corvette; Mercedes GLC Coupé / GLE Coupé / CLE Cabrio / AMG GT 4-door; BMW iX1 / iX2 / iX / i5 / i7 / XM / 4 Gran Coupé (455,000 both) / M2–M5; Audi Q3 / Q5 / Q6 Sportback, A3 Sedan, S/RS; VW Golf R (309,900 cartube; carzone 309,900–449,000); Opel Combo Life (from 176,990 both); Suzuki e Vitara (= our Vitara range)
+- [ ] Commercial (both lists): Toyota ProAce / ProAce City, Peugeot Boxer, VW Caddy / Transporter / Crafter, Ford Transit / Transit Custom / F-Series, Renault Trafic / Master, Citroën Jumpy, Chevrolet Savana / Silverado HD
+- [ ] Catalog: no additions this run (Golf GTI has no official consumption on a model page)
