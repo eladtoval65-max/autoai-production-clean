@@ -669,6 +669,19 @@
               "url": "https://www.autoexpress.co.uk/mini/mini/361035/used-mini-convertible-mk2-2009-2015-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין (Cooper)",
+            "pt": "petrol",
+            "hp": 120,
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mini Cooper Cabrio 1.6 (88 kW/120 PS, 2010–2014): reported real-world average 8.1 l/100 km (36 user reports, viewed 30.11.2026)",
+              "url": "https://www.autokostencheck.de/Mini/Mini/Mini-Cabrio/cooper-cabrio1-6-ukl-c_35075/verbrauch/"
+            }
+          }
         ]
       },
       "F57": {
@@ -734,6 +747,18 @@
             "source": {
               "title": "Auto Express (06.07.2025) — Used MINI Convertible Mk3 buyer's guide: brake fluid change £123 every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://www.autoexpress.co.uk/mini/mini-cooper/367269/used-mini-convertible-mk3-2014-2024-buyers-guide-cheap-fun-sun"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 טורבו בנזין (Cooper S)",
+            "pt": "petrol",
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mini Cooper S Cabrio 2.0 (FMCA, 2016–2024): reported real-world average 8.1 l/100 km (only 7 user reports, viewed 30.11.2026)",
+              "url": "https://www.autokostencheck.de/Mini/Mini/Mini-Cabrio/mini-cooper-s-cabrio-2-0-fmca_45205/verbrauch/"
             }
           }
         ]

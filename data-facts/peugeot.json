@@ -1997,6 +1997,19 @@
               "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 BlueHDi טורבו דיזל 177 כ״ס",
+            "pt": "diesel",
+            "hp": 177,
+            "cons": 7.2,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Peugeot Expert Traveller 2.0 HDi (130 kW/177 PS, 2016–2022): reported real-world average 7.2 l/100 km (153 user reports, viewed 30.11.2026)",
+              "url": "https://www.autokostencheck.de/Peugeot/Peugeot-Expert/Expert/expert-traveller-2-0-hdi-v_45058/verbrauch/"
+            }
+          }
         ]
       }
     }
