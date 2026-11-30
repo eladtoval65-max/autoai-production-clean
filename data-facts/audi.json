@@ -738,6 +738,22 @@
               "url": "https://www.autokostencheck.de/Audi/Audi-Q5/Q5/q5-2-0-tfsi-150-kw-quattro-fy_51171/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במרכז השירות",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1505,
+              1505
+            ],
+            "source": {
+              "title": "CarExpert Australia (31.08.2025) — 2026 Audi Q5 price and specs: service every 12 months/15,000 km, 5-year service plan AUD 3,520 (= AUD 704 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-audi-q5-price-and-specs"
+            }
+          }
         ]
       }
     },

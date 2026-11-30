@@ -689,7 +689,22 @@
             "title": "auto.co.il — ב.מ.וו iX3 החדש – המחיר החל מ-490,000 שקלים (16.04.2026)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/bmw-ix3-2026/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מצב (מחשב הרכב קובע מתי) — עלות ממוצעת לשנה",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              863,
+              863
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.08.2026) — 2026 BMW iX3 review: condition-based servicing (no fixed interval), 4-year Service Inclusive plan AUD 1,614 (= AUD 403.5 per year; 6-year plan AUD 2,420); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-bmw-ix3-review"
+            }
+          }
+        ]
       },
       "G08": {
         "issues": [

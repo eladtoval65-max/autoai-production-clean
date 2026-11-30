@@ -607,7 +607,22 @@
           "stars": 5,
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/mini-aceman---euro-ncap-2025-results---5-stars/s/01dd80f2-1d62-4608-9459-5b87965f7116"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מצב (מחשב הרכב קובע מתי) — עלות ממוצעת לשנה",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              802,
+              802
+            ],
+            "source": {
+              "title": "CarExpert Australia (13.03.2025) — 2025 Mini Aceman review: condition-based service intervals, Mini Service Inclusive pre-paid 4 years AUD 1,500 (= AUD 375 per year; 6 years AUD 2,225); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-mini-aceman-review-2"
+            }
+          }
+        ]
       }
     },
     "cabrio": {

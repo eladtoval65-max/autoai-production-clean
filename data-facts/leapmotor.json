@@ -147,6 +147,22 @@
               "url": "https://www.autotrader.co.uk/content/longterm-reviews/living-with-a-leapmotor-b10"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במרכז השירות",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              428,
+              428
+            ],
+            "source": {
+              "title": "CarExpert Australia (28.10.2025) — 2026 Leapmotor B10 review: logbook servicing every 12 months/20,000 km, capped at AUD 200 per service for the first three services; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-leapmotor-b10-review"
+            }
+          }
         ]
       }
     },
@@ -192,5 +208,5 @@
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
