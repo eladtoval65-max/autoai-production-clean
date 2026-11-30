@@ -2610,6 +2610,23 @@
               "url": "https://www.autokostencheck.de/Mercedes/Mercedes-SL-Klasse/SL-63/sl-63-amg-4matic-r1slamg_49919/verbrauch/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר מוסך מומחה עצמאי בבריטניה, מומר לשקלים, לייחוס בלבד): טיפול A כ-₪894, טיפול B כ-₪1,334, לסירוגין. במרכז השירות של היבואן בישראל המחיר עשוי להיות גבוה יותר.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              894,
+              1334
+            ],
+            "scope": "AMG SL (R232)",
+            "source": {
+              "title": "PistonHeads (07.2026) — Mercedes-AMG SL (R232) used buying guide: independent specialist Pie Performance A service £215 / B service £321; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026). Interval: CarExpert Australia — Mercedes-AMG SL cost of ownership, service every 12 months/20,000 km (variable)",
+              "url": "https://www-cdn.pistonheads.com/news/ph-buying-guides/mercedes-amg-sl-r232-ph-used-buying-guide/51465"
+            }
+          }
         ]
       }
     },
