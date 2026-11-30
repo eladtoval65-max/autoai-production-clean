@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "models": {
     "golf": {
       "Mk7": {
@@ -2812,6 +2812,239 @@
             "url": "https://cars.walla.co.il/item/3704186"
           }
         }
+      }
+    },
+    "golf-gti": {
+      "Mk6 GTI": {
+        "issues": [
+          {
+            "he": "תקלות ביחידת המחשב (מכטרוניק) של תיבת DSG — טלטול בזינוק; לבדוק בנסיעת מבחן ולבקש היסטוריית טיפולי תיבה",
+            "level": "widely_reported",
+            "scope": "DSG",
+            "source": {
+              "title": "PistonHeads (10.04.2018) — VW Golf GTI Mk6 used buying guide: DSG Mechatronic ECU failure common, new unit £900 plus fitting",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk6--ph-used-buying-guide/37841"
+            }
+          },
+          {
+            "he": "שסתום עוקף טורבו (diverter valve) נכשל והמנוע לא מגיע ללחץ טורבו מלא — לבדוק חוסר כוח בתאוצה",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (10.04.2018) — VW Golf GTI Mk6 used buying guide: diverter valve failure stops engine reaching peak boost",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk6--ph-used-buying-guide/37841"
+            }
+          },
+          {
+            "he": "סלילי הצתה ומערכת אוורור בית הארכובה (PCV) נכשלים — לבדוק רעידות/גמגום בסרק ונורת מנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (10.04.2018) — VW Golf GTI Mk6 used buying guide: coil packs fail; PCV check",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk6--ph-used-buying-guide/37841"
+            }
+          }
+        ],
+        "launchPrice": {
+          "ils": 205000,
+          "year": 2009,
+          "note": "3 דלתות DSG; ידנית ₪200,000, 5 דלתות ₪210,000",
+          "source": {
+            "title": "auto.co.il (25.10.2009) — השקה: פולקסווגן GTI (210 כ\"ס)",
+            "url": "https://www.auto.co.il/articles/car-news/119427/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגולף דור 6 (מחירי סוכנות מוזלים בבריטניה לרכב מגיל 3, לא מתומחר בנפרד ל-GTI; מומרים לשקלים, לייחוס בלבד): טיפול קטן כ-₪620, טיפול גדול כ-₪1,240",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              619,
+              1243
+            ],
+            "source": {
+              "title": "Auto Express (undated used guide, viewed 30.11.2026) — Used VW Golf Mk6 (2009–2013) review: fixed servicing yearly/10,000 miles; minor service £149, major £299 (no GTI-specific prices); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪245; לראשונה אחרי 3 שנים ואז כל שנתיים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (undated used guide, viewed 30.11.2026) — Used VW Golf Mk6 review: brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
+            }
+          }
+        ]
+      },
+      "Mk7 GTI": {
+        "issues": [
+          {
+            "he": "דליפת נוזל קירור מבית התרמוסטט/משאבת המים (פלסטיק) — לבדוק סימני נוזל ומפלס במיכל, התחממות",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (27.04.2020) — VW Golf GTI Mk7 used buying guide: coolant leaks from thermostat housing/water pump assembly",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/volkswagen-golf-gti-mk7--ph-used-buying-guide/42305"
+            }
+          },
+          {
+            "he": "כשלי טורבו בדגמים המוקדמים — לבדוק איבוד כוח פתאומי, עשן ויבבה מהטורבו",
+            "level": "widely_reported",
+            "scope": "בעיקר 2013–2015",
+            "source": {
+              "title": "Cars.co.za (19.07.2024) — Volkswagen Golf 7 GTI (2013–2021) buyer's guide: premature turbo failure mostly on early cars, part later revised",
+              "url": "https://www.cars.co.za/motoring-news/volkswagen-golf-7-gti-2013-2021-buyers-guide/193374/"
+            }
+          },
+          {
+            "he": "דפיקות מהמתלה האחורי (בולמים) במהירות נמוכה — לבדוק בנסיעה על כביש משובש",
+            "level": "widely_reported",
+            "source": {
+              "title": "Cars.co.za (19.07.2024) — Volkswagen Golf 7 GTI buyer's guide: rear-suspension knock, VW revised rear shock absorbers",
+              "url": "https://www.cars.co.za/motoring-news/volkswagen-golf-7-gti-2013-2021-buyers-guide/193374/"
+            }
+          },
+          {
+            "he": "צריכת שמן במנוע 2.0 TSI — לבדוק מפלס שמן ולשאול כמה מוסיפים בין טיפולים",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (27.04.2020) — VW Golf GTI Mk7 used buying guide: these engines are known to use oil",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/volkswagen-golf-gti-mk7--ph-used-buying-guide/42305"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TSI טורבו 220 כ\"ס",
+            "pt": "petrol",
+            "hp": 220,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — VW Golf VII GTI 2.0 TSI (220 PS): reported real-world average 8.5 l/100 km (8,223 user reports)",
+              "url": "https://www.autokostencheck.de/VW/VW-Golf/Golf-VII/vw-golf-vii-gti-2-0-tsi-1k_37668/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2012,
+          "url": "https://www.euroncap.com/en/results/vw/golf/10955"
+        },
+        "launchPrice": {
+          "ils": 221900,
+          "year": 2013,
+          "note": "3 דלתות DSG; 5 דלתות ₪226,900",
+          "source": {
+            "title": "auto.co.il (27.08.2013) — בארץ: פולקסווגן גולף GTI החדשה (דור 7, 220 כ\"ס)",
+            "url": "https://www.auto.co.il/articles/car-news/113665/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי לגולף דור 7 (מחירי סוכנות בבריטניה לרכב מגיל 3, לא מתומחר בנפרד ל-GTI; מומרים לשקלים, לייחוס בלבד): טיפול קטן כ-₪660, טיפול גדול כ-₪1,370",
+            "kind": "service",
+            "intervalKm": 16000,
+            "intervalYears": 1,
+            "costIls": [
+              661,
+              1367
+            ],
+            "source": {
+              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: fixed servicing every 12 months/10,000 miles (variable up to 2 years/20,000 miles); for cars over three years old minor service £159, major £329 (no GTI-specific prices); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪245; לראשונה אחרי 3 שנים ואז כל שנתיים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 review: brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+            }
+          }
+        ]
+      },
+      "Mk8 GTI": {
+        "issues": [
+          {
+            "he": "קריאת שירות: חיישני תאונה בדלתות הקדמיות עלולים להיות פגומים (כריות אוויר) — לוודא שבוצעה",
+            "level": "recall",
+            "source": {
+              "title": "PistonHeads (03.03.2024) — VW Golf GTI Mk8 used buying guide: recall for possibly faulty crash sensors in the front doors; recall for eCall",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk8--ph-used-buying-guide/48269"
+            }
+          },
+          {
+            "he": "נורות אזהרה וכיבוי מערכות עזר (בלימה אוטונומית, שמירת נתיב) — היצרן הכיר בתקלה, התיקון הרגיל הוא החלפת הגה; לבדוק שאין אזהרות",
+            "level": "manufacturer",
+            "source": {
+              "title": "PistonHeads (03.03.2024) — VW Golf GTI Mk8 used buying guide: ADAS warning fault acknowledged by VW, usual fix new steering wheel (out-of-warranty quote ≈ £2k)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk8--ph-used-buying-guide/48269"
+            }
+          },
+          {
+            "he": "מסך המולטימדיה (MIB3) איטי, נכבה ומאבד Bluetooth/CarPlay — לבדוק שעודכנה תוכנה",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (03.03.2024) — VW Golf GTI Mk8 used buying guide: MIB3 screen slow to boot, blanks, CarPlay/Bluetooth faults",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-gti-mk8--ph-used-buying-guide/48269"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TSI טורבו 245 כ\"ס",
+            "pt": "petrol",
+            "hp": 245,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — VW Golf VIII GTI 2.0 TSI (244 PS): reported real-world average 8.8 l/100 km (1,984 user reports)",
+              "url": "https://www.autokostencheck.de/VW/VW-Golf/Golf-VIII/golf-viii-gti-2-0-tsi-cd_48600/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2019,
+          "url": "https://www.euroncap.com/en/results/vw/golf/39844"
+        },
+        "launchPrice": {
+          "ils": 235000,
+          "year": 2021,
+          "note": "245 כ\"ס, DSG",
+          "source": {
+            "title": "auto.co.il (18.03.2021) — פולקסווגן גולף GTI 2021 בארץ – החל מ-235,000 שקלים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/134349/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה): כ-₪1,200–1,530 לטיפול",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1197,
+              1533
+            ],
+            "source": {
+              "title": "CarExpert Australia (25.01.2023) — 2023 VW Golf GTI review: servicing every 12 months/15,000 km; 5-year Care Plan AUD 2,800, saving AUD 786 vs capped-price servicing (= AUD 560 / 717 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2023-volkswagen-golf-gti-review"
+            }
+          }
+        ]
       }
     }
   }

@@ -1521,7 +1521,36 @@
             "title": "auto.co.il — אודי e-tron Q8 החדש בארץ – מחיר החל מ-599,500 שקלים",
             "url": "https://www.auto.co.il/articles/car-news/local-news/136162/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (בעיקר בדיקה + מסנן מזגן; מחיר בבריטניה לדגם e-tron שלפני מתיחת הפנים, אותה פלטפורמה; מומר לשקלים, לייחוס בלבד): כ-₪1,250 לטיפול",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1247,
+              1247
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2024) — Used Audi e-tron (2018–2022; facelifted April 2023 and rebadged Q8 e-tron) buyer's guide: service every two years/18,600 miles, mainly an inspection, around £300 incl. pollen filter; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q8-e-tron/364421/used-audi-e-tron-2018-2022-buyers-guide-dated-electric-suv-still-desirable"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪250",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              249,
+              249
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2024) — Used Audi e-tron buyer's guide: fresh brake fluid about £60 every other year; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q8-e-tron/364421/used-audi-e-tron-2018-2022-buyers-guide-dated-electric-suv-still-desirable"
+            }
+          }
+        ]
       }
     },
     "a8": {

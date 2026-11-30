@@ -2016,7 +2016,23 @@
             "title": "Gadgety — כלמוביל משיקה את המרצדס EQE בישראל (31.05.2022)",
             "url": "https://www.gadgety.co.il/293416/mercedes-eqe-israel/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים מראש של היבואן האוסטרלי, ממוצע לטיפול; מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה): כ-₪1,210–1,260 לטיפול",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1212,
+              1261
+            ],
+            "source": {
+              "title": "CarExpert Australia (31.10.2023) — Mercedes-Benz EQE 300/350 sedan review: servicing every 12 months/15,000 km; pre-paid plans AUD 1,700 (3 years) / 2,500 (4) / 2,950 (5) = AUD 567–590 per visit; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://carexpert.com.au/car-reviews/2024-mercedes-benz-eqe-300-review"
+            }
+          }
+        ]
       }
     },
     "eqe-suv": {
@@ -2122,7 +2138,36 @@
             "title": "icar — פנאי חשמלי לשבעה: מרצדס EQS SUV נחת בישראל (02.05.2023)",
             "url": "https://www.icar.co.il/רכב-חשמלי/פנאי_חשמלי_לשבעה_-_מרצדס_EQS_SUV_נחת_בישראל/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בבריטניה ל-EQS סדאן, אותה פלטפורמה חשמלית; מומר לשקלים, לייחוס בלבד): כ-₪1,660–2,490 לטיפול",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1662,
+              2494
+            ],
+            "source": {
+              "title": "Auto Express (31.03.2026) — Used Mercedes EQS Mk1 (2019–) buyer's guide (saloon; EQS SUV shares the EVA2 platform): service every two years/20,000 miles, roughly £400–600 each; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/eqs/369276/used-mercedes-eqs-mk1-2019-date-buyers-guide-not-luxury-car-it-should-be"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪620",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              623,
+              623
+            ],
+            "source": {
+              "title": "Auto Express (31.03.2026) — Used Mercedes EQS buyer's guide: brake fluid every two years, about £150; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/eqs/369276/used-mercedes-eqs-mk1-2019-date-buyers-guide-not-luxury-car-it-should-be"
+            }
+          }
+        ]
       }
     },
     "cle": {
