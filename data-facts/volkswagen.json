@@ -2904,6 +2904,19 @@
               "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TSI טורבו בנזין 210 כ״ס",
+            "pt": "petrol",
+            "hp": 210,
+            "cons": 9.1,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Volkswagen GTI (Mk6, US market) model years 2010–2013: 25.7 / 25.5 / 26.3 / 25.8 US mpg avg from 220 / 270 / 332 / 228 vehicles (~24.7M miles tracked) ≈ 25.9 mpg ≈ 9.1 L/100km, converted",
+              "url": "https://fuelly.com/car/volkswagen/gti"
+            }
+          }
         ]
       },
       "Mk7 GTI": {

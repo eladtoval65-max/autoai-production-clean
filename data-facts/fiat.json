@@ -395,7 +395,23 @@
             "title": "auto.co.il — פיאט גרנדה פנדה החדשה בארץ – המחיר החל מ-119,000 שקלים (25.06.2026)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/fiat-grande-panda-2026/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במרכזי השירות של סטלנטיס בבריטניה (מחיר \"החל מ\" לקבוצת 500/פנדה, מומר לשקלים, לייחוס בלבד): כ-₪930 בטיפול של שנה ראשונה וכ-₪1,180 בטיפול של שנה שנייה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              931,
+              1180
+            ],
+            "scope": "1.2 מיילד-היברידי",
+            "source": {
+              "title": "Stellantis &You UK — Fiat fixed price service (viewed 04.12.2026), column \"500, Panda\" (Grande Panda not named separately): OE Year 1 £224 / OE Year 2 £284 (\"from\" prices); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
+            }
+          }
+        ]
       }
     },
     "tipo": {
