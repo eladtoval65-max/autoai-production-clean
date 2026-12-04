@@ -7,6 +7,15 @@
           "stars": 5,
           "year": 2025,
           "url": "https://www.euroncap.com/en/results/exlantix/es/56169"
+        },
+        "launchPrice": {
+          "ils": 229990,
+          "year": 2025,
+          "note": "Momentum חשמלי 312 כ\"ס; Performance 4X4 ‏249,990",
+          "source": {
+            "title": "Carzone — אקסלנטיקס ES 2025, מחירון לפי גרסה (נצפה 05.12.2026)",
+            "url": "https://www.carzone.co.il/Exlantix/ES/2025/"
+          }
         }
       }
     },
@@ -16,9 +25,18 @@
           "stars": 5,
           "year": 2025,
           "url": "https://www.euroncap.com/en/results/exlantix/et/57076"
+        },
+        "launchPrice": {
+          "ils": 259990,
+          "year": 2025,
+          "note": "Momentum חשמלי 312 כ\"ס; Performance 4X4 ‏274,990",
+          "source": {
+            "title": "Carzone — אקסלנטיקס ET 2025, מחירון לפי גרסה (נצפה 05.12.2026)",
+            "url": "https://www.carzone.co.il/Exlantix/ET/2025/"
+          }
         }
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-05"
 }
