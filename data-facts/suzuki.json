@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "swift": {
       "AZ": {
@@ -81,6 +81,20 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Suzuki importer) — 'Suzuki Swift' periodic-service deal page (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and plugs extra; page states no model years. Interval: auto.co.il (09.10.2023) used small cars — Swift (2017+) official gearbox-oil check every second service, i.e. every 2 years/40,000 km ⇒ service every 20,000 km / 1 year.",
               "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98/"
+            }
+          },
+          {
+            "he": "טיפול גדול בשנה השישית או ב-120 אלף ק\"מ — החלפת כל המסננים והרצועות: כ-₪1,918 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1918,
+              1918
+            ],
+            "source": {
+              "title": "Auto Express (12.11.2025) — Used Suzuki Swift Mk7 (2017–2024) review: a big service costing £450 due in year six or at 75,000 miles (all filters and drive belts replaced; engines chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/suzuki/swift/362261/used-suzuki-swift-mk7-2017-2024-review-fun-pricey-supermini"
             }
           }
         ]
@@ -172,6 +186,34 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Suzuki importer) — 'Suzuki Swift' periodic-service deal page, no model years stated (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and plugs extra. Interval: auto.co.il (29.10.2015) supermini running costs — previous-generation Swift serviced yearly or every 15,000 km",
               "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 29000,
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (25.08.2016, 2016 prices — no newer itemised price found) — Used Suzuki Swift Mk6 (2010–2017) review: fresh brake fluid every 18,000 miles or two years, at £39; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/suzuki/swift/96166/used-suzuki-swift-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 8 שנים או כ-154 אלף ק\"מ: כ-₪124 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 154000,
+            "intervalYears": 8,
+            "costIls": [
+              124,
+              124
+            ],
+            "source": {
+              "title": "Auto Express (25.08.2016, 2016 prices — no newer itemised price found) — Used Suzuki Swift Mk6 (2010–2017) review: coolant replaced every eight years or 96,000 miles (at £29); FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/suzuki/swift/96166/used-suzuki-swift-review"
             }
           }
         ]

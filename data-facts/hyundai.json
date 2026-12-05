@@ -73,6 +73,34 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Hyundai importer) — 'Hyundai Tucson' periodic-service deal page (a separate page covers Tucson from 2021; no years stated; petrol cars only) (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; filters, brake fluid and plugs extra. Interval: Hyundai Israel schedule every year / 15,000 km (as in the Walla Cars 12/2024 importer service-cost figures and the queenoftheroad Tucson guide used for other Hyundai entries)",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪134 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 64000,
+            "intervalYears": 2,
+            "costIls": [
+              134,
+              134
+            ],
+            "source": {
+              "title": "Auto Express (23.10.2013, 2013 prices — no newer itemised price found) — Used buyer's guide Hyundai ix35: fresh brake fluid every two years/40,000 miles at £31.50; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/hyundai/ix35/66529/used-buyers-guide-hyundai-ix35"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 6 שנים או 96 אלף ק\"מ, ואחר כך כל 3 שנים או 48 אלף ק\"מ: כ-₪234 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 48000,
+            "intervalYears": 3,
+            "costIls": [
+              234,
+              234
+            ],
+            "source": {
+              "title": "Auto Express (23.10.2013, 2013 prices — no newer itemised price found) — Used buyer's guide Hyundai ix35: coolant after six years or 60,000 miles, then every three years or 30,000 miles, around £55; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/hyundai/ix35/66529/used-buyers-guide-hyundai-ix35"
+            }
           }
         ]
       },
@@ -838,6 +866,21 @@
             "source": {
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Hyundai i10 (cheapest group i10/Mazda 2/i20/Picanto ₪1,038–1,050; upper bound used; figure covers all model years) big service ₪1,050",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע 1.1 — כל 7 שנים או כ-116 אלף ק\"מ: כ-₪1,066 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). במנוע 1.2 יש שרשרת. בקנייה: לבקש הוכחת החלפה",
+            "kind": "scheduled",
+            "intervalKm": 116000,
+            "intervalYears": 7,
+            "costIls": [
+              1066,
+              1066
+            ],
+            "scope": "1.1",
+            "source": {
+              "title": "Auto Express (23.11.2018, 2018 prices — no newer itemised price found) — Used Hyundai i10 review (Mk1 2008–2013): fresh cambelt every seven years or 72,000 miles on the 1.1-litre engine, roughly £250 (1.0/1.2 chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/hyundai/i10/96370/used-hyundai-i10-review/page/0/1"
             }
           }
         ]

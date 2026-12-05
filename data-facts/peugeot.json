@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "107": {
       "Gen1": {
@@ -1533,6 +1533,19 @@
             "source": {
               "title": "CarsGuide Australia (08.07.2016) — Peugeot 3008 (2016) review: service interval 12 months/15,000 km, capped servicing AUD 1,855 over three years (= AUD 618 per visit; 2016 prices); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://carsguide.com.au/car-reviews/peugeot-3008-2016-review-road-test-43426"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪209 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              209,
+              209
+            ],
+            "source": {
+              "title": "Auto Express (undated page) — Used Peugeot 3008 (Mk1, 2008–2016) review: brake fluid changed every two years at £49; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://auth.autoexpress.co.uk/peugeot/3008/20671/2008-2016-4x4"
             }
           }
         ]

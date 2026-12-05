@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "mazda3": {
       "BL": {
@@ -81,6 +81,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Mazda 3 model years 2004–2013 (2014+ costs ₪100 more) ₪500 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%943"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 40 אלף ק\"מ: כ-₪234 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "intervalYears": 2,
+            "costIls": [
+              234,
+              234
+            ],
+            "source": {
+              "title": "Auto Express (09.05.2017, 2017 prices — no newer itemised price found) — Used Mazda 3 Mk2 (2008–2013) review: fresh brake fluid every two years or 25,000 miles, at £55; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/3/96280/used-mazda-3-review"
             }
           }
         ]
@@ -541,6 +555,33 @@
             "source": {
               "title": "Reim Afula — authorized Mazda service centre, Mazda CX-5 service page (updated 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices) (page names the model without years). Interval 15,000 km / 12 months per Mazda owner’s manual (Israel schedule) and mazda.co.il service-plans page.",
               "url": "https://reimafula.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%90%D7%96%D7%93%D7%94/%D7%9E%D7%90%D7%96%D7%93%D7%94-cx-5/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪307 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              307,
+              307
+            ],
+            "source": {
+              "title": "Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: brake fluid every two years at £72; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או 200 אלף ק\"מ, ואחר כך כל 5 שנים או 100 אלף ק\"מ: כ-₪356 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              356,
+              356
+            ],
+            "source": {
+              "title": "Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: coolant renewed after 10 years or 125,000 miles, then every five years or 62,500 miles, £83.40; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review"
             }
           }
         ]
@@ -1123,6 +1164,32 @@
             "source": {
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Mazda 2 (group ₪1,038–1,050; upper bound used; figure covers all model years) big service ₪1,050",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪375 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              375,
+              375
+            ],
+            "source": {
+              "title": "Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: brake fluid every two years at £88; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/mazda/2/354290/used-mazda-2-review/used-mazda-2-mk2-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪682 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              682,
+              682
+            ],
+            "source": {
+              "title": "Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: fresh coolant every 10 years at £160 or so; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/mazda/2/354290/used-mazda-2-review/used-mazda-2-mk2-review"
             }
           }
         ]

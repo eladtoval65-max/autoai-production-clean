@@ -1054,6 +1054,19 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Kia importer) — 'Kia Ceed' service deal page (viewed 11/2026): periodic service ₪650 incl. labour and VAT (₪600 applies to model year 2021+ only); oil + original oil filter + inspections; air/cabin filters, brake fluid and plugs extra. Interval: Kia maker schedule once a year or every 15,000 km as quoted for Kia models in Walla Cars' importer service-cost comparison (cars.walla.co.il/item/3712321).",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%99%D7%93/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪213 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              213,
+              213
+            ],
+            "source": {
+              "title": "Auto Express (03.01.2019, 2019 prices) — Used Kia Cee'd Mk2 (2012–2018) review: fresh brake fluid every two years at £50; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/ceed/105603/used-kia-ceed-mk2-2012-2018-review"
+            }
           }
         ]
       }
