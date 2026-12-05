@@ -123,7 +123,76 @@
         "ncap": {
           "stars": null,
           "note": "לא נבדק ב-Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכנות פורשה (בריטניה, 2017): קטן כ-₪1,558, גדול כ-₪1,974, לסירוגין כל שנתיים או 32 אלף ק\"מ. מחיר בריטי מומר לשקלים, לייחוס בלבד — מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1558,
+              1974
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2017) — Used Porsche Boxster Mk2 (987) review: official Porsche dealer prices — service every two years/20,000 miles, alternating minor £375 and major £475; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/boxster/36902/used-porsche-boxster-review"
+            }
+          },
+          {
+            "he": "החלפת מצתים כל 4 שנים",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              623,
+              623
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2017) — Used Porsche Boxster Mk2 (987) review: official Porsche dealer prices — spark plugs every four years £150; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/boxster/36902/used-porsche-boxster-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              395,
+              395
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2017) — Used Porsche Boxster Mk2 (987) review: official Porsche dealer prices — brake fluid every two years £95; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/boxster/36902/used-porsche-boxster-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת אביזרים כל 6 שנים או כ-96 אלף ק\"מ (אין רצועת תזמון)",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 6,
+            "costIls": [
+              411,
+              411
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2017) — Used Porsche Boxster Mk2 (987) review: official Porsche dealer prices — drive belt every six years/60,000 miles £99; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/boxster/36902/used-porsche-boxster-review"
+            }
+          },
+          {
+            "he": "שיקום מנוע במוסך מומחה אחרי כשל מיסב IMS או שריטת צילינדרים (בעיקר 3.4 S לפני 2009; מיסב משופר מ-2006). בקנייה: בדיקת בורוסקופ לצילינדרים ובדיקת שבבים במסנן השמן.",
+            "kind": "risk",
+            "scope": "מנועי M96/M97 (2005–2008)",
+            "costIls": [
+              21196,
+              54859
+            ],
+            "source": {
+              "title": "Hartech (UK Porsche engine specialist) — rebuild prices page (undated, © 2026, viewed 05.12.2026): base rebuild car & engine £4,250 + VAT; full rebuild example with new liners, pistons and IMS bearing (997 3.8, same M97 family) £11,000 + VAT; Boxster IMS failure / scored cylinders charged extra; UK VAT 20% added; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.hartech.org/rebuild-prices"
+            }
+          }
+        ]
       },
       "982 (718)": {
         "issues": [

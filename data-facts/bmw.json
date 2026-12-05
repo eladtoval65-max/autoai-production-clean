@@ -2719,6 +2719,22 @@
               "url": "https://www.fuelly.com/car/bmw/z4/2011"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך מורשה (מחיר בבריטניה, 2018, מומר לשקלים, לייחוס בלבד): כ-₪1,662 ומעלה לטיפול. מועד הטיפול נקבע ע\"י מחשב הרכב — עד שנתיים או כ-32 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1662,
+              1662
+            ],
+            "source": {
+              "title": "Carbuyer (03.01.2018) — Used BMW Z4 buying guide (2009–2016, Mk2/E89): condition-based servicing up to two years/20,000 miles; a dealer visit without a service package typically £400 or more; FOREIGN (UK, 2018) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://carbuyer.co.uk/tips-and-advice/161950/used-bmw-z4-buying-guide-2009-2016-mk2"
+            }
+          }
         ]
       },
       "G29": {

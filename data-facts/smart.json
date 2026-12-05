@@ -213,7 +213,23 @@
             "title": "Carzone — סמארט #5 החדשה בישראל, מחיר החל מ-219,990 ש״ח",
             "url": "https://www.carzone.co.il/news/2025-סמארט-5-החדשה-בישראל-מחיר-החל-מ-219990-שח/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון מנחה של היבואן בנורווגיה מומר לשקלים, לייחוס בלבד): טיפול A כ-₪2,310 וטיפול B כ-₪4,300 (כולל מסנן מזגן ונוזל בלמים; B גם נוזל קירור ושמן תיבת הילוכים), פעם בשנתיים או 30 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              2314,
+              4300
+            ],
+            "source": {
+              "title": "Bertel O. Steen (Norwegian smart importer), smart service — indicative prices (viewed 05.12.2026): smart #5 A-service NOK 6,990 (2/6/10 years or 30/90/150k km; cabin filter + brake fluid), B-service NOK 12,990 (4/8/12 years; adds coolant + gear oil); FOREIGN price converted to ₪ at 1 NOK = 0.3310 ILS (Wise mid-market, viewed 2026-12-05)",
+              "url": "https://www.bos.no/bilverksted/smart-service"
+            }
+          }
+        ]
       }
     },
     "fortwo": {
