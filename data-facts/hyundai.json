@@ -931,8 +931,25 @@
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (adds air filter + spark plugs) incl. labour and VAT (page last updated 08/2020; 2020 prices). Interval: Hyundai Israel yearly or every 15,000 km (Walla Cars 01/2023 importer service-cost article).",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבחן ב-Euro NCAP — המבחן האחרון של אלנטרה ב-Euro NCAP הוא מ-2001 (חיפוש ב-euroncap.com, 05.12.2026)"
+        }
       },
       "CN7": {
         "issues": [
@@ -1019,7 +1036,11 @@
               "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_יונדאי_אלנטרה_במבחן_ארוך_טווח/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבחן ב-Euro NCAP — המבחן האחרון של אלנטרה ב-Euro NCAP הוא מ-2001 (חיפוש ב-euroncap.com, 05.12.2026)"
+        }
       },
       "MD": {
         "issues": [
@@ -1097,8 +1118,25 @@
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (adds air filter + spark plugs) incl. labour and VAT (page last updated 08/2020; 2020 prices). Interval: Hyundai Israel yearly or every 15,000 km (Walla Cars 01/2023 importer service-cost article).",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבחן ב-Euro NCAP — המבחן האחרון של אלנטרה ב-Euro NCAP הוא מ-2001 (חיפוש ב-euroncap.com, 05.12.2026)"
+        }
       }
     },
     "kona": {
@@ -1611,6 +1649,19 @@
             "scope": "1.6",
             "source": {
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (adds air filter + spark plugs) incl. labour and VAT (page last updated 08/2020; 2020 prices). Interval: Hyundai Israel yearly or every 15,000 km (Walla Cars 01/2023 importer service-cost article).",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
@@ -2966,6 +3017,19 @@
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (large adds air filter + original spark plugs) incl. labour and VAT; page last updated 18.08.2020 (2020 prices). Interval yearly / 15,000 km per Hyundai Israel.",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
           }
         ]
       }
@@ -3023,6 +3087,19 @@
             "scope": "1.6 בנזין",
             "source": {
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (large adds air filter + original spark plugs) incl. labour and VAT; page last updated 18.08.2020 (2020 prices). Interval yearly / 15,000 km per Hyundai Israel.",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
@@ -3110,6 +3187,19 @@
             "scope": "1.6",
             "source": {
               "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (large adds air filter + original spark plugs) incl. labour and VAT; page last updated 18.08.2020 (2020 prices). Interval yearly / 15,000 km per Hyundai Israel.",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
