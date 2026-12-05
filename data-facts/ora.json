@@ -1,6 +1,6 @@
 {
   "make": "ora",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "03": {
       "ES11": {
@@ -160,6 +160,22 @@
             "source": {
               "title": "Híbridos y Eléctricos — prueba GWM ORA 5 HEV (23.9.2026): luces solo por menú, regeneración solo por pantalla",
               "url": "https://www.hibridosyelectricos.com/coches/pruebas-coches/22350-223-cv-51-l-100-km-probamos-gwm-ora-5-sorprendente-suv-hibrido-mas-barato-dacia-duster_89429_102.html"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר טיפול קבוע באוסטרליה, מומר לשקלים לייחוס בלבד): כ-₪417 לטיפול, פעם בשנה או 15,000 ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              417,
+              417
+            ],
+            "source": {
+              "title": "CarsGuide Australia (09.07.2026) — GWM Ora 5 review: seven years capped-price servicing, AUD 195 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.carsguide.com.au/ev/gwm-ora-5-102108"
             }
           }
         ]

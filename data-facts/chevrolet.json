@@ -1122,7 +1122,23 @@
         "ncap": {
           "stars": null,
           "note": "לא נבדק ב-Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪518 לטיפול רגיל ועד כ-₪1,669 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              518,
+              1669
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Traverse 2007–2015 and 2016–2017 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 580 (10,000 km) to AED 1,867 (80,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/traverse/"
+            }
+          }
+        ]
       },
       "Gen2": {
         "issues": [
@@ -1170,7 +1186,23 @@
             "title": "cartube (05.11.2017) — שברולט טראוורס 2018 החדש בישראל",
             "url": "https://www.cartube.co.il/חדשות-רכב/שברולט-טראוורס-2018-החדש-בישראל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪541 לטיפול רגיל ועד כ-₪1,148 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              541,
+              1148
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Traverse 2018–2023 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 605 (10,000 km) to AED 1,284 (70,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/traverse/"
+            }
+          }
+        ]
       },
       "Gen3": {
         "issues": [
@@ -1218,7 +1250,23 @@
             "title": "icar (20.11.2024) — שברולט טראוורס דור שלישי בישראל: מחירים",
             "url": "https://www.icar.co.il/חדשות_רכב/skfv007cf1l/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪858 לטיפול רגיל ועד כ-₪1,329 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              858,
+              1329
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Traverse 2024–2025 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 960 (most visits) to AED 1,487 (70,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/traverse/"
+            }
+          }
+        ]
       }
     },
     "tahoe": {
@@ -1259,7 +1307,23 @@
         "ncap": {
           "stars": null,
           "note": "לא נבדק ב-Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪550 לטיפול רגיל ועד כ-₪2,286 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              550,
+              2286
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Tahoe 2007–2014 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 615 (10,000 km) to AED 2,558 (60,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/tahoe/"
+            }
+          }
+        ]
       },
       "K2XX": {
         "issues": [
@@ -1315,7 +1379,23 @@
         "ncap": {
           "stars": null,
           "note": "לא נבדק ב-Euro NCAP"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪742 לטיפול רגיל ועד כ-₪1,835 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              742,
+              1835
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Tahoe 2015–2020 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 830 (10,000 km) to AED 2,053 (80,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/tahoe/"
+            }
+          }
+        ]
       },
       "T1XX": {
         "issues": [
@@ -1363,7 +1443,23 @@
             "title": "auto.co.il (30.06.2025) — שברולט טאהו בארץ – המחיר החל מ-780,000 שקלים",
             "url": "https://www.auto.co.il/articles/car-news/local-news/138285/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכן שברולט באיחוד האמירויות (מחיר זר מומר לשקלים, לייחוס בלבד): כ-₪1,181 לטיפול רגיל ועד כ-₪2,440 לטיפול הגדול, כל 10,000 ק״מ או שנה. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              1181,
+              2440
+            ],
+            "source": {
+              "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Tahoe 2021–2025 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 1,321 (10,000 km) to AED 2,730 (70,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/tahoe/"
+            }
+          }
+        ]
       }
     }
   }

@@ -2768,7 +2768,36 @@
             "title": "auto.co.il (18.10.2016) — חידושים במרצדס: ה-GLC קופה בארץ, וגם C קבריו",
             "url": "https://www.auto.co.il/articles/car-news/127900/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך מורשה (מחיר בריטי מומר לשקלים, לייחוס בלבד): טיפול קטן כ-₪1,081–1,122, טיפול גדול כ-₪1,496–1,538, לסירוגין פעם בשנה או כ-25,000 ק״מ. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1081,
+              1538
+            ],
+            "source": {
+              "title": "Auto Express (18.11.2020) — Used Mercedes GLC Mk1 (2015–2022) buyer's guide (GLC SUV; the coupé shares its engines, not named separately): service every 12 months/15,500 miles, alternating minor £260–270 / major £360–370; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/glc/107982/used-mercedes-glc-mk1-2015-2022-buyers-guide-still-expensive-buy-and-run"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ההילוכים האוטומטית (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              1496,
+              1579
+            ],
+            "source": {
+              "title": "Auto Express (18.11.2020) — Used Mercedes GLC Mk1 (2015–2022) buyer's guide: fresh gearbox filter and oil every five years £360–380; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mercedes/glc/107982/used-mercedes-glc-mk1-2015-2022-buyers-guide-still-expensive-buy-and-run"
+            }
+          }
+        ]
       },
       "C254": {
         "engines": [
