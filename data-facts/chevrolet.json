@@ -1094,7 +1094,35 @@
             "title": "מלכת הכביש — שברולט בלייזר EV בישראל (עד 455 ק\"מ) ב-389,990 ש\"ח",
             "url": "https://www.queenoftheroad.co.il/?p=84752"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חשמלי: סבב צמיגים ובדיקה כללית) — מחיר משוער בסוכנות בארה״ב, מומר לשקלים, לייחוס בלבד: כ-₪250–460 לביקור, כל 12 אלף ק\"מ. מחיר היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "costIls": [
+              247,
+              463
+            ],
+            "source": {
+              "title": "Recharged (US used-EV marketplace guide, viewed 05.12.2026) — Chevy Blazer EV maintenance schedule: tire rotation + multi-point inspection about every 7,500 miles, rough US estimate $80–150; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://recharged.com/articles/chevy-blazer-ev-maintenance-schedule/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים (מחיר משוער בארה״ב, מומר לשקלים): כ-₪460–770, בערך כל 5 שנים",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              463,
+              771
+            ],
+            "source": {
+              "title": "Recharged (US used-EV marketplace guide, viewed 05.12.2026) — Chevy Blazer EV: brake fluid flush around 5 years, rough US estimate $150–250; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://recharged.com/articles/chevy-blazer-ev-maintenance-schedule/"
+            }
+          }
+        ]
       }
     },
     "traverse": {

@@ -1038,6 +1038,65 @@
               "url": "https://www.spritmonitor.de/en/overview/17-Ford/567-Mustang.html?fueltype=2&vehicletype=1&constyear_s=2011&constyear_e=2015&power_s=308&power_e=318&gearing=1"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן במוסך בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪185–295 ב-V6 וכ-₪245–400 ב-V8, כל 12 אלף ק\"מ (8,000 ק\"מ בנסיעה קשה). מחיר מוסך בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              185,
+              401
+            ],
+            "scope": "דגמי 2011–2014",
+            "source": {
+              "title": "AmericanMuscle (US parts retailer) — The Complete 2011–2014 Ford Mustang Maintenance Guide, 2026 US shop prices incl. labour: oil and filter every 5,000–7,500 miles, V6 $60–95, V8 $80–130; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.americanmuscle.com/2011-2014-ford-mustang-maintenance-guide.html"
+            }
+          },
+          {
+            "he": "החלפת סט מצתים (במוסך בארה״ב, מומר לשקלים): כ-₪460–925, כל 100–160 אלף ק\"מ",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              463,
+              925
+            ],
+            "scope": "דגמי 2011–2014",
+            "source": {
+              "title": "AmericanMuscle (US parts retailer) — The Complete 2011–2014 Ford Mustang Maintenance Guide, 2026 US shop prices incl. labour: spark plugs (set) every 60,000–100,000 miles, $150–300; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.americanmuscle.com/2011-2014-ford-mustang-maintenance-guide.html"
+            }
+          },
+          {
+            "he": "החלפת שמן תיבה אוטומטית (במוסך בארה״ב, מומר לשקלים): כ-₪540–1,080, כל 50–100 אלף ק\"מ",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              540,
+              1079
+            ],
+            "scope": "תיבה אוטומטית, דגמי 2011–2014",
+            "source": {
+              "title": "AmericanMuscle (US parts retailer) — The Complete 2011–2014 Ford Mustang Maintenance Guide, 2026 US shop prices incl. labour: automatic transmission fluid every 30,000–60,000 miles, $175–350; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.americanmuscle.com/2011-2014-ford-mustang-maintenance-guide.html"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (במוסך בארה״ב, מומר לשקלים): כ-₪310–540, כל 80–160 אלף ק\"מ",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "costIls": [
+              308,
+              540
+            ],
+            "scope": "דגמי 2011–2014",
+            "source": {
+              "title": "AmericanMuscle (US parts retailer) — The Complete 2011–2014 Ford Mustang Maintenance Guide, 2026 US shop prices incl. labour: coolant flush every 50,000–100,000 miles, $100–175 (body text: first change at 100,000 miles); FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.americanmuscle.com/2011-2014-ford-mustang-maintenance-guide.html"
+            }
+          }
         ]
       },
       "S650": {
