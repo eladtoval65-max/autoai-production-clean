@@ -419,7 +419,22 @@
             "title": "cartube — שברולט טראקס החדש 2023 בישראל, מחיר 150,990 שקל",
             "url": "https://www.cartube.co.il/חדשות-רכב/שברולט-טראקס-החדש-2023-בישראל-מחיר-150990-שקל"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן סינתטי ומסנן בסוכנות שברולט בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪210–400 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "costIls": [
+              213,
+              397
+            ],
+            "source": {
+              "title": "Coggin Chevrolet (US dealer, viewed 05.12.2026) — 2024 Chevrolet Trax oil change: typical synthetic service $69–129; many modern cars 7,500–10,000 miles per oil change (follow the oil-life monitor); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.cogginchevrolet.com/2024-chevrolet-trax-oil-change.htm"
+            }
+          }
+        ]
       }
     },
     "malibu": {
@@ -943,7 +958,23 @@
             "title": "icar – מול פורד ריינג'ר ראפטור: שברולט מנחיתה בישראל טנדר אקשן",
             "url": "https://icar.co.il/news/ryncbgoh0"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן סינתטי ומסנן בסוכנות שברולט בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪240–400 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              243,
+              397
+            ],
+            "source": {
+              "title": "Coggin Chevrolet (US dealer, viewed 05.12.2026) — 2024 Chevrolet Colorado oil change: about $79–129 for a full synthetic oil and filter change; 7,500–10,000 miles under normal driving, annual change often advised; FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.cogginchevrolet.com/2024-chevrolet-colorado-oil-change.htm"
+            }
+          }
+        ]
       }
     },
     "orlando": {

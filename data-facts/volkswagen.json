@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "golf": {
       "Mk7": {
@@ -1287,7 +1287,23 @@
           "stars": 5,
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/vw-passat---euro-ncap-2024-results---5-stars/s/69ed0691-3d98-4510-8eef-3f8ab8e95224"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא במוסך רשת עצמאי בבריטניה (מנוע 1.4–2.0 ליטר, מחיר התחלתי, מומר לשקלים, לייחוס בלבד): כ-₪1,130 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1130,
+              1130
+            ],
+            "source": {
+              "title": "Kwik Fit UK (independent chain, not VW; viewed 05.12.2026) — VW Passat Full Service, 1401–2000cc engines, from £271.95 (annually or every 12,000 miles); no model years stated; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/volkswagen/passat"
+            }
+          }
+        ]
       }
     },
     "jetta": {

@@ -1,6 +1,6 @@
 {
   "make": "genesis",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "g80": {
       "RG3": {
@@ -59,7 +59,23 @@
             "title": "auto.co.il — ג'נסיס G80 2021 החדשה בישראל, החל מ-385,000 שקלים (24.2.2021)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/134294/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן בסוכנות ג'נסיס בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪700–820 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              696,
+              816
+            ],
+            "source": {
+              "title": "Kelley Blue Book (viewed 05.12.2026) — 2021 Genesis G80 oil change, fair repair range at a dealer (Dallas TX 75201) $226–265 incl. parts and labour; US price used as a proxy for the routine service (oil + filter + inspection); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026); interval 12 months/10,000 km per Genesis Canada service maintenance schedules",
+              "url": "https://www.kbb.com/genesis/g80/2021/oil-change/"
+            }
+          }
+        ]
       }
     },
     "gv80": {
@@ -119,7 +135,23 @@
             "title": "auto.co.il — ג'נסיס GV80 2021 החדש בישראל, החל מ-499,000 שקלים (23.2.2021)",
             "url": "https://www.auto.co.il/articles/car-news/local-news/134293/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן בסוכנות ג'נסיס בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪730–860 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              727,
+              856
+            ],
+            "source": {
+              "title": "Kelley Blue Book (viewed 05.12.2026) — 2021 Genesis GV80 oil change, fair repair range at a dealer (Dallas TX 75201) $236–278 incl. parts and labour; US price used as a proxy for the routine service (oil + filter + inspection); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026); interval 12 months/10,000 km per Genesis Canada service maintenance schedules",
+              "url": "https://www.kbb.com/genesis/gv80/2021/oil-change/"
+            }
+          }
+        ]
       }
     },
     "gv70": {
@@ -336,6 +368,21 @@
               "url": "https://blog.consumerguide.com/test-drive-2017-genesis-g90-5-0-ultinate/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן בסוכנות ג'נסיס בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪700–820 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              699,
+              819
+            ],
+            "source": {
+              "title": "Kelley Blue Book (viewed 05.12.2026) — 2020 Genesis G90 oil change, fair repair range at a dealer (Dallas TX 75201) $227–266 incl. parts and labour; US price used as a proxy for the routine service (oil + filter + inspection); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.kbb.com/genesis/g90/2020/oil-change/"
+            }
+          }
         ]
       },
       "Gen2": {
@@ -398,6 +445,22 @@
               "url": "https://blog.consumerguide.com/test-drive-2023-genesis-g90/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן בסוכנות ג'נסיס בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪480–580 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              480,
+              579
+            ],
+            "source": {
+              "title": "Kelley Blue Book (viewed 05.12.2026) — 2024 Genesis G90 oil change, fair repair range at a dealer (Dallas TX 75201) $156–188 incl. parts and labour; US price used as a proxy for the routine service (oil + filter + inspection); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026); interval 12 months/10,000 km per Genesis Canada service maintenance schedules (G90 3.5T)",
+              "url": "https://www.kbb.com/genesis/g90/2024/oil-change/"
+            }
+          }
         ]
       }
     },
@@ -450,7 +513,23 @@
             "title": "auto.co.il — ג'נסיס GV80 קופה בישראל",
             "url": "https://www.auto.co.il/articles/car-news/local-news/137621/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (החלפת שמן ומסנן בסוכנות ג'נסיס בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪620–730 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              616,
+              733
+            ],
+            "source": {
+              "title": "Kelley Blue Book (viewed 05.12.2026) — 2025 Genesis GV80 Coupe oil change, fair repair range at a dealer (Dallas TX 75201) $200–238 incl. parts and labour; US price used as a proxy for the routine service (oil + filter + inspection); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026); interval 12 months/10,000 km per Genesis Canada service maintenance schedules (GV80)",
+              "url": "https://www.kbb.com/genesis/gv80-coupe/2025/oil-change/"
+            }
+          }
+        ]
       }
     }
   }
