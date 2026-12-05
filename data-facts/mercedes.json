@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "c-class": {
       "W204": {
@@ -2691,6 +2691,139 @@
             "url": "https://www.cartube.co.il/מחירון-רכב-חדש/49-מרצדס/490-מרצדס-c-קלאס-eq/5825-400-4matic-eq-icon"
           }
         }
+      }
+    },
+    "glc-coupe": {
+      "C253": {
+        "issues": [
+          {
+            "he": "רעידות/\"קפיצות\" של הצמיגים הקדמיים ונקישות בפנייה איטית עם הגה מסובב עד הסוף, ושחיקה מהירה של שולי הצמיגים הקדמיים. מרצדס בריטניה הגדירה זאת כבעיית נוחות. בבדיקה: לסובב הגה עד הסוף בחניה ולבדוק שחיקת צמיגים קדמיים.",
+            "level": "manufacturer",
+            "source": {
+              "title": "AustralianCar.Reviews — Recalls & known faults: Mercedes-Benz C253 GLC Coupe (front-end judder / tyre skip, Mercedes-Benz UK statement)",
+              "url": "https://australiancar.reviews/?p=47416"
+            }
+          },
+          {
+            "he": "קריאת שירות: ברגי צינורות השמן של הטורבו לא הודקו כראוי — דליפת שמן וסכנת שריפה ליד חלקים חמים. בבדיקה: לוודא שהקריאה בוצעה ולחפש סימני שמן סביב הטורבו.",
+            "level": "recall",
+            "scope": "2019–2020 (אוסטרליה RC2807)",
+            "source": {
+              "title": "AustralianCar.Reviews — Recalls: Mercedes-Benz C253 GLC Coupe (RC2807 turbocharger oil line screws, Aug 2020)",
+              "url": "https://australiancar.reviews/?p=47416"
+            }
+          },
+          {
+            "he": "קריאת שירות: רתמת חשמל של יחידת ההגה עלולה להינזק ולחדור אליה לחות — אובדן סיוע ההגה החשמלי וסכנת שריפה. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "2020–2021 (אוסטרליה RC2841)",
+            "source": {
+              "title": "AustralianCar.Reviews — Recalls: Mercedes-Benz C253 GLC Coupe (RC2841 steering control unit harness, Apr 2021)",
+              "url": "https://australiancar.reviews/?p=47416"
+            }
+          },
+          {
+            "he": "קריאת שירות (דיזל): נוזל קירור עלול לדלוף למעגל הוואקום — התחממות רכיבים וסכנת שריפה. בבדיקה: לוודא שהקריאה בוצעה ולבדוק שמפלס נוזל הקירור יציב.",
+            "level": "recall",
+            "scope": "דיזל OM654, 2017–2021 (אוסטרליה RC2978)",
+            "source": {
+              "title": "AustralianCar.Reviews — Recalls: Mercedes-Benz C253 GLC Coupe (RC2978 coolant into vacuum circuit, Jan 2022)",
+              "url": "https://australiancar.reviews/?p=47416"
+            }
+          },
+          {
+            "he": "קריאת שירות (פלאג-אין 300e): חיווט תיבת ההילוכים עלול לגעת בגל ההנעה הקדמי — אובדן הנעה פתאומי. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "GLC 300e קופה, 2020–2022 (אוסטרליה RC3061)",
+            "source": {
+              "title": "AustralianCar.Reviews — Recalls: Mercedes-Benz C253 GLC Coupe (RC3061 GLC 300e transmission wiring, Aug 2022)",
+              "url": "https://australiancar.reviews/?p=47416"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "GLC 250 — 2.0 טורבו בנזין 4MATIC",
+            "pt": "petrol",
+            "hp": 211,
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLC 250 Coupé 4MATIC (211 PS): user-reported average 10.0 l/100 km (335 reports)",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLC-Klasse/GLC-250/glc-250-coupe-4matic-204-x_44981/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2015,
+          "url": "https://www.euroncap.com/en/results/mercedes-benz/glc/21987",
+          "note": "דירוג ה-GLC מ-2015 חל לפי Euro NCAP גם על GLC קופה"
+        },
+        "launchPrice": {
+          "ils": 450000,
+          "year": 2016,
+          "note": "GLC 250 AMG, 211 כ\"ס (גרסת בסיס הוערכה בכתבה בכ-410,000)",
+          "source": {
+            "title": "auto.co.il (18.10.2016) — חידושים במרצדס: ה-GLC קופה בארץ, וגם C קבריו",
+            "url": "https://www.auto.co.il/articles/car-news/127900/"
+          }
+        }
+      },
+      "C254": {
+        "engines": [
+          {
+            "name": "GLC 200 קופה — 2.0 טורבו בנזין מיילד-היברידי",
+            "pt": "mhev",
+            "hp": 204,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Mercedes GLC C254/X254 real-world consumption: 2.0 200 204 KM coupe 8.8 l/100km (7 reports)",
+              "url": "https://www.autocentrum.pl/spalanie/mercedes/glc/c254x254/"
+            }
+          },
+          {
+            "name": "GLC 300 קופה — 2.0 טורבו בנזין מיילד-היברידי",
+            "pt": "mhev",
+            "hp": 258,
+            "cons": 9.5,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Mercedes GLC C254/X254 real-world consumption: 2.0 300 258 KM coupe 9.5 l/100km (3 reports only)",
+              "url": "https://www.autocentrum.pl/spalanie/mercedes/glc/c254x254/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק — דירוג ה-GLC מ-2022 מפרט רק גרסאות SUV, ו-ANCAP ציינה שהדירוג אינו חל על הקופה"
+        },
+        "launchPrice": {
+          "ils": 489900,
+          "year": 2024,
+          "note": "GLC 200 4MATIC Premium, 204 כ\"ס; GLC 300 ‏499,900; GLC 300e פלאג-אין 569,900",
+          "source": {
+            "title": "cartube (06.03.2024) — מרצדס GLC קופה החדש 2024 בישראל, מחיר 489,900 שקל",
+            "url": "https://www.cartube.co.il/חדשות-רכב/מרצדס-glc-קופה-החדש-2024-בישראל-מחיר-489900-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילות טיפולים של היבואן האוסטרלי, ממוצע לשנה; מחיר מומר לשקלים לייחוס בלבד — מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2222,
+              2776
+            ],
+            "source": {
+              "title": "CarExpert Australia (06.12.2023) — 2024 Mercedes-Benz GLC Coupe review: servicing every 12 months/25,000 km; prepaid packages 3 years AUD 3,100 (≈1,033/yr) to 5 years AUD 6,455 (≈1,291/yr); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2024-mercedes-benz-glc-coupe-review"
+            }
+          }
+        ]
       }
     }
   }

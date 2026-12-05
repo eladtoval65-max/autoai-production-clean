@@ -1,7 +1,220 @@
 {
   "make": "porsche",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "models": {
+    "718": {
+      "981": {
+        "issues": [
+          {
+            "he": "במנועי הזרקה ישירה (3.4 ו-3.8; ה-2.7 הבסיסי עם הזרקה רגילה): הצטברות פחמן בשסתומי היניקה, דילול שמן בדלק, שחיקת מובילי שסתומים ומשאבת דלק בלחץ גבוה. בבדיקה: היסטוריית טיפולים מלאה ובדיקת מומחה.",
+            "level": "widely_reported",
+            "scope": "Cayman S / GTS / GT4",
+            "source": {
+              "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) PH Used Buying Guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          },
+          {
+            "he": "תותבי דוושת הבלם נוטים להיתקע — נורות הבלם ונורית PSM נדלקות יחד, והבלמים עלולים להתחמם אם לא מטפלים. בבדיקה: לוודא שאין נוריות אזהרה ושהדוושה חוזרת חלק.",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) PH Used Buying Guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          },
+          {
+            "he": "ברכבים עם מתלים אדפטיביים (PASM) הבולמים עלולים לדלוף. בבדיקה: בדיקה על מעלית לסימני שמן על הבולמים; אפשרות לתיקון קילומטראז' — לבקש סריקת מחשב (PIWIS).",
+            "level": "widely_reported",
+            "scope": "PASM",
+            "source": {
+              "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) PH Used Buying Guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.7 שישה צילינדרים בוקסר (Cayman)",
+            "pt": "petrol",
+            "hp": 275,
+            "cons": 10.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayman 2.7 (981, 2012–2015, 275 PS): site's stored practical consumption ('Praxisverbrauch') 10.8 l/100 km",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayman/981-Cayman/cayman-2-7-981_37086.html"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 540000,
+          "year": 2013,
+          "note": "קאיימן 2.7, 275 כ\"ס (מחיר פתיחה לדור)",
+          "source": {
+            "title": "cartube (08.05.2013) — פורשה קאיימן החדשה בישראל – מחיר החל מ-540,000 שקל",
+            "url": "https://www.cartube.co.il/חדשות-רכב/פורשה-קאיימן-החדשה-בישראל-–-מחיר-החל-מ-540,000-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך מומחה פורשה (לא יבואן): טיפול קטן כ-₪1,250, גדול כ-₪1,660 (בלי מצתים), כל שנתיים או 32 אלף ק\"מ לסירוגין. מחיר בריטי מומר לשקלים, לייחוס בלבד.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              1247,
+              1662
+            ],
+            "source": {
+              "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) used buying guide: official interval 2 years/20,000 miles; independent minor service ~£300, major ~£400 (excl. plugs); FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          },
+          {
+            "he": "החלפת בולם PASM (לגלגל אחד)",
+            "kind": "risk",
+            "costIls": [
+              2494,
+              2494
+            ],
+            "scope": "PASM",
+            "source": {
+              "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) used buying guide: PASM damper about £600 per corner; FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          }
+        ]
+      },
+      "987": {
+        "issues": [
+          {
+            "he": "שריטות בדפנות הצילינדרים (bore scoring) — נפוץ בעיקר במנועים שלפני 2007, אבל הופיע גם במנועים מאוחרים יותר. בבדיקה: עשן מוגזם בהתנעה קרה וצריכת שמן גבוהה מהרגיל; מומלץ בדיקת בורוסקופ אצל מומחה פורשה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (01.10.2020) — Porsche Cayman (987) PH Used Buying Guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-987--ph-used-buying-guide/28004"
+            }
+          },
+          {
+            "he": "הרדיאטורים ומעבי המזגן שמאחורי פתחי האוויר הקדמיים נוטים להיפגע מאבנים, להיסתם בלכלוך ולהחליד — חשוב במיוחד בקיץ הישראלי. בבדיקה: להסתכל דרך הפתחים הקדמיים ולבדוק קירור תקין של המזגן.",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (01.10.2020) — Porsche Cayman (987) PH Used Buying Guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-987--ph-used-buying-guide/28004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.9 שישה צילינדרים בוקסר (Cayman)",
+            "pt": "petrol",
+            "hp": 265,
+            "cons": 11.4,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayman 2.9 (987, 2009–2012, 265 PS): user-reported average 11.4 l/100 km (573 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayman/987-Cayman/cayman-2-9-987_31040/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        }
+      },
+      "982 (718)": {
+        "issues": [
+          {
+            "he": "קריאות שירות לכריות האוויר: חיישני כריות אוויר פגומים (מרץ 2019) ויחידות בקרת כריות אוויר בעייתיות (אוגוסט 2019). בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאות בוצעו.",
+            "level": "recall",
+            "scope": "שנתונים 2016–2019",
+            "source": {
+              "title": "Auto Express (19.05.2020) — Used Porsche 718 Cayman review: four recalls (airbag sensors 03.2019, airbag control units 08.2019)",
+              "url": "https://www.autoexpress.co.uk/porsche/cayman/352314/used-porsche-718-cayman-review"
+            }
+          },
+          {
+            "he": "חריקות, רעשים ונקישות בתא הנוסעים מדווחים אצל חלק מהבעלים. בבדיקה: נסיעת מבחן בכביש משובש.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Express (19.05.2020) — Used Porsche 718 Cayman review",
+              "url": "https://www.autoexpress.co.uk/porsche/cayman/352314/used-porsche-718-cayman-review"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 טורבו ארבעה צילינדרים בוקסר (718 Cayman)",
+            "pt": "petrol",
+            "hp": 300,
+            "cons": 10.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche 718 Cayman 2.0 (982, 299 PS): user-reported average 10.5 l/100 km (2,034 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayman/718-Cayman/718-cayman-2-0-982_44907/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 442000,
+          "year": 2016,
+          "note": "718 קאיימן 2.0 טורבו, 300 כ\"ס, ידני; 718 קאיימן S ‏549,000; PDK בתוספת 26,000",
+          "source": {
+            "title": "icar (27.04.2016) — פורשה 718 קאיימן בישראל. החל מ-442,000 שקל",
+            "url": "https://www.icar.co.il/חדשות_רכב/פורשה_718_קאיימן_בישראל._החל_מ-442,000_שקל/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי אצל סוכנות פורשה (בריטניה): קטן כ-₪2,600, גדול כ-₪4,050, כל שנתיים או 32 אלף ק\"מ. מחיר בריטי מומר לשקלים, לייחוס בלבד — מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              2598,
+              4052
+            ],
+            "source": {
+              "title": "Auto Express (19.05.2020) — Used Porsche 718 Cayman review: service every 2 years/20,000 miles, dealer minor £625 / major £975; FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/cayman/352314/used-porsche-718-cayman-review"
+            }
+          },
+          {
+            "he": "טיפול ביניים כל 6 שנים (כולל החלפת רצועת אביזרים; אין רצועת תזמון)",
+            "kind": "scheduled",
+            "intervalYears": 6,
+            "costIls": [
+              3221,
+              3221
+            ],
+            "source": {
+              "title": "Auto Express (19.05.2020) — Used Porsche 718 Cayman review: intermediate service every six years £775 incl. auxiliary drive belt, no cambelt; FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/cayman/352314/used-porsche-718-cayman-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              395,
+              499
+            ],
+            "source": {
+              "title": "Auto Express (19.05.2020) — Used Porsche 718 Cayman review: brake fluid every two years £95–120; FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/porsche/cayman/352314/used-porsche-718-cayman-review"
+            }
+          }
+        ]
+      }
+    },
     "911": {
       "991": {
         "issues": [

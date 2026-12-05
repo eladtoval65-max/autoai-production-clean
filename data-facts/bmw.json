@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "models": {
     "3-series": {
       "E90": {
@@ -3027,6 +3027,149 @@
             "url": "https://www.carzone.co.il/news/2026-במוו-iX5-החדשה-מחיר-החל-מ-759900-שח"
           }
         }
+      }
+    },
+    "ix1": {
+      "U11": {
+        "issues": [
+          {
+            "he": "קריאת שירות: תקלה במערכת הבלמים המשולבת (IB) עלולה לגרום לאובדן פתאומי של סיוע הבלימה ההידראולי ולכיבוי ABS ו-DSC — צריך ללחוץ חזק יותר על הדוושה ומרחק הבלימה גדל. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "ייצור 9.6.2022–27.1.2024 (RAPEX A12/00996/24)",
+            "source": {
+              "title": "car-recalls.eu — BMW iX1 (2022–2024) brakes failure, integrated braking system (Rapex 17/2024, A12/00996/24)",
+              "url": "https://car-recalls.eu/recall/bmw-ix1-2022-2024-brakes-failure/amp/"
+            }
+          },
+          {
+            "he": "קריאת שירות: פגם ייצור עלול לגרום לגל ההנעה הקדמי להשתחרר מיחידת ההנעה החשמלית — אובדן הנעה פתאומי. בבדיקה: לוודא ששתי הקריאות (שמאל וימין) בוצעו.",
+            "level": "recall",
+            "scope": "iX1 xDrive30, 2022–2023 (אוסטרליה REC-005745 / REC-005746) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "CarExpert — BMW iX1 recalled (front drive shafts may detach, REC-005745/REC-005746, 09.08.2023)",
+              "url": "https://carexpert.com.au/car-news/bmw-ix1-recalled"
+            }
+          },
+          {
+            "he": "קריאת שירות: חיישן בחגורות הבטיחות החיצוניות בשורה השנייה עלול להיפגם בהרכבה, והחגורה לא תינעל בבלימה חזקה או בהתהפכות. התיקון: החלפת החגורות. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "iX1 xDrive / X1 xDrive (קמפיין פיני מ-14.10.2025)",
+            "source": {
+              "title": "Traficom (Finland) recall 18213 — BMW U10 iX2 xDrive / U11 iX1 xDrive, X1 xDrive: rear outer seat belt CS-sensor (14.10.2025)",
+              "url": "https://takaisinkutsut.traficom.fi/recall/18213"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "חשמלי 64.7 קוט\"ש, הנעה קדמית (eDrive20)",
+            "pt": "ev",
+            "hp": 204,
+            "cons": 16.6,
+            "unit": "kWh",
+            "source": {
+              "title": "EV Database — BMW iX1 eDrive20 (MY23-25): EVDB real range consumption 166 Wh/km",
+              "url": "https://ev-database.org/car/1996/BMW-iX1-eDrive20"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2022,
+          "url": "https://www.euroncap.com/en/results/bmw/x1/47128",
+          "note": "דירוג ה-X1 מ-2022 חל גם על iX1 החשמלי"
+        },
+        "launchPrice": {
+          "ils": 329000,
+          "year": 2022,
+          "note": "xDrive30 X-Line, 313 כ\"ס; M Sport ‏349,000. גרסת eDrive20 נוספה במרץ 2024 מ-345,000",
+          "source": {
+            "title": "auto.co.il (30.11.2022) — דלק מוטורס פותחת מכירות מוקדמות של ב.מ.וו iX1",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/135630/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים של היבואן האוסטרלי ל-6 שנים, ממוצע לשנה; מחיר מומר לשקלים לייחוס בלבד — מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              806,
+              806
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive: iX1 AUD 2,250 for 6 years/unlimited km (≈ AUD 375 per year; condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.carsguide.com.au/luxury/advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      }
+    },
+    "ix2": {
+      "U10": {
+        "issues": [
+          {
+            "he": "קריאת שירות: ציר חלול במנוע הסרוו של מערכת הבלמים לא רותך כראוי ועלול להישבר בבלימה חזקה — ירידה בכוח הבלימה, אובדן סיוע ABS/DSC ומרחק בלימה ארוך יותר. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "ייצור 6.7.2022–13.11.2024 (RAPEX SR/00053/25, קוד BMW 0034940200)",
+            "source": {
+              "title": "car-recalls.eu — BMW iX2 (2022–2024) brakes: servomotor hollow shaft weld (Rapex 2/2025, SR/00053/25)",
+              "url": "https://car-recalls.eu/recall/bmw-ix2-2022-2024-brakes-accident/"
+            }
+          },
+          {
+            "he": "קריאת שירות: חיישן בחגורות הבטיחות החיצוניות בשורה השנייה עלול להיפגם בהרכבה, והחגורה לא תינעל בבלימה חזקה או בהתהפכות. התיקון: החלפת החגורות. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "iX2 xDrive (קמפיין פיני מ-14.10.2025)",
+            "source": {
+              "title": "Traficom (Finland) recall 18213 — BMW U10 iX2 xDrive / U11 iX1 xDrive: rear outer seat belt CS-sensor (14.10.2025)",
+              "url": "https://takaisinkutsut.traficom.fi/recall/18213"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "חשמלי 64.7 קוט\"ש, הנעה קדמית (eDrive20)",
+            "pt": "ev",
+            "hp": 204,
+            "cons": 16.4,
+            "unit": "kWh",
+            "source": {
+              "title": "EV Database — BMW iX2 eDrive20 (MY23-25): EVDB real range consumption 164 Wh/km",
+              "url": "https://ev-database.org/car/2097/BMW-iX2-eDrive20"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2022,
+          "url": "https://www.euroncap.com/en/results/bmw/x2/51929",
+          "note": "דירוג ה-X2 (על בסיס ה-X1, 2022); הדף לא מציין במפורש את iX2 החשמלי"
+        },
+        "launchPrice": {
+          "ils": 360000,
+          "year": 2024,
+          "note": "eDrive20 M Design, 204 כ\"ס; גרסה עליונה 390,000",
+          "source": {
+            "title": "auto.co.il (11.05.2024) — ב.מ.וו X2 ו-iX2 החדשות בישראל: מחירים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/137095/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים של היבואן האוסטרלי ל-6 שנים, ממוצע לשנה; מחיר מומר לשקלים לייחוס בלבד — מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              806,
+              806
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive: iX2 AUD 2,250 for 6 years/unlimited km (≈ AUD 375 per year; condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.carsguide.com.au/luxury/advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
       }
     }
   }

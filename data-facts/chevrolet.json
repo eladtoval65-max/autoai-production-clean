@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "models": {
     "spark": {
       "M300": {
@@ -1062,6 +1062,306 @@
           "source": {
             "title": "מלכת הכביש — שברולט בלייזר EV בישראל (עד 455 ק\"מ) ב-389,990 ש\"ח",
             "url": "https://www.queenoftheroad.co.il/?p=84752"
+          }
+        }
+      }
+    },
+    "traverse": {
+      "Gen1": {
+        "issues": [
+          {
+            "he": "מתיחת שרשרת התזמון במנוע 3.6 V6 — קודי תקלה P0008 / P0016–P0019, רעש שקשוק בהתנעה קרה וסרק לא יציב. בבדיקה: לסרוק קודי תקלה ולהקשיב להתנעה קרה; תיקון יקר.",
+            "level": "manufacturer",
+            "scope": "3.6 V6, 2009–2014 (GM bulletin 12-06-01-009A)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues by generation (GM bulletin 12-06-01-009A, PIP3423K)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          },
+          {
+            "he": "קריאת שירות: התנגדות גבוהה בחיווט כריות האוויר הצדדיות במושבים עלולה לנטרל את כריות האוויר הצדדיות ואת מותחני החגורות — הודעת Service Air Bag. בבדיקה: לוודא שאין הודעה ושהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "2009–2013 (NHTSA 14V118)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (recall 14V118 seat side-air-bag wiring)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          },
+          {
+            "he": "קריאת שירות: מנפח כרית האוויר של הנהג עלול להתבקע בפתיחה. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "2014–2017 (NHTSA 23V334; 21V782 לחלק מ-2013–2017)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (recall 23V334 driver air bag inflator)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          },
+          {
+            "he": "קריאת שירות: בולמי הדלת האחורית החשמלית עלולים להישחק והדלת הפתוחה עלולה ליפול. בבדיקה: לפתוח את תא המטען ולוודא שהדלת נשארת למעלה.",
+            "level": "recall",
+            "scope": "2009–2012 (NHTSA 15V415)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (recall 15V415 liftgate struts)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.6 V6 בנזין",
+            "pt": "petrol",
+            "hp": 281,
+            "cons": 13.4,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Traverse real-world MPG: 2010–2017 model years 16.9–18.3 mpg (e.g. 2014: 17.6 mpg ≈ 13.4 L/100 km)",
+              "url": "https://fuelly.com/car/chevrolet/traverse/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        }
+      },
+      "Gen2": {
+        "issues": [
+          {
+            "he": "הודעת \"Shift to Park\" מופיעה גם כשהידית כבר ב-P (המתג לא מאותת למחשב) — הרכב לא נכבה כראוי ועלול לרוקן מצבר. התיקון: מחבר גישור ברתמת הידית. בבדיקה: לשאול אם תוקן.",
+            "level": "manufacturer",
+            "scope": "2018–2019 (GM bulletin 19-NA-206)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues by generation (GM bulletin 19-NA-206 'Shift to Park')",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          },
+          {
+            "he": "קריאת שירות: גל ההנעה השמאלי עלול להשתחרר (גלגל שיניים שגוי / טבעת נעילה חסרה) — אובדן הנעה פתאומי או הידרדרות בחניה. בבדיקה: לוודא שהקריאות בוצעו.",
+            "level": "recall",
+            "scope": "2023, 3.6 V6 עם תיבת 9 הילוכים (NHTSA 23V172, 23V042)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (recalls 23V172 / 23V042 half-shaft)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.6 V6 בנזין",
+            "pt": "petrol",
+            "hp": 305,
+            "cons": 11.9,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Traverse real-world MPG: 2018–2023 model years 19.6–20.5 mpg (2019: 19.7 mpg ≈ 11.9 L/100 km)",
+              "url": "https://fuelly.com/car/chevrolet/traverse/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 249900,
+          "year": 2017,
+          "note": "LS הנעה קדמית, 3.6 V6 ‏305 כ\"ס; Premier 4X4 ‏329,900",
+          "source": {
+            "title": "cartube (05.11.2017) — שברולט טראוורס 2018 החדש בישראל",
+            "url": "https://www.cartube.co.il/חדשות-רכב/שברולט-טראוורס-2018-החדש-בישראל"
+          }
+        }
+      },
+      "Gen3": {
+        "issues": [
+          {
+            "he": "מנוע 2.5 טורבו עלול לכבות אחרי התנעה מרחוק או בזמן חימום קר; GM פרסמה עלון מקדים, ובזמן הפרסום טרם שוחרר תיקון. בבדיקה: התנעה קרה וסרק של כמה דקות.",
+            "level": "manufacturer",
+            "scope": "2024–2026 (GM PIP6102, פברואר 2026)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (GM preliminary bulletin PIP6102, 2.5T stalling)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          },
+          {
+            "he": "קריאת שירות: ריתוכים לא מספקים בציר משענת המושב הקדמי — המושב עלול לא לרסן נוסע כראוי בתאונה. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "שנתון 2026 (NHTSA 26V696)",
+            "source": {
+              "title": "CarWhere — Chevrolet Traverse known issues (recall 26V696 front seat recliner welds)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/traverse"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.5 טורבו בנזין",
+            "pt": "petrol",
+            "hp": 315,
+            "cons": 10.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Traverse real-world MPG: 2024 model year 21.7 mpg ≈ 10.8 L/100 km (14 vehicles)",
+              "url": "https://fuelly.com/car/chevrolet/traverse/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 340000,
+          "year": 2024,
+          "note": "גרסת בסיס, 2.5 טורבו 315 כ\"ס; גרסת 4X4 ‏380,000",
+          "source": {
+            "title": "icar (20.11.2024) — שברולט טראוורס דור שלישי בישראל: מחירים",
+            "url": "https://www.icar.co.il/חדשות_רכב/skfv007cf1l/"
+          }
+        }
+      }
+    },
+    "tahoe": {
+      "GMT900": {
+        "issues": [
+          {
+            "he": "צריכת שמן גבוהה במנוע 5.3 V8 (LC9) בגלל טבעות בוכנה — נושא תביעה ייצוגית בארה\"ב. בבדיקה: לשאול על הוספת שמן בין טיפולים ולחפש עשן כחול.",
+            "level": "widely_reported",
+            "scope": "5.3 V8, 2011–2014",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues by generation (Gen IV 5.3L LC9 oil consumption class action)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          },
+          {
+            "he": "קריאת שירות: מנפח כרית האוויר של הנוסע הקדמי (ללא חומר מייבש) עלול להתבקע. בבדיקה: לוודא מול היבואן שהמנפח הוחלף.",
+            "level": "recall",
+            "scope": "NHTSA 21V-050 ו-21V-051–054",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (recall 21V-050 passenger air bag inflator)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "5.3 V8 בנזין",
+            "pt": "petrol",
+            "hp": 320,
+            "cons": 16.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Tahoe real-world MPG: 2010–2014 model years 13.6–14.5 mpg (≈14.2 mpg ≈ 16.6 L/100 km; engine mix not split)",
+              "url": "https://fuelly.com/car/chevrolet/tahoe/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        }
+      },
+      "K2XX": {
+        "issues": [
+          {
+            "he": "קריאת שירות: משאבת הוואקום של המנוע עלולה להיחלש ולגרום לאובדן סיוע הבלימה. התיקון: תכנות מחדש של מחשב הבלמים. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "NHTSA 19V-645, 20V-603",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (recalls 19V-645 / 20V-603 brake vacuum pump)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          },
+          {
+            "he": "כשל במרימי שסתומים של מערכת ניתוק הצילינדרים (AFM/DFM) — תיקוני מרימים וגל זיזים יקרים. בבדיקה: תקתוק מהמנוע, קודי מיספייר (P0300–P0308) והיסטוריית תיקונים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (AFM/DFM lifter failure, Harrison v. GM class action)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          },
+          {
+            "he": "דליפת גז מזגן ממעבה/מצנן משולב — חשוב לאקלים הישראלי. בבדיקה: לבדוק שהמזגן מקרר היטב.",
+            "level": "manufacturer",
+            "scope": "2015–2017 (GM Special Coverage 17336)",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (GM Special Coverage 17336 A/C condenser leak)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          },
+          {
+            "he": "בולמי Magnetic Ride עלולים לדלוף ולהשמיע רעש. בבדיקה: סימני שמן על הבולמים ורעשים במהמורות.",
+            "level": "manufacturer",
+            "scope": "2015–2020 (GM bulletin 18-NA-315)",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (GM bulletin 18-NA-315 Magnetic Ride shocks)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "5.3 V8 בנזין",
+            "pt": "petrol",
+            "hp": 355,
+            "cons": 14.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Tahoe real-world MPG: 2015–2020 model years 15.8–16.4 mpg (≈16.1 mpg ≈ 14.6 L/100 km; engine mix not split)",
+              "url": "https://fuelly.com/car/chevrolet/tahoe/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        }
+      },
+      "T1XX": {
+        "issues": [
+          {
+            "he": "קריאת שירות: פגם בטלטלים/גל הארכובה במנוע 6.2 V8 (L87) — סכנת כשל מנוע. התיקון: בדיקה, ושמן 0W-40 למנועים שעברו; NHTSA בודקת גם כשלים מחוץ לקריאה. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "6.2 V8, מנועים שיוצרו 1.3.2021–31.5.2024 (NHTSA 25V-274)",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (recall 25V-274 6.2L L87 connecting rod/crankshaft)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          },
+          {
+            "he": "קריאת שירות: שסתום בקרה בתיבת 10 ההילוכים עלול לגרום לנעילת הגלגלים האחוריים. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "2022 (NHTSA 26V-085); דיזל 2021 (24V-797)",
+            "source": {
+              "title": "CarWhere — Chevrolet Tahoe known issues (recalls 26V-085 / 24V-797 10-speed rear-wheel lockup)",
+              "url": "https://www.carwhere.com/chevrolet/known-issues/tahoe"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "V8 בנזין (5.3 / 6.2)",
+            "pt": "petrol",
+            "hp": 420,
+            "cons": 14.2,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Tahoe real-world MPG: 2021–2023 model years 16.1–17.5 mpg (≈16.6 mpg ≈ 14.2 L/100 km; engine mix not split; Israel sells the 6.2 V8 420 hp)",
+              "url": "https://fuelly.com/car/chevrolet/tahoe/all"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "לא נבדק ב-Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 780000,
+          "year": 2025,
+          "note": "High Country 6.2 V8 ‏420 כ\"ס — מחיר בהשקה המקומית ב-2025 (אחרי מתיחת הפנים)",
+          "source": {
+            "title": "auto.co.il (30.06.2025) — שברולט טאהו בארץ – המחיר החל מ-780,000 שקלים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/138285/"
           }
         }
       }
