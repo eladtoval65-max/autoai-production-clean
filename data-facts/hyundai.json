@@ -204,6 +204,20 @@
               "title": "queenoftheroad.co.il with Autority (12.01.2022) — Hyundai Tucson 2015–2019 1.6 service guide: 15k ₪585, 30k ₪785, 150k ₪1,074 incl. VAT, every year / 15,000 km (garage prices, 2022)",
               "url": "https://www.queenoftheroad.co.il/המדריך-ליונדאי-טוסון-טיפולים-שוטפים-ע/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "scope": "1.6 GDI / 1.6 טורבו",
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
           }
         ]
       },
@@ -1077,6 +1091,20 @@
             "source": {
               "title": "iCar long-term test (07/2022) — Hyundai Elantra Hybrid, ~15,000 km service (oil, oil filter, air filter) via the importer's garage: ₪949.5",
               "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_יונדאי_אלנטרה_במבחן_ארוך_טווח/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "scope": "1.6 בנזין / 1.6 היברידי",
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
           }
         ],
