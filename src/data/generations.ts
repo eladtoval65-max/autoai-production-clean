@@ -11,7 +11,7 @@
  *    The site instead links to live Yad2 searches and computes monthly cost from the price the user is offered.
  */
 /** Date the current list prices were last checked against the importers' price lists (updated by the daily market agent). */
-export const PRICES_VERIFIED = "2026-11-30";
+export const PRICES_VERIFIED = "2026-12-05";
 
 export type Powertrain = "petrol" | "diesel" | "hybrid" | "phev" | "ev";
 export type Generation = {
@@ -895,6 +895,10 @@ export const MAKES: Make[] = [
       T("R231", 2012, 2020, "3.0 V6 טורבו, 4.7 / 5.5 V8 טורבו, V12", "362–621", ["petrol"], 11.5, null, undefined, [C.history, C.inspect, C.suspension], "רודסטר"),
       T("R232", 2022, null, "2.0 טורבו מיילד-היברידי, 4.0 V8 טורבו, SL 63 S E פלאג-אין", "375–603", ["petrol", "phev"], 11.0, null, undefined, [C.history, C.recalls], "רודסטר AMG. מחיר לא מוצג: carzone (₪999,900–1,899,900) ו-cartube (₪1,390,000–1,950,000) לא מסכימים"),
     ]},
+    { id: "glc-coupe", make: "mercedes", model: "GLC Coupé", he: "GLC קופה", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("C253", 2016, 2022, "2.0 טורבו בנזין, 2.0 / 2.2 דיזל, 2.0 פלאג-אין, AMG V6 / V8", "163–510", ["petrol", "diesel", "phev"], 8.5, null, undefined, [C.history, C.inspect, C.airSusp, "בגרסת פלאג-אין: " + C.phev]),
+      T("C254", 2023, null, "2.0 טורבו בנזין / דיזל מיילד-היברידי, 2.0 פלאג-אין (300e / 400e), AMG", "186–680", ["petrol", "diesel", "hybrid", "phev"], 7.5, null, undefined, [C.history, C.recalls, "בגרסת פלאג-אין: " + C.phev], "דירוג Euro NCAP של ה-GLC (2022) מתייחס לגוף ה-SUV בלבד. מחיר לא מאומת: carzone ‏₪488,900–679,900, cartube ‏₪499,900–709,900"),
+    ]},
     { id: "glc-eq", make: "mercedes", model: "GLC EQ", he: "GLC חשמלית", body: "suv", segment: "premium", price: [439900, 639900], status: "on_sale", gens: [
       T("X540", 2026, null, "חשמלי, סוללה 94 קוט\"ש (GLC 400 4MATIC)", "490", ["ev"], 19.5, null, undefined, [C.ev, C.recalls, C.history], "הוצג בתערוכת מינכן 2025; טווח WLTP עד 713 ק\"מ, טעינה מהירה עד 330 קילוואט. דירוג Euro NCAP לא אומת"),
     ]},
@@ -984,6 +988,12 @@ export const MAKES: Make[] = [
     ]},
     { id: "ix5", make: "bmw", model: "iX5", he: "iX5", body: "suv", segment: "premium", price: [759900, 829900], status: "on_sale", gens: [
       T("G65", 2026, null, "חשמלי, שני מנועים 4X4 (xDrive60), סוללה כ-141 קוט\"ש נטו", "578", ["ev"], 21.0, null, undefined, [C.ev, C.recalls], "גרסה חשמלית של ה-X5 החדש; בישראל מ-11/2026: M Expressive ‏₪759,900, M Superior ‏₪829,900. דירוג Euro NCAP 2026 של ה-X5 לא כולל את ה-iX5"),
+    ]},
+    { id: "ix1", make: "bmw", model: "iX1", he: "iX1", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("U11", 2022, null, "חשמלי 64.7 קוט\"ש, eDrive20 (הנעה קדמית) / xDrive30 (כפולה)", "204–313", ["ev"], 17.5, 5, 2022, [C.ev, C.recalls], "מחיר לא מאומת: carzone ‏₪379,900–409,900, cartube ‏₪354,900–404,000"),
+    ]},
+    { id: "ix2", make: "bmw", model: "iX2", he: "iX2", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("U10", 2024, null, "חשמלי 64.8 קוט\"ש נטו, eDrive20 (הנעה קדמית) / xDrive30 (כפולה)", "204–313", ["ev"], 17.5, null, undefined, [C.ev, C.recalls], "דירוג Euro NCAP של ה-X2 (2024) לא מציין את ה-iX2. מחיר לא מאומת: carzone ‏₪394,900–480,000, cartube ‏₪369,900–399,900"),
     ]},
     { id: "2-series-coupe", make: "bmw", model: "2 Series Coupé", he: "סדרה 2 קופה", body: "sedan", segment: "premium", price: [319900, 329900], status: "on_sale", gens: [
       T("F22", 2014, 2021, "1.5 / 2.0 / 3.0 טורבו בנזין, 2.0 דיזל", "134–335", ["petrol", "diesel"], 7.5, null, undefined, [C.history, C.inspect, C.bmwChain], "קופה (ו-F23 קבריולה); אין באתר סוג מרכב קופה"),
@@ -1427,9 +1437,9 @@ export const MAKES: Make[] = [
       T("DS3 (האצ'בק)", 2010, 2019, "1.2 PureTech / 1.6 VTi / THP, 1.6 HDi / BlueHDi", "82–210", ["petrol", "diesel"], 6.8, null, undefined, [C.history, C.inspect, C.puretech], "נמכר בתחילה כ-Citroën DS3"),
       T("DS 3 Crossback", 2019, null, "1.2 PureTech, 1.5 BlueHDi, חשמלי E-Tense 50 / 54 קוט\"ש", "100–156", ["petrol", "diesel", "ev"], 6.2, 4, 2019, [C.history, C.recalls, C.puretech], "בישראל רק החשמלי (156 כ\"ס); 5 כוכבים עם חבילת בטיחות"),
     ]},
-    { id: "ds-4", make: "ds", model: "DS 4", he: "DS 4", body: "hatch", segment: "premium", price: null, status: "discontinued", gens: [
+    { id: "ds-4", make: "ds", model: "DS 4", he: "DS 4", body: "hatch", segment: "premium", price: null, status: "on_sale", gens: [
       T("Gen1", 2011, 2018, "1.2 / 1.6 בנזין, 1.6 / 2.0 דיזל", "120–211", ["petrol", "diesel"], 7.2, 5, 2011, [C.history, C.inspect]),
-      T("Gen2", 2021, null, "1.2 / 1.6 PureTech, 1.6 פלאג-אין, 1.5 BlueHDi", "130–225", ["petrol", "phev", "diesel"], 6.5, null, undefined, [C.history, C.puretech], "לא משווק עוד בישראל"),
+      T("Gen2", 2021, null, "1.2 / 1.6 PureTech, 1.6 פלאג-אין, 1.5 BlueHDi", "130–225", ["petrol", "phev", "diesel"], 6.5, null, undefined, [C.history, C.puretech], "חזר למחירוני היבואן (carzone, cartube); מחיר לא מאומת — המקורות חלוקים"),
     ]},
     { id: "ds-7", make: "ds", model: "DS 7", he: "DS 7", body: "suv", segment: "premium", price: [344990, 344990], status: "on_sale", gens: [
       T("Gen1", 2018, null, "1.2 / 1.6 PureTech, 1.5 / 2.0 BlueHDi, 1.6 E-Tense פלאג-אין", "130–370", ["petrol", "diesel", "phev"], 7.0, 5, 2017, [C.history, C.recalls, "בגרסת פלאג-אין: " + C.phev], "בישראל רק E-Tense 225 פלאג-אין"),
@@ -1748,6 +1758,11 @@ export const MAKES: Make[] = [
       T("991", 2012, 2019, "3.4 / 3.8 / 4.0 בנזין, 3.0 / 3.8 טורבו", "345–690", ["petrol"], 10.5, null, undefined, [C.history, C.inspect]),
       T("992", 2019, null, "3.0 / 3.7 טורבו, 4.0 בנזין, 3.6 T-Hybrid", "380–701", ["petrol", "hybrid"], 10.5, null, undefined, [C.history, C.recalls], "מחיר לא מוצג: carzone (קופה ₪997,000–2,197,000, קבריולה ₪1,097,000–2,297,000) ו-cartube (₪925,000–1,885,000) לא מסכימים"),
     ]},
+    { id: "718", make: "porsche", model: "718 Cayman / Boxster", he: "718 קיימן / בוקסטר", body: "sedan", segment: "premium", price: null, status: "on_sale", gens: [
+      T("987", 2010, 2012, "2.9 / 3.4 שישה צילינדרים בוקסר", "255–320", ["petrol"], 10.5, null, undefined, [C.history, C.inspect]),
+      T("981", 2012, 2016, "2.7 / 3.4 / 3.8 שישה צילינדרים בוקסר", "260–375", ["petrol"], 10.0, null, undefined, [C.history, C.inspect], "בוקסטר מ-2012, קיימן מ-2013"),
+      T("982 (718)", 2016, null, "2.0 / 2.5 טורבו ארבעה צילינדרים בוקסר; GTS 4.0, GT4 / Spyder שישה צילינדרים", "300–500", ["petrol"], 9.5, null, undefined, [C.history, C.recalls], "קופה (קיימן) ורודסטר (בוקסטר); GT4 / Spyder יצאו מייצור ב-2025. מחיר לא מאומת — המקורות חלוקים"),
+    ]},
   ]},
 
   { id: "alfa-romeo", name: "Alfa Romeo", he: "אלפא רומיאו", models: [
@@ -1840,6 +1855,16 @@ export const MAKES: Make[] = [
     ]},
     { id: "blazer-ev", make: "chevrolet", model: "Blazer EV", he: "בלייזר EV", body: "suv", segment: "premium", price: [389990, 389990], status: "on_sale", gens: [
       T("Gen1 (BEV3)", 2024, null, "חשמלי, סוללת Ultium ‏85 / 102 קוט\"ש", "—", ["ev"], 22.0, null, undefined, [C.ev, C.recalls], "פלטפורמת Ultium של GM; ייצור הופסק זמנית בסוף 2023 בגלל תקלות תוכנה וטעינה וחודש ב-2024. ההספק בגרסה הישראלית לא אומת"),
+    ]},
+    { id: "traverse", make: "chevrolet", model: "Traverse", he: "טראוורס", body: "suv7", segment: "mass", price: null, status: "on_sale", gens: [
+      T("Gen1", 2010, 2017, "3.6 V6 בנזין", "281–288", ["petrol"], 13.5, null, undefined, [C.history, C.inspect, C.suspension]),
+      T("Gen2", 2018, 2023, "3.6 V6 / 2.0 טורבו בנזין", "257–310", ["petrol"], 12.5, null, undefined, [C.history, C.inspect, C.recalls]),
+      T("Gen3", 2024, null, "2.5 טורבו בנזין", "328", ["petrol"], 11.0, null, undefined, [C.history, C.recalls], "מחיר לא מאומת: carzone ‏₪255,000–600,000, cartube ‏₪339,990–399,990"),
+    ]},
+    { id: "tahoe", make: "chevrolet", model: "Tahoe", he: "טאהו", body: "suv7", segment: "premium", price: null, status: "on_sale", gens: [
+      T("GMT900", 2010, 2014, "4.8 / 5.3 / 6.2 V8 בנזין, 6.0 היברידי", "295–395", ["petrol", "hybrid"], 15.5, null, undefined, [C.history, C.inspect, C.suspension]),
+      T("K2XX", 2015, 2020, "5.3 / 6.2 V8 בנזין", "355–420", ["petrol"], 15.0, null, undefined, [C.history, C.inspect, C.suspension]),
+      T("T1XX", 2021, null, "5.3 / 6.2 V8 בנזין, 3.0 דיזל", "277–420", ["petrol", "diesel"], 14.0, null, undefined, [C.history, C.recalls, C.airSusp], "מחיר לא מאומת: carzone ‏₪550,000–649,990, cartube ‏₪779,990"),
     ]},
   ]},
 ];

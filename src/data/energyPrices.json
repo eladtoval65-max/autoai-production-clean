@@ -1,7 +1,7 @@
 {
-  "petrolPerL": 7.85,
-  "petrolDate": "2026-11-05",
-  "petrolSource": { "title": "משרד האנרגיה — מחיר מרבי לבנזין 95 בשירות עצמי: ₪7.35 מ-1/11/2026 (הודעת נובמבר 2026); מ-5/11/2026 ₪7.85 לאחר צמצום הפחתת הבלו (דיווח auto.co.il 4/11/2026)", "url": "https://www.gov.il/BlobFolder/news/fuel-november-2026/he/fuel-november-2026.pdf" },
+  "petrolPerL": 7.61,
+  "petrolDate": "2026-12-01",
+  "petrolSource": { "title": "משרד האנרגיה — מחיר מרבי לבנזין 95 בשירות עצמי: ₪7.61 לליטר כולל מע\"מ מ-1/12/2026 (הודעת דצמבר 2026)", "url": "https://www.gov.il/BlobFolder/news/fuel-december-2026/he/fuel-december-2026.pdf" },
   "dieselPerL": 8.3,
   "dieselNote": "סולר אינו בפיקוח ומחירו משתנה בין תחנות; הערכה קרובה למחיר הבנזין",
   "electricityPerKwh": 0.6352,

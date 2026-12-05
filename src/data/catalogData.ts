@@ -52,25 +52,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Kia (brand page, 2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 257,
+    "fuel": 249,
     "insurance": 260,
     "maintenance": 140,
     "depreciation": 832,
-    "total": 1595
+    "total": 1587
    },
    "15000": {
-    "fuel": 551,
+    "fuel": 534,
     "insurance": 260,
     "maintenance": 160,
     "depreciation": 832,
-    "total": 1909
+    "total": 1892
    },
    "25000": {
-    "fuel": 918,
+    "fuel": 890,
     "insurance": 260,
     "maintenance": 185,
     "depreciation": 832,
-    "total": 2301
+    "total": 2273
    }
   }
  },
@@ -113,25 +113,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Citroen/C3/Crossover (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 307,
+    "fuel": 298,
     "insurance": 362,
     "maintenance": 176,
     "depreciation": 833,
-    "total": 1784
+    "total": 1775
    },
    "15000": {
-    "fuel": 658,
+    "fuel": 638,
     "insurance": 362,
     "maintenance": 200,
     "depreciation": 833,
-    "total": 2159
+    "total": 2139
    },
    "25000": {
-    "fuel": 1097,
+    "fuel": 1063,
     "insurance": 362,
     "maintenance": 224,
     "depreciation": 833,
-    "total": 2622
+    "total": 2588
    }
   }
  },
@@ -235,25 +235,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Skoda/Fabia/2026 + /compare/ (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 353,
+    "fuel": 342,
     "insurance": 406,
     "maintenance": 194,
     "depreciation": 1008,
-    "total": 2095
+    "total": 2084
    },
    "15000": {
-    "fuel": 755,
+    "fuel": 732,
     "insurance": 406,
     "maintenance": 220,
     "depreciation": 1008,
-    "total": 2523
+    "total": 2500
    },
    "25000": {
-    "fuel": 1258,
+    "fuel": 1220,
     "insurance": 406,
     "maintenance": 246,
     "depreciation": 1008,
-    "total": 3052
+    "total": 3014
    }
   }
  },
@@ -296,25 +296,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Aygo X 2026 Hybrid Pure/Pulse/Peak + carzone.co.il/Toyota (2026-11-07)",
   "bands": {
    "7000": {
-    "fuel": 169,
+    "fuel": 164,
     "insurance": 439,
     "maintenance": 141,
     "depreciation": 1033,
-    "total": 1916
+    "total": 1911
    },
    "15000": {
-    "fuel": 363,
+    "fuel": 352,
     "insurance": 439,
     "maintenance": 160,
     "depreciation": 1033,
-    "total": 2129
+    "total": 2118
    },
    "25000": {
-    "fuel": 605,
+    "fuel": 586,
     "insurance": 439,
     "maintenance": 179,
     "depreciation": 1033,
-    "total": 2390
+    "total": 2371
    }
   }
  },
@@ -357,25 +357,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/MG/3 (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 233,
+    "fuel": 226,
     "insurance": 418,
     "maintenance": 176,
     "depreciation": 1057,
-    "total": 2018
+    "total": 2011
    },
    "15000": {
-    "fuel": 501,
+    "fuel": 486,
     "insurance": 418,
     "maintenance": 200,
     "depreciation": 1057,
-    "total": 2310
+    "total": 2295
    },
    "25000": {
-    "fuel": 835,
+    "fuel": 809,
     "insurance": 418,
     "maintenance": 224,
     "depreciation": 1057,
-    "total": 2668
+    "total": 2642
    }
   }
  },
@@ -418,25 +418,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Renault Clio 2026 Evolution + carzone.co.il/Renault/Clio/2026 (2026-11-08)",
   "bands": {
    "7000": {
-    "fuel": 265,
+    "fuel": 257,
     "insurance": 441,
     "maintenance": 167,
     "depreciation": 1146,
-    "total": 2153
+    "total": 2145
    },
    "15000": {
-    "fuel": 569,
+    "fuel": 552,
     "insurance": 441,
     "maintenance": 190,
     "depreciation": 1146,
-    "total": 2480
+    "total": 2463
    },
    "25000": {
-    "fuel": 949,
+    "fuel": 920,
     "insurance": 441,
     "maintenance": 213,
     "depreciation": 1146,
-    "total": 2883
+    "total": 2854
    }
   }
  },
@@ -479,25 +479,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Hyundai/Venue/ (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 353,
+    "fuel": 342,
     "insurance": 424,
     "maintenance": 185,
     "depreciation": 1083,
-    "total": 2179
+    "total": 2168
    },
    "15000": {
-    "fuel": 755,
+    "fuel": 732,
     "insurance": 424,
     "maintenance": 210,
     "depreciation": 1083,
-    "total": 2606
+    "total": 2583
    },
    "25000": {
-    "fuel": 1258,
+    "fuel": 1220,
     "insurance": 424,
     "maintenance": 235,
     "depreciation": 1083,
-    "total": 3134
+    "total": 3096
    }
   }
  },
@@ -540,25 +540,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Kia/Stonic/ (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 325,
+    "fuel": 315,
     "insurance": 424,
     "maintenance": 185,
     "depreciation": 1083,
-    "total": 2151
+    "total": 2141
    },
    "15000": {
-    "fuel": 697,
+    "fuel": 675,
     "insurance": 424,
     "maintenance": 210,
     "depreciation": 1083,
-    "total": 2548
+    "total": 2526
    },
    "25000": {
-    "fuel": 1161,
+    "fuel": 1125,
     "insurance": 424,
     "maintenance": 235,
     "depreciation": 1083,
-    "total": 3037
+    "total": 3001
    }
   }
  },
@@ -601,25 +601,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Swift 2026 GLX auto + cartube Swift GLX auto trim page + carzone.co.il/Suzuki/Swift/2026 (2026-11-01)",
   "bands": {
    "7000": {
-    "fuel": 220,
+    "fuel": 213,
     "insurance": 451,
     "maintenance": 150,
     "depreciation": 1192,
-    "total": 2147
+    "total": 2140
    },
    "15000": {
-    "fuel": 471,
+    "fuel": 457,
     "insurance": 451,
     "maintenance": 170,
     "depreciation": 1192,
-    "total": 2418
+    "total": 2404
    },
    "25000": {
-    "fuel": 785,
+    "fuel": 761,
     "insurance": 451,
     "maintenance": 190,
     "depreciation": 1192,
-    "total": 2752
+    "total": 2728
    }
   }
  },
@@ -662,25 +662,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": null,
   "bands": {
    "7000": {
-    "fuel": 265,
+    "fuel": 257,
     "insurance": 503,
     "maintenance": 207,
     "depreciation": 1360,
-    "total": 2469
+    "total": 2461
    },
    "15000": {
-    "fuel": 569,
+    "fuel": 552,
     "insurance": 503,
     "maintenance": 235,
     "depreciation": 1360,
-    "total": 2801
+    "total": 2784
    },
    "25000": {
-    "fuel": 949,
+    "fuel": 920,
     "insurance": 503,
     "maintenance": 263,
     "depreciation": 1360,
-    "total": 3209
+    "total": 3180
    }
   }
  },
@@ -723,25 +723,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il MG ZS 2026 + cartube MG ZS Hybrid Luxury trim page (2026-11-01)",
   "bands": {
    "7000": {
-    "fuel": 233,
+    "fuel": 226,
     "insurance": 467,
     "maintenance": 158,
     "depreciation": 1494,
-    "total": 2486
+    "total": 2479
    },
    "15000": {
-    "fuel": 501,
+    "fuel": 486,
     "insurance": 467,
     "maintenance": 180,
     "depreciation": 1494,
-    "total": 2776
+    "total": 2761
    },
    "25000": {
-    "fuel": 835,
+    "fuel": 809,
     "insurance": 467,
     "maintenance": 202,
     "depreciation": 1494,
-    "total": 3132
+    "total": 3106
    }
   }
  },
@@ -784,25 +784,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": null,
   "bands": {
    "7000": {
-    "fuel": 157,
+    "fuel": 152,
     "insurance": 524,
     "maintenance": 176,
     "depreciation": 1380,
-    "total": 2371
+    "total": 2366
    },
    "15000": {
-    "fuel": 336,
+    "fuel": 326,
     "insurance": 524,
     "maintenance": 200,
     "depreciation": 1380,
-    "total": 2574
+    "total": 2564
    },
    "25000": {
-    "fuel": 561,
+    "fuel": 543,
     "insurance": 524,
     "maintenance": 224,
     "depreciation": 1380,
-    "total": 2823
+    "total": 2805
    }
   }
  },
@@ -845,25 +845,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Skoda/Scala/2026 (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 262,
+    "fuel": 254,
     "insurance": 440,
     "maintenance": 202,
     "depreciation": 1154,
-    "total": 2192
+    "total": 2184
    },
    "15000": {
-    "fuel": 561,
+    "fuel": 543,
     "insurance": 440,
     "maintenance": 230,
     "depreciation": 1154,
-    "total": 2519
+    "total": 2501
    },
    "25000": {
-    "fuel": 934,
+    "fuel": 906,
     "insurance": 440,
     "maintenance": 258,
     "depreciation": 1154,
-    "total": 2920
+    "total": 2892
    }
   }
  },
@@ -906,25 +906,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/KGM/Tivoli (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 353,
+    "fuel": 342,
     "insurance": 443,
     "maintenance": 194,
     "depreciation": 1166,
-    "total": 2290
+    "total": 2279
    },
    "15000": {
-    "fuel": 755,
+    "fuel": 732,
     "insurance": 443,
     "maintenance": 220,
     "depreciation": 1166,
-    "total": 2718
+    "total": 2695
    },
    "25000": {
-    "fuel": 1258,
+    "fuel": 1220,
     "insurance": 443,
     "maintenance": 246,
     "depreciation": 1166,
-    "total": 3247
+    "total": 3209
    }
   }
  },
@@ -1028,25 +1028,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Ora/05/ (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 312,
+    "fuel": 302,
     "insurance": 443,
     "maintenance": 185,
     "depreciation": 1167,
-    "total": 2241
+    "total": 2231
    },
    "15000": {
-    "fuel": 668,
+    "fuel": 647,
     "insurance": 443,
     "maintenance": 210,
     "depreciation": 1167,
-    "total": 2622
+    "total": 2601
    },
    "25000": {
-    "fuel": 1113,
+    "fuel": 1079,
     "insurance": 443,
     "maintenance": 235,
     "depreciation": 1167,
-    "total": 3092
+    "total": 3058
    }
   }
  },
@@ -1089,25 +1089,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Yaris 2026 Eco + cartube Toyota Yaris price list (2026-10-25)",
   "bands": {
    "7000": {
-    "fuel": 178,
+    "fuel": 173,
     "insurance": 474,
     "maintenance": 150,
     "depreciation": 1175,
-    "total": 2111
+    "total": 2106
    },
    "15000": {
-    "fuel": 383,
+    "fuel": 371,
     "insurance": 474,
     "maintenance": 170,
     "depreciation": 1175,
-    "total": 2336
+    "total": 2324
    },
    "25000": {
-    "fuel": 638,
+    "fuel": 618,
     "insurance": 474,
     "maintenance": 190,
     "depreciation": 1175,
-    "total": 2611
+    "total": 2591
    }
   }
  },
@@ -1212,25 +1212,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il מחירון ניסאן, דף ג'וק (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 348,
+    "fuel": 338,
     "insurance": 457,
     "maintenance": 185,
     "depreciation": 1225,
-    "total": 2377
+    "total": 2367
    },
    "15000": {
-    "fuel": 745,
+    "fuel": 722,
     "insurance": 457,
     "maintenance": 210,
     "depreciation": 1225,
-    "total": 2799
+    "total": 2776
    },
    "25000": {
-    "fuel": 1242,
+    "fuel": 1204,
     "insurance": 457,
     "maintenance": 235,
     "depreciation": 1225,
-    "total": 3321
+    "total": 3283
    }
   }
  },
@@ -1273,25 +1273,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Skoda/Kamiq/2026 (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 250,
+    "fuel": 242,
     "insurance": 456,
     "maintenance": 202,
     "depreciation": 1225,
-    "total": 2295
+    "total": 2287
    },
    "15000": {
-    "fuel": 536,
+    "fuel": 520,
     "insurance": 456,
     "maintenance": 230,
     "depreciation": 1225,
-    "total": 2609
+    "total": 2593
    },
    "25000": {
-    "fuel": 893,
+    "fuel": 866,
     "insurance": 456,
     "maintenance": 258,
     "depreciation": 1225,
-    "total": 2994
+    "total": 2967
    }
   }
  },
@@ -1334,25 +1334,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il 2008 MHEV Allure + cartube Peugeot 2008 price list (2026-10-25)",
   "bands": {
    "7000": {
-    "fuel": 229,
+    "fuel": 222,
     "insurance": 492,
     "maintenance": 185,
     "depreciation": 1375,
-    "total": 2443
+    "total": 2436
    },
    "15000": {
-    "fuel": 491,
+    "fuel": 476,
     "insurance": 492,
     "maintenance": 210,
     "depreciation": 1375,
-    "total": 2730
+    "total": 2715
    },
    "25000": {
-    "fuel": 818,
+    "fuel": 793,
     "insurance": 492,
     "maintenance": 235,
     "depreciation": 1375,
-    "total": 3082
+    "total": 3057
    }
   }
  },
@@ -1456,25 +1456,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/chery/FX/ (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 243,
+    "fuel": 236,
     "insurance": 576,
     "maintenance": 216,
     "depreciation": 1530,
-    "total": 2727
+    "total": 2720
    },
    "15000": {
-    "fuel": 522,
+    "fuel": 506,
     "insurance": 576,
     "maintenance": 245,
     "depreciation": 1530,
-    "total": 3035
+    "total": 3019
    },
    "25000": {
-    "fuel": 870,
+    "fuel": 844,
     "insurance": 576,
     "maintenance": 274,
     "depreciation": 1530,
-    "total": 3412
+    "total": 3386
    }
   }
  },
@@ -1517,25 +1517,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": null,
   "bands": {
    "7000": {
-    "fuel": 275,
+    "fuel": 267,
     "insurance": 573,
     "maintenance": 211,
     "depreciation": 1549,
-    "total": 2770
+    "total": 2762
    },
    "15000": {
-    "fuel": 589,
+    "fuel": 571,
     "insurance": 573,
     "maintenance": 240,
     "depreciation": 1549,
-    "total": 3113
+    "total": 3095
    },
    "25000": {
-    "fuel": 982,
+    "fuel": 952,
     "insurance": 573,
     "maintenance": 269,
     "depreciation": 1549,
-    "total": 3535
+    "total": 3505
    }
   }
  },
@@ -1578,25 +1578,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il/מחירון-רכב-חדש/57-סקודה + carzone.co.il/Skoda + auto.co.il Skoda price cut 15.11.2026 (2026-11-28)",
   "bands": {
    "7000": {
-    "fuel": 296,
+    "fuel": 287,
     "insurance": 510,
     "maintenance": 215,
     "depreciation": 1292,
-    "total": 2475
+    "total": 2466
    },
    "15000": {
-    "fuel": 637,
+    "fuel": 617,
     "insurance": 510,
     "maintenance": 240,
     "depreciation": 1292,
-    "total": 2841
+    "total": 2821
    },
    "25000": {
-    "fuel": 1061,
+    "fuel": 1029,
     "insurance": 510,
     "maintenance": 265,
     "depreciation": 1292,
-    "total": 3290
+    "total": 3258
    }
   }
  },
@@ -1762,25 +1762,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il/מחירון-רכב-חדש/57-סקודה + carzone.co.il/Skoda/Karoq + auto.co.il Skoda price cut 15.11.2026 (2026-11-28)",
   "bands": {
    "7000": {
-    "fuel": 293,
+    "fuel": 284,
     "insurance": 505,
     "maintenance": 194,
     "depreciation": 1308,
-    "total": 2462
+    "total": 2453
    },
    "15000": {
-    "fuel": 628,
+    "fuel": 609,
     "insurance": 505,
     "maintenance": 220,
     "depreciation": 1308,
-    "total": 2823
+    "total": 2804
    },
    "25000": {
-    "fuel": 1047,
+    "fuel": 1015,
     "insurance": 505,
     "maintenance": 246,
     "depreciation": 1308,
-    "total": 3268
+    "total": 3236
    }
   }
  },
@@ -1823,25 +1823,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il MG HS 2026 HEV Luxury + carzone.co.il/MG/HS/2026 (2026-11-07)",
   "bands": {
    "7000": {
-    "fuel": 251,
+    "fuel": 243,
     "insurance": 509,
     "maintenance": 167,
     "depreciation": 1721,
-    "total": 2810
+    "total": 2802
    },
    "15000": {
-    "fuel": 538,
+    "fuel": 522,
     "insurance": 509,
     "maintenance": 190,
     "depreciation": 1721,
-    "total": 3120
+    "total": 3104
    },
    "25000": {
-    "fuel": 898,
+    "fuel": 870,
     "insurance": 509,
     "maintenance": 213,
     "depreciation": 1721,
-    "total": 3503
+    "total": 3475
    }
   }
  },
@@ -1885,25 +1885,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Toyota/Corolla + cartube Toyota price list (2026-10-31)",
   "bands": {
    "7000": {
-    "fuel": 248,
+    "fuel": 240,
     "insurance": 544,
     "maintenance": 189,
     "depreciation": 1133,
-    "total": 2276
+    "total": 2268
    },
    "15000": {
-    "fuel": 530,
+    "fuel": 513,
     "insurance": 544,
     "maintenance": 215,
     "depreciation": 1133,
-    "total": 2584
+    "total": 2567
    },
    "25000": {
-    "fuel": 882,
+    "fuel": 855,
     "insurance": 544,
     "maintenance": 241,
     "depreciation": 1133,
-    "total": 2962
+    "total": 2935
    }
   }
  },
@@ -1946,25 +1946,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": null,
   "bands": {
    "7000": {
-    "fuel": 275,
+    "fuel": 267,
     "insurance": 592,
     "maintenance": 216,
     "depreciation": 1600,
-    "total": 2845
+    "total": 2837
    },
    "15000": {
-    "fuel": 589,
+    "fuel": 571,
     "insurance": 592,
     "maintenance": 245,
     "depreciation": 1600,
-    "total": 3188
+    "total": 3170
    },
    "25000": {
-    "fuel": 982,
+    "fuel": 952,
     "insurance": 592,
     "maintenance": 274,
     "depreciation": 1600,
-    "total": 3610
+    "total": 3580
    }
   }
  },
@@ -2069,25 +2069,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Dacia Duster 2026 + carzone.co.il Duster hybrid 2026 (2026-11-08)",
   "bands": {
    "7000": {
-    "fuel": 216,
+    "fuel": 209,
     "insurance": 492,
     "maintenance": 176,
     "depreciation": 1375,
-    "total": 2421
+    "total": 2414
    },
    "15000": {
-    "fuel": 461,
+    "fuel": 447,
     "insurance": 492,
     "maintenance": 200,
     "depreciation": 1375,
-    "total": 2690
+    "total": 2676
    },
    "25000": {
-    "fuel": 768,
+    "fuel": 745,
     "insurance": 492,
     "maintenance": 224,
     "depreciation": 1375,
-    "total": 3021
+    "total": 2998
    }
   }
  },
@@ -2131,25 +2131,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il Yaris Cross Hybrid Urban FL 2026",
   "bands": {
    "7000": {
-    "fuel": 243,
+    "fuel": 236,
     "insurance": 513,
     "maintenance": 180,
     "depreciation": 1342,
-    "total": 2440
+    "total": 2433
    },
    "15000": {
-    "fuel": 520,
+    "fuel": 504,
     "insurance": 513,
     "maintenance": 205,
     "depreciation": 1342,
-    "total": 2742
+    "total": 2726
    },
    "25000": {
-    "fuel": 867,
+    "fuel": 840,
     "insurance": 513,
     "maintenance": 230,
     "depreciation": 1342,
-    "total": 3114
+    "total": 3087
    }
   }
  },
@@ -2253,25 +2253,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Kia/Seltos + auto.co.il Seltos 2026 (2026-10-25)",
   "bands": {
    "7000": {
-    "fuel": 348,
+    "fuel": 338,
     "insurance": 520,
     "maintenance": 176,
     "depreciation": 1374,
-    "total": 2580
+    "total": 2570
    },
    "15000": {
-    "fuel": 745,
+    "fuel": 722,
     "insurance": 520,
     "maintenance": 200,
     "depreciation": 1374,
-    "total": 3001
+    "total": 2978
    },
    "25000": {
-    "fuel": 1242,
+    "fuel": 1204,
     "insurance": 520,
     "maintenance": 224,
     "depreciation": 1374,
-    "total": 3522
+    "total": 3484
    }
   }
  },
@@ -2314,25 +2314,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il דף פוקוס סטיישן + carzone.co.il/Ford/Focus/Tourer-Estate (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 366,
+    "fuel": 355,
     "insurance": 491,
     "maintenance": 202,
     "depreciation": 1382,
-    "total": 2603
+    "total": 2592
    },
    "15000": {
-    "fuel": 785,
+    "fuel": 761,
     "insurance": 491,
     "maintenance": 230,
     "depreciation": 1382,
-    "total": 3050
+    "total": 3026
    },
    "25000": {
-    "fuel": 1308,
+    "fuel": 1268,
     "insurance": 491,
     "maintenance": 258,
     "depreciation": 1382,
-    "total": 3601
+    "total": 3561
    }
   }
  },
@@ -2375,25 +2375,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/BYDAuto/Sea-Lion-05/DMi/ (2026-10-21)",
   "bands": {
    "7000": {
-    "fuel": 221,
+    "fuel": 214,
     "insurance": 493,
     "maintenance": 176,
     "depreciation": 1392,
-    "total": 2444
+    "total": 2437
    },
    "15000": {
-    "fuel": 473,
+    "fuel": 459,
     "insurance": 493,
     "maintenance": 200,
     "depreciation": 1392,
-    "total": 2720
+    "total": 2706
    },
    "25000": {
-    "fuel": 788,
+    "fuel": 764,
     "insurance": 493,
     "maintenance": 224,
     "depreciation": 1392,
-    "total": 3059
+    "total": 3035
    }
   }
  },
@@ -2437,25 +2437,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Volkswagen/Golf/2026",
   "bands": {
    "7000": {
-    "fuel": 284,
+    "fuel": 275,
     "insurance": 564,
     "maintenance": 210,
     "depreciation": 1416,
-    "total": 2667
+    "total": 2658
    },
    "15000": {
-    "fuel": 608,
+    "fuel": 590,
     "insurance": 564,
     "maintenance": 235,
     "depreciation": 1416,
-    "total": 3016
+    "total": 2998
    },
    "25000": {
-    "fuel": 1014,
+    "fuel": 983,
     "insurance": 564,
     "maintenance": 265,
     "depreciation": 1416,
-    "total": 3452
+    "total": 3421
    }
   }
  },
@@ -2498,25 +2498,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Omoda-Jaecoo + cartube Jaecoo price list (2026-10-31)",
   "bands": {
    "7000": {
-    "fuel": 366,
+    "fuel": 355,
     "insurance": 628,
     "maintenance": 210,
     "depreciation": 1416,
-    "total": 2813
+    "total": 2802
    },
    "15000": {
-    "fuel": 785,
+    "fuel": 761,
     "insurance": 628,
     "maintenance": 240,
     "depreciation": 1416,
-    "total": 3262
+    "total": 3238
    },
    "25000": {
-    "fuel": 1308,
+    "fuel": 1268,
     "insurance": 628,
     "maintenance": 270,
     "depreciation": 1416,
-    "total": 3815
+    "total": 3775
    }
   }
  },
@@ -2620,25 +2620,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Geely/Starray/ (2026-10-21)",
   "bands": {
    "7000": {
-    "fuel": 201,
+    "fuel": 195,
     "insurance": 499,
     "maintenance": 176,
     "depreciation": 1417,
-    "total": 2486
+    "total": 2480
    },
    "15000": {
-    "fuel": 430,
+    "fuel": 417,
     "insurance": 499,
     "maintenance": 200,
     "depreciation": 1417,
-    "total": 2739
+    "total": 2726
    },
    "25000": {
-    "fuel": 716,
+    "fuel": 695,
     "insurance": 499,
     "maintenance": 224,
     "depreciation": 1417,
-    "total": 3049
+    "total": 3028
    }
   }
  },
@@ -2681,25 +2681,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il/cars/hyundai/elantra-hybrid/2026 + carzone.co.il/Hyundai/Elantra/2026 (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 238,
+    "fuel": 230,
     "insurance": 530,
     "maintenance": 185,
     "depreciation": 1417,
-    "total": 2563
+    "total": 2555
    },
    "15000": {
-    "fuel": 509,
+    "fuel": 493,
     "insurance": 530,
     "maintenance": 210,
     "depreciation": 1417,
-    "total": 2859
+    "total": 2843
    },
    "25000": {
-    "fuel": 848,
+    "fuel": 822,
     "insurance": 530,
     "maintenance": 235,
     "depreciation": 1417,
-    "total": 3223
+    "total": 3197
    }
   }
  },
@@ -2742,25 +2742,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Alfa-Romeo/Junior (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 307,
+    "fuel": 298,
     "insurance": 507,
     "maintenance": 202,
     "depreciation": 1458,
-    "total": 2667
+    "total": 2658
    },
    "15000": {
-    "fuel": 658,
+    "fuel": 638,
     "insurance": 507,
     "maintenance": 230,
     "depreciation": 1458,
-    "total": 3046
+    "total": 3026
    },
    "25000": {
-    "fuel": 1097,
+    "fuel": 1063,
     "insurance": 507,
     "maintenance": 258,
     "depreciation": 1458,
-    "total": 3513
+    "total": 3479
    }
   }
  },
@@ -2864,25 +2864,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il (Niro Hybrid 2026 launch article) + cartube trim page (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 211,
+    "fuel": 205,
     "insurance": 543,
     "maintenance": 176,
     "depreciation": 1474,
-    "total": 2597
+    "total": 2591
    },
    "15000": {
-    "fuel": 452,
+    "fuel": 438,
     "insurance": 543,
     "maintenance": 200,
     "depreciation": 1474,
-    "total": 2862
+    "total": 2848
    },
    "25000": {
-    "fuel": 754,
+    "fuel": 731,
     "insurance": 543,
     "maintenance": 224,
     "depreciation": 1474,
-    "total": 3188
+    "total": 3165
    }
   }
  },
@@ -2926,25 +2926,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Hyundai (brand page, 2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 200,
+    "fuel": 194,
     "insurance": 543,
     "maintenance": 195,
     "depreciation": 1475,
-    "total": 2606
+    "total": 2600
    },
    "15000": {
-    "fuel": 429,
+    "fuel": 416,
     "insurance": 543,
     "maintenance": 220,
     "depreciation": 1475,
-    "total": 2860
+    "total": 2847
    },
    "25000": {
-    "fuel": 715,
+    "fuel": 693,
     "insurance": 543,
     "maintenance": 248,
     "depreciation": 1475,
-    "total": 3174
+    "total": 3152
    }
   }
  },
@@ -3048,25 +3048,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Omoda-Jaecoo/Omoda-7/ (2026-10-23)",
   "bands": {
    "7000": {
-    "fuel": 229,
+    "fuel": 222,
     "insurance": 516,
     "maintenance": 194,
     "depreciation": 1649,
-    "total": 2781
+    "total": 2774
    },
    "15000": {
-    "fuel": 491,
+    "fuel": 476,
     "insurance": 516,
     "maintenance": 220,
     "depreciation": 1649,
-    "total": 3069
+    "total": 3054
    },
    "25000": {
-    "fuel": 818,
+    "fuel": 793,
     "insurance": 516,
     "maintenance": 246,
     "depreciation": 1649,
-    "total": 3422
+    "total": 3397
    }
   }
  },
@@ -3110,25 +3110,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Toyota (brand page, 2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 226,
+    "fuel": 219,
     "insurance": 595,
     "maintenance": 200,
     "depreciation": 1501,
-    "total": 2715
+    "total": 2708
    },
    "15000": {
-    "fuel": 483,
+    "fuel": 468,
     "insurance": 595,
     "maintenance": 225,
     "depreciation": 1501,
-    "total": 2997
+    "total": 2982
    },
    "25000": {
-    "fuel": 806,
+    "fuel": 781,
     "insurance": 595,
     "maintenance": 255,
     "depreciation": 1501,
-    "total": 3350
+    "total": 3325
    }
   }
  },
@@ -3172,25 +3172,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/chery (brand page, 2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 342,
+    "fuel": 331,
     "insurance": 587,
     "maintenance": 230,
     "depreciation": 1500,
-    "total": 2852
+    "total": 2841
    },
    "15000": {
-    "fuel": 734,
+    "fuel": 712,
     "insurance": 587,
     "maintenance": 260,
     "depreciation": 1500,
-    "total": 3274
+    "total": 3252
    },
    "25000": {
-    "fuel": 1223,
+    "fuel": 1185,
     "insurance": 587,
     "maintenance": 295,
     "depreciation": 1500,
-    "total": 3798
+    "total": 3760
    }
   }
  },
@@ -3354,25 +3354,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Mazda/3/Hatchback/2026",
   "bands": {
    "7000": {
-    "fuel": 344,
+    "fuel": 333,
     "insurance": 587,
     "maintenance": 211,
     "depreciation": 1327,
-    "total": 2662
+    "total": 2651
    },
    "15000": {
-    "fuel": 736,
+    "fuel": 714,
     "insurance": 587,
     "maintenance": 240,
     "depreciation": 1327,
-    "total": 3083
+    "total": 3061
    },
    "25000": {
-    "fuel": 1226,
+    "fuel": 1189,
     "insurance": 587,
     "maintenance": 269,
     "depreciation": 1327,
-    "total": 3602
+    "total": 3565
    }
   }
  },
@@ -3415,25 +3415,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Honda/HR-V + cartube.co.il מחירון הונדה (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 248,
+    "fuel": 240,
     "insurance": 524,
     "maintenance": 194,
     "depreciation": 1541,
-    "total": 2700
+    "total": 2692
    },
    "15000": {
-    "fuel": 530,
+    "fuel": 513,
     "insurance": 524,
     "maintenance": 220,
     "depreciation": 1541,
-    "total": 3008
+    "total": 2991
    },
    "25000": {
-    "fuel": 882,
+    "fuel": 855,
     "insurance": 524,
     "maintenance": 246,
     "depreciation": 1541,
-    "total": 3386
+    "total": 3359
    }
   }
  },
@@ -3476,25 +3476,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il 3008 2026 MHEV Allure + cartube 3008 Allure trim page + carzone.co.il/Peugeot/3008/2026 (2026-10-31)",
   "bands": {
    "7000": {
-    "fuel": 252,
+    "fuel": 244,
     "insurance": 561,
     "maintenance": 194,
     "depreciation": 1714,
-    "total": 2914
+    "total": 2906
    },
    "15000": {
-    "fuel": 540,
+    "fuel": 523,
     "insurance": 561,
     "maintenance": 220,
     "depreciation": 1714,
-    "total": 3228
+    "total": 3211
    },
    "25000": {
-    "fuel": 899,
+    "fuel": 871,
     "insurance": 561,
     "maintenance": 246,
     "depreciation": 1714,
-    "total": 3613
+    "total": 3585
    }
   }
  },
@@ -3537,25 +3537,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/MG/S9/ (2026-10-21)",
   "bands": {
    "7000": {
-    "fuel": 220,
+    "fuel": 213,
     "insurance": 533,
     "maintenance": 229,
     "depreciation": 1582,
-    "total": 2785
+    "total": 2778
    },
    "15000": {
-    "fuel": 472,
+    "fuel": 458,
     "insurance": 533,
     "maintenance": 260,
     "depreciation": 1582,
-    "total": 3068
+    "total": 3054
    },
    "25000": {
-    "fuel": 787,
+    "fuel": 763,
     "insurance": 533,
     "maintenance": 291,
     "depreciation": 1582,
-    "total": 3414
+    "total": 3390
    }
   }
  },
@@ -3598,25 +3598,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube CX-5 AWD Comfort trim page + carzone.co.il/Mazda/CX-5/2026 (2026-10-25)",
   "bands": {
    "7000": {
-    "fuel": 412,
+    "fuel": 400,
     "insurance": 566,
     "maintenance": 202,
     "depreciation": 1582,
-    "total": 2983
+    "total": 2971
    },
    "15000": {
-    "fuel": 883,
+    "fuel": 856,
     "insurance": 566,
     "maintenance": 230,
     "depreciation": 1582,
-    "total": 3482
+    "total": 3455
    },
    "25000": {
-    "fuel": 1473,
+    "fuel": 1428,
     "insurance": 566,
     "maintenance": 258,
     "depreciation": 1582,
-    "total": 4100
+    "total": 4055
    }
   }
  },
@@ -3658,25 +3658,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Hyundai (brand page, 2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 325,
+    "fuel": 315,
     "insurance": 657,
     "maintenance": 246,
     "depreciation": 1376,
-    "total": 2825
+    "total": 2815
    },
    "15000": {
-    "fuel": 697,
+    "fuel": 675,
     "insurance": 657,
     "maintenance": 280,
     "depreciation": 1376,
-    "total": 3231
+    "total": 3209
    },
    "25000": {
-    "fuel": 1161,
+    "fuel": 1125,
     "insurance": 657,
     "maintenance": 314,
     "depreciation": 1376,
-    "total": 3729
+    "total": 3693
    }
   }
  },
@@ -3719,25 +3719,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Mitsubishi/Outlander (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 388,
+    "fuel": 376,
     "insurance": 675,
     "maintenance": 238,
     "depreciation": 1742,
-    "total": 3264
+    "total": 3252
    },
    "15000": {
-    "fuel": 831,
+    "fuel": 806,
     "insurance": 675,
     "maintenance": 270,
     "depreciation": 1742,
-    "total": 3739
+    "total": 3714
    },
    "25000": {
-    "fuel": 1385,
+    "fuel": 1343,
     "insurance": 675,
     "maintenance": 302,
     "depreciation": 1742,
-    "total": 4325
+    "total": 4283
    }
   }
  },
@@ -3842,25 +3842,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il news 2026-01-14",
   "bands": {
    "7000": {
-    "fuel": 261,
+    "fuel": 253,
     "insurance": 665,
     "maintenance": 190,
     "depreciation": 1632,
-    "total": 2969
+    "total": 2961
    },
    "15000": {
-    "fuel": 559,
+    "fuel": 542,
     "insurance": 665,
     "maintenance": 210,
     "depreciation": 1632,
-    "total": 3287
+    "total": 3270
    },
    "25000": {
-    "fuel": 932,
+    "fuel": 904,
     "insurance": 665,
     "maintenance": 230,
     "depreciation": 1632,
-    "total": 3680
+    "total": 3652
    }
   }
  },
@@ -3904,25 +3904,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il/מחירון-רכב-חדש/57-סקודה + carzone.co.il/Skoda + auto.co.il Skoda price cut 15.11.2026 (2026-11-28)",
   "bands": {
    "7000": {
-    "fuel": 321,
+    "fuel": 311,
     "insurance": 692,
     "maintenance": 246,
     "depreciation": 1650,
-    "total": 3130
+    "total": 3120
    },
    "15000": {
-    "fuel": 687,
+    "fuel": 666,
     "insurance": 692,
     "maintenance": 280,
     "depreciation": 1650,
-    "total": 3530
+    "total": 3509
    },
    "25000": {
-    "fuel": 1144,
+    "fuel": 1109,
     "insurance": 692,
     "maintenance": 314,
     "depreciation": 1650,
-    "total": 4021
+    "total": 3986
    }
   }
  },
@@ -3965,25 +3965,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il/מחירון-רכב-חדש/57-סקודה + carzone.co.il/Skoda + auto.co.il Skoda price cut 15.11.2026 (2026-11-28)",
   "bands": {
    "7000": {
-    "fuel": 242,
+    "fuel": 235,
     "insurance": 580,
     "maintenance": 202,
     "depreciation": 1980,
-    "total": 3225
+    "total": 3218
    },
    "15000": {
-    "fuel": 520,
+    "fuel": 504,
     "insurance": 580,
     "maintenance": 230,
     "depreciation": 1980,
-    "total": 3531
+    "total": 3515
    },
    "25000": {
-    "fuel": 866,
+    "fuel": 839,
     "insurance": 580,
     "maintenance": 258,
     "depreciation": 1980,
-    "total": 3905
+    "total": 3878
    }
   }
  },
@@ -4210,25 +4210,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/BYDAuto (2026-10-19)",
   "bands": {
    "7000": {
-    "fuel": 166,
+    "fuel": 161,
     "insurance": 775,
     "maintenance": 176,
     "depreciation": 2000,
-    "total": 3338
+    "total": 3333
    },
    "15000": {
-    "fuel": 356,
+    "fuel": 345,
     "insurance": 775,
     "maintenance": 200,
     "depreciation": 2000,
-    "total": 3552
+    "total": 3541
    },
    "25000": {
-    "fuel": 594,
+    "fuel": 576,
     "insurance": 775,
     "maintenance": 224,
     "depreciation": 2000,
-    "total": 3814
+    "total": 3796
    }
   }
  },
@@ -4393,25 +4393,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Jeep/Compass (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 344,
+    "fuel": 333,
     "insurance": 565,
     "maintenance": 211,
     "depreciation": 1749,
-    "total": 3090
+    "total": 3079
    },
    "15000": {
-    "fuel": 736,
+    "fuel": 714,
     "insurance": 565,
     "maintenance": 240,
     "depreciation": 1749,
-    "total": 3511
+    "total": 3489
    },
    "25000": {
-    "fuel": 1227,
+    "fuel": 1190,
     "insurance": 565,
     "maintenance": 269,
     "depreciation": 1749,
-    "total": 4031
+    "total": 3994
    }
   }
  },
@@ -4454,25 +4454,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "auto.co.il VW Tiguan 2026 Style (+ model page and 03.11.2026 news) + carzone.co.il/Volkswagen/Tiguan/2026 (2026-11-15)",
   "bands": {
    "7000": {
-    "fuel": 366,
+    "fuel": 355,
     "insurance": 717,
     "maintenance": 246,
     "depreciation": 1749,
-    "total": 3299
+    "total": 3288
    },
    "15000": {
-    "fuel": 785,
+    "fuel": 761,
     "insurance": 717,
     "maintenance": 280,
     "depreciation": 1749,
-    "total": 3752
+    "total": 3728
    },
    "25000": {
-    "fuel": 1308,
+    "fuel": 1268,
     "insurance": 717,
     "maintenance": 314,
     "depreciation": 1749,
-    "total": 4309
+    "total": 4269
    }
   }
  },
@@ -4515,25 +4515,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Subaru/Forester + cartube.co.il מחירון סובארו (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 385,
+    "fuel": 373,
     "insurance": 570,
     "maintenance": 229,
     "depreciation": 1774,
-    "total": 3179
+    "total": 3167
    },
    "15000": {
-    "fuel": 825,
+    "fuel": 800,
     "insurance": 570,
     "maintenance": 260,
     "depreciation": 1774,
-    "total": 3650
+    "total": 3625
    },
    "25000": {
-    "fuel": 1374,
+    "fuel": 1332,
     "insurance": 570,
     "maintenance": 291,
     "depreciation": 1774,
-    "total": 4230
+    "total": 4188
    }
   }
  },
@@ -4637,25 +4637,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "queenoftheroad.co.il 2026-05-13 (gen 6, from ₪219,990)",
   "bands": {
    "7000": {
-    "fuel": 245,
+    "fuel": 238,
     "insurance": 721,
     "maintenance": 210,
     "depreciation": 1834,
-    "total": 3231
+    "total": 3224
    },
    "15000": {
-    "fuel": 528,
+    "fuel": 512,
     "insurance": 721,
     "maintenance": 235,
     "depreciation": 1834,
-    "total": 3539
+    "total": 3523
    },
    "25000": {
-    "fuel": 881,
+    "fuel": 854,
     "insurance": 721,
     "maintenance": 260,
     "depreciation": 1834,
-    "total": 3917
+    "total": 3890
    }
   }
  },
@@ -4760,25 +4760,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il Nissan price list + carzone.co.il/Nissan (2026-10-24)",
   "bands": {
    "7000": {
-    "fuel": 243,
+    "fuel": 236,
     "insurance": 690,
     "maintenance": 200,
     "depreciation": 1899,
-    "total": 3253
+    "total": 3246
    },
    "15000": {
-    "fuel": 520,
+    "fuel": 504,
     "insurance": 690,
     "maintenance": 225,
     "depreciation": 1899,
-    "total": 3555
+    "total": 3539
    },
    "25000": {
-    "fuel": 867,
+    "fuel": 840,
     "insurance": 690,
     "maintenance": 250,
     "depreciation": 1899,
-    "total": 3927
+    "total": 3900
    }
   }
  },
@@ -4821,25 +4821,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": null,
   "bands": {
    "7000": {
-    "fuel": 164,
+    "fuel": 159,
     "insurance": 851,
     "maintenance": 246,
     "depreciation": 2491,
-    "total": 3973
+    "total": 3968
    },
    "15000": {
-    "fuel": 352,
+    "fuel": 341,
     "insurance": 851,
     "maintenance": 280,
     "depreciation": 2491,
-    "total": 4195
+    "total": 4184
    },
    "25000": {
-    "fuel": 586,
+    "fuel": 568,
     "insurance": 851,
     "maintenance": 314,
     "depreciation": 2491,
-    "total": 4463
+    "total": 4445
    }
   }
  },
@@ -4945,25 +4945,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "cartube.co.il/מחירון-רכב-חדש/מיני + carzone.co.il/MINI (2026-11-28)",
   "bands": {
    "7000": {
-    "fuel": 339,
+    "fuel": 329,
     "insurance": 656,
     "maintenance": 264,
     "depreciation": 2242,
-    "total": 3815
+    "total": 3805
    },
    "15000": {
-    "fuel": 726,
+    "fuel": 704,
     "insurance": 656,
     "maintenance": 300,
     "depreciation": 2242,
-    "total": 4238
+    "total": 4216
    },
    "25000": {
-    "fuel": 1211,
+    "fuel": 1174,
     "insurance": 656,
     "maintenance": 336,
     "depreciation": 2242,
-    "total": 4759
+    "total": 4722
    }
   }
  },
@@ -5006,25 +5006,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Kia/Sorento (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 366,
+    "fuel": 355,
     "insurance": 728,
     "maintenance": 282,
     "depreciation": 2666,
-    "total": 4356
+    "total": 4345
    },
    "15000": {
-    "fuel": 785,
+    "fuel": 761,
     "insurance": 728,
     "maintenance": 320,
     "depreciation": 2666,
-    "total": 4813
+    "total": 4789
    },
    "25000": {
-    "fuel": 1308,
+    "fuel": 1268,
     "insurance": 728,
     "maintenance": 358,
     "depreciation": 2666,
-    "total": 5374
+    "total": 5334
    }
   }
  },
@@ -5067,25 +5067,25 @@ export const STATIC_CATALOG: CatalogCar[] = [
   "priceSource": "carzone.co.il/Lexus/NX (2026-10-20)",
   "bands": {
    "7000": {
-    "fuel": 297,
+    "fuel": 288,
     "insurance": 749,
     "maintenance": 264,
     "depreciation": 2792,
-    "total": 4416
+    "total": 4407
    },
    "15000": {
-    "fuel": 638,
+    "fuel": 618,
     "insurance": 749,
     "maintenance": 300,
     "depreciation": 2792,
-    "total": 4793
+    "total": 4773
    },
    "25000": {
-    "fuel": 1064,
+    "fuel": 1031,
     "insurance": 749,
     "maintenance": 336,
     "depreciation": 2792,
-    "total": 5255
+    "total": 5222
    }
   }
  }

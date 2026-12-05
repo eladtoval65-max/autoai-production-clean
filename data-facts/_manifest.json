@@ -6692,6 +6692,44 @@
     ]
    },
    {
+    "id": "glc-coupe",
+    "model": "GLC Coupé",
+    "he": "GLC קופה",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "C253",
+      "from": 2016,
+      "to": 2022,
+      "engines": "2.0 טורבו בנזין, 2.0 / 2.2 דיזל, 2.0 פלאג-אין, AMG V6 / V8",
+      "pt": [
+       "petrol",
+       "diesel",
+       "phev"
+      ],
+      "cons": 8.5,
+      "ncap": null,
+      "checks": 4
+     },
+     {
+      "code": "C254",
+      "from": 2023,
+      "to": null,
+      "engines": "2.0 טורבו בנזין / דיזל מיילד-היברידי, 2.0 פלאג-אין (300e / 400e), AMG",
+      "pt": [
+       "petrol",
+       "diesel",
+       "hybrid",
+       "phev"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 3
+     }
+    ]
+   },
+   {
     "id": "glc-eq",
     "model": "GLC EQ",
     "he": "GLC חשמלית",
@@ -7529,6 +7567,48 @@
        "ev"
       ],
       "cons": 21,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "ix1",
+    "model": "iX1",
+    "he": "iX1",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "U11",
+      "from": 2022,
+      "to": null,
+      "engines": "חשמלי 64.7 קוט\"ש, eDrive20 (הנעה קדמית) / xDrive30 (כפולה)",
+      "pt": [
+       "ev"
+      ],
+      "cons": 17.5,
+      "ncap": 5,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "ix2",
+    "model": "iX2",
+    "he": "iX2",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "U10",
+      "from": 2024,
+      "to": null,
+      "engines": "חשמלי 64.8 קוט\"ש נטו, eDrive20 (הנעה קדמית) / xDrive30 (כפולה)",
+      "pt": [
+       "ev"
+      ],
+      "cons": 17.5,
       "ncap": null,
       "checks": 2
      }
@@ -11288,7 +11368,7 @@
     "id": "ds-4",
     "model": "DS 4",
     "he": "DS 4",
-    "status": "discontinued",
+    "status": "on_sale",
     "price": null,
     "gens": [
      {
@@ -13739,6 +13819,51 @@
       "checks": 2
      }
     ]
+   },
+   {
+    "id": "718",
+    "model": "718 Cayman / Boxster",
+    "he": "718 קיימן / בוקסטר",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "987",
+      "from": 2010,
+      "to": 2012,
+      "engines": "2.9 / 3.4 שישה צילינדרים בוקסר",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "981",
+      "from": 2012,
+      "to": 2016,
+      "engines": "2.7 / 3.4 / 3.8 שישה צילינדרים בוקסר",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "982 (718)",
+      "from": 2016,
+      "to": null,
+      "engines": "2.0 / 2.5 טורבו ארבעה צילינדרים בוקסר; GTS 4.0, GT4 / Spyder שישה צילינדרים",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
    }
   ]
  },
@@ -14368,6 +14493,98 @@
       "cons": 22,
       "ncap": null,
       "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "traverse",
+    "model": "Traverse",
+    "he": "טראוורס",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "Gen1",
+      "from": 2010,
+      "to": 2017,
+      "engines": "3.6 V6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 13.5,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "Gen2",
+      "from": 2018,
+      "to": 2023,
+      "engines": "3.6 V6 / 2.0 טורבו בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 12.5,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "Gen3",
+      "from": 2024,
+      "to": null,
+      "engines": "2.5 טורבו בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 11,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "tahoe",
+    "model": "Tahoe",
+    "he": "טאהו",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "GMT900",
+      "from": 2010,
+      "to": 2014,
+      "engines": "4.8 / 5.3 / 6.2 V8 בנזין, 6.0 היברידי",
+      "pt": [
+       "petrol",
+       "hybrid"
+      ],
+      "cons": 15.5,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "K2XX",
+      "from": 2015,
+      "to": 2020,
+      "engines": "5.3 / 6.2 V8 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 15,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "T1XX",
+      "from": 2021,
+      "to": null,
+      "engines": "5.3 / 6.2 V8 בנזין, 3.0 דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 14,
+      "ncap": null,
+      "checks": 3
      }
     ]
    }

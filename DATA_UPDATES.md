@@ -813,3 +813,29 @@ Checked and left unchanged — needs owner review / sources disagree:
 - Status conflicts (one source "no longer marketed", other lists): KGM Tivoli, VW Taigo, MG5, Mercedes EQA, VW Touareg, ORA 07, Fiat 500; carzone only: BYD Tang (cartube discontinued), Kia EV5.
 - Typos, one source: Honda HR-V top 199,990 (ours) vs cartube 199,900; Renault 5 168,999 vs 168,990; ORA 05 cartube 139,900–148,900 vs ours 139,990–148,990.
 - About 145 one-source differences across the 53 makes (mostly carzone ranges that include performance / older / commercial versions).
+
+## 2026-12-05 (daily agent)
+Prices checked today on carzone brand pages (https://www.carzone.co.il/<Make>; Toyota via model pages; Polestar brand page shows no price) and cartube price lists (https://www.cartube.co.il/מחירון-רכב-חדש/<make>) for all 53 makes. Not read: cartube Kia (timed out), Opel (timed out — Astra model page = ours), Skoda (used the 16.11 price-list article), Cupra, Jaecoo, Exlantix. `PRICES_VERIFIED` = 2026-12-05.
+Energy prices: petrol 95 self-service max ₪7.85 → ₪7.61 from 1.12.2026 (https://www.gov.il/BlobFolder/news/fuel-december-2026/he/fuel-december-2026.pdf; also https://www.auto.co.il/articles/car-news/local-news/gas-prices-december-2026/). Electricity not changed.
+
+Price changes (generations.ts / catalog): none where both sources agree on a new figure. (Volvo XC40 on both = 249,900–279,900, but our line is "XC40 / EX40" and its top 359,900 = EX40 on both — unchanged, consistent.)
+Status changes:
+- DS 4: discontinued → on sale, price null — both list it again (https://www.carzone.co.il/DS-Automobiles/ 228,000; https://www.cartube.co.il/מחירון-רכב-חדש/ds 269,990–328,990).
+
+Models added to generations.ts (6; on both price lists, ranges disagree → price null; consumption = real-world estimates):
+- BMW iX1 U11 2022–, 64.7 kWh, 204–313 hp (https://www.wikiwand.com/en/articles/BMW_iX1); Euro NCAP 5★ 2022 (X1/iX1, https://www.euroncap.com/en/results/bmw/x1/47128). carzone 379,900–409,900 / cartube 354,900–404,000.
+- BMW iX2 U10 2024–, 64.8 kWh net, 204–313 hp (https://www.arenaev.com/bmw__edrive20_2024-specs-603.php, https://paultan.org/research/bmw/ix2/u10/xdrive30-m-sport-2025/); NCAP null (X2 2024 rating https://www.euroncap.com/en/results/bmw/x2/51929 does not name the iX2). carzone 394,900–480,000 / cartube 369,900–399,900.
+- Mercedes GLC Coupé C253 2016–2022 163–510 hp, C254 2023– 186–680 hp (https://www.ultimatespecs.com/de/car-specs/Mercedes-Benz/M8737/GLC-Coupe-(C253), https://www.ultimatespecs.com/car-specs/Mercedes-Benz/M13402/GLC-Coupe-(C254), https://www.auto-motor-und-sport.de/neuheiten/mercedes-glc-coupe-2023/); NCAP null (GLC 2022 rating covers the SUV body only). carzone 488,900–679,900 / cartube 499,900–709,900.
+- Porsche 718 Cayman / Boxster: 987 to 2012, 981 2012–2016 260–375 hp, 982 2016– 300–500 PS (https://www.wikiwand.com/en/articles/Porsche_981, https://www.wikiwand.com/en/articles/Porsche_982, https://www.stuttcars.com/porsche-cayman-2009-2012/, https://newsroom.porsche.com/de_CH/ppdb/2016/04/vierzylinder-turbo-fuer-mehr-kurven-power--der-neue-porsche-718-cayman.html). carzone and cartube (https://www.cartube.co.il/מחירון-רכב-חדש/62-פורשה) differ widely.
+- Chevrolet Traverse: Gen1 3.6 V6 281–288 hp, Gen2 257–310 hp, Gen3 2.5T 328 hp (https://en.wikipedia.org/wiki/Chevrolet_Traverse). carzone 255,000–600,000 / cartube 339,990–399,990.
+- Chevrolet Tahoe: GMT900 295–395 hp, K2XX 355–420 hp, T1XX 277–420 hp incl. 3.0 diesel (https://www.carwhere.com/marques/chevrolet/tahoe, https://cararac.com/engine_output/chevrolet/tahoe.html). carzone 550,000–649,990 / cartube 779,990.
+Models added to the recommendation catalog: none today.
+Totals now: catalog 83 cars; generations.ts 53 makes, 451 models.
+
+Checked and left unchanged — needs owner review / sources disagree:
+- Both differ from ours and from each other: Mercedes GLC (489,900–729,900 / 489,900–679,900), GLE, BMW 5 Series top (600,000 / 550,000), Renault Austral, Lexus ES.
+- Status conflicts (one source "no longer marketed", other lists): VW Taigo, MG5, Mercedes EQA, VW ID.3 (not on cartube), KGM Tivoli, Alfa Giulia / Stelvio, Fiat 500, ORA 07, BYD Dolphin G (not on cartube); carzone only: Audi A1, Honda Accord / CR-V, Renault Megane / Koleos, Lexus IS, Mitsubishi Eclipse Cross, Jeep Gladiator, Voyah Free / Dream.
+- Suzuki: both show e Vitara 154,990–179,990 = our "Vitara" range (hybrid 156,900 cartube / 159,990–169,990 carzone) — owner.
+- Cupra Formentor / Leon include VZ trims (carzone regular versions lower top); Smart ranges include Brabus.
+- Typos, one source: Honda HR-V top 199,990 vs cartube 199,900; Renault 5 168,999 vs 168,990; ORA 05 cartube 139,900–148,900; Leapmotor T03 cartube 89,900; Subaru Outback 279,900 / 279,990.
+- About 155 one-source differences across the 53 makes (mostly ranges that include performance / electric / older / commercial versions).

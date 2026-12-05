@@ -308,7 +308,7 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] Toyota ProAce City 5/7 seats (cartube 177,990–185,990 vs carzone 180,990–189,990; Euro NCAP 2018 4★ expired) — commercial, sources differ
 - [ ] Skoda Kamiq catalog trim (Advance 146,990): cartube 141,990, carzone no trim price — one source
 - [ ] Skoda Octavia top (carzone 217,490 vs cartube 176,990), Karoq top (cartube 191,490 vs carzone/article 178,990) — re-check
-- [ ] DS 4 listed on both (carzone 228,000 vs cartube 269,990–328,990) while ours is discontinued — status (owner/next run)
+- [x] DS 4 listed on both again → status on sale, price null (carzone 228,000 vs cartube 269,990–328,990) (2026-12-05)
 - [ ] Omoda 4 (carzone 165,000, not on cartube); Audi Q8 e-tron (cartube 609,700–730,200) / A1 Sportback (carzone) reappear on one source
 - [ ] MINI Countryman catalog trim: cartube names the ₪269,000 base "1.5 Turbo 156" — our row says 170 hp; verify
 - [ ] Catalog data: Dacia Duster Hybrid row "Adventure ₪159,990" — cartube Adventure 2X4 149,990 / Ultimate 159,990 (label or price wrong); Skoda Octavia row trim "115hp" vs powerHp 150
@@ -331,3 +331,14 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] On both lists, not yet lines: Porsche 718 Cayman / Boxster, Cayenne Coupé; Chevrolet Traverse / Tahoe / Corvette; Mercedes GLC Coupé / GLE Coupé / CLE Cabrio / AMG GT 4-door; BMW iX1 / iX2 / iX / i5 / i7 / XM / 4 Gran Coupé (455,000 both) / M2–M5; Audi Q3 / Q5 / Q6 Sportback, A3 Sedan, S/RS; VW Golf R (309,900 cartube; carzone 309,900–449,000); Opel Combo Life (from 176,990 both); Suzuki e Vitara (= our Vitara range)
 - [ ] Commercial (both lists): Toyota ProAce / ProAce City, Peugeot Boxer, VW Caddy / Transporter / Crafter, Ford Transit / Transit Custom / F-Series, Renault Trafic / Master, Citroën Jumpy, Chevrolet Savana / Silverado HD
 - [ ] Catalog: no additions this run (Golf GTI has no official consumption on a model page)
+
+## Done 2026-12-05
+- [x] Petrol 95 December price ₪7.61 (gov.il notice) → energyPrices.json
+- [x] generations.ts (6, all price null — sources differ): BMW iX1, iX2; Mercedes GLC Coupé; Porsche 718 Cayman / Boxster; Chevrolet Traverse, Tahoe
+
+## Seen 2026-12-05, not yet covered
+- [ ] Still open from the 11-30 "both lists" line: Porsche Cayenne Coupé (fold?); Chevrolet Corvette; Mercedes GLE Coupé / CLE Cabrio; BMW iX / i5 / 4 Gran Coupé (455,000 both — fold into 4 Series?); Opel Combo Life; Audi Sportback lines
+- [ ] Cupra Formentor / Leon ranges include VZ (carzone regular: Formentor 199,900–229,900, Leon 189,900–204,900) — cartube Cupra list unreadable; confirm and narrow (owner convention)
+- [ ] Smart #1 / #3 / #5 ranges include Brabus on both sources — narrow? (owner convention)
+- [ ] Possible typos (one source each): Subaru Outback 279,900 (carzone) vs 279,990 (cartube); Leapmotor T03 cartube 89,900 vs ours 92,900
+- [ ] Catalog: no additions this run (time spent on the full two-source sweep)
