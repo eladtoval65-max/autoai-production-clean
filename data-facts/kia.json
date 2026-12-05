@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "sportage": {
       "NQ5": {
@@ -81,6 +81,21 @@
             "source": {
               "title": "auto.co.il (29.07.2026) — RAV4 vs Sportage vs Tucson cost comparison at 15,000 km/yr: Sportage manufacturer-schedule services ₪1,202 (1 yr), ₪4,859 (3 yrs), ₪10,370 (5 yrs); ₪ per visit = 1-year cost and 5-year total ÷ 5 (2026 prices)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/rav4-sportage-tucson-hybrid/"
+            }
+          },
+          {
+            "he": "טיפול גדול כל 4 שנים או כ-77 אלף ק\"מ: כ-₪1,928 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 77000,
+            "intervalYears": 4,
+            "costIls": [
+              1928,
+              1928
+            ],
+            "scope": "1.6 טורבו / 1.6 טורבו היברידי",
+            "source": {
+              "title": "Auto Express (04.11.2025) — Used Kia Sportage Mk5 (2022–) buyer's guide: big service every four years or 48,000 miles, £464 for petrol and hybrid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/sportage/368219/used-kia-sportage-mk5-2022-date-buyers-guide-now-less-ps14k-owners-dont-rate-it"
             }
           }
         ]
@@ -257,6 +272,19 @@
             "source": {
               "title": "Walla Cars (08.02.2015) — Kia Sportage 1.6 Urban road test: service 15,000 km ₪480, 30,000 km ₪753, total to 60,000 km ₪2,467 (2015 prices; price supplier not stated)",
               "url": "https://cars.walla.co.il/item/2827141"
+            }
+          },
+          {
+            "he": "טיפול במערכת המיזוג — כל 2–3 שנים: כ-₪328 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              328,
+              328
+            ],
+            "source": {
+              "title": "Auto Express (01.11.2025) — Used Kia Sportage Mk3 (2010–2016) buyer's guide: air-con should be maintained every two or three years, at £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/sportage/64636/used-kia-sportage-mk3-2010-2016-buyers-guide-join-suv-crowd-less-youd-think"
             }
           }
         ]
