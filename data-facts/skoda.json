@@ -346,6 +346,21 @@
               "title": "Walla Cars — used economical family cars: Octavia 4th gen alternator tensioner every 60,000 km ≈ ₪1,200",
               "url": "https://cars.walla.co.il/item/3827716"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 15 שנה או כ-300 אלף ק\"מ (בנזין): כ-₪3,120 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 300000,
+            "intervalYears": 15,
+            "costIls": [
+              3117,
+              3117
+            ],
+            "scope": "1.0/1.5 TSI",
+            "source": {
+              "title": "Auto Express (18.10.2024) — Used Skoda Octavia Mk4 (2020–) review: all engines have a cambelt, replace every 15 years or 186,000 miles (petrol) at £750; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/octavia/358530/used-skoda-octavia-mk4-2020-date-review"
+            }
           }
         ]
       }
@@ -453,6 +468,33 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 outside warranty (Kodiaq DQ381 example)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "החלפת מצתים (מנועי בנזין) — כל 4 שנים: כ-₪440 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              436,
+              436
+            ],
+            "scope": "TSI",
+            "source": {
+              "title": "Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: every four years new pollen filter and spark plugs (petrol) required at £35 and £105; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/kodiaq/353680/used-skoda-kodiaq-mk1-2017-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: fresh brake fluid every two years costs £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/kodiaq/353680/used-skoda-kodiaq-mk1-2017-date-review"
             }
           }
         ]
@@ -639,6 +681,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Skoda Karoq ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%A7%D7%95%D7%93%D7%94%D7%A7%D7%90%D7%A8%D7%95%D7%A7"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מנועי בנזין) — כל 5 שנים, בלי מגבלת ק\"מ: כ-₪1,990 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              1991,
+              1991
+            ],
+            "scope": "1.0/1.5 TSI",
+            "source": {
+              "title": "Auto Express (03.12.2020) — Used Skoda Karoq review: all Karoq engines have a cambelt, replace every five years at £479 for petrols (no mileage limit on petrol); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/karoq/353788/used-skoda-karoq-review"
             }
           }
         ]
@@ -903,6 +959,46 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים: כ-₪670 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              673,
+              673
+            ],
+            "source": {
+              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: spark plugs £162 every four years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל כ-225 אלף ק\"מ: כ-₪4,340 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 225000,
+            "costIls": [
+              4339,
+              4339
+            ],
+            "scope": "1.0/1.5 TSI",
+            "source": {
+              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: all petrol engines have a cambelt, replace every 140,000 miles at £1,044; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪400 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              403,
+              403
+            ],
+            "source": {
+              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: brake fluid and pollen filter every two years at £97 and £76; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
             }
           }
         ]

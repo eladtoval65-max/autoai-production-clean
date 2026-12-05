@@ -1830,6 +1830,19 @@
               "title": "Walla Cars (01/2023) — service cost per visit, 3-year and ~100,000 km totals (₪ per visit = total ÷ visits at one service per year or 15,000 km)",
               "url": "https://cars.walla.co.il/item/3554226"
             }
+          },
+          {
+            "he": "החלפת נוזל הקירור של סוללת ההנעה — בכל טיפול רביעי (כל כ-4 שנים): תוספת כ-₪1,340 על טיפול רגיל; הטיפול כולו כ-₪2,060 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              1342,
+              2057
+            ],
+            "source": {
+              "title": "Auto Express (06.02.2026) — Used Hyundai Kona Mk1 (2017–2023) review: Kona Electric minor/major services £60/£172, battery-pack coolant replaced at every fourth service (annual/10,000-mile intervals) so that bill is £495; range = £323 extra over a major service (our arithmetic) to £495 full bill; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/hyundai/kona/353798/used-hyundai-kona-mk1-2017-2023-review"
+            }
           }
         ]
       },

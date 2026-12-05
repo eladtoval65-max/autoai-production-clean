@@ -821,6 +821,33 @@
               "title": "Walla Cars (03/2024) — hybrid battery prices as received from the importers (2024)",
               "url": "https://cars.walla.co.il/item/3651117"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              332,
+              332
+            ],
+            "source": {
+              "title": "Auto Express (12.06.2024) — Used Toyota RAV4 Mk5 (2019–) review: fresh brake fluid needed every two years at £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/toyota/rav4/363421/used-toyota-rav4-mk5-2019-date-slick-suv-provides-low-running-costs"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או כ-160 אלף ק\"מ (אחר כך כל 5 שנים): כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (12.06.2024) — Used Toyota RAV4 Mk5 (2019–) review: coolant replaced after 10 years or 100,000 miles, then every five years/50,000 miles, about £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/toyota/rav4/363421/used-toyota-rav4-mk5-2019-date-slick-suv-provides-low-running-costs"
+            }
           }
         ]
       },

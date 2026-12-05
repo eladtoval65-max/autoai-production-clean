@@ -364,6 +364,34 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (1.2 PureTech) — כל 6 שנים או כ-100 אלף ק\"מ: כ-₪2,070–2,410 (חלפים חליפיים/מקוריים) (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 6,
+            "costIls": [
+              2074,
+              2406
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: all engines have a cambelt, replace every six years or 62,500 miles at £579 with OE parts, £499 with pattern parts for the PureTech; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/208/361807/used-peugeot-208-mk2-2020-date-review-versatile-and-stylish-supermini"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪290 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              291,
+              291
+            ],
+            "source": {
+              "title": "Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: brake fluid replaced every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/208/361807/used-peugeot-208-mk2-2020-date-review-versatile-and-stylish-supermini"
+            }
           }
         ]
       },
@@ -1191,6 +1219,33 @@
             "source": {
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              328,
+              328
+            ],
+            "source": {
+              "title": "Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: fresh brake fluid on all models every two years at £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/2008/363218/used-peugeot-2008-mk2-2020-date-stylish-small-suv-second-hand-bargain"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים או כ-180 אלף ק\"מ: כ-₪395 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              395,
+              395
+            ],
+            "source": {
+              "title": "Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: coolant replaced every 10 years or 112,500 miles at £95; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/2008/363218/used-peugeot-2008-mk2-2020-date-stylish-small-suv-second-hand-bargain"
             }
           }
         ]

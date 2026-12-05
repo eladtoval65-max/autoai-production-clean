@@ -2852,6 +2852,17 @@
               "url": "https://www.carexpert.com.au/car-reviews/2024-mercedes-benz-glc-coupe-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: תוכנת מערכת המולטימדיה עלולה לגרום לאתחולים חוזרים, שבזמנם לוח המחוונים נכבה לרגע והנהג לא רואה מידע חיוני לנהיגה. התיקון: עדכון תוכנה במוסך. בבדיקה: לוודא שהעדכון בוצע.",
+            "level": "recall",
+            "scope": "GLC קופה 2025–2026 (ארה\"ב, NHTSA 26V281) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "NHTSA recall report 26V281 (13.05.2026) — Mercedes-Benz MY2024–2026 incl. GLC 300 4MATIC Coupe / AMG GLC 43 Coupe MY2025–2026: infotainment software resets can interrupt the instrument cluster display; remedy software update",
+              "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V281-7837.pdf"
+            }
+          }
         ]
       }
     }

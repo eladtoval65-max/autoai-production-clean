@@ -164,6 +164,34 @@
               "title": "ynet (01.11.2019) — VW Golf 7th gen (2013–2019) used guide: DSG mechatronic (gearbox computer) replacement ₪4,000–8,000; class action extended warranty to 4 years / 200,000 km for 2013–2016 cars",
               "url": "https://www.ynet.co.il/articles/0,7340,L-5613756,00.html"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (ברוב המנועים) — כל 5 שנים או עד כ-225 אלף ק\"מ: כ-₪1,780, או כ-₪1,990 עם משאבת מים חדשה (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 225000,
+            "intervalYears": 5,
+            "costIls": [
+              1783,
+              1991
+            ],
+            "scope": "1.0/1.2/1.4 TSI",
+            "source": {
+              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: most engines feature a cambelt, replace every five years or up to 140,000 miles at £429 (£479 with a new water pump); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: brake fluid renewed after three years, then every two years, at £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+            }
           }
         ]
       },
@@ -383,6 +411,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Golf ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — אין מרווח קבוע מהיצרן, פולקסווגן בריטניה ממליצה כל 5 שנים: כ-₪2,050 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2053,
+              2053
+            ],
+            "scope": "1.0/1.5 eTSI",
+            "source": {
+              "title": "Auto Express (17.07.2024) — Used VW Golf Mk8 (2020–) buyer's guide: all engines have a cambelt; no set interval but VW UK recommends a new belt every five years at £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+            }
           }
         ]
       }
@@ -480,6 +522,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Polo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%95%D7%9C%D7%95"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (במנוע 1.0 TSI) — כל 5 שנים לפי לוח הזמנים הבריטי, בלי מגבלת ק\"מ: כ-₪2,050 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2053,
+              2053
+            ],
+            "scope": "1.0 TSI",
+            "source": {
+              "title": "Auto Express (28.12.2021) — Used VW Polo Mk6 (2018–) review: all Polo engines have a cambelt, renew every five years (no mileage limit), budget £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356857/used-volkswagen-polo-mk6-2018-date-review"
             }
           }
         ]

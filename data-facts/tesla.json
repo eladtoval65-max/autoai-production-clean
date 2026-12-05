@@ -113,6 +113,19 @@
               "title": "auto.co.il (10.02.2026) — Tesla maintenance in Israel: standard annual upkeep estimated at under ₪700 a year (industry sources)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/tesla-maintenance/"
             }
+          },
+          {
+            "he": "החלפת שקית הייבוש (desiccant) במערכת המיזוג — לפי המלצת טסלה כל 6 שנים: כ-₪1,160 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 6,
+            "costIls": [
+              1164,
+              1164
+            ],
+            "source": {
+              "title": "Auto Express (23.11.2023) — Used Tesla Model 3 Mk1 (2019–) review: Tesla recommends replacing the air-con desiccant bag every six years at £280; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/tesla/model-3/358422/used-tesla-model-3-mk1-2019-date-review"
+            }
           }
         ]
       },
@@ -322,6 +335,19 @@
             "source": {
               "title": "auto.co.il (10.02.2026) — Tesla maintenance in Israel: standard annual upkeep estimated at under ₪700 a year (industry sources)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/tesla-maintenance/"
+            }
+          },
+          {
+            "he": "החלפת מסנן HEPA — כל 3 שנים: כ-₪1,040 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              1039,
+              1039
+            ],
+            "source": {
+              "title": "Auto Express (28.12.2025) — Used Tesla Model Y Mk1 (2022–) buyer's guide: no service schedule as such; HEPA filter replaced every three years for about £250; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/tesla/model-y/368616/used-tesla-model-y-mk1-2022-date-buyers-guide-simply-one-best-evs"
             }
           }
         ]
