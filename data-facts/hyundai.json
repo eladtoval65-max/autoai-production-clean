@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -334,6 +334,19 @@
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Hyundai i20 (group ₪1,038–1,050; upper bound used) big service ₪1,050",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
+            }
           }
         ]
       },
@@ -399,6 +412,19 @@
             "source": {
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Hyundai i20 (group ₪1,038–1,050; upper bound used) big service ₪1,050",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
             }
           }
         ]
@@ -472,6 +498,19 @@
             "source": {
               "title": "auto.co.il + Engie (16.09.2016) — Hyundai i20 (1st gen 2008–2014): importer service price per service 15,000–95,000 km (2016 prices)",
               "url": "https://www.auto.co.il/articles/car-news/127810/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים (מוסך פרטי בירושלים, כולל עבודה ומע״מ; לא מוסך היבואן)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              179,
+              179
+            ],
+            "source": {
+              "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
+              "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
             }
           }
         ]
