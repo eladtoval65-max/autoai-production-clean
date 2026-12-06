@@ -3024,7 +3024,16 @@
               "url": "https://ev-database.org/car/3827/BMW-iX4-50-xDrive"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 469900,
+          "year": 2026,
+          "note": "רמת גימור בסיסית (M-Sport); יבואן: דלק מוטורס",
+          "source": {
+            "title": "carzone.co.il (10.11.2026) — 2026 BMW iX4 Israeli launch prices: M-Sport ₪469,900, M Expressive ₪489,900, Ultra Range ₪539,900, M Sport Pro ₪554,900 (importer Delek Motors)",
+            "url": "https://www.carzone.co.il/news/2026-במוו-iX4-החדשה-מחיר-החל-מ-469900-שח"
+          }
+        }
       }
     },
     "ix5": {

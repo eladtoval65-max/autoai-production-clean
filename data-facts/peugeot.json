@@ -2078,7 +2078,13 @@
               "url": "https://www.autokostencheck.de/Peugeot/Peugeot-Expert/Expert/expert-traveller-2-0-hdi-v_45058/verbrauch/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2015,
+          "url": "https://www.euroncap.com/nl/pers/persberichten/euro-ncap-reveals-latest-ratings-for-2015",
+          "note": "5 כוכבים (Euro NCAP, 12/2015, פרוטוקול רכבים כבדים) — נבחן כפיג׳ו טראוולר יחד עם התאומים טויוטה פרואייס וסיטרואן ספייסטורר"
+        }
       }
     }
   }
