@@ -1,6 +1,6 @@
 {
   "make": "ora",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "03": {
       "ES11": {
@@ -178,7 +178,13 @@
               "url": "https://www.carsguide.com.au/ev/gwm-ora-5-102108"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/gwm/ora+5/1245/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 18.11.2026 כ-ORA 5) — הדירוג חל גם על גרסת ההיברידית"
+        }
       }
     }
   }

@@ -41,7 +41,13 @@
               "url": "https://carexpert.com.au/car-news/2025-deepal-s07-australian-deliveries-begin-service-pricing-announced"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2024,
+          "url": "https://www.euroncap.com/en/results/deepal/s07/53561",
+          "note": "5 כוכבים (Euro NCAP, פורסם 04.12.2024) — חל על החשמלית ועל הפלאג-אין"
+        }
       }
     },
     "s05": {
@@ -94,5 +100,5 @@
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-06"
 }

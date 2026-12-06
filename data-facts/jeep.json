@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "models": {
     "compass": {
       "Gen2": {
@@ -418,7 +418,13 @@
               "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2022,
+          "url": "https://www.euroncap.com/en/results/jeep/grand+cherokee/47749",
+          "note": "5 כוכבים (Euro NCAP, פורסם 21.12.2022); נבדקה גרסת 2.0 פלאג-אין Overland"
+        }
       }
     },
     "avenger": {

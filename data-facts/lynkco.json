@@ -1,6 +1,6 @@
 {
   "make": "lynkco",
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "models": {
     "01": {
       "CX11": {
@@ -117,7 +117,13 @@
               "url": "https://www.automobile.at/magazin/802615"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2025,
+          "url": "https://news.euroncap.com/safercars/lynk---co-08---euro-ncap-2025-results---5-stars/s/4ba907be-185b-45e6-a435-8ebc863a3d8c",
+          "note": "5 כוכבים (Euro NCAP, פורסם 08.09.2025) — גרסאות הפלאג-אין"
+        }
       }
     },
     "02": {
