@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "qashqai": {
       "J11": {
@@ -887,16 +887,16 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,002–1,775 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪940–1,170 לטיפול. במוסך פרטי זול בכ-35%; מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
             "intervalKm": 19000,
             "intervalYears": 1,
             "costIls": [
-              1002,
-              1775
+              939,
+              1168
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Nissan X-Trail full service: franchise-dealer estimate £241–427 (2.0/2.2/2.5 engines, model years 2007–2013; independent garage £150–305); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "title": "ClickMechanic UK (undated estimates, re-checked 06.12.2026) — Nissan X-Trail full service (oil, oil filter, air filter): franchise-dealer estimate £226–281 (2.0/2.5 engines, model years 2010–2014; independent garage £137–183); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/nissan/x-trail/full-service"
             }
           }
