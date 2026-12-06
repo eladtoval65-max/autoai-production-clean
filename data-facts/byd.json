@@ -899,7 +899,16 @@
             "url": "https://www.cartube.co.il/חדשות-רכב/byd-דולפין-g-פלאג-אין-נחתה-בישראל-מחיר-129990-שקל"
           }
         },
-        "issues": [],
+        "issues": [
+          {
+            "he": "במבחן דרכים דווחו תגובת מצערת איטית (לעתים שניות עד שהמנוע נכנס), רעש מנוע חזק כשהתיבה מחזיקה סל״ד גבוה ונסיעה קופצנית במהירות נמוכה — לבדוק בנסיעת מבחן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Express — BYD Dolphin G DM-i review (11.06.2026): slovenly throttle response, strained engine noise, gritty low-speed ride",
+              "url": "https://www.autoexpress.co.uk/byd/369775/new-byd-dolphin-g-2026-review-phev-power-helps-mask-its-flaws"
+            }
+          }
+        ],
         "engines": [
           {
             "name": "1.5 בנזין + חשמלי, פלאג-אין, סוללה 18.3 קוט״ש",

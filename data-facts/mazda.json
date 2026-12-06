@@ -1627,7 +1627,16 @@
             }
           }
         ],
-        "issues": [],
+        "issues": [
+          {
+            "he": "במבחן דרכים דווחו מערכות בטיחות רגישות מדי (משיכת הגה וצפצופים חוזרים), בקרת משיכה מגבילה ביציאה מצומת, שליטה קולית לא אמינה ונסיעה קופצנית על חישוקי 21 אינץ' — לבדוק בנסיעת מבחן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Express — Mazda CX-6e review (30.11.2026): annoying safety systems, over-sensitive traction control, buggy voice control, jittery low-speed ride",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-6e/371012/mazda-cx-6e-review"
+            }
+          }
+        ],
         "ncap": {
           "stars": null,
           "note": "not tested — CarExpert (06.10.2026) and auto.co.il (18.11.2026) say Euro NCAP/ANCAP have not assessed the CX-6e; no result found on euroncap.com (the Mazda 6e rating does not list the CX-6e)"

@@ -1539,6 +1539,38 @@
               "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "6.6 Duramax דיזל / V8 בנזין (ממוצע משולב)",
+            "pt": "diesel",
+            "cons": 18.7,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Silverado 2500 HD real-world MPG: 2020–2023 model years ≈12.6 mpg (143 vehicles; ≈18.7 L/100 km; diesel and petrol not split)",
+              "url": "https://fuelly.com/car/chevrolet/silverado_2500_hd"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: בגרסאות הדיזל — שסתום בקרה בתיבת ההילוכים עלול להיכשל ולגרום לנעילת הגלגלים האחוריים. התיקון: עדכון תוכנה ותיקון התיבה אם התוכנה מזהה תקלה. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2020–2022 דיזל (NHTSA 24V797)",
+            "source": {
+              "title": "Justia Auto Recalls — NHTSA 24V797000: 2020–2022 Silverado 2500/3500 diesel, transmission control valve may fail and lock rear wheels",
+              "url": "https://auto-recalls.justia.com/chevrolet/silverado-3500/2022/24v797000"
+            }
+          },
+          {
+            "he": "קריאת שירות: חוטי תפס מכסה המנוע לא עברו טיפול חום ועלולים להישבר — המכסה עלול להיפתח בנסיעה. התיקון: החלפת מכסה המנוע",
+            "level": "recall",
+            "scope": "2020, כ-1,900 רכבים",
+            "source": {
+              "title": "Cars.com (18.03.2020) — 2020 Chevrolet Silverado HD / GMC Sierra HD hood latch striker recall alert",
+              "url": "https://www.cars.com/articles/2020-chevrolet-silverado-hds-gmc-sierra-hds-recall-alert-419453"
+            }
+          }
         ]
       },
       "T1XX HD מתיחת פנים": {
@@ -1556,6 +1588,115 @@
             "source": {
               "title": "CarsGuide Australia (undated, viewed 06.12.2026) — Chevrolet (GMSV) service costs, indicative average of two dealers: Silverado HD (2500) AUD 720.50 per year over 3 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "6.6 Duramax דיזל / V8 בנזין (ממוצע משולב)",
+            "pt": "diesel",
+            "cons": 18.1,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Silverado 2500 HD real-world MPG: 2024 model years ≈13 mpg (84 vehicles; ≈18.1 L/100 km; diesel and petrol not split)",
+              "url": "https://fuelly.com/car/chevrolet/silverado_2500_hd"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: בדלת תא מטען חשמלית — מים חודרים למתג הפתיחה, והדלת האחורית עלולה להיפתח בחניה (מטען עלול ליפול בנסיעה). התיקון: החלפת מתג המגע. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2024 עם דלת אחורית חשמלית",
+            "source": {
+              "title": "Cars.com (03.12.2024) — 132,000 Chevrolet/GMC HD trucks recalled for unlatching tailgates (MY2024)",
+              "url": "https://www.cars.com/articles/132000-chevrolet-gmc-hd-trucks-recalled-for-unlatching-tailgates-496970"
+            }
+          },
+          {
+            "he": "קריאת שירות: פגם יצור בציר תיבת ההגה עלול לגרום לשבר ולאובדן שליטה בהיגוי. בבדיקה: לוודא שתיבת ההגה נבדקה/הוחלפה",
+            "level": "recall",
+            "scope": "חלק מדגמי 2024 (כ-3,900 רכבים)",
+            "source": {
+              "title": "Kelley Blue Book (15.08.2023) — Recall alert: 2024 Chevrolet Silverado HD / GMC Sierra HD can lose steering",
+              "url": "https://www.kbb.com/car-news/recall-alert-chevrolet-silverado-hd-gmc-sierra-hd-can-lose-steering"
+            }
+          }
+        ]
+      },
+      "GMT900 HD": {
+        "engines": [
+          {
+            "name": "6.6 Duramax דיזל / V8 בנזין (ממוצע משולב)",
+            "pt": "diesel",
+            "cons": 18,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Silverado 2500 HD real-world MPG: 2011–2014 model years ≈13.1 mpg (330 vehicles; ≈18.0 L/100 km; diesel and petrol not split)",
+              "url": "https://fuelly.com/car/chevrolet/silverado_2500_hd"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: בדיזל 6.6 עם שני מכלי דלק — משאבת העברת הדלק מהמכל האחורי עלולה להיכשל, מד הדלק מטעה והמנוע עלול לכבות בנסיעה. בבדיקה: לוודא שהמשאבה נבדקה/הוחלפה",
+            "level": "recall",
+            "scope": "2012–2013, 6.6 דיזל עם מכל כפול (NHTSA 13V615)",
+            "source": {
+              "title": "CarComplaints — 2012–2013 Silverado HD recall 13V615000: fuel transfer pump failure may cause stall",
+              "url": "https://carcomplaints.com/Chevrolet/Silverado_2500/2012/recalls/transfer-pump-failure-may-result-in-engine-stall-13v615000.shtml"
+            }
+          },
+          {
+            "he": "קריאת שירות: ברכבים עם מצבר עזר — עומס יתר דרך חיווט הגרור עלול להמיס את הנתיך ולגרום לשריפה. התיקון: רתמה עם נתיך 40A. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "ייצור עד 06/2011 עם מצבר עזר (NHTSA 14V407)",
+            "source": {
+              "title": "CarComplaints — 2007–2011 Silverado HD recall 14V407000: melted fusible link may result in fire",
+              "url": "https://carcomplaints.com/Chevrolet/Silverado_2500/2011/recalls/melted-fusible-link-may-result-in-fire-14v407000.shtml"
+            }
+          },
+          {
+            "he": "קריאת שירות: מודול בקרת שלדה מזוהם עלול לגרום לקצר ולכיבוי מנוע פתאומי (משפיע גם על בקר בלמי הגרור). בבדיקה: לוודא שהמודול נבדק/הוחלף",
+            "level": "recall",
+            "scope": "2014, כ-3,500 רכבים",
+            "source": {
+              "title": "Cars.com (05.10.2014) — Recall alert: 2014 Chevrolet Silverado HD / GMC Sierra HD chassis control module may cause stall",
+              "url": "https://www.cars.com/articles/recall-alert-2014-chevrolet-silverado-hd-gmc-sierra-hd-chevrolet-express-gmc-savana-452775/"
+            }
+          }
+        ]
+      },
+      "K2XX HD": {
+        "engines": [
+          {
+            "name": "6.6 Duramax דיזל / V8 בנזין (ממוצע משולב)",
+            "pt": "diesel",
+            "cons": 17.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chevrolet Silverado 2500 HD real-world MPG: 2015–2019 model years ≈13.2 mpg (569 vehicles; ≈17.8 L/100 km; diesel and petrol not split)",
+              "url": "https://fuelly.com/car/chevrolet/silverado_2500_hd"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: בדיזל 6.6 עם מחמם בלוק — הכבל או המחברים עלולים לקצר, לפגוע ברכיבי המנוע ולהגביר סיכון לשריפה. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2017–2019, 6.6 Duramax עם מחמם בלוק",
+            "source": {
+              "title": "Cars.com (06.05.2019) — 2017–2019 Chevrolet Silverado / GMC Sierra HD recall alert: engine-block heater cord may short",
+              "url": "https://www.cars.com/articles/2017-2019-chevrolet-silverado-gmc-hd-trucks-recall-alert-401612/"
+            }
+          },
+          {
+            "he": "קריאת שירות: תפס קופסת הנתיכים עלול להשתחרר, הקופסה משקשקת ועלולה לגרום לקצר וניצוצות. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2015 עם אלטרנטור מוגבר (מספר קטן של רכבים)",
+            "source": {
+              "title": "Cars.com (22.05.2014) — Recall alert: 2015 Chevy Silverado HD / GMC Sierra HD fuse block retention clip",
+              "url": "https://www.cars.com/articles/recall-alert-2015-chevy-silverado-hd-2015-gmc-sierra-hd-453483/"
             }
           }
         ]
