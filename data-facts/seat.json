@@ -750,12 +750,12 @@
             }
           },
           {
-            "he": "חלקים ממנפח כרית האוויר הצידית (וילון) עלולים להינתק בפתיחה ולגרום לפציעה — לוודא ביצוע הקריאה",
+            "he": "קריאת שירות: בית כרית האוויר הצידית (וילון) עלול להינזק בפתיחתה, ושברי מתכת עלולים להינתק ולפצוע — כריות האוויר מוחלפות. לוודא ביצוע הקריאה לפי מספר שלדה",
             "level": "recall",
-            "scope": "שנתונים 2019–2020",
+            "scope": "ייצור 24.01.2019–02.03.2020 (קוד 69FU)",
             "source": {
-              "title": "car-recalls.eu — Seat Tarraco common problems (head airbag recall 2019–2020, published 12/01/2024)",
-              "url": "https://car-recalls.eu/common-problems/seat/tarraco/"
+              "title": "car-recalls.eu — Seat Tarraco head airbags issue (KBA 14884R, code 69FU, published 08.04.2025; production 24.01.2019–02.03.2020)",
+              "url": "https://car-recalls.eu/seat-tarraco-head-airbags-issue-kba"
             }
           }
         ],

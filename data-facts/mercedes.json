@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "c-class": {
       "W204": {
@@ -2861,6 +2861,181 @@
             "source": {
               "title": "NHTSA recall report 26V281 (13.05.2026) — Mercedes-Benz MY2024–2026 incl. GLC 300 4MATIC Coupe / AMG GLC 43 Coupe MY2025–2026: infotainment software resets can interrupt the instrument cluster display; remedy software update",
               "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V281-7837.pdf"
+            }
+          }
+        ]
+      }
+    },
+    "gle-coupe": {
+      "C292": {
+        "issues": [
+          {
+            "he": "קריאת שירות: פגם ייצור מאפשר למים להגיע ליחידת הבקרה של משאבת הדלק — אספקת הדלק עלולה להיפגע והרכב לאבד כוח בנסיעה. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "GLE קופה 2015–2023 (אוסטרליה REC-005624) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "vehiclerecalls.gov.au REC-005624 — Mercedes-Benz GLE Coupe (2015–2023) water in fuel pump control unit, 3,036 units",
+              "url": "https://vehiclerecalls.gov.au/recalls/rec-005624"
+            }
+          },
+          {
+            "he": "קריאת שירות: תוכנת בקר המנוע עלולה לגרום לכיבוי המנוע בבלימה במהירות נמוכה — עדכון תוכנה",
+            "level": "recall",
+            "scope": "GLE 450 קופה (C292), נמכרו 06/2015–05/2016 (אוסטרליה PRA 2016/15488) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "australiancar.reviews — Mercedes-Benz W166 GLE-Class (2015–19) recalls: PRA 2016/15488, GLE 450 (C292 Coupe) engine may stall under braking",
+              "url": "https://www.australiancar.reviews/?p=47420"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "GLE 350d — 3.0 V6 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 258,
+            "cons": 9.2,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLE 350 d 4MATIC (166) 258 PS 2015–2019 (SUV with the same engine; no coupé user data): real-world average 9.2 L/100km from 12 user reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLE-Klasse/GLE-350/gle-350-d-4matic-166_41876/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested separately (Euro NCAP tested the GLE SUV only)"
+        },
+        "launchPrice": {
+          "ils": 610000,
+          "year": 2015,
+          "note": "GLE 350d / 400 קופה, רמת Exclusive",
+          "source": {
+            "title": "Walla Cars (06.10.2015) — מרצדס GLE קופה: מחיר בישראל 610,000 ₪ (Exclusive)",
+            "url": "https://cars.walla.co.il/item/2893815"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (נתון ה-ML/GLE ‏W166 — אותה פלטפורמה ומנועים) (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,430–1,740 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1434,
+              1741
+            ],
+            "scope": "3.0 דיזל",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mercedes-Benz M-Class full service: franchise-dealer estimate £345–419 (2.1 / 3.0, model years 2012–2013 = W166), independent £173–232; full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/m-class/full-service?p=1"
+            }
+          }
+        ]
+      },
+      "C167": {
+        "issues": [
+          {
+            "he": "קריאת שירות: פגם ייצור מאפשר למים להגיע ליחידת הבקרה של משאבת הדלק — אספקת הדלק עלולה להיפגע והרכב לאבד כוח בנסיעה. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "GLE קופה 2015–2023 (אוסטרליה REC-005624) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "vehiclerecalls.gov.au REC-005624 — Mercedes-Benz GLE Coupe (2015–2023) water in fuel pump control unit, 3,036 units",
+              "url": "https://vehiclerecalls.gov.au/recalls/rec-005624"
+            }
+          },
+          {
+            "he": "קריאת שירות: תקלה בתוכנת תיבת ההילוכים עלולה למנוע הורדת הילוכים ולגרום לאובדן כוח פתאומי — עדכון תוכנה",
+            "level": "recall",
+            "scope": "דגמי סדרה 167 ‏(GLE/GLS) 2019–2023 (אוסטרליה REC-005922); הקופה לא מוזכרת במפורש — לבדוק לפי מספר שלדה",
+            "source": {
+              "title": "vehiclerecalls.gov.au REC-005922 (RC3269) — Mercedes-Benz GLE/GLS model series 167 (2019–2023) transmission software, 4,837 units",
+              "url": "https://vehiclerecalls.gov.au/recalls/rec-005922"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "GLE 350d — 2.9 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 272,
+            "cons": 9.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLE Coupé 350 d 4MATIC 272 PS (2019–): real-world average 9.1 L/100km from 33 user reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLE-Klasse/GLE-350/gle-coupe-350-d-4matic-h1gle_47587/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested separately (Euro NCAP tested the GLE SUV only)"
+        },
+        "launchPrice": {
+          "ils": 679900,
+          "year": 2020,
+          "note": "350d, רמת Premium",
+          "source": {
+            "title": "iCar (23.06.2020) — מרצדס GLE: גרסת הקופה בישראל, 679,900–739,900 ₪",
+            "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_GLE:_גרסת_הקופה_בישראל/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (נתון ה-GLE — אותם מנועים; ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,365 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2365,
+              2365
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLE average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
+      },
+      "C167 מתיחת פנים": {
+        "engines": [
+          {
+            "name": "GLE 450d — 3.0 טורבו דיזל, היברידי קל",
+            "pt": "diesel",
+            "hp": 367,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLE 450 d 4MATIC 367 PS (2023–; SUV with the same engine, no coupé user data): real-world average 8.6 L/100km from 8 user reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLE-Klasse/GLE-450/gle-450-d-4matic-h1gle_50373/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested separately (Euro NCAP tested the GLE SUV only)"
+        },
+        "launchPrice": {
+          "ils": 850000,
+          "year": 2024,
+          "note": "GLE 450d (350de פלאג-אין ‏865,000 ₪)",
+          "source": {
+            "title": "auto.co.il (08.02.2024) — מרצדס GLE קופה המחודש בארץ: מחיר החל מ-850,000 שקלים",
+            "url": "https://www.auto.co.il/Article/136870"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (נתון ה-GLE — אותם מנועים; ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪2,365 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              2365,
+              2365
+            ],
+            "source": {
+              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLE average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
           }
         ]

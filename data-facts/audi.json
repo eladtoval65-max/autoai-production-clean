@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "models": {
     "a3": {
       "8V": {
@@ -2142,6 +2142,64 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A1 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      }
+    },
+    "q5-sportback": {
+      "GU": {
+        "issues": [
+          {
+            "he": "קריאת שירות (NHTSA 26V266000, קוד אאודי 69GT): חגורות הבטיחות הקדמיות (המותחן) עלולות להיות מיוצרות לא כנדרש ולא לרסן כראוי בתאונה — החלפת החגורות. בבדיקה: לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "Q5 / Q5 Sportback / SQ5 ייצור 10.7–19.12.2025 (לפי car-recalls.eu)",
+            "source": {
+              "title": "ClearVIN — 2025 Audi Q5 recalls: NHTSA 26V266000 (seat belt pretensioner, Audi 69GT)",
+              "url": "https://www.clearvin.com/car-recalls/audi/q5/2025/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TFSI מיילד-היברידי 204 כ״ס, quattro",
+            "pt": "hybrid",
+            "hp": 204,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Audi Q5 2.0 TFSI 150 kW quattro (FY, 2024–): ממוצע שדווח ע״י נהגים 8.5 ל׳/100 ק״מ (6 דיווחים בלבד — מדגם קטן) — same powertrain as the Q5 Sportback 40",
+              "url": "https://www.autokostencheck.de/Audi/Audi-Q5/Q5/q5-2-0-tfsi-150-kw-quattro-fy_51171/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2025,
+          "url": "https://www.euroncap.com/en/results/audi/q5/54878",
+          "note": "דירוג ה-Q5 (2025) חל גם על גרסאות ה-Sportback לפי טבלת התוקף של Euro NCAP"
+        },
+        "launchPrice": {
+          "ils": 424900,
+          "year": 2025,
+          "note": "Q5 Sportback 40, ‏2.0 טורבו 204 כ״ס (SQ5 Sportback ‏613,900 ₪)",
+          "source": {
+            "title": "cartube.co.il (15.07.2025) — אודי Q5 ספורטבק החדש 2025 נחת בישראל: מחיר החל מ-424,900 שקל",
+            "url": "https://www.cartube.co.il/חדשות-רכב/אודי-q5-ספורטבק-החדש-2025-נחת-בישראל-מחיר-424900-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית טיפולים ל-5 שנים): כ-₪1,400 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1398,
+              1398
+            ],
+            "source": {
+              "title": "CarExpert Australia (01.10.2025) — 2026 Audi Q5 and SQ5 Sportback priced for Australia: five-year service plan AUD 3,250 (= AUD 650 per yearly visit); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-audi-q5-and-sq5-sportback-priced-for-australia"
             }
           }
         ]

@@ -3199,6 +3199,213 @@
           }
         ]
       }
+    },
+    "i5": {
+      "G60": {
+        "issues": [
+          {
+            "he": "קריאת שירות (NHTSA 24V135): ריתוכים לא מספקים במודול סוללת המתח הגבוה עלולים לגרום להתחממות ולסכנת שריפה — המודול מוחלף. בבדיקה: לוודא מול היבואן שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "eDrive40, 2024 (מספר יחידות קטן)",
+            "source": {
+              "title": "NHTSA recall 24V135000 — BMW i5 eDrive40 / i4 high-voltage battery module welds (Justia)",
+              "url": "https://auto-recalls.justia.com/bmw/i5/2024/24v135000"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 25V395): תוכנת מנוע ההנעה עלולה לכבות את מערכת המתח הגבוה ולגרום לאובדן הנעה — עדכון תוכנה (גם מרחוק). בבדיקה: לוודא שהעדכון בוצע",
+            "level": "recall",
+            "scope": "2024",
+            "source": {
+              "title": "NHTSA recall 25V395 — BMW iX/i4/i7/i5 electric drive motor software (recall acknowledgement PDF)",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 23V885): מחולל צליל האזהרה להולכי רגל עלול לא לפעול בהתנעה — עדכון תוכנה",
+            "level": "recall",
+            "scope": "eDrive40 / M60, 2024",
+            "source": {
+              "title": "NHTSA recall 23V885000 — BMW i5 external pedestrian alert sound (Justia)",
+              "url": "https://auto-recalls.justia.com/bmw/i5/2024/23v885000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "חשמלי 81.2 קוט\"ש (eDrive40)",
+            "pt": "ev",
+            "hp": 335,
+            "cons": 17.3,
+            "unit": "kWh",
+            "source": {
+              "title": "ev-database.org — BMW i5 eDrive40 Sedan (MY23-24): EVDB real consumption 173 Wh/km, 250 kW",
+              "url": "https://ev-database.org/car/1906/BMW-i5-eDrive40-Sedan"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2023,
+          "url": "https://euroncap.com/en/results/bmw/5+series/50186",
+          "note": "דירוג סדרה 5 (2023) — הדגם שנבדק הוא i5 eDrive40"
+        },
+        "launchPrice": {
+          "ils": 619900,
+          "year": 2024,
+          "note": "eDrive40 M-Expressive (רמת Elegant ב-579,900 ₪ נוספה במרץ 2024)",
+          "source": {
+            "title": "cartube.co.il (15.01.2024) — ב.מ.וו i5 החשמלית 2024 בישראל: מחיר 619,900 שקל",
+            "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-i5-החשמלית-2024-בישראל-מחיר-619900-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-6 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,200 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1200,
+              1200
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025, updated 28.10.2025) — BMW Service Inclusive (Basic): i5 AUD 3,350 for 6 years/unlimited km (≈ AUD 558 per year; condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      }
+    },
+    "ix": {
+      "I20": {
+        "issues": [
+          {
+            "he": "קריאת שירות (NHTSA 22V944): תוכנת בקר סוללת המתח הגבוה עלולה לנתק את החשמל ולגרום לאובדן הנעה פתאומי — עדכון תוכנה. בבדיקה: לוודא שבוצע",
+            "level": "recall",
+            "scope": "xDrive40 / xDrive50 / M60, 2022–2023",
+            "source": {
+              "title": "NHTSA recall 22V944000 — BMW iX/i4/i7 high-voltage battery ECU software (Justia)",
+              "url": "https://auto-recalls.justia.com/bmw/ix/2023/22v944000"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 25V470): מודולי תאים בסוללת המתח הגבוה שהורכבו לא כראוי עלולים להיכשל — המודולים מוחלפים. בבדיקה: לוודא מול היבואן שהרכב לא בקריאה פתוחה",
+            "level": "recall",
+            "scope": "2022–2025",
+            "source": {
+              "title": "NHTSA recall 25V470 — BMW iX/i4/i7 high-voltage battery cell modules (recall acknowledgement PDF)",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V470-9079.pdf"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 25V395): תוכנת מנוע ההנעה עלולה לכבות את מערכת המתח הגבוה — עדכון תוכנה (גם מרחוק)",
+            "level": "recall",
+            "scope": "2022–2024",
+            "source": {
+              "title": "NHTSA recall 25V395 — BMW iX/i4/i7/i5 electric drive motor software (recall acknowledgement PDF)",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V395-7880.pdf"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 23V409): בקרת השיוט עלולה להיות מופעלת מחדש בטעות בסיבוב הגה במהירות נמוכה — עדכון תוכנה",
+            "level": "recall",
+            "scope": "xDrive50 / M60, 2022–2024",
+            "source": {
+              "title": "NHTSA recall 23V409000 — BMW iX cruise control reactivation (Justia)",
+              "url": "https://auto-recalls.justia.com/bmw/ix/2024/23v409000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "חשמלי 71 קוט\"ש נטו (xDrive40)",
+            "pt": "ev",
+            "hp": 322,
+            "cons": 19.7,
+            "unit": "kWh",
+            "source": {
+              "title": "ev-database.org — BMW iX xDrive40 (2021–2025): EVDB real consumption 197 Wh/km, 240 kW",
+              "url": "https://ev-database.org/car/1472/BMW-iX-xDrive40"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2021,
+          "url": "https://www.euroncap.com/de/results/bmw/ix/44196"
+        },
+        "launchPrice": {
+          "ils": 559000,
+          "year": 2022,
+          "note": "xDrive40 Spirit",
+          "source": {
+            "title": "auto.co.il (30.12.2021) — ב.מ.וו iX 2022 החדש בישראל: המחיר החל מ-559,000 שקלים",
+            "url": "https://www.auto.co.il/article/134876-local-news-bmw-ix"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-6 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,245 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1245,
+              1245
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025, updated 28.10.2025) — BMW Service Inclusive (Basic): iX AUD 3,475 for 6 years/unlimited km (≈ AUD 579 per year; condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      },
+      "I20 מתיחת פנים": {
+        "issues": [
+          {
+            "he": "קריאת שירות (NHTSA 25V470): מודולי תאים בסוללת המתח הגבוה שהורכבו לא כראוי עלולים להיכשל — המודולים מוחלפים. בבדיקה: לוודא מול היבואן שהרכב לא בקריאה פתוחה",
+            "level": "recall",
+            "scope": "שנתון 2025",
+            "source": {
+              "title": "NHTSA recall 25V470 — BMW iX (2022–2025)/i4/i7 high-voltage battery cell modules (recall acknowledgement PDF)",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V470-9079.pdf"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "חשמלי 94.8 קוט\"ש נטו (xDrive45)",
+            "pt": "ev",
+            "hp": 402,
+            "cons": 20.3,
+            "unit": "kWh",
+            "source": {
+              "title": "ev-database.org (UK) — BMW iX xDrive45 (2025–): EVDB real consumption 327 Wh/mile ≈ 203 Wh/km, 300 kW",
+              "url": "https://ev-database.org/uk/car/3109/BMW-iX-xDrive-45"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2021,
+          "url": "https://www.euroncap.com/de/results/bmw/ix/44196",
+          "note": "דירוג 2021 של ה-iX לפני מתיחת הפנים"
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-6 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,245 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1245,
+              1245
+            ],
+            "source": {
+              "title": "CarsGuide Australia (18.03.2025, updated 28.10.2025) — BMW Service Inclusive (Basic): iX AUD 3,475 for 6 years/unlimited km (≈ AUD 579 per year; condition-based servicing); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "corolla": {
       "E150": {
@@ -3049,6 +3049,113 @@
             "source": {
               "title": "Walla Cars (19.12.2024) — importer central-garage service cost: bZ4X ₪4,344 to 90,000 km / ₪5,792 to 120,000 km (≈ ₪724 per 15,000-km / yearly service)",
               "url": "https://cars.walla.co.il/item/3712321"
+            }
+          }
+        ]
+      }
+    },
+    "proace-city": {
+      "Gen1": {
+        "issues": [
+          {
+            "he": "קריאת שירות: שרשרת גל הזיזים (7 מ״מ) במנוע הדיזל 1.5 עלולה להישחק ולהיקרע בגלל פחמון השמן — סכנת נזק למנוע. בבדיקה: לוודא מול היבואן לפי מספר שלדה שהקריאה בוצעה, ולבקש היסטוריית החלפות שמן במועד",
+            "level": "recall",
+            "scope": "1.5 דיזל (DV5R), ייצור 09/2018–02/2023 (קוד CI25-021)",
+            "source": {
+              "title": "car-recalls.eu — Toyota ProAce City / City Verso (2018–2023) 1.5 BlueHDi camshaft chain (CI25-021, RAPEX SR/02656/25)",
+              "url": "https://car-recalls.eu/recall/toyota-proace-city-2018-2023-bluehdi-failure/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.5 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 131,
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Toyota Proace City Verso 1.5 D-4D 75 kW/101 PS (2020–): real-world average 5.8 L/100km from 54 user reports (the Israeli 131 hp automatic was not listed separately)",
+              "url": "https://www.autokostencheck.de/Toyota/Toyota-Proace/Proace-Verso/proace-city-verso-1-5-d-4d-e_48793/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2018,
+          "url": "https://www.whatcar.com/citroen/berlingo/estate/review/n17319",
+          "note": "4 כוכבים (Euro NCAP, 2018) לתאומים סיטרואן ברלינגו / פיג'ו ריפטר — המבחן לא בוצע על הטויוטה עצמה; מקור: What Car?"
+        },
+        "launchPrice": {
+          "ils": 154900,
+          "year": 2020,
+          "note": "1.5 דיזל אוטומטית, 5 מקומות (גרסה יחידה בהשקה)",
+          "source": {
+            "title": "cartube.co.il (08.11.2020) — טויוטה סיטי נחתה בישראל: מחיר 154,900 שקל",
+            "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A1%D7%99%D7%98%D7%99-%D7%A0%D7%97%D7%AA-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-154900-%D7%A9%D7%A7%D7%9C"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לביקור; הנתון של התאומה סיטרואן ברלינגו — אותה פלטפורמה ואותו מנוע דיזל 1.5, אבל יבואן אחר: אצל יוניון מוטורס המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1489,
+              1489
+            ],
+            "scope": "1.5 דיזל",
+            "source": {
+              "title": "Walla Cars (27.09.2023) — importer-supplied service costs for the Citroën Berlingo 1.5 diesel (mechanical twin of the Toyota City, different importer): ₪8,934 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
+              "url": "https://cars.walla.co.il/item/3612126"
+            }
+          }
+        ]
+      },
+      "Gen1 מתיחת פנים": {
+        "issues": [
+          {
+            "he": "קריאת שירות: דיסקי הבלמים הקדמיים לא עומדים במפרט ועלולים להיסדק ולהישבר — מוחלפים. בבדיקה: לוודא לפי מספר שלדה (מספר רכבים קטן)",
+            "level": "recall",
+            "scope": "ייצור 2024 (קוד CI24-037)",
+            "source": {
+              "title": "car-recalls.eu — Toyota Proace City Verso (2024) front brake discs may break (KBA 14422R, CI24-037)",
+              "url": "https://car-recalls.eu/toyota-proace-city-verso-brake-discs-break-kba"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.5 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 131,
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Toyota Proace City Verso 1.5 D-4D 75 kW/101 PS (2020–): real-world average 5.8 L/100km from 54 user reports (same engine family; the Israeli 131 hp automatic was not listed separately)",
+              "url": "https://www.autokostencheck.de/Toyota/Toyota-Proace/Proace-Verso/proace-city-verso-1-5-d-4d-e_48793/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested (the 2018 Berlingo/Rifter rating expired in 2025)"
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לביקור; הנתון של התאומה סיטרואן ברלינגו — אותה פלטפורמה ואותו מנוע דיזל 1.5, אבל יבואן אחר: אצל יוניון מוטורס המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1489,
+              1489
+            ],
+            "scope": "1.5 דיזל",
+            "source": {
+              "title": "Walla Cars (27.09.2023) — importer-supplied service costs for the Citroën Berlingo 1.5 diesel (mechanical twin of the Toyota City, different importer): ₪8,934 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
+              "url": "https://cars.walla.co.il/item/3612126"
             }
           }
         ]

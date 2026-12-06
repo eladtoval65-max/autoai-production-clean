@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "spark": {
       "M300": {
@@ -1516,6 +1516,109 @@
             "source": {
               "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Tahoe 2021–2025 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 1,321 (10,000 km) to AED 2,730 (70,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/tahoe/"
+            }
+          }
+        ]
+      }
+    },
+    "silverado": {
+      "T1XX HD": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (ממוצע של 3 הטיפולים הראשונים לפי שני סוכנים באוסטרליה; אין שם מחירון קבוע): כ-₪1,550 לטיפול (מחיר אוסטרלי מומר לשקלים, לייחוס בלבד; בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              1549,
+              1549
+            ],
+            "scope": "Silverado 2500 HD",
+            "source": {
+              "title": "CarsGuide Australia (undated, viewed 06.12.2026) — Chevrolet (GMSV) service costs, indicative average of two dealers: Silverado HD (2500) AUD 720.50 per year over 3 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
+            }
+          }
+        ]
+      },
+      "T1XX HD מתיחת פנים": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (ממוצע של 3 הטיפולים הראשונים לפי שני סוכנים באוסטרליה; אין שם מחירון קבוע): כ-₪1,550 לטיפול (מחיר אוסטרלי מומר לשקלים, לייחוס בלבד; בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              1549,
+              1549
+            ],
+            "scope": "Silverado 2500 HD",
+            "source": {
+              "title": "CarsGuide Australia (undated, viewed 06.12.2026) — Chevrolet (GMSV) service costs, indicative average of two dealers: Silverado HD (2500) AUD 720.50 per year over 3 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
+            }
+          }
+        ]
+      }
+    },
+    "corvette": {
+      "C8": {
+        "issues": [
+          {
+            "he": "קריאת שירות (NHTSA 20V489): אפשר לנסוע כשמכסה תא המטען הקדמי לא נעול, והוא עלול להיפתח ולחסום את שדה הראייה — עדכון תוכנה שמגביל מהירות כשהמכסה פתוח. בבדיקה: לוודא שבוצע",
+            "level": "recall",
+            "scope": "2020",
+            "source": {
+              "title": "NHTSA recall 20V489000 — 2020 Chevrolet Corvette front trunk lid may open while driving (Justia)",
+              "url": "https://auto-recalls.justia.com/chevrolet/corvette/2020/20v489000"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 20V461): כפתור הפתיחה הפנימי של תא המטען הקדמי עלול לא לפעול 10 דקות אחרי כיבוי — עדכון תוכנה",
+            "level": "recall",
+            "scope": "2020",
+            "source": {
+              "title": "NHTSA recall 20V461000 — 2020 Chevrolet Corvette internal front trunk release (Justia)",
+              "url": "https://auto-recalls.justia.com/chevrolet/corvette/2020/20v461000"
+            }
+          },
+          {
+            "he": "קריאת שירות (NHTSA 20V588): זיהום בחיבור חיישן מגבר הבלמים החשמלי עלול לגרום לאובדן סיוע בלימה — מודול מגבר הבלמים מוחלף. בבדיקה: לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2020 (מספר רכבים קטן)",
+            "source": {
+              "title": "Corvette Blogger (22.12.2020) — 2020 Corvettes recalled for loss of brake assist (NHTSA 20V588)",
+              "url": "https://www.corvetteblogger.com/2020/12/22/no-remedy-yet-for-the-2020-corvettes-recalled-for-loss-of-brake-assist/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "Stingray — 6.2 V8 בנזין",
+            "pt": "petrol",
+            "hp": 495,
+            "cons": 12.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2021 Chevrolet Corvette: 18.66 mpg (US) average from 21 vehicles, 593 fuel-ups ≈ 12.6 L/100km",
+              "url": "https://fuelly.com/car/chevrolet/corvette/2021"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (ממוצע של 3 הטיפולים הראשונים לפי שני סוכנים באוסטרליה; אין שם מחירון קבוע): כ-₪3,150 לטיפול (מחיר אוסטרלי מומר לשקלים, לייחוס בלבד; בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              3148,
+              3148
+            ],
+            "scope": "Stingray",
+            "source": {
+              "title": "CarsGuide Australia (undated, viewed 06.12.2026) — Chevrolet (GMSV) service costs, indicative average of two dealers: Corvette Stingray AUD 1,464.17 per year over 3 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
             }
           }
         ]
