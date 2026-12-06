@@ -3406,6 +3406,135 @@
           }
         ]
       }
+    },
+    "8-series": {
+      "G14/G15/G16": {
+        "issues": [
+          {
+            "level": "recall",
+            "he": "מגעי החשמל של המתנע עלולים להתחמם, וניסיונות התנעה חוזרים עלולים לגרום לשריפה. לבדוק לפי VIN שבוצעה קריאת השירות",
+            "scope": "יוצרו 03/2018–02/2025 (קופה, קבריולט וגראן קופה)",
+            "source": {
+              "title": "car-recalls.eu — BMW 8 Series (2018–2025) engine starter contacts overheating, fire risk (RAPEX 44/2025, SR/03823/25, 31.10.2025)",
+              "url": "https://car-recalls.eu/recall/bmw-8-series-2018-2025-electronic-fire/"
+            }
+          },
+          {
+            "level": "recall",
+            "he": "שחיקה מוקדמת בחיבור בין גל ההינע לדיפרנציאל האחורי עלולה לגרום לאובדן הנעה פתאומי, ואם החניה ללא בלם חניה — להידרדרות הרכב. לבדוק לפי VIN שבוצעה קריאת השירות",
+            "scope": "840i / 840i xDrive (ארה״ב, שנתוני 2021–2026)",
+            "source": {
+              "title": "autoevolution (20.08.2026) — BMW recalls 5, 7 and 8 Series (840i, 840i xDrive) for premature driveshaft-to-rear-differential interface wear",
+              "url": "https://www.autoevolution.com/news/bmw-recalls-27720-sedans-coupes-and-convertibles-for-premature-differential-interface-wear-274464.html"
+            }
+          },
+          {
+            "level": "recall",
+            "he": "תוכנה שאפשרה לסגור חלונות וגג שמש גם כשהמפתח הדיגיטלי אינו ברכב (סכנת פציעה). תוקן בעדכון תוכנה — לבדוק לפי VIN",
+            "scope": "שנתון 2023 (ארה״ב)",
+            "source": {
+              "title": "Justia / NHTSA 23V099 (02/2023) — 2023 BMW 8 Series & M8: ECU software lets windows/sunroof close with digital key removed",
+              "url": "https://auto-recalls.justia.com/bmw/m8/2023/23v099000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "840i 3.0 טורבו בנזין",
+            "pt": "petrol",
+            "hp": 333,
+            "cons": 10.3,
+            "unit": "L",
+            "source": {
+              "title": "auto motor und sport (18.08.2024) — Kosten und Realverbrauch: BMW 840i Gran Coupé xDrive, 333 PS, measured test consumption 10.3 L/100 km",
+              "url": "https://www.auto-motor-und-sport.de/test/kosten-realverbrauch-bmw-840i-gran-coupe-xdrive/"
+            }
+          },
+          {
+            "name": "M850i 4.4 V8 טורבו בנזין",
+            "pt": "petrol",
+            "hp": 530,
+            "cons": 11.7,
+            "unit": "L",
+            "source": {
+              "title": "auto motor und sport (22.11.2022) — Kosten und Realverbrauch: BMW M850i xDrive Gran Coupé, 530 PS, measured test consumption 11.7 L/100 km",
+              "url": "https://www.auto-motor-und-sport.de/test/kosten-realverbrauch-bmw-m850i-xdrive-gran-coupe/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested"
+        },
+        "launchPrice": {
+          "ils": 1250000,
+          "year": 2018,
+          "note": "850 קופה Elegance (הגרסה היחידה בהשקה)",
+          "source": {
+            "title": "auto.co.il (26.12.2018) — ב.מ.וו סדרה 8 בארץ: 850 xDrive קופה Elegance ₪1,250,000, Carbon Edition ₪1,300,000",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/131443/"
+          }
+        }
+      }
+    },
+    "xm": {
+      "G09": {
+        "issues": [
+          {
+            "level": "recall",
+            "he": "כריות האוויר לברכיים (נהג/נוסע) אולי לא יוצרו לפי המפרט ועלולות לא להיפתח כראוי בתאונה. לבדוק לפי VIN שהוחלפו",
+            "scope": "יוצרו 23.05.2023–16.06.2023",
+            "source": {
+              "title": "NHTSA recall 23V-471 (30.06.2023) — knee air bag not to supplier specification; G09 XM produced 23.05–16.06.2023",
+              "url": "https://static.nhtsa.gov/odi/rcl/2023/RCRIT-23V471-2226.pdf"
+            }
+          },
+          {
+            "level": "recall",
+            "he": "כרית האוויר לברכי הנוסע הקדמי עלולה לא להיפתח כמתוכנן. לבדוק לפי VIN שהוחלפה",
+            "scope": "שנתון 2023 (ארה״ב)",
+            "source": {
+              "title": "Justia / NHTSA 23V622 (09/2023) — 2023 BMW XM front passenger knee air bag may not deploy",
+              "url": "https://auto-recalls.justia.com/bmw/xm/2023/23v622000"
+            }
+          },
+          {
+            "level": "recall",
+            "he": "הפאנל החיצוני הצבוע של דלת תא המטען עלול להיפרד מהפאנל הפנימי (הדבקה לקויה) — רעש קשקוש, ובמקרים נדירים ניתוק. לבדוק לפי VIN שבוצעה הבדיקה",
+            "scope": "יוצרו 21.09.2023–02.11.2023",
+            "source": {
+              "title": "NHTSA recall 24V-139 (16.02.2024, SIB B51 07 24) — G09 XM tailgate outer panel adhesive bonding",
+              "url": "https://static.nhtsa.gov/odi/rcl/2024/RCRIT-24V139-1335.pdf"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "4.4 V8 פלאג-אין 653 כ״ס",
+            "pt": "phev",
+            "hp": 653,
+            "cons": 6.45,
+            "unit": "L",
+            "source": {
+              "title": "Motor1 Germany (31.01.2024) — Tatsächlicher Verbrauch: BMW XM test, overall average 6.45 L/100 km starting with full battery; with empty battery 11.5–12.3 L/100 km (petrol only, electricity not included)",
+              "url": "https://de.motor1.com/reviews/706479/tatsachlicher-verbrauchstest-bmw-xm/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "not tested"
+        },
+        "launchPrice": {
+          "ils": 1350000,
+          "year": 2023,
+          "note": "Ultimate (רמת גימור יחידה)",
+          "source": {
+            "title": "auto.co.il (09.06.2023) — BMW XM in Israel: ₪1,350,000, single Ultimate trim",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/136269/"
+          }
+        }
+      }
     }
   }
 }
