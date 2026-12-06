@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "models": {
     "500": {
       "312": {
@@ -537,6 +537,34 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 29.11.2026; no model years stated): Fiat Tipo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%90%D7%98%D7%98%D7%99%D7%A4%D7%95"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 4 שנים (בדרך כלל עד כ-116 אלף ק\"מ): כ-₪875 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 116000,
+            "intervalYears": 4,
+            "costIls": [
+              877,
+              877
+            ],
+            "scope": "1.4 בנזין / 1.6 MultiJet (עד 2020)",
+            "source": {
+              "title": "Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: every engine except the 1.3 Multijet has a cambelt, replace every four years (most Fiats capped at 72,000 miles), £211; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/fiat/tipo/353862/used-fiat-tipo-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪265 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              265,
+              265
+            ],
+            "source": {
+              "title": "Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: brake fluid every two years at £63.72; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/fiat/tipo/353862/used-fiat-tipo-review"
             }
           }
         ]

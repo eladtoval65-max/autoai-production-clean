@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "models": {
     "107": {
       "Gen1": {
@@ -778,6 +778,34 @@
               "title": "CarExpert Australia (30.03.2023) — 2023 Peugeot 308 (1.2 PureTech) pre-paid servicing AUD 1,000 (3 years) / 1,800 (5 years) = AUD 333–360 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2023-peugeot-308-price-and-specs"
             }
+          },
+          {
+            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "risk",
+            "costIls": [
+              3000,
+              4000
+            ],
+            "scope": "1.2 PureTech טורבו",
+            "source": {
+              "title": "auto.co.il (31.10.2022, updated 03.11.2022) — used cars ₪10,000–40,000: Peugeot/Citroën/DS 1.2 engine (2013–) timing belt runs in oil, rubber breaks up and can block oil passages; full belt replacement ≈ ₪3,000–4,000",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 6 שנים או כ-97,000 ק\"מ לפי המקור: כ-₪3,154 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 97000,
+            "intervalYears": 6,
+            "costIls": [
+              3154,
+              3154
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "Auto Express (04.11.2026) — Used Peugeot 308 Mk3 (2021–) buyer's guide: 1.2 PureTech cambelt replaced every six years or 60,000 miles, £759; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/308/370833/used-peugeot-308-mk3-2021-date-buyers-guide-versatile-hatch-great-buy"
+            }
           }
         ]
       },
@@ -1130,6 +1158,19 @@
               "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 508 average AUD 527.80 per service (PHEV) / 678.80 (petrol) over 5 years, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (02.01.2023) — Used Peugeot 508 Mk2 (2019–) review: brake fluid changed every two years, £65 on its own (petrol engines are chain-driven; only the 1.5 HDi has a cambelt); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/508/359329/used-peugeot-508-mk2-2019-2025-review"
+            }
           }
         ]
       }
@@ -1450,6 +1491,34 @@
               "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 3008 121kW petrol avg AUD 553.40 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km (same 5-year totals in CarExpert 2021 3008 review); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,658–2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1658,
+              2074
+            ],
+            "scope": "1.2 PureTech (ב-1.6 בנזין שרשרת)",
+            "source": {
+              "title": "Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: diesels and 1.2 petrol need a cambelt every 10 years or 112,000 miles, £499 OE / £399 pattern parts (1.6 petrol is chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/3008/355507/used-peugeot-3008-mk2-2017-2024-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: brake fluid replaced every two years at £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/3008/355507/used-peugeot-3008-mk2-2017-2024-review"
+            }
           }
         ]
       },
@@ -1729,6 +1798,34 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 5008 121kW petrol avg AUD 560.60 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,866–2,365 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1866,
+              2365
+            ],
+            "scope": "1.2 PureTech (ב-1.6 THP שרשרת)",
+            "source": {
+              "title": "Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: 1.2 PureTech, 1.6 and 2.0 BlueHDi cambelt every 10 years or 112,000 miles, £569 OE / £449 Eurorepar (1.6 THP and 1.5 BlueHDi chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/peugeot/5008/357856/used-peugeot-5008-mk2-2017-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: brake fluid every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/peugeot/5008/357856/used-peugeot-5008-mk2-2017-date-review"
             }
           }
         ]

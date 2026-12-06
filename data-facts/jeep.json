@@ -66,6 +66,19 @@
               772,
               772
             ]
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪235 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              235,
+              235
+            ],
+            "source": {
+              "title": "Auto Express (11.12.2020) — Used Jeep Compass Mk2 (2018–) review: brake fluid changed every two years at £56.46; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/jeep/compass/353858/used-jeep-compass-review"
+            }
           }
         ]
       },

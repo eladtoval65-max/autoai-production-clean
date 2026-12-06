@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -87,6 +87,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Opel Corsa (combustion versions) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              291,
+              291
+            ],
+            "source": {
+              "title": "Auto Express (30.12.2022) — Used Vauxhall Corsa Mk5 (2020–) review: Corsa-e brake fluid every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/vauxhall/corsa/359294/used-vauxhall-corsa-mk5-2020-date-review"
+            },
+            "scope": "Corsa-e חשמלי"
           }
         ]
       },
@@ -599,6 +613,21 @@
               "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (במנוע 1.2; בפלאג-אין שרשרת): כ-₪2,365 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              2365,
+              2365
+            ],
+            "scope": "1.2 טורבו",
+            "source": {
+              "title": "Auto Express (03.12.2025) — Used Vauxhall Grandland Mk1 (2017–2024) buyer's guide: 1.2 petrol and 1.5 diesel have a cambelt, replace every 10 years or 112,000 miles, dealers charge £569 (PHEV 1.6 is chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/vauxhall/grandland/359406/used-vauxhall-grandland-mk1-2017-2024-buyers-guide-boring-drive-easy-live"
+            }
           }
         ]
       },
@@ -799,6 +828,19 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Opel Mokka (combustion versions) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              291,
+              291
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2024) — Used Vauxhall Mokka Mk2 (2021–) buyer's guide: brake fluid replaced every two years at £70 (1.2 turbo has a wet cambelt due at 6 years/100,000 miles, no price given); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://autoexpress.co.uk/vauxhall/mokka/364479/used-vauxhall-mokka-mk2-2021-date-buyers-guide-stylish-lags-behind-rivals"
+            }
           }
         ]
       }
@@ -865,6 +907,21 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Viva, Corsa, Adam, Mokka, Frontera, Crossland\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,658–2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1658,
+              2074
+            ],
+            "scope": "1.2 טורבו",
+            "source": {
+              "title": "Auto Express (04.12.2020) — Used Vauxhall Crossland X review: cambelt every 10 years / 112,000 miles (1.2 petrol), £499 at Vauxhall dealers with OE parts or £399 with pattern parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/vauxhall/crossland/353794/used-vauxhall-crossland-x-review"
             }
           }
         ]

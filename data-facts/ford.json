@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -175,6 +175,32 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Ford Focus gen 4, 1.5 L 176 hp' basic-service page (viewed 11/2026): ₪830, club members ₪780, incl. labour and VAT; oil + original oil filter + fuel additive + inspections; filters, brake fluid and plugs extra. Interval: every 15,000 km / 1 year as in the auto.co.il (2018) Focus 3rd-gen used guide",
               "url": "https://ad-raanana.co.il/%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%93%D7%95%D7%A8-4-1-5-%D7%9C%D7%99%D7%98%D7%A8-176-%D7%9B%D7%A1/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪165 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: fresh brake fluid every two years at £40; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/focus/356795/used-ford-focus-mk4-2018-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪190 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              187,
+              187
+            ],
+            "source": {
+              "title": "Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: coolant replaced every 10 years at £45; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/focus/356795/used-ford-focus-mk4-2018-date-review"
+            }
           }
         ]
       }
@@ -341,6 +367,47 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Kuga (combustion/hybrid) ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מנוע 1.5 טורבו בנזין) — כל 10 שנים או כ-240 אלף ק\"מ: כ-₪6,230 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 241000,
+            "intervalYears": 10,
+            "costIls": [
+              6234,
+              6234
+            ],
+            "scope": "1.5 טורבו בנזין",
+            "source": {
+              "title": "Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: 1.5 EcoBoost petrol cambelt every 10 years or 150,000 miles, about £1,500; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/kuga/358040/used-ford-kuga-mk3-2020-date-review-popular-and-desirable-mid-size-suv"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪310 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              312,
+              312
+            ],
+            "source": {
+              "title": "Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: brake fluid renewed every two years, about £75; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/kuga/358040/used-ford-kuga-mk3-2020-date-review-popular-and-desirable-mid-size-suv"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪415 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              416,
+              416
+            ],
+            "source": {
+              "title": "Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: coolant renewed every 10 years, about £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/kuga/358040/used-ford-kuga-mk3-2020-date-review-popular-and-desirable-mid-size-suv"
+            }
           }
         ]
       },
@@ -464,6 +531,47 @@
             "source": {
               "title": "Ad Raanana service centre (authorised Ford/Mazda service centre, not the importer itself) — 'Ford Puma 1.0 petrol, gen 1' basic-service page (viewed 11/2026): ₪904 list / ₪784 club price incl. labour and VAT; oil + original filter + inspections; filters, brake fluid, plugs extra. Interval: Ford UK service & maintenance schedule (06/2024) — Puma 1.0 EcoBoost every 12,500 miles ≈ 20,000 km",
               "url": "https://ad-raanana.co.il/%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%9E%D7%94-1-%D7%9C%D7%99%D7%98%D7%A8-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%93%D7%95%D7%A81/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון 'רטובה' (מנוע 1.0 טורבו) — היצרן: כל 10 שנים / 193 אלף ק\"מ, אך המקור ממליץ כל 6–8 שנים / 97–129 אלף ק\"מ כי הרצועה עלולה להיקרע: כ-₪4,150 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 129000,
+            "intervalYears": 8,
+            "costIls": [
+              4156,
+              4156
+            ],
+            "scope": "1.0 EcoBoost",
+            "source": {
+              "title": "Auto Express (04.11.2023) — Used Ford Puma (2020–) review: all EcoBoost engines have a wet cambelt, official interval 10 years/120,000 miles but replacing every 6–8 years or 60,000–80,000 miles advised as it can break; around £1,000 (upper advised interval used); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/puma/361416/used-ford-puma-2020-date-review-impressive-suv-thats-great-drive"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪210 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              208,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (04.11.2023) — Used Ford Puma (2020–) review: brake fluid due every two years at about £50; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/puma/361416/used-ford-puma-2020-date-review-impressive-suv-thats-great-drive"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪415 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              416,
+              416
+            ],
+            "source": {
+              "title": "Auto Express (04.11.2023) — Used Ford Puma (2020–) review: coolant replaced every 10 years for around £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/puma/361416/used-ford-puma-2020-date-review-impressive-suv-thats-great-drive"
             }
           }
         ]
@@ -614,6 +722,32 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Fiesta ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              332,
+              332
+            ],
+            "source": {
+              "title": "Auto Express (27.06.2026) — Used Ford Fiesta Mk7 (2017–2023) buyer's guide: brake fluid due every two years, £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/fiesta/61070/used-ford-fiesta-mk7-2017-2023-buyers-guide-solid-second-hand-supermini"
+            }
+          },
+          {
+            "he": "רצועת תזמון 'רטובה' (טבולה בשמן) במנוע 1.0 טורבו עד 2019 — אם נקרעת, התיקון לפחות כ-₪4,150. בקנייה: לברר היסטוריית החלפות שמן סדירות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "risk",
+            "costIls": [
+              4156,
+              4156
+            ],
+            "scope": "1.0 טורבו (עד 2019)",
+            "source": {
+              "title": "Auto Express (27.06.2026) — Used Ford Fiesta Mk7 (2017–2023) buyer's guide: 1.0 engine wet-belt design replaced by a chain from 2019; cambelt failures cost at least £1,000 to fix, regular oil changes vital; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/fiesta/61070/used-ford-fiesta-mk7-2017-2023-buyers-guide-solid-second-hand-supermini"
             }
           }
         ]

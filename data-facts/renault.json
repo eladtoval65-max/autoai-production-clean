@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "models": {
     "clio": {
       "Clio IV": {
@@ -429,6 +429,20 @@
             "source": {
               "title": "CarExpert Australia (09.02.2023) — 2023 Renault Captur 1.3T capped-price servicing AUD 399 (years 1–3 and 5), AUD 789 (year 4), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2023-renault-captur-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-116 אלף ק\"מ: כ-₪355–425 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 116000,
+            "intervalYears": 3,
+            "costIls": [
+              353,
+              424
+            ],
+            "source": {
+              "title": "Auto Express (15.03.2024) — Used Renault Captur Mk2 (2020–) review: brake fluid renewed every three years or 72,000 miles at £85–£102 (engines have no cambelt); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/captur/357035/used-renault-captur-mk2-2020-date-review-popular-ford-puma-and-nissan-juke"
             }
           }
         ]
