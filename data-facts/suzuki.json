@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "models": {
     "swift": {
       "AZ": {
@@ -723,7 +723,7 @@
               30000,
               30000
             ],
-            "scope": "1.6 אוטומטית CVT (2014–2016)",
+            "scope": "1.6 אוטומטית CVT (שנות הדגם הראשונות)",
             "source": {
               "title": "auto.co.il (11.10.2022) — Suzuki Crossover (SX4 S-Cross) used buying guide: CVT control-module fault, extended warranty up to 10 years, out-of-warranty replacement ≈ ₪30,000",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135477/"
@@ -1024,8 +1024,8 @@
             "level": "recall",
             "scope": "נמכרו 5/2008–6/2013 (נתוני אוסטרליה)",
             "source": {
-              "title": "australiancar.reviews — Recalls: Suzuki JT Grand Vitara (PRA 2017/15904)",
-              "url": "https://australiancar.reviews/?p=47822"
+              "title": "australiancar.reviews — Recalls & faults: Suzuki JT Grand Vitara (2008–18): TSB TS 35 12103 (Dec 2013), J24B 2.4 heads made before 1.7.2009 may crack — coolant into cam housing, overheating, milky oil (re-checked 07.12.2026)",
+              "url": "https://www.australiancar.reviews/recalls-faults-suzuki-jt-grand-vitara-2008-18/"
             }
           },
           {

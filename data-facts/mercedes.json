@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "models": {
     "c-class": {
       "W204": {
@@ -2637,11 +2637,11 @@
             "name": "GLC 400 4MATIC חשמלי 489 כ״ס (94 קוט״ש)",
             "pt": "ev",
             "hp": 489,
-            "cons": 17.7,
+            "cons": 17.6,
             "unit": "kWh",
             "source": {
-              "title": "EV Database – Energy consumption cheatsheet (real-world estimate, 285 Wh/mi)",
-              "url": "https://ev-database.org/imp/cheatsheet/energy-consumption-electric-car"
+              "title": "EV Database — Mercedes-Benz GLC 400 4MATIC (X540, available since 10.2025): real-world vehicle consumption 176 Wh/km combined (209 cold / 153 mild), 94 kWh usable, 360 kW (489 PS)",
+              "url": "https://ev-database.org/car/3296/Mercedes-Benz-GLC-400-4MATIC"
             }
           }
         ],
