@@ -839,3 +839,32 @@ Checked and left unchanged — needs owner review / sources disagree:
 - Cupra Formentor / Leon include VZ trims (carzone regular versions lower top); Smart ranges include Brabus.
 - Typos, one source: Honda HR-V top 199,990 vs cartube 199,900; Renault 5 168,999 vs 168,990; ORA 05 cartube 139,900–148,900; Leapmotor T03 cartube 89,900; Subaru Outback 279,900 / 279,990.
 - About 155 one-source differences across the 53 makes (mostly ranges that include performance / electric / older / commercial versions).
+
+## 2026-12-06 (daily agent)
+Prices checked today on carzone brand pages (https://www.carzone.co.il/<Make>; Land Rover brand page not read — model pages only) and cartube price lists (https://www.cartube.co.il/מחירון-רכב-חדש/<make>; Exlantix has no cartube list) for all 53 makes. Caveat: the fetch tool served many stored copies — cartube Toyota dated 2026-09-27, other cartube pages mostly October 2026, carzone 2026-11-28 to 12-05. `PRICES_VERIFIED` = 2026-12-06.
+Energy prices: not touched (December petrol already applied 2026-12-05).
+
+Price changes (generations.ts / catalog): none — no model has both sources agreeing on a new figure.
+Models added to generations.ts (9; all price null because the sources differ or carzone shows placeholder round prices; consumption = real-world estimates):
+- BMW i5 G60 2023–, 81.2–83.9 kWh, 340–601 hp (https://www.auto-data.net/en/bmw-i5-sedan-g60-81.2-kwh-340hp-edrive40-48719); Euro NCAP 5★ 2023 (5 Series rating incl. i5, https://www.euroncap.com/assessments/bmw/5+series/1032/). cartube 589,900–869,900 (https://www.cartube.co.il/מחירון-רכב-חדש/23-ב-מ-וו/138-ב-מ-וו-i5) / carzone 380,000–600,000 (https://www.carzone.co.il/BMW/i5).
+- BMW iX I20 2022–2025 322–610 hp (https://wikimili.com/en/BMW_iX), facelift 2025– 408–659 hp, 94.8–109.1 kWh (https://www.press.bmwgroup.com/global/article/detail/T0447642EN/the-new-bmw-ix?language=en); Euro NCAP 5★ 2021 (https://www.euroncap.com/assessments/bmw/ix/0883/). cartube 604,900–729,900 / carzone 400,000–699,900.
+- BMW 8 Series G14/G15/G16 2019– 335–617 hp (https://wikimili.com/en/BMW_8_Series_(G15)). cartube 915,000–975,000 (https://www.cartube.co.il/מחירון-רכב-חדש/23-ב-מ-וו/128-ב-מ-וו-סדרה-8); carzone only M8 MY2025 900,000.
+- BMW XM G09 2023– PHEV 469–738 hp, 25.7 kWh net (https://wikiwand.com/en/articles/BMW_XM). cartube 1,080,000–1,350,000 (https://www.cartube.co.il/מחירון-רכב-חדש/23-ב-מ-וו/137-ב-מ-וו-xm) / carzone 1,080,000.
+- Audi Q5 Sportback GU 2025– 204–367 PS, MHEV + e-hybrid 20.7 kWh net (https://www.audi.com/en/press-releases/dynamic-and-versatile-the-second-generation-audi-q5-sportback-16405, https://www.audi.com/en/press-releases/the-audi-q5-e-hybrid-all-rounder-with-great-electric-range-16685); Euro NCAP 5★ 2025 (Q5 rating incl. Sportback, https://www.euroncap.com/assessments/audi/q5/1106/). First generation FY not filled (not verified). cartube 424,900–622,400 (https://www.cartube.co.il/מחירון-רכב-חדש/אודי/אודי-q5-ספורטבק) / carzone 424,900–528,900 + SQ5 613,900.
+- Mercedes GLE Coupé C292 2015–2019 258–585 hp, C167 2019–2023 272–612 hp (https://cararac.com/history/mercedes-benz/gle-class/coupe.html), facelift 2023– 269–612 hp incl. 350de PHEV 31.2 kWh (https://www.auto-data.net/en/mercedes-benz-gle-coupe-c167-facelift-2023-gle-350de-333hp-plug-in-hybrid-4matic-9g-tronic-47355); Euro NCAP 5★ 2019 on C167 (GLE rating incl. Coupé, expired 2026: https://www.euroncap.com/en/results/mercedes-benz/gle/37569). cartube 709,900–1,399,900 (https://www.cartube.co.il/מחירון-רכב-חדש/מרצדס/מרצדס-gle-קופה) / carzone partial 700,000–769,900.
+- Toyota ProAce City Verso Gen1 2020–2024 1.2 petrol / 1.5 diesel 110–131 hp (https://km77.com/coches/toyota/proace-city/2020/verso-estandar/informacion), facelift 2024– (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241209-Proace-City-Verso-Press-Pack.pdf); Euro NCAP 4★ 2018 via Peugeot Rifter (expired 2025, https://www.euroncap.com/assessments/toyota/proace+city/0733p3/). cartube 177,990–185,990 (https://www.cartube.co.il/מחירון-רכב-חדש/טויוטה/טויוטה-סיטי) / carzone 180,990–189,990 (https://www.carzone.co.il/Toyota/ProAce-City/).
+- Chevrolet Silverado HD: GMT900 HD 2011–2014, K2XX HD 2015–2019, T1XX HD 2020–2023, facelift 2024– 401–470 hp (https://www.auto-data.net/en/chevrolet-silverado-3500-hd-iii-k2xx-double-cab-long-box-generation-9351, https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/sep/0926-silverado.html). cartube 227,000–290,000 (https://www.cartube.co.il/מחירון-רכב-חדש/476-make/476-שברולט-סילברדו) / carzone 295,000–383,500 (https://www.carzone.co.il/Chevrolet/Silverado/).
+- Chevrolet Corvette C8 2020– 490–670 hp incl. E-Ray hybrid (https://wikiwand.com/en/Chevrolet_Corvette_C8). C7 not added (sold new in Israel not verified). cartube 830,000 (https://www.cartube.co.il/מחירון-רכב-חדש/484-make/484-שברולט-קורבט) / carzone 550,000–830,000.
+Models added to the recommendation catalog: none today.
+Totals now: catalog 83 cars; generations.ts 53 makes, 460 models.
+Sales reference (volume priority): November 2026 top sellers — Hyundai Kona, Jaecoo 5, Toyota Yaris Cross, Kia Sportage, Jaecoo 7, Corolla Cross, Jaecoo 8, Chery Tiggo 4 / 7 / 8 Pro — all already on the site (https://www.auto.co.il/articles/car-news/local-news/car-sales-2026-november/).
+
+Checked and left unchanged — needs owner review / sources disagree:
+- Toyota Yaris Cross: both start at 158,990 (ours 159,990) but tops differ (carzone 180,000 / cartube 159,990, and the cartube copy is from September) — not changed.
+- BYD Seal U: both reach 194,990–234,990 only by including the DM-i (carzone lists DM-i separately) — grouping, unchanged.
+- Suzuki "Vitara" range 154,990–179,990 = e Vitara on both; petrol Vitara carzone 159,990–169,990 / cartube 156,900 — owner.
+- Returned on both lists but ranges differ (kept unverified): VW T-Roc (155,900–189,900 / 176,400–187,900), Mercedes A-Class (299,900 / 319,900–399,900 excl. AMG).
+- Status conflicts (one source "no longer marketed", other lists): MG5, VW Taigo, KGM Tivoli, ORA 07, Mitsubishi Eclipse Cross; Jeep Grand Cherokee (cartube no price); Voyah Free / Dream.
+- Grouping (unchanged): Leapmotor B10 incl. plug-in, Genesis GV70 incl. Electrified, Fiat Doblò from 168,990 = Cargo, Geely E5 / EX5.
+- Possible typos (one source): Honda HR-V top 199,990 vs cartube 199,900; Mercedes CLE top 519,990 vs 519,900.
+- Many one-source differences across the 53 makes (mostly carzone ranges with grey-import / placeholder / performance versions).

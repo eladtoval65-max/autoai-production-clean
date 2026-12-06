@@ -54,7 +54,7 @@ The daily market agent works through this list top to bottom and ticks items off
 - [x] Hyundai: Palisade, Ioniq 9 (2026-10-20)
 - [x] Hyundai: Elantra N / Ioniq 5 N (performance versions) — added 2026-11-14 as separate lines (+ Ioniq 6 N)
 - [x] Volkswagen: Tayron (2026-10-20)
-- [ ] Volkswagen: Golf GTI
+- [x] Volkswagen: Golf GTI (added 2026-11-30)
 - [ ] Peugeot: e-3008 / e-5008 (check whether to fold into 3008/5008 lines)
 - [ ] Mercedes-Benz: EQE, EQE SUV, EQS SUV, GLC Coupé, GLE Coupé, GLS, S-Class, G-Class, CLE Cabrio, SL
 - [ ] BMW: 2 Series Coupé, iX2, 4 Series, X6, X7, 7 Series / i7, Z4
@@ -342,3 +342,13 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] Smart #1 / #3 / #5 ranges include Brabus on both sources — narrow? (owner convention)
 - [ ] Possible typos (one source each): Subaru Outback 279,900 (carzone) vs 279,990 (cartube); Leapmotor T03 cartube 89,900 vs ours 92,900
 - [ ] Catalog: no additions this run (time spent on the full two-source sweep)
+
+## Done 2026-12-06
+- [x] generations.ts (9, all price null — sources differ or carzone shows placeholder prices): BMW i5, iX, 8 Series, XM; Audi Q5 Sportback (GU only); Mercedes GLE Coupé; Toyota ProAce City Verso; Chevrolet Silverado HD, Corvette (C8 only)
+
+## Seen 2026-12-06, not yet covered
+- [ ] Audi Q5 Sportback first generation FY (2021–2024) — years/engines not verified yet; Chevrolet Corvette C7 (2014–2019) — sold new in Israel? verify
+- [ ] Opel Zafira (current, carzone only ₪289,990, 2.2 diesel 180 hp; Zafira Life diesel hp not verified) — cartube does not list it
+- [ ] On both lists, not yet lines: Mercedes AMG GT Coupé / AMG GT 4-Door, CLE Cabrio; VW Golf R; Peugeot e-3008 (258,990 both) / e-5008 (294,990 both) — fold into 3008 / 5008?; Skoda Octavia RS (245,990 both); Toyota Highlander (carzone 339,990–449,900, cartube no price); MINI 5-door (cartube 219,000–299,000) vs our Cooper (Hatch) range; Porsche Cayenne EV / Taycan Sport/Cross Turismo; Chevrolet Silverado EV (cartube 410,200)
+- [ ] Owner: Suzuki "Vitara" range 154,990–179,990 = e Vitara on both lists (petrol Vitara carzone 159,990–169,990 / cartube 156,900); Mercedes A-Class (unverified) and VW T-Roc (unverified) listed on both with different ranges
+- [ ] Catalog: no additions this run

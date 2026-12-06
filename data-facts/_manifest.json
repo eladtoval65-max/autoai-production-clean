@@ -617,6 +617,41 @@
       "checks": 3
      }
     ]
+   },
+   {
+    "id": "proace-city",
+    "model": "ProAce City Verso",
+    "he": "סיטי (פרואייס סיטי)",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "Gen1",
+      "from": 2020,
+      "to": 2024,
+      "engines": "1.2 טורבו בנזין, 1.5 טורבו דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6,
+      "ncap": 4,
+      "checks": 3
+     },
+     {
+      "code": "Gen1 מתיחת פנים",
+      "from": 2024,
+      "to": null,
+      "engines": "1.5 טורבו דיזל (בישראל 131 כ\"ס), באירופה גם חשמלי 50 קוט\"ש",
+      "pt": [
+       "diesel",
+       "ev"
+      ],
+      "cons": 6,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
    }
   ]
  },
@@ -6776,6 +6811,55 @@
       "checks": 3
      }
     ]
+   },
+   {
+    "id": "gle-coupe",
+    "model": "GLE Coupé",
+    "he": "GLE קופה",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "C292",
+      "from": 2015,
+      "to": 2019,
+      "engines": "3.0 V6 / 5.5 V8 טורבו בנזין, 3.0 דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "C167",
+      "from": 2019,
+      "to": 2023,
+      "engines": "6 ו-8 צילינדרים טורבו, מיילד-היברידי",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.5,
+      "ncap": 5,
+      "checks": 4
+     },
+     {
+      "code": "C167 מתיחת פנים",
+      "from": 2023,
+      "to": null,
+      "engines": "300d / 450d דיזל, 450 בנזין, 350de / 400e פלאג-אין (31.2 קוט\"ש), AMG 53 / 63 S",
+      "pt": [
+       "petrol",
+       "diesel",
+       "phev"
+      ],
+      "cons": 8.5,
+      "ncap": null,
+      "checks": 4
+     }
+    ]
    }
   ]
  },
@@ -7651,6 +7735,103 @@
       "checks": 2
      }
     ]
+   },
+   {
+    "id": "i5",
+    "model": "i5",
+    "he": "i5",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "G60",
+      "from": 2023,
+      "to": null,
+      "engines": "חשמלי, 81.2–83.9 קוט\"ש (eDrive40, ‏xDrive40, ‏M60)",
+      "pt": [
+       "ev"
+      ],
+      "cons": 19.5,
+      "ncap": 5,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "ix",
+    "model": "iX",
+    "he": "iX",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "I20",
+      "from": 2022,
+      "to": 2025,
+      "engines": "חשמלי, 71 / 105 קוט\"ש נטו (xDrive40, ‏xDrive50, ‏M60)",
+      "pt": [
+       "ev"
+      ],
+      "cons": 22,
+      "ncap": 5,
+      "checks": 3
+     },
+     {
+      "code": "I20 מתיחת פנים",
+      "from": 2025,
+      "to": null,
+      "engines": "חשמלי, 94.8–109.1 קוט\"ש (xDrive45, ‏xDrive60, ‏M70)",
+      "pt": [
+       "ev"
+      ],
+      "cons": 21,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "8-series",
+    "model": "8 Series",
+    "he": "סדרה 8",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "G14/G15/G16",
+      "from": 2019,
+      "to": null,
+      "engines": "3.0 בנזין / 3.0 דיזל מיילד-היברידי, 4.4 V8 (M850i, ‏M8)",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "xm",
+    "model": "XM",
+    "he": "XM",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "G09",
+      "from": 2023,
+      "to": null,
+      "engines": "פלאג-אין: 3.0 (50e) / 4.4 V8 + מנוע חשמלי, 25.7 קוט\"ש נטו",
+      "pt": [
+       "phev"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 4
+     }
+    ]
    }
   ]
  },
@@ -8224,6 +8405,29 @@
       "cons": 6,
       "ncap": 5,
       "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "q5-sportback",
+    "model": "Q5 Sportback",
+    "he": "Q5 ספורטבק",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "GU",
+      "from": 2025,
+      "to": null,
+      "engines": "2.0 TFSI / 2.0 TDI מיילד-היברידי, SQ5 ‏3.0 V6, ‏e-hybrid פלאג-אין (20.7 קוט\"ש נטו)",
+      "pt": [
+       "petrol",
+       "diesel",
+       "phev"
+      ],
+      "cons": 7.5,
+      "ncap": 5,
+      "checks": 3
      }
     ]
    }
@@ -14583,6 +14787,88 @@
        "diesel"
       ],
       "cons": 14,
+      "ncap": null,
+      "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "silverado",
+    "model": "Silverado HD",
+    "he": "סילברדו HD",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "GMT900 HD",
+      "from": 2011,
+      "to": 2014,
+      "engines": "6.6 Duramax טורבו דיזל, 6.0 V8 בנזין",
+      "pt": [
+       "diesel",
+       "petrol"
+      ],
+      "cons": 15.5,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "K2XX HD",
+      "from": 2015,
+      "to": 2019,
+      "engines": "6.6 Duramax טורבו דיזל, 6.0 V8 בנזין",
+      "pt": [
+       "diesel",
+       "petrol"
+      ],
+      "cons": 15,
+      "ncap": null,
+      "checks": 3
+     },
+     {
+      "code": "T1XX HD",
+      "from": 2020,
+      "to": 2023,
+      "engines": "6.6 Duramax L5P טורבו דיזל",
+      "pt": [
+       "diesel"
+      ],
+      "cons": 14.5,
+      "ncap": null,
+      "checks": 4
+     },
+     {
+      "code": "T1XX HD מתיחת פנים",
+      "from": 2024,
+      "to": null,
+      "engines": "6.6 Duramax טורבו דיזל, 6.6 V8 בנזין",
+      "pt": [
+       "diesel",
+       "petrol"
+      ],
+      "cons": 14.5,
+      "ncap": null,
+      "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "corvette",
+    "model": "Corvette",
+    "he": "קורבט",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "C8",
+      "from": 2020,
+      "to": null,
+      "engines": "6.2 V8 בנזין (מנוע אמצעי), E-Ray היברידי, Z06 ‏5.5 V8",
+      "pt": [
+       "petrol",
+       "hybrid"
+      ],
+      "cons": 13.5,
       "ncap": null,
       "checks": 3
      }

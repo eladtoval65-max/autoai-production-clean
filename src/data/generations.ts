@@ -11,7 +11,7 @@
  *    The site instead links to live Yad2 searches and computes monthly cost from the price the user is offered.
  */
 /** Date the current list prices were last checked against the importers' price lists (updated by the daily market agent). */
-export const PRICES_VERIFIED = "2026-12-05";
+export const PRICES_VERIFIED = "2026-12-06";
 
 export type Powertrain = "petrol" | "diesel" | "hybrid" | "phev" | "ev";
 export type Generation = {
@@ -132,6 +132,10 @@ export const MAKES: Make[] = [
     ]},
     { id: "gt86", make: "toyota", model: "GT86", he: "GT86", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
       T("ZN6", 2012, 2021, "2.0 בוקסר בנזין, הנעה אחורית", "197–205", ["petrol"], 9.0, null, undefined, [C.history, C.inspect, C.suspension], "קופה ספורטיבית; תאום של Subaru BRZ"),
+    ]},
+    { id: "proace-city", make: "toyota", model: "ProAce City Verso", he: "סיטי (פרואייס סיטי)", body: "mpv", segment: "mass", price: null, status: "on_sale", gens: [
+      T("Gen1", 2020, 2024, "1.2 טורבו בנזין, 1.5 טורבו דיזל", "110–131", ["petrol", "diesel"], 6.0, 4, 2018, [C.history, C.inspect, C.suspension], "דגם תאום של פיג'ו ריפטר / סיטרואן ברלינגו. דירוג Euro NCAP של 2018 (דרך הריפטר) פג ב-2025"),
+      T("Gen1 מתיחת פנים", 2024, null, "1.5 טורבו דיזל (בישראל 131 כ\"ס), באירופה גם חשמלי 50 קוט\"ש", "102–136", ["diesel", "ev"], 6.0, null, undefined, [C.history, C.recalls], "בישראל: City 5 / City 7 מקומות, דיזל. מחיר לא מאומת: carzone ‏₪180,990–189,990, cartube ‏₪177,990–185,990. לא להתבלבל עם ProAce Verso הגדול"),
     ]},
   ]},
 
@@ -905,6 +909,11 @@ export const MAKES: Make[] = [
     { id: "c-class-eq", make: "mercedes", model: "C-Class EQ", he: "C קלאס חשמלית", body: "sedan", segment: "premium", price: [429900, 619900], status: "on_sale", gens: [
       T("MB.EA", 2026, null, "חשמלי, סוללה 94 קוט\"ש (C 400 4MATIC)", "421–489", ["ev"], 17.0, null, undefined, [C.ev, C.recalls, C.history], "סדאן חשמלי חדש על פלטפורמת MB.EA (משותפת ל-GLC החשמלי); C 300 ‏421 כ\"ס, C 400 ‏489 כ\"ס, טווח 690/762 ק\"מ (cartube). קוד הדור הוא שם הפלטפורמה. דירוג Euro NCAP לא אומת"),
     ]},
+    { id: "gle-coupe", make: "mercedes", model: "GLE Coupé", he: "GLE קופה", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("C292", 2015, 2019, "3.0 V6 / 5.5 V8 טורבו בנזין, 3.0 דיזל", "258–585", ["petrol", "diesel"], 10.5, null, undefined, [C.history, C.inspect, C.airSusp]),
+      T("C167", 2019, 2023, "6 ו-8 צילינדרים טורבו, מיילד-היברידי", "272–612", ["petrol", "diesel"], 9.5, 5, 2019, [C.history, C.inspect, C.airSusp, C.recalls], "דירוג Euro NCAP של ה-GLE ‏2019 כולל את הקופה; פג ב-2026"),
+      T("C167 מתיחת פנים", 2023, null, "300d / 450d דיזל, 450 בנזין, 350de / 400e פלאג-אין (31.2 קוט\"ש), AMG 53 / 63 S", "269–612", ["petrol", "diesel", "phev"], 8.5, null, undefined, [C.history, C.airSusp, C.recalls, "בגרסת הפלאג-אין: " + C.phev], "עדכון שנת 2026 (450e, ‏450d): ההספקים לא אומתו. מחיר לא מאומת: cartube ‏₪709,900–1,399,900, carzone מציג מחירים חלקיים"),
+    ]},
   ]},
 
   { id: "bmw", name: "BMW", he: "ב.מ.וו", models: [
@@ -999,6 +1008,19 @@ export const MAKES: Make[] = [
       T("F22", 2014, 2021, "1.5 / 2.0 / 3.0 טורבו בנזין, 2.0 דיזל", "134–335", ["petrol", "diesel"], 7.5, null, undefined, [C.history, C.inspect, C.bmwChain], "קופה (ו-F23 קבריולה); אין באתר סוג מרכב קופה"),
       T("G42", 2022, null, "2.0 טורבו בנזין / דיזל, M240i 3.0", "154–382", ["petrol", "diesel"], 7.0, 4, 2022, [C.history, C.recalls], "קופה. במחירון 218i M-Sport ‏₪319,900 ו-M-Shadow ‏₪329,900 (carzone ו-cartube); M240i: carzone ‏₪487,900–499,900, cartube ‏₪478,900"),
     ]},
+    { id: "i5", make: "bmw", model: "i5", he: "i5", body: "sedan", segment: "premium", price: null, status: "on_sale", gens: [
+      T("G60", 2023, null, "חשמלי, 81.2–83.9 קוט\"ש (eDrive40, ‏xDrive40, ‏M60)", "340–601", ["ev"], 19.5, 5, 2023, [C.ev, C.recalls], "גרסת החשמל של סדרה 5; דירוג Euro NCAP של סדרה 5 ‏2023 חל גם על ה-i5. מחיר לא מאומת: cartube ‏₪589,900–869,900, carzone ‏₪380,000–600,000"),
+    ]},
+    { id: "ix", make: "bmw", model: "iX", he: "iX", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("I20", 2022, 2025, "חשמלי, 71 / 105 קוט\"ש נטו (xDrive40, ‏xDrive50, ‏M60)", "322–610", ["ev"], 22.0, 5, 2021, [C.ev, C.recalls, C.airSusp]),
+      T("I20 מתיחת פנים", 2025, null, "חשמלי, 94.8–109.1 קוט\"ש (xDrive45, ‏xDrive60, ‏M70)", "408–659", ["ev"], 21.0, null, undefined, [C.ev, C.recalls], "מחיר לא מאומת: cartube ‏₪604,900–729,900, carzone ‏₪400,000–699,900"),
+    ]},
+    { id: "8-series", make: "bmw", model: "8 Series", he: "סדרה 8", body: "sedan", segment: "premium", price: null, status: "on_sale", gens: [
+      T("G14/G15/G16", 2019, null, "3.0 בנזין / 3.0 דיזל מיילד-היברידי, 4.4 V8 (M850i, ‏M8)", "335–617", ["petrol", "diesel"], 10.5, null, undefined, [C.history, C.inspect, C.recalls], "קופה, קבריולה וגראן קופה. במחירון cartube ‏₪915,000–975,000; ב-carzone רק M8 שנת 2025 — מחיר לא מאומת"),
+    ]},
+    { id: "xm", make: "bmw", model: "XM", he: "XM", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("G09", 2023, null, "פלאג-אין: 3.0 (50e) / 4.4 V8 + מנוע חשמלי, 25.7 קוט\"ש נטו", "469–738", ["phev"], 9.5, null, undefined, [C.phev, C.history, C.recalls, C.airSusp], "מחיר לא מאומת: cartube ‏₪1,080,000–1,350,000, carzone ‏₪1,080,000 (50e)"),
+    ]},
   ]},
 
   { id: "audi", name: "Audi", he: "אאודי", models: [
@@ -1064,6 +1086,9 @@ export const MAKES: Make[] = [
     { id: "a1", make: "audi", model: "A1", he: "A1", body: "city", segment: "premium", price: null, status: "discontinued", gens: [
       T("8X", 2010, 2018, "1.0 / 1.2 / 1.4 / 1.8 TFSI בנזין, 1.4 / 1.6 / 2.0 TDI דיזל", "85–228", ["petrol", "diesel"], 6.0, null, undefined, [C.history, C.inspect, "בגרסאות S tronic: " + C.dsgDry]),
       T("GB", 2018, 2026, "1.0 / 1.5 / 2.0 TFSI בנזין", "94–197", ["petrol"], 6.0, 5, 2019, [C.history, C.inspect], "הייצור הסתיים 4/2026"),
+    ]},
+    { id: "q5-sportback", make: "audi", model: "Q5 Sportback", he: "Q5 ספורטבק", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
+      T("GU", 2025, null, "2.0 TFSI / 2.0 TDI מיילד-היברידי, SQ5 ‏3.0 V6, ‏e-hybrid פלאג-אין (20.7 קוט\"ש נטו)", "204–367", ["petrol", "diesel", "phev"], 7.5, 5, 2025, [C.history, C.recalls, "בגרסת הפלאג-אין: " + C.phev], "הדור הראשון (FY, עד 2024) עוד לא מולא. דירוג Euro NCAP של ה-Q5 ‏2025 כולל את הספורטבק. מחיר לא מאומת: cartube ‏₪424,900–622,400, carzone ‏₪424,900–528,900 + SQ5 ‏₪613,900"),
     ]},
   ]},
   // ── Catalog expansion 2026-10-20: prices from cartube.co.il / carzone.co.il brand price lists, generations and engines
@@ -1865,6 +1890,15 @@ export const MAKES: Make[] = [
       T("GMT900", 2010, 2014, "4.8 / 5.3 / 6.2 V8 בנזין, 6.0 היברידי", "295–395", ["petrol", "hybrid"], 15.5, null, undefined, [C.history, C.inspect, C.suspension]),
       T("K2XX", 2015, 2020, "5.3 / 6.2 V8 בנזין", "355–420", ["petrol"], 15.0, null, undefined, [C.history, C.inspect, C.suspension]),
       T("T1XX", 2021, null, "5.3 / 6.2 V8 בנזין, 3.0 דיזל", "277–420", ["petrol", "diesel"], 14.0, null, undefined, [C.history, C.recalls, C.airSusp], "מחיר לא מאומת: carzone ‏₪550,000–649,990, cartube ‏₪779,990"),
+    ]},
+    { id: "silverado", make: "chevrolet", model: "Silverado HD", he: "סילברדו HD", body: "pickup", segment: "premium", price: null, status: "on_sale", gens: [
+      T("GMT900 HD", 2011, 2014, "6.6 Duramax טורבו דיזל, 6.0 V8 בנזין", "360–397", ["diesel", "petrol"], 15.5, null, undefined, [C.history, C.inspect, C.suspension], "כוח בכ\"ס אמריקאי (hp)"),
+      T("K2XX HD", 2015, 2019, "6.6 Duramax טורבו דיזל, 6.0 V8 בנזין", "301–445", ["diesel", "petrol"], 15.0, null, undefined, [C.history, C.inspect, C.suspension]),
+      T("T1XX HD", 2020, 2023, "6.6 Duramax L5P טורבו דיזל", "445", ["diesel"], 14.5, null, undefined, [C.history, C.inspect, C.suspension, C.recalls]),
+      T("T1XX HD מתיחת פנים", 2024, null, "6.6 Duramax טורבו דיזל, 6.6 V8 בנזין", "401–470", ["diesel", "petrol"], 14.5, null, undefined, [C.history, C.recalls, C.suspension], "בישראל 2500HD / 3500HD דיזל. מחיר לא מאומת: cartube ‏₪227,000–290,000, carzone ‏₪295,000–383,500"),
+    ]},
+    { id: "corvette", make: "chevrolet", model: "Corvette", he: "קורבט", body: "sedan", segment: "premium", price: null, status: "on_sale", gens: [
+      T("C8", 2020, null, "6.2 V8 בנזין (מנוע אמצעי), E-Ray היברידי, Z06 ‏5.5 V8", "490–670", ["petrol", "hybrid"], 13.5, null, undefined, [C.history, C.inspect, C.recalls], "קופה וקבריולה. הדור הקודם (C7) לא אומת כנמכר חדש בישראל. מחיר לא מאומת: cartube ‏₪830,000 (2LT), carzone ‏₪550,000–830,000"),
     ]},
   ]},
 ];
