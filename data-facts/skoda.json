@@ -771,6 +771,32 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Skoda importer) — 'Skoda Kamiq' service deal page (viewed 11/2026): periodic service ₪700, small service for model year 2021+ ₪600, incl. labour and VAT; air/cabin filters, brake fluid and spark plugs extra. Interval: carwiki.de 'Skoda Kamiq Inspektion' — fixed oil service 15,000 km / 1 year (flexible up to 30,000 km / 2 years).",
               "url": "https://ad-raanana.co.il/%d7%a1%d7%a7%d7%95%d7%93%d7%94-%d7%a7%d7%90%d7%9e%d7%99%d7%a7/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): כ-₪2,805 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2805,
+              2805
+            ],
+            "source": {
+              "title": "Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: all engines have a cambelt, renewed every five years, £675 for petrols; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/kamiq/361371/used-skoda-kamiq-mk1-2019-date-review-small-suv-has-it-all"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪249 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              249,
+              249
+            ],
+            "source": {
+              "title": "Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: brake fluid replaced after three years then every two years, at £60; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/kamiq/361371/used-skoda-kamiq-mk1-2019-date-review-small-suv-has-it-all"
+            }
           }
         ]
       }
@@ -872,6 +898,20 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Skoda Fabia 1.0, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%A4%D7%90%D7%91%D7%99%D7%94-%D7%A0%D7%A4%D7%97-1-0-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנועי הבנזין — כל 5 שנים (ללא מגבלת ק\"מ): כ-₪1,991 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              1991,
+              1991
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Auto Express (used Skoda Fabia Mk3, 2015–2021, buyer's guide): petrol engines need a new cambelt every five years, no mileage interval, dealer cost £479; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/fabia/36867/used-skoda-fabia-mk3-2015-2021-buyers-guide-cheap-and-painless-own"
             }
           }
         ]
@@ -1609,6 +1649,32 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Skoda Scala ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%A7%D7%95%D7%93%D7%94"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): כ-₪3,242 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              3242,
+              3242
+            ],
+            "source": {
+              "title": "Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: all engines have a cambelt, replaced every five years at £780 (no mileage limit on petrols); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/scala/359234/used-skoda-scala-mk1-2019-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: brake fluid on its own is £65 (included in the major service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/scala/359234/used-skoda-scala-mk1-2019-date-review"
             }
           }
         ]

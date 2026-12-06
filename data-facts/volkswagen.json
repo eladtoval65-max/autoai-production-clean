@@ -1544,6 +1544,32 @@
               "title": "CarExpert Australia (21.08.2024) — VW T-Cross 1.0 TSI (MY2024) capped-price servicing every 12 months/15,000 km: AUD 442 / 647 / 550 / 1,032 / 550; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2025-volkswagen-t-cross-price-and-specs"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 5 שנים (אין מגבלת ק\"מ מומלצת): כ-₪3,325 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              3325,
+              3325
+            ],
+            "source": {
+              "title": "Auto Express (used VW T-Cross Mk1, 2019–, review): all T-Cross engines have a cambelt, renewed every five years, budget around £800; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/t-cross/359222/used-volkswagen-t-cross-mk1-2019-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪332 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              332,
+              332
+            ],
+            "source": {
+              "title": "Auto Express (used VW T-Cross Mk1, 2019–, review): fresh brake fluid every two years, at £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/t-cross/359222/used-volkswagen-t-cross-mk1-2019-date-review"
+            }
           }
         ]
       }

@@ -684,6 +684,21 @@
               "title": "Walla Cars (12/2024) — importer main-garage service cost to 90,000 / 120,000 km at one service per year or 15,000 km; ₪ per visit = total ÷ 6 / ÷ 8 visits",
               "url": "https://cars.walla.co.il/item/3712321"
             }
+          },
+          {
+            "he": "טיפול גדול בשנה הרביעית במחזור הטיפולים של ההיברידי: כ-₪3,030 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 64000,
+            "intervalYears": 4,
+            "costIls": [
+              3030,
+              3030
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Auto Express (10.09.2026) — Used Kia Niro Mk2 (2022–) buyer's guide: hybrids serviced every 12 months/10,000 miles on a four-year cycle (£204, £379, £204, £729); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/niro/370401/used-kia-niro-mk2-2022-date-buyers-guide-something-everyone"
+            }
           }
         ]
       }
@@ -992,6 +1007,21 @@
             "source": {
               "title": "ynet (08.04.2020) — service-cost comparison: Kia XCeed front brake pads ₪644 per replacement at the importer, ~35,000 km average life (2020 prices)",
               "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 16 שנה או 257 אלף ק\"מ: כ-₪2,078 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 257000,
+            "intervalYears": 16,
+            "costIls": [
+              2078,
+              2078
+            ],
+            "scope": "1.6 דיזל",
+            "source": {
+              "title": "Auto Express (03.09.2022) — Used Kia Ceed Mk3 (2018–) review: petrol engines chain-driven; the diesel's cambelt is replaced every 16 years or 160,000 miles, around £500; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/ceed/358717/used-kia-ceed-mk3-2018-date-review"
             }
           }
         ]

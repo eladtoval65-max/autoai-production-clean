@@ -311,6 +311,21 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Mazda 3 generation 4, 2.0 L' periodic service page (checked 11/2026): ₪930, or ₪780 incl. labour and VAT for club members; air filters, brake fluid, spark plugs extra. Interval: Mazda owner's manual Israel schedule for Skyactiv-G (CX-30, same platform and engine): max 15,000 km or 12 months (owners-manual.mazda.com).",
               "url": "https://ad-raanana.co.il/%D7%9E%D7%90%D7%96%D7%93%D7%94-3-%D7%93%D7%95%D7%A8-4-%D7%A0%D7%A4%D7%97-2-%D7%9C%D7%99%D7%98%D7%A8/"
             }
+          },
+          {
+            "he": "טיפול השנה השישית — היקר בסדרה בגלל חלקים נוספים להחלפה: כ-₪1,513 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1513,
+              1513
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Auto Express (10.02.2023) — Used Mazda 3 Mk4 (2019–) review: services every 12 months/12,500 miles; the sixth service costs the most (£364 petrol) because of extra parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/3/359637/used-mazda-3-mk4-2019-date-review"
+            }
           }
         ]
       }
@@ -398,6 +413,20 @@
             "source": {
               "title": "auto.co.il (28.04.2022) — Mazda CX-5 2nd gen used guide: engine (accessory) belt tensioner oil leak, a common issue; replacement ≈ ₪1,000 out of warranty",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135095/"
+            }
+          },
+          {
+            "he": "טיפול השנה השישית — הגדול בסדרה, עם יותר פריטים להחלפה: כ-₪1,870 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1870,
+              1870
+            ],
+            "source": {
+              "title": "Auto Express (30.07.2021) — Used Mazda CX-5 Mk2 (2017–) review: service every 12 months/12,500 miles; the sixth service is the big one, around £450; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review/used-mazda-cx-5-mk2-2017-date-review"
             }
           }
         ]
@@ -658,6 +687,20 @@
             "source": {
               "title": "Reim Afula — authorized Mazda service centre, Mazda CX-30 service page (updated 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices). Interval 15,000 km / 12 months per Mazda owner’s manual (Israel schedule) and mazda.co.il service-plans page.",
               "url": "https://reimafula.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%90%D7%96%D7%93%D7%94/mazda-cx-30/"
+            }
+          },
+          {
+            "he": "טיפול השנה השישית — היקר בסדרה: כ-₪1,837 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1837,
+              1837
+            ],
+            "source": {
+              "title": "Auto Express (27.12.2023) — Used Mazda CX-30 Mk1 (2020–) review: services every 12 months/12,500 miles, £202–£339, service 6 £442; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-30/361785/used-mazda-cx-30-mk1-2020-date-review-refined-small-suv-thats-great-drive"
             }
           }
         ]
@@ -1079,6 +1122,20 @@
             "source": {
               "title": "auto.co.il (09.10.2023) — used small cars under ₪50,000: Mazda2 (mid-2015+) accessory belt tensioner fault ≈ ₪900",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/136636/"
+            }
+          },
+          {
+            "he": "טיפול השנה השישית — שמן ומסנן, מסנני אוויר ומזגן ונוזל בלמים: כ-₪1,866 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1866,
+              1866
+            ],
+            "source": {
+              "title": "Auto Express (25.03.2026) — Used Mazda 2 Mk3 (2015–2025) review: service every 12 months/12,500 miles; the sixth service is a big one at £449 (oil & filter, air and pollen filters, brake fluid); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/2/354290/used-mazda-2-review"
             }
           }
         ]
