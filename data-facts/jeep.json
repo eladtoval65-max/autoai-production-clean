@@ -98,23 +98,7 @@
           "stars": 2,
           "year": 2012,
           "url": "https://news.euroncap.com/safercars/euro-ncap-announces-new-crash-tests-results--jeep-compass-disappoints--honda-civic-impresses/s/7c769ae3-910a-4fe4-8e5d-023f7dd62c1d"
-        },
-        "maintenance": [
-          {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪770 לטיפול בגרסת הבנזין, כ-₪880 בפלאג-אין 4xe, פעם בשנה או 12 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
-            "kind": "service",
-            "intervalKm": 12000,
-            "intervalYears": 1,
-            "costIls": [
-              772,
-              883
-            ],
-            "source": {
-              "title": "Jeep Australia capped-price servicing (vehicles before 1.7.2026, viewed 29.11.2026) — M6 Compass 2.4 petrol AUD 349, Compass 4xe 1.3 PHEV AUD 399 per service (first five), petrol every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.jeep.com.au/capped-price-servicing/before-1-july-2026.html"
-            }
-          }
-        ]
+        }
       },
       "Gen3": {
         "ncap": {

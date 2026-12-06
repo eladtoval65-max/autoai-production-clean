@@ -3038,6 +3038,26 @@
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: חיבור הארקה של מערכת ה-48 וולט מתחת למושב הנוסע עלול להיות לא מהודק ולהתחמם — לוודא שבוצעה בדיקה והידוק אצל היבואן",
+            "level": "recall",
+            "scope": "AMG GLE 53 קופה ודגמי GLE עד שנתון 2024 (קריאה בארה\"ב NHTSA 24V207) — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "Kelley Blue Book — 2024 Mercedes-Benz GLE recalls: NHTSA 24V207000 (14.03.2024), 48-volt ground connection under the passenger seat may overheat, incl. AMG GLE 53 Coupe; dealers inspect and tighten",
+              "url": "https://www.kbb.com/mercedes-benz/gle/2024/recall"
+            }
+          },
+          {
+            "he": "קריאת שירות: ריתוכי התושבת של דוושת הגז עלולים להיות פגומים והדוושה עלולה להיתקע — לוודא שהתושבת חוזקה במסמרות",
+            "level": "recall",
+            "scope": "AMG GLE 53 קופה ו-GLE שנתון 2024 שיוצרו 3–17.5.2023 (ארה\"ב)",
+            "source": {
+              "title": "NHTSA Part 573 recall report 24V117 — 2024 GLE350/GLE450/AMG GLE53 SUV and AMG GLE53 Coupe built May 3–17, 2023: accelerator pedal bracket spot welds; remedy rivets",
+              "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V117-8590.PDF"
+            }
+          }
         ]
       }
     }
