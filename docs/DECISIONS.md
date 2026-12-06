@@ -21,7 +21,7 @@ its own row.
 | 2026-10-31 | No SMS phone verification for now. | Owner decision; revisit before the first insurance-agency meeting. |
 | 2026-10-31 | Price-drop emails go to customers only after a verified sender domain. | Resend's shared sender reaches only the account owner. |
 | 2026-10-21 | Questionnaire and comparisons use the static, verified catalog — not the old DB seed. | The DB seed had fewer cars and partial costs. |
-| 2026-10-21 | No manufacturer logos — initials badges instead. | Logos are trademarks. |
+| 2026-10-21 | No manufacturer logos — initials badges instead. | Logos are trademarks. **Superseded 2026-12-06** (owner request): home-page logo strip uses Simple Icons (CC0 data) for identification only, credit in footer; initials badge when no icon. Wikipedia not used: unreachable from the sandbox and a credit does not grant trademark rights. |
 | 2026-10-20 | No stolen-car / police checks; only tell the buyer what to check with the seller. | Owner decision: avoid legal/police involvement. |
 | 2026-10-20 | Don't compete with Yad2; only add things that help work with marketplaces. | Owner decision. |
 | 2026-10-20 | Operator shown as "אלעד תובל"; the עוסק number (owner's ID) is not published. | Privacy. |

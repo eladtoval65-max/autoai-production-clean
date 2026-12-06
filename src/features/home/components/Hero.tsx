@@ -1,10 +1,11 @@
-import { ArrowLeft, Clock, Receipt, UserX } from "lucide-react";
+import { Clock, Receipt, UserX } from "lucide-react";
 import { useState } from "react";
 import { btnPrimary } from "../../../shared/styles";
 import { useLang } from "../../../shared/i18n";
 import { CarSearch } from "../../../shared/ui/CarSearch";
 import type { Quiz } from "../hooks/useQuiz";
 import type { Ranked } from "../types";
+import { BrandStrip } from "./BrandStrip";
 import { Finder } from "./Finder";
 import { LeaderPanel } from "./LeaderPanel";
 import { PosterScene } from "./PosterScene";
@@ -31,6 +32,7 @@ export function Hero({ quiz, leader, onResults, onLead }: { quiz: Quiz; leader?:
     <section id="top">
       <div className="relative isolate bg-deep text-white">
         <PosterScene />
+        <BrandStrip />
         <div className="relative mx-auto max-w-[1280px] px-4 pb-32 pt-5 sm:px-8 sm:pb-40 lg:pt-16">
           <StoriesStrip />
           <div className="mt-6" />
@@ -38,6 +40,19 @@ export function Hero({ quiz, leader, onResults, onLead }: { quiz: Quiz; leader?:
             {lead}{em && <> <span className="text-sun">{em}</span></>}
           </h1>
           <p className="mt-5 max-w-[54ch] text-[17px] leading-7 text-white/85 sm:text-lg">{t.heroSub}</p>
+          {!open && (
+            <div className="relative z-20 mt-6 max-w-[34rem]">
+              <p className="text-[15px] font-bold text-sun">{lang === "he" ? "לא יודעים איזה רכב? נתאים לכם אחד:" : "Not sure which car? We'll match one:"}</p>
+              <div className="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {(["quick", "full"] as const).map((m) => (
+                  <button key={m} onClick={() => { quiz.switchMode(m); setOpen(true); }} className={`${m === "quick" ? btnPrimary : "inline-flex min-h-14 items-center justify-center gap-2 rounded-full border-2 border-white/70 px-6 text-[17px] font-extrabold text-white hover:bg-white/10"} ${m === "quick" ? "min-h-14 px-6 text-[17px]" : ""} flex-col !gap-0 py-2`}>
+                    <span>{m === "quick" ? (lang === "he" ? "סקר קצר · 5 שאלות" : "Short · 5 questions") : (lang === "he" ? "סקר מלא · 7 שאלות" : "Full · 7 questions")}</span>
+                    <span className="text-[12px] font-semibold opacity-80">{m === "quick" ? (lang === "he" ? "כדקה" : "about 1 min") : (lang === "he" ? "מדויק יותר, כ־2 דקות" : "more precise, ~2 min")}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
           <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-semibold">
             {t.trust.map((item, i) => { const I = TRUST_ICONS[i]; return <li key={item} className="flex items-center gap-1.5"><I className="h-4 w-4 text-sun" aria-hidden />{item}</li>; })}
           </ul>
@@ -50,17 +65,7 @@ export function Hero({ quiz, leader, onResults, onLead }: { quiz: Quiz; leader?:
             <div><Finder quiz={quiz} onResults={onResults} /></div>
             {started && leader && <LeaderPanel car={leader} km={quiz.answers.annualKm} started onLead={onLead} />}
           </div>
-        ) : (
-          <div className="mx-auto max-w-[760px] px-4 py-10 sm:px-8">
-            <div className="rounded-3xl border border-line bg-white p-6 text-center shadow-[var(--shadow-card)] sm:p-8">
-              <h2 className="text-[clamp(1.5rem,2.6vw,2rem)] leading-tight">{lang === "he" ? "לא יודעים איזה רכב?" : "Not sure which car?"}</h2>
-              <p className="mt-2 text-[17px] text-muted">{lang === "he" ? "7 שאלות קצרות, 2 דקות, ונראה לכם מה הכי מתאים — ובכמה בחודש." : "7 short questions, 2 minutes — we'll show what fits and what it costs a month."}</p>
-              <button onClick={() => setOpen(true)} className={`${btnPrimary} mt-5 min-h-14 px-8 text-[18px]`}>
-                {lang === "he" ? "מתחילים" : "Start"}<ArrowLeft className="h-5 w-5 rtl:rotate-0 ltr:rotate-180" aria-hidden />
-              </button>
-            </div>
-          </div>
-        )}
+        ) : null}
       </div>
     </section>
   );
