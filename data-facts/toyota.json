@@ -727,6 +727,32 @@
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models, Toyota RAV4 the dearest at ₪588 (figure covers all RAV4 model years; big-service price for RAV4 not stated)",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪162 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              162,
+              162
+            ],
+            "source": {
+              "title": "Auto Express (9.7.2021) — Used Toyota RAV4 Mk4 review: brake fluid renewed every other year at £39; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/toyota/rav4/96295/used-toyota-rav4-review/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור כל 10 שנים: כ-₪332 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              332,
+              332
+            ],
+            "source": {
+              "title": "Auto Express (9.7.2021) — Used Toyota RAV4 Mk4 review: fresh coolant every 10 years at £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/toyota/rav4/96295/used-toyota-rav4-review/page/0/1"
+            }
           }
         ]
       },
@@ -2861,6 +2887,19 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Aygo' page (viewed 28.11.2026; no model years stated): ₪449 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%90%D7%99%D7%99%D7%92%D7%95"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי כ-161,000 ק\"מ ואז כל כ-80,000 ק\"מ (אין רצועת תזמון): כ-₪312 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              312,
+              312
+            ],
+            "source": {
+              "title": "Auto Express (10.8.2021) — Used Toyota Aygo Mk2 review: no cambelt; coolant after 100,000 miles then every 50,000 miles at £75; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/toyota/aygo/60466/used-toyota-aygo-review"
             }
           }
         ]

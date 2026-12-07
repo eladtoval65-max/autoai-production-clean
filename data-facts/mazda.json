@@ -905,6 +905,19 @@
               "title": "Reim Afula — authorized Mazda service centre, 'NEW Mazda 6' service page (modified 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices; page names the model without years or engine). Interval 15,000 km / 12 months per the Mazda owner's manual Israel schedule for Skyactiv-G (CX-5 KF manual, same 2.0/2.5 engines).",
               "url": "https://reimafula.co.il/new-mazda-6/"
             }
+          },
+          {
+            "he": "הטיפול השישי (כ-120,000 ק\"מ) יקר במיוחד: כ-₪1,662 בבנזין, כ-₪4,156 בדיזל (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1662,
+              4156
+            ],
+            "source": {
+              "title": "Auto Express (20.1.2017) — Used Mazda 6 Mk3 review: sixth service, due at 75,000 miles, ~£400 petrol and £1,000 diesel; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mazda/6/98003/used-mazda-6-review"
+            }
           }
         ]
       }
@@ -1016,6 +1029,33 @@
             "source": {
               "title": "Ad Raanana — authorized Mazda service centre, Mazda CX-3 2.0/1.5 service page (viewed 11/2026): basic service ₪930 list / ₪780 club price incl. labour and VAT; filters, brake fluid and plugs charged extra. Interval 15,000 km / 12 months per Mazda Israel (mazda.co.il service-plans page).",
               "url": "https://ad-raanana.co.il/%D7%9E%D7%90%D7%96%D7%93%D7%94-dk-cx-3/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪395 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              395,
+              395
+            ],
+            "source": {
+              "title": "Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: brake fluid every two years £95; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-3/90891/used-mazda-cx-3-mk1-2015-2020-review-prices-economy-emissions"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור כל 10 שנים / 200,000 ק\"מ (מנועי שרשרת, אין רצועת תזמון): כ-₪416 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              416,
+              416
+            ],
+            "source": {
+              "title": "Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: coolant every 10 years/125,000 miles for £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mazda/cx-3/90891/used-mazda-cx-3-mk1-2015-2020-review-prices-economy-emissions"
             }
           }
         ]
@@ -1587,6 +1627,20 @@
             "source": {
               "title": "CarExpert Australia (30.05.2024) — Mazda MX-5 G20 capped-price servicing AUD 447–634 per visit (first five), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2024-mazda-mx-5-price-and-specs"
+            }
+          },
+          {
+            "he": "טיפול עם החלפת נוזל קירור כל 10 שנים / 200,000 ק\"מ: כ-₪1,305 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              1305,
+              1305
+            ],
+            "source": {
+              "title": "Auto Express (27.6.2019) — Used Mazda MX-5 Mk4 review: coolant every 10 years or 125,000 miles; when this is done the service is £314; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mazda/mx-5/65298/used-mazda-mx-5-review"
             }
           }
         ]

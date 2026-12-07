@@ -585,6 +585,34 @@
               "title": "iCar long-term test (04/2019) — Mitsubishi Eclipse Cross 1.5T, 15,000 km/1-year service: ₪1,010 incl. VAT",
               "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_מיצובישי_אקליפס_קרוס_במבחן_ארוך_טווח/"
             }
+          },
+          {
+            "he": "הטיפול הרביעי (שנה 4) כולל נוזל קירור ושמן גיר: כ-₪2,992 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              2992,
+              2992
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: annual servicing; the fourth service adds coolant and gearbox oil, £720; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
+            }
+          },
+          {
+            "he": "הטיפול החמישי (שנה 5) כולל מסננים ומצתים: כ-₪2,003 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2003,
+              2003
+            ],
+            "scope": "1.5 טורבו",
+            "source": {
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: fifth service £482 with new filters and spark plugs; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
+            }
           }
         ]
       }

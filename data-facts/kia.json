@@ -1633,6 +1633,19 @@
               "title": "CarExpert Australia (09.05.2026) — 2026 Kia EV6 Air/GT-Line pre-paid servicing AUD 728 (3 years) / 2,055 (7 years) = AUD 243–294 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2026-kia-ev6-price-and-specs"
             }
+          },
+          {
+            "he": "הטיפול החמישי (כל טיפול כל שנתיים, כלומר בערך שנה 10) כולל החלפת נוזל קירור: כ-₪2,203 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              2203,
+              2203
+            ],
+            "source": {
+              "title": "Auto Express (16.11.2024) — Used Kia EV6 Mk1 buyer's guide: services every two years/20,000 miles; the fifth service costs £530 because the coolant is changed (year 10 is our derivation); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/kia/ev6/365051/used-kia-ev6-mk1-2021-date-buyers-guide-classy-ev-superb-family-car"
+            }
           }
         ]
       }

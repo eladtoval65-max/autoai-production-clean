@@ -1705,6 +1705,19 @@
               "title": "Auto Express (06.06.2023) — Used VW ID.3 Mk1 (2020–) review: two-year service schedule with no mileage limit; standard service about £220 before the car is three, then £195 incl. pollen filter (brake fluid about £60 every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/volkswagen/id3/360359/used-volkswagen-id3-mk1-2020-date-review"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪249 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              249,
+              249
+            ],
+            "source": {
+              "title": "Auto Express (6.6.2023) — Used Volkswagen ID.3 Mk1 review: around £60 every two years for the brake fluid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/volkswagen/id3/360359/used-volkswagen-id3-mk1-2020-date-review"
+            }
           }
         ]
       }
@@ -2586,6 +2599,33 @@
             "source": {
               "title": "CarExpert Australia (14.12.2021) — 2022 VW Arteon: servicing every year/15,000 km; Care Plan AUD 1,600 (3 yrs) / 2,500 (5 yrs) = AUD 500–533 per visit (prepaid); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2022-volkswagen-arteon-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              287,
+              287
+            ],
+            "source": {
+              "title": "Auto Express (19.7.2021) — Used Volkswagen Arteon review: brake fluid after three years then every other year, £69; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/volkswagen/arteon/355585/used-volkswagen-arteon-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון בדיזל 2.0 TDI כל כ-209,000 ק\"מ (BiTDI כל כ-119,000 ק\"מ; ב-1.5 TSI אין צורך): כ-₪2,053 אצל סוכן (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 209000,
+            "costIls": [
+              2053,
+              2053
+            ],
+            "scope": "2.0 TDI",
+            "source": {
+              "title": "Auto Express (19.7.2021) — Used Volkswagen Arteon review: cambelt every 130,000 miles on TDI (74,000 on BiTDI), dealers charge £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/volkswagen/arteon/355585/used-volkswagen-arteon-review"
             }
           }
         ]

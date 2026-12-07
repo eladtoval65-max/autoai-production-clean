@@ -630,6 +630,20 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Suzuki importer) — 'Suzuki Ignis' periodic-service deal page (viewed 11/2026; no model years stated): ₪650 incl. labour and VAT; oil + original oil filter + inspections; filters, brake fluid and plugs extra. Interval: carzone.co.il Ignis 2023 page — maker requires a service every year or 20,000 km",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99-%D7%90%D7%99%D7%92%D7%A0%D7%99%D7%A1/"
             }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 8 שנים / 160,000 ק\"מ ואז כל 4 שנים / 80,000 ק\"מ: כ-₪416 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "intervalYears": 4,
+            "costIls": [
+              416,
+              416
+            ],
+            "source": {
+              "title": "Auto Express (24.8.2023) — Used Suzuki Ignis Mk2 review: coolant first after eight years or 100,000 miles, then every four years/50,000 miles, budget around £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/suzuki/ignis/used-car-tests/353980/used-suzuki-ignis-mk2-2017-2025-review"
+            }
           }
         ]
       }
@@ -867,6 +881,20 @@
             "source": {
               "title": "CarExpert Australia (24.04.2026) — Suzuki Jimny capped-price servicing AUD 429–589 per visit (first five), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2026-suzuki-jimny-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור כל 3 שנים / כ-43,000 ק\"מ: כ-₪623 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 43000,
+            "intervalYears": 3,
+            "costIls": [
+              623,
+              623
+            ],
+            "source": {
+              "title": "Auto Express (22.6.2022) — Used Suzuki Jimny Mk4 review: coolant renewed every three years or 27,000 miles, budget £150; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "url": "https://www.autoexpress.co.uk/suzuki/jimny/358247/used-suzuki-jimny-mk4-2019-date-review"
             }
           }
         ]
