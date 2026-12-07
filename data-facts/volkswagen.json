@@ -3246,6 +3246,121 @@
           }
         ]
       }
+    },
+    "golf-r": {
+      "Mk8 R": {
+        "issues": [
+          {
+            "he": "ידיות ההחלפה שליד ההגה: התיבה יוצאת לפעמים ממצב ידני לאוטומטי עד הדלקה מחדש. עדכוני תוכנה לא תמיד פתרו — לבדוק בנסיעת מבחן ולשאול אילו עדכונים בוצעו",
+            "level": "widely_reported",
+            "scope": "בעיקר 8.5 (2024 ואילך)",
+            "source": {
+              "title": "PistonHeads (23.05.2026) — VW Golf R Mk8 used buying guide: owner-reported faults (paddle-shift 'failing to proceed', windows/central locking, light alignment)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-r-mk8-ph-used-buying-guide/51233"
+            }
+          },
+          {
+            "he": "תקלות חשמל: חלונות אחוריים שזזים מעצמם ונעילה מרכזית שננעלת ונפתחת לבד — לבדוק את כל החלונות והנעילה",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (23.05.2026) — VW Golf R Mk8 used buying guide: owner-reported faults (paddle-shift 'failing to proceed', windows/central locking, light alignment)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-r-mk8-ph-used-buying-guide/51233"
+            }
+          },
+          {
+            "he": "פנסים ראשיים, אחוריים ופנסי רצפה שיצאו מכיוון; פס התאורה בגריל בעוצמה לא אחידה — לבדוק את התאורה בחושך",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads (23.05.2026) — VW Golf R Mk8 used buying guide: owner-reported faults (paddle-shift 'failing to proceed', windows/central locking, light alignment)",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/vw-golf-r-mk8-ph-used-buying-guide/51233"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TSI טורבו 320 כ\"ס, 4Motion",
+            "pt": "petrol",
+            "hp": 320,
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — VW Golf VIII R 2.0 TSI 4Motion (319 PS): user-reported real-world average 9.6 l/100 km (1,084 reports)",
+              "url": "https://www.autokostencheck.de/VW/VW-Golf/Golf-VIII/golf-viii-r-2-0-tsi-4motion-cd_49125/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2019,
+          "url": "https://www.euroncap.com/en/results/vw/golf/39844",
+          "note": "דירוג גולף דור 8 (2019); ה-R לא נבדק בנפרד"
+        },
+        "launchPrice": {
+          "ils": 310000,
+          "year": 2026,
+          "note": "גרסת 8.5, 333 כ\"ס — המחיר הישראלי הרשמי כשהדגם חזר לארץ (10/2026)",
+          "source": {
+            "title": "auto.co.il (28.10.2026) — פולקסווגן גולף R בארץ – המחיר החל מ-310,000 שקלים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/volkswagen-golf-r-israel/"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה): כ-₪1,600 לטיפול בממוצע",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              1606,
+              1606
+            ],
+            "source": {
+              "title": "CarExpert Australia (03.06.2025) — 2025 VW Golf R review: servicing every 12 months/15,000 km; 5-year Care Plan AUD 3,640 (= AUD 728 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026 — same rate as other entries in this dataset)",
+              "url": "https://www.carexpert.com.au/car-reviews/2025-volkswagen-golf-r-review"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן לתיבת DSG (DQ381) — כ-₪1,900–2,800 אצל סוכן (מחיר שוודי מומר, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1880,
+              2821
+            ],
+            "source": {
+              "title": "minbilkoll.se (2026 prices, Mk7/7.5 and Mk8) — Golf R DSG DQ381 oil + filter every 60,000 km: VW dealer 6,000–9,000 SEK; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026 — same rate as other entries in this dataset)",
+              "url": "https://minbilkoll.se/service-kostnader/volkswagen/golf-r/"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן למצמד ההנעה הכפולה (Haldex) — כ-₪1,100–1,700 אצל סוכן (מחיר שוודי מומר, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1097,
+              1724
+            ],
+            "source": {
+              "title": "minbilkoll.se (2026 prices, Mk7/7.5 and Mk8) — Golf R Haldex 5 oil + filter every 60,000 km: VW dealer 3,500–5,500 SEK; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026 — same rate as other entries in this dataset)",
+              "url": "https://minbilkoll.se/service-kostnader/volkswagen/golf-r/"
+            }
+          },
+          {
+            "he": "החלפת מצתים (מנוע טורבו EA888) — כ-₪1,000–1,500 אצל סוכן (מחיר שוודי מומר, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1003,
+              1504
+            ],
+            "scope": "2.0 TSI",
+            "source": {
+              "title": "minbilkoll.se (2026 prices, Mk7/7.5 and Mk8) — Golf R spark plugs (EA888 gen 3) every 60,000 km: VW dealer 3,200–4,800 SEK; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026 — same rate as other entries in this dataset)",
+              "url": "https://minbilkoll.se/service-kostnader/volkswagen/golf-r/"
+            }
+          }
+        ]
+      }
     }
   }
 }

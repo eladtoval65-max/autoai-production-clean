@@ -3060,6 +3060,98 @@
           }
         ]
       }
+    },
+    "amg-gt-4door": {
+      "X290": {
+        "issues": [
+          {
+            "he": "קריאת שירות: מחבר בצמת החוטים של תיבת ההילוכים עלול להחליד ולגרום לקצר — לוודא שהקריאה (והתיקון החוזר) בוצעו",
+            "level": "recall",
+            "scope": "2019–2025 (קריאה בארה״ב — לבדוק תחולה על הרכב הישראלי)",
+            "source": {
+              "title": "carwhere.com — Mercedes-AMG GT known issues (X290 4-Door), citing NHTSA recalls 24V-445 and 22V-533 (transmission wiring harness connector)",
+              "url": "https://www.carwhere.com/mercedes-benz/known-issues/amg-gt"
+            }
+          },
+          {
+            "he": "קריאת שירות: כבל ההארקה של מערכת 48V בתא המנוע עלול להתרופף ולהתחמם — לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "2021–2023 (קריאה בארה״ב — לבדוק תחולה)",
+            "source": {
+              "title": "carwhere.com — Mercedes-AMG GT known issues (X290 4-Door), citing NHTSA recall 24V-100 (48-volt ground cable)",
+              "url": "https://www.carwhere.com/mercedes-benz/known-issues/amg-gt"
+            }
+          },
+          {
+            "he": "קריאת שירות: צינור הזנת השמן לטורבו עלול לדלוף — לוודא שהקריאה בוצעה ולבדוק סימני שמן בתא המנוע",
+            "level": "recall",
+            "scope": "GT 63, 2019 (קריאה בארה״ב)",
+            "source": {
+              "title": "carwhere.com — Mercedes-AMG GT known issues (X290 4-Door), citing NHTSA recall 20V-048 (turbocharger oil feed line, 4.0 V8)",
+              "url": "https://www.carwhere.com/mercedes-benz/known-issues/amg-gt"
+            }
+          },
+          {
+            "he": "קריאת שירות: תקלת תוכנה ביחידת הבקרה של המתנע-אלטרנטור בגרסה ההיברידית — לוודא שעודכנה",
+            "level": "recall",
+            "scope": "63 S E Performance, 2023–2024 (קריאה בארה״ב)",
+            "source": {
+              "title": "carwhere.com — Mercedes-AMG GT known issues (X290 4-Door), citing NHTSA recall 25V-129 (starter-alternator control unit software)",
+              "url": "https://www.carwhere.com/mercedes-benz/known-issues/amg-gt"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "AMG GT 53 — 3.0 שש בשורה טורבו, 435 כ\"ס",
+            "pt": "petrol",
+            "hp": 435,
+            "cons": 12.9,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes-AMG GT 4-Türer 53 4MATIC+ (435 PS): stored real-world consumption 12.9 l/100 km (number of reports not stated)",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GT-Klasse/AMG-GT/gt-4-tuerer-53-4matic-r1eamg_47263.html"
+            }
+          },
+          {
+            "name": "AMG GT 63 S — 4.0 V8 ביטורבו, 639 כ\"ס",
+            "pt": "petrol",
+            "hp": 639,
+            "cons": 17.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes-AMG GT 4-Türer 63 S 4MATIC+ (639 PS): user-reported real-world average 17.5 l/100 km (643 reports)",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GT-Klasse/AMG-GT/gt-4-tuerer-63-s-4matic-r1eamg_47261/verbrauch/"
+            }
+          }
+        ],
+        "launchPrice": {
+          "ils": 999900,
+          "year": 2019,
+          "note": "AMG GT 43, 367 כ\"ס (כותרת הכתבה: 990,900; לפי המחירון בגוף הכתבה 999,900)",
+          "source": {
+            "title": "cartube.co.il (27.01.2019) — מרצדס AMG GT 4-Door בישראל: GT 43 מ-999,900, GT 53 מ-1,250,000, GT 63 S מ-1,720,000 ש״ח",
+            "url": "https://www.cartube.co.il/חדשות-רכב/2019-מרצדס-amg-gt-4-door-בישראל-מחיר-990900-שקל"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מ-2019 מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה): כ-₪4,700–5,300 לטיפול",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              4743,
+              5258
+            ],
+            "scope": "GT 63 S",
+            "source": {
+              "title": "CarsGuide Australia (05.07.2019) — Mercedes-AMG GT 4-Door review: servicing every 12 months/20,000 km; GT 63 S first three services AUD 6,450 prepaid / 7,150 pay-as-you-go (= AUD 2,150–2,383 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026 — same rate as other entries in this dataset)",
+              "url": "https://www.carsguide.com.au/luxury/mercedes-amg-gt-4-door-75287"
+            }
+          }
+        ]
+      }
     }
   }
 }
