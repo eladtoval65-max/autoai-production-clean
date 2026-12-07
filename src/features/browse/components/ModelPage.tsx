@@ -30,7 +30,7 @@ function ModelHeader({ make, model }: { make: Make; model: ModelLine }) {
   );
 }
 
-/** /cars/:make/:model — every generation since 2010 (newest first) and the used-car monthly cost calculator. */
+/** /cars/:make/:model — every generation since 2000 (newest first) and the used-car monthly cost calculator. */
 export function ModelPage({ make, model }: { make: Make; model: ModelLine }) {
   useFacts(make.id); // this make's sourced facts (issues, engines, maintenance) — re-renders when loaded
   const reported = usePriceReports(make.id, model.id);
@@ -43,7 +43,7 @@ export function ModelPage({ make, model }: { make: Make; model: ModelLine }) {
     <>
       <ModelHeader make={make} model={model} />
       <MonthlyAtAGlance make={make} model={model} km={km} setKm={setKm} reported={reported} onPick={(p) => setPick({ ...p })} />
-      <h2 className="mt-12 text-2xl">הדורות מאז 2010</h2>
+      <h2 className="mt-12 text-2xl">הדורות מאז 2000</h2>
       <ol className="mt-5 space-y-4">{[...model.gens].reverse().map((g) => <GenerationCard key={g.code} gen={g} makeId={make.id} model={model} />)}</ol>
       <div className="mt-10"><UsedCostCalculator make={make} model={model} reported={reported} pick={pick} initialKm={km} /></div>
       <PriceAlertCard make={make} model={model} />

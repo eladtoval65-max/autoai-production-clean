@@ -108,7 +108,7 @@ export function estimateUsedCost({ gen, segment, year, powertrain, askingPrice, 
   return { fuel, depreciation, insurance, maintenance, licence, total, depreciationRate: rate, maintenanceItems: shares };
 }
 
-/** Model years a generation covers inside the browser's range (2010 → now). */
+/** Model years a generation covers inside the browser's range (2000 → now). */
 export function yearsOf(gen: Generation, firstYear: number): number[] {
   const years: number[] = [];
   for (let y = Math.max(firstYear, gen.from); y <= (gen.to ?? THIS_YEAR); y++) years.push(y);

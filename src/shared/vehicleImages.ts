@@ -151,9 +151,28 @@ export function wikiPhotoFor(name: string, width = 1280): Promise<VehiclePhoto |
   return cache.get(id)!;
 }
 
-const toPhoto = (page: any): VehiclePhoto | null => { // eslint-disable-line @typescript-eslint/no-explicit-any
+const flatName = (x: string) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+/** Sister brands whose Wikipedia article carries another brand's name (same car, different badge). */
+const BRAND_ALIASES: Record<string, string[]> = {
+  chevrolet: ["daewoo"], daewoo: ["chevrolet"], land: ["range", "discovery", "defender"], kgm: ["ssangyong"],
+  dongfeng: ["nammi", "aeolus"], exlantix: ["exeed"], mg: ["roewe"],
+};
+/**
+ * Accept a Wikipedia hit only if its article is about the same make. Articles shared by sister cars
+ * (Peugeot Rifter -> Citroën Berlingo, Skoda Citigo -> VW Up, Subaru BRZ -> Toyota 86) would otherwise show another
+ * brand's car on the page. No photo (neutral placeholder) is better than the wrong car.
+ */
+const sameMake = (requested: string | undefined, resolved: string | undefined) => {
+  if (!requested || !resolved) return true;
+  const brand = flatName(requested.split(" ")[0]);
+  const title = flatName(resolved);
+  if (title === brand) return false; // generic brand page, not the model
+  return [brand, ...(BRAND_ALIASES[brand] ?? [])].some((b) => title.includes(b));
+};
+const toPhoto = (page: any, requested?: string): VehiclePhoto | null => { // eslint-disable-line @typescript-eslint/no-explicit-any
   const src = page?.thumbnail?.source, file = page?.pageimage;
   if (!src || !file || /\.svg/i.test(file)) return null;
+  if (!sameMake(requested, page?.title)) return null;
   return { src, file, credit: `https://en.wikipedia.org/wiki/File:${encodeURIComponent(file)}` };
 };
 const API = "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&prop=pageimages&piprop=thumbnail%7Cname&pilicense=free";
@@ -170,14 +189,14 @@ export function wikiPhotoByTitle(title: string, width = 960): Promise<VehiclePho
   if (!cache.has(id)) {
     const get = (url: string) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     cache.set(id, get(`${API}&redirects=1&pithumbsize=${width}&titles=${encodeURIComponent(title)}`)
-      .then((d) => toPhoto(d?.query?.pages?.[0])
+      .then((d) => toPhoto(d?.query?.pages?.[0], title)
         ?? get(`${API}&pithumbsize=${width}&generator=search&gsrlimit=1&gsrnamespace=0&gsrsearch=${encodeURIComponent(`${title} car`)}`)
           .then((s) => {
             // Only accept a search hit whose article title names the same model (never show a different car).
             const page = s?.query?.pages?.[0];
             const flat = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
             const model = flat(title.split(" ").slice(1).join(" "));
-            return page && model && flat(page.title ?? "").includes(model) ? toPhoto(page) : null;
+            return page && model && flat(page.title ?? "").includes(model) ? toPhoto(page, title) : null;
           })));
   }
   return cache.get(id)!;

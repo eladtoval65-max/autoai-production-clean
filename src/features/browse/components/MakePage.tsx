@@ -23,7 +23,7 @@ function ModelTile({ make, model }: { make: Make; model: ModelLine }) {
 
 /** /cars/:make — all models of one make. */
 export function MakePage({ make }: { make: Make }) {
-  useEffect(() => { document.title = `${make.he} — כל הדגמים והדורות מ-2010 | כמה עולה`; }, [make]);
+  useEffect(() => { document.title = `${make.he} — כל הדגמים והדורות מ-2000 | כמה עולה`; }, [make]);
   return (
     <>
       <h1 className="flex flex-wrap items-center gap-3 text-[clamp(2rem,4vw,3rem)] leading-tight"><MakeBadge id={make.id} name={make.name} size={52} />{make.he} <span className="text-muted" dir="ltr">{make.name}</span></h1>

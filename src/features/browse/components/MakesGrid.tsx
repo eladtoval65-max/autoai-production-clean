@@ -35,7 +35,7 @@ export function MakesGrid() {
   return (
     <>
       <h1 className="text-[clamp(2rem,4vw,3rem)] leading-tight">כל הדגמים, לפי יצרן</h1>
-      <p className="mt-2 max-w-[60ch] text-[17px] text-muted">{modelCount} דגמים מ-{MAKES.length} יצרנים, כל דור משנת 2010: מנועים, צריכה בפועל, בטיחות ומה לבדוק לפני שקונים יד שנייה.</p>
+      <p className="mt-2 max-w-[60ch] text-[17px] text-muted">{modelCount} דגמים מ-{MAKES.length} יצרנים, כל דור משנת 2000: מנועים, צריכה בפועל, בטיחות ומה לבדוק לפני שקונים יד שנייה.</p>
       <ModelSearch query={query} setQuery={setQuery} />
       <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {makes.map((mk) => (

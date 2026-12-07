@@ -32,7 +32,7 @@ const SUFFIX = " | כמה עולה";
 function sitePages(makes, comparisons = []) {
   const pages = [
     { path: "/", title: null, description: null }, // home keeps index.html's own tags
-    { path: "/cars", title: "כל הדגמים לפי יצרן, משנת 2010" + SUFFIX, description: "כל דגמי הרכב בישראל מאז 2010 לפי יצרן: דורות, מנועים, מה לבדוק ביד שנייה ומחשבון עלות חודשית." },
+    { path: "/cars", title: "כל הדגמים לפי יצרן, משנת 2000" + SUFFIX, description: "כל דגמי הרכב בישראל מאז 2000 לפי יצרן: דורות, מנועים, מה לבדוק ביד שנייה ומחשבון עלות חודשית." },
     { path: "/compare", title: "השוואות רכבים לפי עלות חודשית" + SUFFIX, description: "רכבים באותו טווח מחיר, זה מול זה: דלק, ביטוח (הערכה), טיפולים, ירידת ערך ורישוי — מי עולה פחות בחודש." },
     ...comparisons,
     { path: "/leasing", title: "חדש, יד שנייה או ליסינג — מה הכי משתלם? מחשבון" + SUFFIX, description: "מחשבון חינמי: רכב חדש, אותו דגם בן 3 שנים, או ליסינג עם ההצעה שקיבלתם — כמה כל אחד עולה בפועל ומה נשאר בסוף." },
@@ -45,12 +45,12 @@ function sitePages(makes, comparisons = []) {
     { path: "/accessibility", title: "הצהרת נגישות" + SUFFIX, description: "מה הותאם באתר, מה עוד לא נגיש במלואו, ואיך פונים אלינו בנושא נגישות." },
   ];
   for (const mk of makes) {
-    pages.push({ path: `/cars/${mk.id}`, title: `${mk.he} — כל הדגמים והדורות מ-2010` + SUFFIX,
-      description: `כל דגמי ${mk.he} שנמכרו בישראל מאז 2010: דורות, מנועים, מה לבדוק ביד שנייה, ומחשבון עלות חודשית.` });
+    pages.push({ path: `/cars/${mk.id}`, title: `${mk.he} — כל הדגמים והדורות מ-2000` + SUFFIX,
+      description: `כל דגמי ${mk.he} שנמכרו בישראל מאז 2000: דורות, מנועים, מה לבדוק ביד שנייה, ומחשבון עלות חודשית.` });
     for (const m of mk.models) {
       const price = m.price ? `מחיר מחירון ${m.price[0] === m.price[1] ? shekel(m.price[0]) : `${shekel(m.price[0])} עד ${shekel(m.price[1])}`}. ` : "";
       pages.push({ path: `/cars/${mk.id}/${m.id}`, title: `${mk.he} ${m.he} — כל הדורות, מה לבדוק וכמה עולה בחודש` + SUFFIX,
-        description: `${mk.he} ${m.he}: ${price}כל הדורות מאז 2010, מה לבדוק לפני קנייה, וכמה יעלה לכם בחודש — דלק, ביטוח (הערכה), טיפולים וירידת ערך.` });
+        description: `${mk.he} ${m.he}: ${price}כל הדורות מאז 2000, מה לבדוק לפני קנייה, וכמה יעלה לכם בחודש — דלק, ביטוח (הערכה), טיפולים וירידת ערך.` });
     }
   }
   return pages;

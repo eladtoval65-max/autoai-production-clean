@@ -195,10 +195,6 @@ export const MAKES: Make[] = [
     { id: "getz", make: "hyundai", model: "Getz", he: "גטס", body: "city", segment: "mass", price: null, status: "discontinued", gens: [
       T("TB", 2002, 2011, "1.1 / 1.4 / 1.6 בנזין, 1.5 CRDi דיזל", "—", ["petrol", "diesel"], 6.5, null, undefined, [C.history, C.inspect, C.suspension], "ייצור 2002–2011 (מתיחת פנים 2005). הספקים לא אומתו"),
     ]},
-    { id: "accent", make: "hyundai", model: "Accent", he: "אקסנט", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
-      T("LC", 2000, 2005, "1.3 / 1.5 / 1.6 בנזין", "—", ["petrol"], 7.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
-      T("MC", 2005, 2010, "1.4 / 1.6 בנזין, 1.5 CRDi דיזל", "—", ["petrol", "diesel"], 7.3, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
-    ]},
     { id: "venue", make: "hyundai", model: "Venue", he: "וניו", body: "suv", segment: "mass", price: [129900, 144990], status: "on_sale", gens: [
       T("QX", 2020, null, "1.6 בנזין, CVT", "121–123", ["petrol"], 7.7, null, undefined, [C.history, C.cvt]),
     ]},
@@ -244,7 +240,8 @@ export const MAKES: Make[] = [
       T("US4", 2021, null, "2.2 דיזל / 1.6 טורבו היברידי (מ-2024)", "175–242", ["diesel", "hybrid"], 9.0, null, undefined, [C.history, C.inspect, C.hyHybrid], "9 מקומות. היברידי: Premium ‏₪315,990, Lakeshore ‏₪339,990 (דף הדגם ב-carzone; ב-cartube ‏₪315,900–339,900); לא מופיע בעמוד המותג ב-carzone. בישראל דיזל 2023–2024, היברידי מ-2024"),
     ]},
     { id: "i25", make: "hyundai", model: "Accent / i25", he: "i25 / אקסנט", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
-      T("MC", 2010, 2011, "1.4 / 1.6 בנזין", "96–110", ["petrol"], 7.5, null, undefined, [C.history, C.inspect], "הדור הושק ב-2006; נמכר בישראל בשם אקסנט"),
+      T("LC", 2000, 2005, "1.3 / 1.5 / 1.6 בנזין", "—", ["petrol"], 7.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("MC", 2005, 2011, "1.4 / 1.6 בנזין", "96–110", ["petrol"], 7.5, null, undefined, [C.history, C.inspect], "הדור הושק ב-2006; נמכר בישראל בשם אקסנט"),
       T("RB", 2011, 2020, "1.4 / 1.6 בנזין, אוטומטית 4 (ב-1.4 החדש מ-2015: CVT)", "100–126", ["petrol"], 7.0, null, undefined, [C.history, C.inspect, "בגרסת 1.4 מ-2015: " + C.cvt], "נמכר בישראל בשם i25 אקסנט מתחילת 2011; ב-carzone מופיעות מכירות ב-2020, שנת הסיום לא אומתה. לא במחירון היבואן הנוכחי"),
     ]},
     { id: "i40", make: "hyundai", model: "i40", he: "i40", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [

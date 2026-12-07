@@ -8,7 +8,7 @@ import { rangeText } from "../../../shared/format";
 /** Year the data refers to as "now" (current generations end here for range maths). */
 export const THIS_YEAR = 2026;
 /** The browser covers generations sold from this year on. */
-export const FIRST_YEAR = 2010;
+export const FIRST_YEAR = 2000;
 
 const nf = new Intl.NumberFormat("he-IL");
 export const shekel = (n: number) => `₪${nf.format(Math.round(n))}`;
@@ -26,7 +26,7 @@ export const hpText = (hp: string) => hp.replace(/^(\d+)–(\d+)$/, "$1 עד $2"
 /** Years one generation covers in the browser, e.g. "2019 עד היום". */
 export const genYears = (from: number, to: number | null) => rangeText(Math.max(FIRST_YEAR, from), to ?? "היום");
 
-/** Years a whole model line covers since 2010, e.g. "2010 עד היום". */
+/** Years a whole model line covers since 2000, e.g. "2000 עד היום". */
 export function modelYears(m: ModelLine): string {
   const from = Math.max(FIRST_YEAR, Math.min(...m.gens.map((g) => g.from)));
   const current = m.gens.some((g) => g.to === null);
