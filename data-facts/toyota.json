@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "models": {
     "corolla": {
       "E150": {
@@ -303,7 +303,7 @@
               1274
             ],
             "source": {
-              "title": "ynet (08.04.2020) — importer central-garage service cost to 120,000 km, Corolla hybrid ₪7,402 / petrol ₪7,642; ₪ per visit = total ÷ 8 / ÷ 6 (article states both counts) (2020 prices)",
+              "title": "ynet (08.04.2020) — importer central-garage service cost to 120,000 km: Corolla petrol ₪7,642, hybrid ₪7,402 (\"same service frequency\"). The article says petrol needs 6 services to 120,000 km yet also \"one every 15,000 km\" (= 8), so ₪ per visit is given as the span ÷8 to ÷6 (₪925–₪1,274) (2020 prices; corrected 07.12.2026 — the article does not state a separate count for the hybrid)",
               "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html"
             }
           },
