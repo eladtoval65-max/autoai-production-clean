@@ -167,6 +167,22 @@
               "url": "https://car-recalls.eu/recall/jeep-compass-2026-ev-hybrid-fire/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי (מחיר מרבי לכל אחד מ-5 הטיפולים הראשונים, גרסת e-Hybrid היברידית מתונה): כ-₪865 לטיפול, פעם בשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalYears": 1,
+            "costIls": [
+              865,
+              865
+            ],
+            "scope": "e-Hybrid היברידי מתון (אוסטרליה)",
+            "source": {
+              "title": "Jeep Australia — capped price servicing for vehicles purchased after 1 July 2026: MV Compass Limited/Summit e-Hybrid (MHEV, FWD) AUD 399 max per service (services 1–5); 12-month interval per CarExpert 2026 Compass quick drive (06.12.2025); FOREIGN price converted to ₪ at 1 AUD = 2.169 ILS (OFX mid-market, 03.12.2026)",
+              "url": "https://www.jeep.com.au/capped-price-servicing/after-1-july-2026.html"
+            }
+          }
         ]
       }
     },
