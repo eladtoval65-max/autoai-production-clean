@@ -1,5 +1,5 @@
 /**
- * CamaOla — model generations 2010+ (make → model → generation) for new AND used buyers.
+ * CamaOla — model generations 2000+ (make → model → generation) for new AND used buyers.
  *
  * What is in here, and how sure we are:
  *  - Generation codes and years, engines, power: general automotive knowledge (stable history).
@@ -67,11 +67,14 @@ export const MAKES: Make[] = [
       T("AR20", 2010, 2018, "1.6 / 1.8 Valvematic בנזין, 1.6 / 2.0 / 2.2 D-4D דיזל", "—", ["petrol", "diesel"], 7.6, 5, 2010, [C.history, C.inspect, "בגרסה האוטומטית (Multidrive S): " + C.cvt], "תיבת Multidrive S; מתיחת פנים 2012. הספקים לא אומתו"),
     ]},
     { id: "corolla", make: "toyota", model: "Corolla", he: "קורולה", body: "sedan", segment: "mass", price: [159990, 159990], status: "on_sale", gens: [
-      T("E150", 2010, 2013, "1.6 בנזין, אוטומטית 4", "124–132", ["petrol"], 7.6, null, undefined, [C.history, C.inspect, "תיבה אוטומטית ישנה: לבדוק החלפות הילוך חלקות"]),
+      T("E120", 2001, 2007, "1.4 / 1.6 בנזין, 1.4 D-4D דיזל", "97–110", ["petrol", "diesel"], 7.9, null, undefined, [C.history, C.inspect, "תיבה אוטומטית ישנה: לבדוק החלפות הילוך חלקות"], "הדור נמכר בין 2001 ל-2007. הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("E150", 2007, 2013, "1.6 בנזין, אוטומטית 4", "124–132", ["petrol"], 7.6, null, undefined, [C.history, C.inspect, "תיבה אוטומטית ישנה: לבדוק החלפות הילוך חלקות"], "הדור הושק ב-2007; נתוני 2007–2009 לא אומתו"),
       T("E170", 2013, 2019, "1.6 בנזין, CVT", "132", ["petrol"], 7.3, 5, 2013, [C.history, C.inspect, C.cvt]),
       T("E210", 2019, null, "1.8 היברידי", "122–140", ["hybrid"], 5.3, 5, 2019, [C.toyHybrid, C.history, C.recalls]),
     ]},
     { id: "yaris", make: "toyota", model: "Yaris", he: "יאריס", body: "city", segment: "mass", price: [140990, 143990], status: "on_sale", gens: [
+      T("XP10", 2000, 2005, "1.0 / 1.3 בנזין", "68–86", ["petrol"], 6.9, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("XP90", 2005, 2011, "1.3 בנזין, 1.4 D-4D דיזל", "87–90", ["petrol", "diesel"], 6.8, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("XP130", 2011, 2020, "1.33 בנזין / 1.5 היברידי", "99–100", ["petrol", "hybrid"], 6.0, 5, 2011, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid]),
       T("XP210", 2020, null, "1.5 היברידי", "116–130", ["hybrid"], 4.4, 5, 2020, [C.toyHybrid, C.history]),
     ]},
@@ -79,7 +82,8 @@ export const MAKES: Make[] = [
       T("XP210 Cross", 2021, null, "1.5 היברידי", "116–130", ["hybrid"], 5.2, 4, 2021, [C.toyHybrid, C.history], "מתיחת פנים 10/2026: Eco ‏₪159,990, Urban TT ‏₪163,990; Urban ‏₪160,990 ב-carzone מול ₪162,490 ב-cartube; Style ‏₪169,000 רק ב-carzone"),
     ]},
     { id: "rav4", make: "toyota", model: "RAV4", he: "RAV4", body: "suv", segment: "mass", price: [219990, 299990], status: "on_sale", gens: [
-      T("XA30", 2010, 2012, "2.0 בנזין", "158", ["petrol"], 9.8, null, undefined, [C.history, C.inspect, "צריכת שמן במנועי 2.0/2.4 ישנים"]),
+      T("XA20", 2000, 2005, "2.0 בנזין", "150", ["petrol"], 10.2, null, undefined, [C.history, C.inspect, C.suspension], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("XA30", 2006, 2012, "2.0 בנזין", "158", ["petrol"], 9.8, null, undefined, [C.history, C.inspect, "צריכת שמן במנועי 2.0/2.4 ישנים"], "הדור הושק ב-2006; נתוני 2006–2009 לא אומתו"),
       T("XA40", 2013, 2018, "2.0 בנזין / 2.5 היברידי (מ-2016)", "152–197", ["petrol", "hybrid"], 7.8, 5, 2013, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid]),
       T("XA50", 2019, 2025, "2.5 היברידי / פלאג-אין", "218–306", ["hybrid", "phev"], 5.9, 5, 2019, [C.toyHybrid, C.history, C.recalls]),
       T("XA60", 2026, null, "היברידי / פלאג-אין (דור 6)", "—", ["hybrid", "phev"], 5.6, null, undefined, [C.recalls], "דור חדש, הושק בישראל ב-2026"),
@@ -101,33 +105,37 @@ export const MAKES: Make[] = [
       T("Gen1", 2022, null, "חשמלי, סוללה 71.4 קוט\"ש, הנעה קדמית או 4X4", "204–218", ["ev"], 18.0, 5, 2022, [C.ev, C.recalls], "auto.co.il מציג MY2026 ‏₪245,990–265,990 אבל cartube מסמן \"לא משווק יותר\" — סטטוס לא אומת. מתיחת פנים 2025 באירופה (עד 338 כ\"ס) לא נראתה בישראל"),
     ]},
     { id: "camry", make: "toyota", model: "Camry", he: "קאמרי", body: "sedan", segment: "mass", price: [214990, 229990], status: "on_sale", gens: [
-      T("XV40", 2010, 2011, "2.4 בנזין", "167", ["petrol"], 9.5, null, undefined, [C.history, C.inspect, "צריכת שמן במנועי 2.0/2.4 ישנים"]),
+      T("XV30", 2001, 2006, "2.4 בנזין", "152–157", ["petrol"], 10.2, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("XV40", 2006, 2011, "2.4 בנזין", "167", ["petrol"], 9.5, null, undefined, [C.history, C.inspect, "צריכת שמן במנועי 2.0/2.4 ישנים"]),
       T("XV50", 2012, 2017, "2.5 בנזין / 2.5 היברידי", "181–205", ["petrol", "hybrid"], 7.5, null, undefined, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid]),
       T("XV70", 2018, 2024, "2.5 היברידי", "218", ["hybrid"], 5.4, null, undefined, [C.toyHybrid, C.history, C.recalls]),
       T("XV80", 2025, null, "2.5 היברידי", "230", ["hybrid"], 5.3, null, undefined, [C.toyHybrid, C.recalls]),
     ]},
     { id: "land-cruiser", make: "toyota", model: "Land Cruiser", he: "לנד קרוזר", body: "suv7", segment: "premium", price: [414990, 527990], status: "on_sale", gens: [
-      T("J150 (Prado)", 2010, 2023, "3.0 / 2.8 טורבו דיזל", "173–204", ["diesel"], 10.5, null, undefined, [C.history, C.inspect, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"]),
+      T("J120 (Prado)", 2002, 2009, "3.0 טורבו דיזל / 4.0 V6 בנזין", "164–245", ["diesel", "petrol"], 11.5, null, undefined, [C.history, C.inspect, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("J150 (Prado)", 2009, 2023, "3.0 / 2.8 טורבו דיזל", "173–204", ["diesel"], 10.5, null, undefined, [C.history, C.inspect, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"]),
       T("J250", 2024, null, "2.8 טורבו דיזל מיילד-היברידי / 2.4 טורבו היברידי", "204–326", ["diesel", "hybrid"], 10.4, null, undefined, [C.history, C.recalls, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"]),
     ]},
     { id: "hilux", make: "toyota", model: "Hilux", he: "היילקס", body: "pickup", segment: "mass", price: [309990, 359990], status: "on_sale", gens: [
-      T("AN10/AN20 (דור 7)", 2010, 2015, "2.5 / 3.0 טורבו דיזל", "144–171", ["diesel"], 10.0, null, undefined, [C.history, C.inspect, "רכב עבודה: לבדוק בלאי ארגז, וו גרירה ותחתית"]),
+      T("AN10/AN20 (דור 7)", 2005, 2015, "2.5 / 3.0 טורבו דיזל", "144–171", ["diesel"], 10.0, null, undefined, [C.history, C.inspect, "רכב עבודה: לבדוק בלאי ארגז, וו גרירה ותחתית"]),
       T("AN120/AN130 (דור 8)", 2016, null, "2.4 / 2.8 טורבו דיזל", "150–204", ["diesel"], 9.9, null, undefined, [C.history, C.inspect, C.recalls, "רכב עבודה: לבדוק בלאי ארגז, וו גרירה ותחתית"]),
     ]},
     { id: "prius", make: "toyota", model: "Prius", he: "פריוס", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
-      T("XW30", 2010, 2015, "1.8 היברידי (פלאג-אין מ-2012)", "134", ["hybrid", "phev"], 4.6, 5, 2009, [C.toyHybrid, C.history, C.recalls, "קריאות שירות 2014/2018 לתוכנת מערכת ההיברידי (אינוורטר): לוודא שבוצעו"]),
+      T("XW20", 2003, 2009, "1.5 היברידי", "110", ["hybrid"], 5.2, null, undefined, [C.toyHybrid, C.history], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("XW30", 2009, 2015, "1.8 היברידי (פלאג-אין מ-2012)", "134", ["hybrid", "phev"], 4.6, 5, 2009, [C.toyHybrid, C.history, C.recalls, "קריאות שירות 2014/2018 לתוכנת מערכת ההיברידי (אינוורטר): לוודא שבוצעו"]),
       T("XW50", 2016, 2022, "1.8 היברידי / פלאג-אין", "—", ["hybrid", "phev"], 4.2, null, undefined, [C.toyHybrid, C.history]),
       T("XW60", 2022, null, "2.0 היברידי / פלאג-אין", "138–220", ["hybrid", "phev"], 4.4, null, undefined, [C.toyHybrid, C.recalls], "לא במחירון היבואן הנוכחי"),
     ]},
     { id: "auris", make: "toyota", model: "Auris", he: "אוריס", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
-      T("E150", 2010, 2012, "1.33 / 1.6 / 1.8 Valvematic בנזין, 1.8 היברידי (מ-2010)", "101–147", ["petrol", "hybrid"], 7.2, null, undefined, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid], "הדור הושק ב-2007; הספק ההיברידי לא אומת"),
+      T("E150", 2007, 2012, "1.33 / 1.6 / 1.8 Valvematic בנזין, 1.8 היברידי (מ-2010)", "101–147", ["petrol", "hybrid"], 7.2, null, undefined, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid], "הדור הושק ב-2007; הספק ההיברידי לא אומת"),
       T("E180", 2013, 2018, "1.33 / 1.6 Valvematic בנזין, 1.8 היברידי", "101–136", ["petrol", "hybrid"], 6.3, 5, 2013, [C.history, C.inspect, "בגרסת ההיברידי: " + C.toyHybrid], "כולל סטיישן Touring Sports; הוחלף ב-01/2019 בקורולה E210. לא במחירון היבואן הנוכחי"),
     ]},
     { id: "avensis", make: "toyota", model: "Avensis", he: "אוונסיס", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
-      T("T270", 2010, 2018, "1.6 / 1.8 / 2.0 Valvematic בנזין (1.8/2.0 גם עם CVT), 1.6–2.2 D-4D דיזל", "132–158", ["petrol", "diesel"], 8.0, 5, 2015, [C.history, C.inspect, "בגרסה עם CVT: " + C.cvt], "הדור הושק ב-2009; סדאן וסטיישן; מתיחות פנים 2012 ו-2015; דירוג ה-Euro NCAP מ-2015 (אחרי מתיחת הפנים השנייה). הייצור הסתיים ב-2018. לא במחירון היבואן הנוכחי"),
+      T("T250", 2003, 2009, "1.6 / 1.8 / 2.0 בנזין, 2.0 / 2.2 D-4D דיזל", "110–150", ["petrol", "diesel"], 8.3, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("T270", 2009, 2018, "1.6 / 1.8 / 2.0 Valvematic בנזין (1.8/2.0 גם עם CVT), 1.6–2.2 D-4D דיזל", "132–158", ["petrol", "diesel"], 8.0, 5, 2015, [C.history, C.inspect, "בגרסה עם CVT: " + C.cvt], "הדור הושק ב-2009; סדאן וסטיישן; מתיחות פנים 2012 ו-2015; דירוג ה-Euro NCAP מ-2015 (אחרי מתיחת הפנים השנייה). הייצור הסתיים ב-2018. לא במחירון היבואן הנוכחי"),
     ]},
     { id: "aygo", make: "toyota", model: "Aygo", he: "אייגו", body: "city", segment: "mass", price: null, status: "discontinued", gens: [
-      T("AB10", 2010, 2014, "1.0 VVT-i בנזין", "68", ["petrol"], 5.4, 3, 2012, [C.history, C.inspect, "תיבה רובוטית (MMT) בחלק מהגרסאות: לבדוק החלפות הילוך חלקות"]),
+      T("AB10", 2005, 2014, "1.0 VVT-i בנזין", "68", ["petrol"], 5.4, 3, 2012, [C.history, C.inspect, "תיבה רובוטית (MMT) בחלק מהגרסאות: לבדוק החלפות הילוך חלקות"]),
       T("AB40", 2014, 2022, "1.0 VVT-i בנזין", "68–71", ["petrol"], 5.2, 4, 2014, [C.history, C.inspect, "תיבה רובוטית (x-shift) בחלק מהגרסאות: לבדוק החלפות הילוך חלקות"], "דירוג 2014: 4 כוכבים; במבחן חוזר ב-2017: 3 כוכבים (4 עם חבילת בטיחות)"),
     ]},
     { id: "gt86", make: "toyota", model: "GT86", he: "GT86", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
@@ -155,6 +163,8 @@ export const MAKES: Make[] = [
       T("NX4", 2021, null, "2.0 / 1.6 טורבו היברידי", "156–230", ["petrol", "hybrid"], 7.0, 5, 2021, [C.hyHybrid, C.history, C.recalls]),
     ]},
     { id: "elantra", make: "hyundai", model: "Elantra", he: "אלנטרה", body: "sedan", segment: "mass", price: [169990, 188990], status: "on_sale", gens: [
+      T("XD", 2000, 2006, "1.6 / 2.0 בנזין", "105–140", ["petrol"], 8.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("HD", 2006, 2010, "1.6 / 2.0 בנזין", "115–140", ["petrol"], 8.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("MD", 2011, 2015, "1.6 / 1.8 בנזין", "132–150", ["petrol"], 7.8, null, undefined, [C.history, C.inspect]),
       T("AD", 2016, 2020, "1.6 / 2.0 בנזין", "128–152", ["petrol"], 7.6, null, undefined, [C.history, C.inspect]),
       T("CN7", 2021, null, "1.6 בנזין / 1.6 היברידי", "123–139", ["petrol", "hybrid"], 5.6, null, undefined, [C.hyHybrid, C.history], "Elantra N: ₪224,900–234,900"),
@@ -313,7 +323,8 @@ export const MAKES: Make[] = [
       T("CW", 2010, 2015, "1.8 / 2.0 בנזין, 1.6 טורבו דיזל", "—", ["petrol", "diesel"], 8.3, null, undefined, [C.history, C.inspect, C.suspension], "דלתות אחוריות נגררות. הוסר מהשוק האירופי ב-2015. הספקים לא אומתו"),
     ]},
     { id: "mazda3", make: "mazda", model: "Mazda3", he: "מאזדה 3", body: "hatch", segment: "mass", price: [169900, 214900], status: "on_sale", gens: [
-      T("BL", 2010, 2013, "1.6 / 2.0 בנזין", "105–150", ["petrol"], 8.2, 5, 2009, [C.history, C.inspect, "חלודה בקשתות ובתחתית בדגמים ישנים"]),
+      T("BK", 2003, 2009, "1.6 / 2.0 בנזין", "105–150", ["petrol"], 8.6, null, undefined, [C.history, C.inspect, "חלודה בקשתות ובתחתית בדגמים ישנים"], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("BL", 2009, 2013, "1.6 / 2.0 בנזין", "105–150", ["petrol"], 8.2, 5, 2009, [C.history, C.inspect, "חלודה בקשתות ובתחתית בדגמים ישנים"]),
       T("BM", 2014, 2018, "1.5 / 2.0 בנזין", "120–165", ["petrol"], 7.0, null, undefined, [C.history, C.inspect]),
       T("BP", 2019, null, "2.0 / 2.5 בנזין", "122–191", ["petrol"], 7.4, 5, 2019, [C.history]),
     ]},
@@ -351,7 +362,8 @@ export const MAKES: Make[] = [
 
   { id: "skoda", name: "Skoda", he: "סקודה", models: [
     { id: "octavia", make: "skoda", model: "Octavia", he: "אוקטביה", body: "sedan", segment: "mass", price: [154990, 180990], status: "on_sale", gens: [
-      T("Mk2 (1Z)", 2010, 2012, "1.4/1.8 TSI, 1.6", "102–160", ["petrol"], 8.0, 5, 2004, [C.history, C.inspect, C.tsiChain, C.dsgDry]),
+      T("Mk1 (1U)", 2000, 2004, "1.6 / 1.8 T בנזין, 1.9 TDI דיזל", "102–150", ["petrol", "diesel"], 8.3, null, undefined, [C.history, C.inspect], "הדגם המשיך בייצור בחלק מהשווקים עד 2010. הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("Mk2 (1Z)", 2004, 2012, "1.4/1.8 TSI, 1.6", "102–160", ["petrol"], 8.0, 5, 2004, [C.history, C.inspect, C.tsiChain, C.dsgDry]),
       T("Mk3 (5E)", 2013, 2019, "1.2/1.4/1.8 TSI, 1.0 TSI", "105–180", ["petrol"], 6.8, 5, 2013, [C.history, C.inspect, C.dsgDry]),
       T("Mk4 (NX)", 2020, null, "1.0/1.5 TSI", "110–150", ["petrol"], 6.3, 5, 2019, [C.history, C.dsgDry], "Octavia RS: ₪245,990 (אחרי הורדת המחירים 11/2026)"),
     ]},

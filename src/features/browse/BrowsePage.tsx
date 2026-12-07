@@ -1,5 +1,5 @@
 /**
- * /cars, /cars/:make, /cars/:make/:model — every model of the main makes in Israel, by generation since 2010.
+ * /cars, /cars/:make, /cars/:make/:model — every model of the main makes in Israel, by generation since 2000.
  * Routing only: picks the page from the URL. Data lives in src/data/generations.ts (kept current by the daily market agent).
  */
 import { useEffect } from "react";
@@ -20,7 +20,7 @@ export default function BrowsePage() {
   const model = make?.models.find((x) => x.id === modelId);
 
   useEffect(() => {
-    if (!makeId) document.title = "כל הדגמים לפי יצרן, משנת 2010 | כמה עולה";
+    if (!makeId) document.title = "כל הדגמים לפי יצרן, משנת 2000 | כמה עולה";
     window.scrollTo(0, 0);
   }, [makeId, modelId]);
 

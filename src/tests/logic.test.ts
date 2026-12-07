@@ -58,13 +58,13 @@ describe("licence plate input", () => {
 
 describe("used-car monthly cost", () => {
   const corolla = MAKES.find((m) => m.id === "toyota")!.models.find((m) => m.id === "corolla")!;
-  const gen = corolla.gens[1];
+  const gen = corolla.gens.find((g) => g.code === "E170")!;
   it("needs a plausible price", () => expect(estimateUsedCost({ gen, segment: "mass", year: 2016, powertrain: "petrol", askingPrice: 100, kmPerYear: 15000 })).toBeNull());
   it("adds up its components", () => {
     const c = estimateUsedCost({ gen, segment: "mass", year: 2016, powertrain: "petrol", askingPrice: 60000, kmPerYear: 15000 })!;
     expect(Math.round(c.total)).toBe(Math.round(c.fuel + c.depreciation + c.insurance + c.maintenance + c.licence));
   });
-  it("lists the generation's model years from 2010", () => expect(yearsOf(corolla.gens[0], 2010)[0]).toBe(2010));
+  it("lists the generation's model years from 2010", () => expect(yearsOf(corolla.gens.find((g) => g.code === "E150")!, 2010)[0]).toBe(2010));
   it("spreads scheduled maintenance by km, ignores risk items", () => {
     const src = { title: "t", url: "https://example.com" };
     const items = [
@@ -83,7 +83,7 @@ describe("used-car monthly cost", () => {
     expect(b.insurance).toBeGreaterThan(a.insurance);
   });
   it("derives pros/cons only from known data", () => {
-    const pc = prosConsFor(corolla, corolla.gens[2], {});
+    const pc = prosConsFor(corolla, corolla.gens.find((g) => g.code === "E210")!, {});
     expect(pc.pros.some((p) => p.includes("Euro NCAP"))).toBe(true);
   });
 });
