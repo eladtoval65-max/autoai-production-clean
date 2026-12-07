@@ -1,14 +1,16 @@
 /**
  * Advertising-cookie consent + Meta Pixel. Rules (do not relax):
  *   - nothing from Meta loads until the visitor clicks "אישור" in the cookie banner;
- *   - no Pixel ID configured (VITE_META_PIXEL_ID) → no banner, no pixel at all;
+ *   - no Pixel ID (default below, VITE_META_PIXEL_ID overrides; set it empty to switch the pixel off) → no banner, no pixel at all;
  *   - we send only page views and a "Lead" event — never name, phone or any form field.
  * The choice is kept in this browser only (localStorage) and can be changed from the privacy page.
  */
 const KEY = "co-cookie-consent";
 export type Consent = "granted" | "denied" | null;
 
-export const PIXEL_ID = (import.meta.env.VITE_META_PIXEL_ID ?? "").toString().replace(/\D/g, "") || null;
+/** A Pixel ID is public (it is visible in any page that uses it), so the site's own ID is the default; the env var overrides it. */
+const DEFAULT_PIXEL_ID = "1694046139040818";
+export const PIXEL_ID = (import.meta.env.VITE_META_PIXEL_ID ?? DEFAULT_PIXEL_ID).toString().replace(/\D/g, "") || null;
 
 export function getConsent(): Consent {
   try { const v = localStorage.getItem(KEY); return v === "granted" || v === "denied" ? v : null; } catch { return null; }
