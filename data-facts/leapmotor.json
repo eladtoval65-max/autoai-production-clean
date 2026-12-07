@@ -17,7 +17,9 @@
         ],
         "ncap": {
           "stars": null,
-          "note": "לא נבחן ב-Euro NCAP (נכון לאמצע 2025)"
+          "year": 2026,
+          "url": "https://www.euroncap.com/press-media/how-safe-is-your-small-affordable-car-in-a-crash-euro-ncap-investigates/",
+          "note": "לא קיבל דירוג כוכבים. במבחן ההתנגשות של Euro NCAP לרכבים קטנים במחיר נגיש (12/2026) קיבל ציון הגנה בהתנגשות 56% — \"חלש\", מהנמוכים במבחן"
         },
         "launchPrice": {
           "ils": 100000,

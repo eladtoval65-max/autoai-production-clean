@@ -3067,7 +3067,13 @@
               "url": "https://fuelly.com/car/volkswagen/gti"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2008,
+          "url": "https://www.parkers.co.uk/car-advice/2008/Top-safety-rating-for-Golf",
+          "note": "5 כוכבים לגולף 6 (Euro NCAP, 2008; 4 להגנת ילדים) — נבדקה גולף רגילה, לא גרסת GTI. מקור: Parkers"
+        }
       },
       "Mk7 GTI": {
         "issues": [

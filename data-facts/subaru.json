@@ -1205,7 +1205,13 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2009,
+          "url": "https://www.subaru.co.jp/en/news/archives/press/2009/09_08_26e.html",
+          "note": "5 כוכבים (Euro NCAP, אוגוסט 2009; נבדק לגסי סטיישן 2.0 דיזל): מבוגרים 79%, ילדים 73%, הולכי רגל 58%. מקור: הודעת סובארו"
+        }
       },
       "BN/BS": {
         "issues": [

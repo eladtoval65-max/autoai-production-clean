@@ -243,7 +243,13 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/12/2/latest-crash-tests-single-out-seatbelt-alarm-lapses/15441/",
+          "note": "4 כוכבים להגנת נוסעים מבוגרים (Euro NCAP 2003, שיטת הדירוג הישנה); 3 כוכבים להגנת ילדים, כוכב אחד להולכי רגל. מקור: Fleet News"
+        }
       }
     },
     "a4": {

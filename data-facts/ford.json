@@ -1847,7 +1847,13 @@
               "url": "https://reimafula.co.il/treatments/ford/pord_s-max/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2006,
+          "url": "https://www.autozine.nl/ford/s-max-2006-2015/nieuws/ford-s-max-haalt-5-sterren-bij-euroncap",
+          "note": "5 כוכבים (Euro NCAP, אוגוסט 2006, שיטת הדירוג הישנה); 4 כוכבים להגנת ילדים, 2 להולכי רגל. מקור: Autozine"
+        }
       }
     },
     "galaxy": {
@@ -1997,7 +2003,13 @@
               "url": "https://reimafula.co.il/treatments/ford/%d7%a4%d7%95%d7%a8%d7%93-%d7%92%d7%9c%d7%90%d7%a7%d7%a1%d7%99/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2006,
+          "url": "https://www.webwire.com/ViewPressRel.asp?aId=21161",
+          "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, ספטמבר 2006, שיטת הדירוג הישנה); 4 כוכבים להגנת ילדים, 2 להולכי רגל. מקור: הודעת פורד"
+        }
       }
     }
   }

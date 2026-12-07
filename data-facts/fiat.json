@@ -365,12 +365,21 @@
             }
           },
           {
-            "he": "קריאת שירות בגרסה המיילד-היברידית: מגע בין צינור מסנן החלקיקים לכיסוי ההדק של המתנע-גנרטור 48V עלול לגרום לשריפה בתא המנוע. בבדיקה: אם הרכב היברידי — לוודא שהקריאה בוצעה.",
+            "he": "קריאת שירות בגרסה המיילד-היברידית: מרווח לא מספיק בין צינור מסנן החלקיקים למתנע-גנרטור (BSG). במזג אוויר רטוב עלולה להיווצר קשת חשמלית, התחממות ובמקרה הגרוע שריפה. בבדיקה: אם הרכב היברידי — לוודא שהקריאה בוצעה.",
             "level": "recall",
-            "scope": "1.2 מיילד-היברידי בלבד (KBA 16287R, פיאט) — לבדוק תחולה על הרכב הישראלי",
+            "scope": "1.2 מיילד-היברידי בלבד — לבדוק תחולה על הרכב הישראלי",
             "source": {
-              "title": "Car-Recalls.eu — Stellantis: Another engine fire risk (KBA, 31.03.2026)",
-              "url": "https://car-recalls.eu/stellantis-another-engine-fire-risk-kba/"
+              "title": "Auto Express (01.04.2026) — Vauxhall, Peugeot, Fiat and others recall 40,000 UK cars over mild-hybrid fire risk (Grande Panda listed)",
+              "url": "https://autoexpress.co.uk/news/369289/vauxhall-peugeot-fiat-and-others-recall-40000-uk-cars-over-mild-hybrid-fire-risk"
+            }
+          },
+          {
+            "he": "קריאת שירות: חיבור מוברג פגום בין צינור הדלק בלחץ גבוה למסילת הדלק עלול לגרום לדליפת דלק על חלקים חמים במנוע ולסכנת שריפה. בבדיקה: לוודא שהקריאה בוצעה, ולהריח אם יש ריח דלק בתא המנוע.",
+            "level": "recall",
+            "scope": "ייצור 9.2.2024–17.5.2025 — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "ADAC — Brandgefahr: Rückruf bei über 85.000 Autos von Stellantis (Fiat Grande Panda, 600)",
+              "url": "https://www.adac.de/news/auto-rueckruf-stellantis-brandgefahr/"
             }
           }
         ],
@@ -411,7 +420,13 @@
               "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": null,
+          "year": 2026,
+          "url": "https://www.euroncap.com/press-media/how-safe-is-your-small-affordable-car-in-a-crash-euro-ncap-investigates/",
+          "note": "לא קיבל דירוג כוכבים. במבחן ההתנגשות של Euro NCAP לרכבים קטנים במחיר נגיש (12/2026) קיבל ציון הגנה בהתנגשות 70% — \"סביר\" (בלי מערכות מניעת תאונות)"
+        }
       }
     },
     "tipo": {
@@ -690,7 +705,13 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2005,
+          "url": "https://www.uk-car-discount.co.uk/news/new-fiat-punto-grande-top-ncap-rating",
+          "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, אוקטובר 2005, שיטת הדירוג הישנה; 33 מתוך 37 נקודות)"
+        }
       },
       "Punto Evo (199)": {
         "issues": [
