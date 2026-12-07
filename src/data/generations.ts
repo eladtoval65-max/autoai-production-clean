@@ -1927,6 +1927,68 @@ export const MAKES: Make[] = [
     ]},
   ]},
 
+  { id: "daewoo", name: "Daewoo", he: "דייהו", models: [
+    { id: "lanos", make: "daewoo", model: "Lanos", he: "לאנוס", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
+      T("T100", 1997, 2002, "1.4 / 1.5 / 1.6 בנזין", "—", ["petrol"], 8.3, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "nubira", make: "daewoo", model: "Nubira", he: "נוביירה", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
+      T("J100/J150", 1997, 2003, "1.6 / 1.8 / 2.0 בנזין", "—", ["petrol"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "matiz", make: "daewoo", model: "Matiz", he: "מטיז", body: "city", segment: "mass", price: null, status: "discontinued", gens: [
+      T("M100", 1998, 2004, "0.8 / 1.0 בנזין", "—", ["petrol"], 6.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
+  { id: "chrysler", name: "Chrysler", he: "קרייזלר", models: [
+    { id: "pt-cruiser", make: "chrysler", model: "PT Cruiser", he: "פי.טי קרוזר", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
+      T("PT", 2000, 2010, "2.0 / 2.4 בנזין, 2.2 CRD דיזל", "—", ["petrol", "diesel"], 10.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "grand-voyager", make: "chrysler", model: "Grand Voyager", he: "גרנד וויאג'ר", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("RG/RS", 2000, 2007, "2.4 / 3.3 / 3.8 בנזין, 2.5 / 2.8 CRD דיזל", "—", ["petrol", "diesel"], 12.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "300c", make: "chrysler", model: "300C", he: "300C", body: "sedan", segment: "premium", price: null, status: "discontinued", gens: [
+      T("LX", 2005, 2010, "3.5 / 5.7 HEMI בנזין, 3.0 CRD דיזל", "—", ["petrol", "diesel"], 13.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
+  { id: "dodge", name: "Dodge", he: "דודג'", models: [
+    { id: "caliber", make: "dodge", model: "Caliber", he: "קליבר", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
+      T("PM", 2006, 2012, "1.8 / 2.0 / 2.4 בנזין, 2.0 CRD דיזל", "—", ["petrol", "diesel"], 9.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "nitro", make: "dodge", model: "Nitro", he: "נייטרו", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("KA", 2007, 2012, "2.8 CRD דיזל, 3.7 בנזין", "—", ["petrol", "diesel"], 13.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
+  { id: "saab", name: "Saab", he: "סאאב", models: [
+    { id: "9-3", make: "saab", model: "9-3", he: "9-3", body: "sedan", segment: "premium", price: null, status: "discontinued", gens: [
+      T("YS3D", 2002, 2012, "1.8t / 2.0t / 2.8 V6 בנזין, 1.9 TiD דיזל", "—", ["petrol", "diesel"], 9.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "9-5", make: "saab", model: "9-5", he: "9-5", body: "sedan", segment: "premium", price: null, status: "discontinued", gens: [
+      T("YS3E (דור 1)", 1997, 2010, "2.0t / 2.3t / 3.0 V6 בנזין, 3.0 TiD דיזל", "—", ["petrol", "diesel"], 10.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
+  { id: "daihatsu", name: "Daihatsu", he: "דייהטסו", models: [
+    { id: "terios", make: "daihatsu", model: "Terios", he: "טריוס", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("J100", 1997, 2005, "1.3 בנזין", "—", ["petrol"], 9.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("J200", 2006, 2016, "1.5 בנזין", "—", ["petrol"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "sirion", make: "daihatsu", model: "Sirion", he: "סיריון", body: "city", segment: "mass", price: null, status: "discontinued", gens: [
+      T("M100", 1998, 2004, "1.0 / 1.3 בנזין", "—", ["petrol"], 6.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("M300", 2004, 2010, "1.0 / 1.3 בנזין", "—", ["petrol"], 6.3, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
+  { id: "lancia", name: "Lancia", he: "לנצ'יה", models: [
+    { id: "ypsilon", make: "lancia", model: "Ypsilon", he: "איפסילון", body: "city", segment: "mass", price: null, status: "discontinued", gens: [
+      T("843", 2003, 2011, "1.2 / 1.4 בנזין, 1.3 MultiJet דיזל", "—", ["petrol", "diesel"], 6.8, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "delta", make: "lancia", model: "Delta", he: "דלתא", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
+      T("844", 2008, 2014, "1.4 T-Jet / 1.8 בנזין, 1.6 MultiJet דיזל", "—", ["petrol", "diesel"], 8.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+  ]},
+
   { id: "land-rover", name: "Land Rover", he: "לנד רובר", models: [
     { id: "evoque", make: "land-rover", model: "Range Rover Evoque", he: "ריינג' רובר איווק", body: "suv", segment: "premium", price: [389000, 389000], status: "on_sale", gens: [
       T("L538", 2011, 2018, "2.0 טורבו בנזין / 2.2 דיזל", "150–240", ["petrol", "diesel"], 9.5, 5, 2011, [C.history, C.inspect]),

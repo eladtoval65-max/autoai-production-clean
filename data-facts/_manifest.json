@@ -15694,6 +15694,369 @@
   ]
  },
  {
+  "make": "daewoo",
+  "name": "Daewoo",
+  "models": [
+   {
+    "id": "lanos",
+    "model": "Lanos",
+    "he": "לאנוס",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "T100",
+      "from": 1997,
+      "to": 2002,
+      "engines": "1.4 / 1.5 / 1.6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8.3,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "nubira",
+    "model": "Nubira",
+    "he": "נוביירה",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "J100/J150",
+      "from": 1997,
+      "to": 2003,
+      "engines": "1.6 / 1.8 / 2.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "matiz",
+    "model": "Matiz",
+    "he": "מטיז",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "M100",
+      "from": 1998,
+      "to": 2004,
+      "engines": "0.8 / 1.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "chrysler",
+  "name": "Chrysler",
+  "models": [
+   {
+    "id": "pt-cruiser",
+    "model": "PT Cruiser",
+    "he": "פי.טי קרוזר",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "PT",
+      "from": 2000,
+      "to": 2010,
+      "engines": "2.0 / 2.4 בנזין, 2.2 CRD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "grand-voyager",
+    "model": "Grand Voyager",
+    "he": "גרנד וויאג'ר",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "RG/RS",
+      "from": 2000,
+      "to": 2007,
+      "engines": "2.4 / 3.3 / 3.8 בנזין, 2.5 / 2.8 CRD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 12.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "300c",
+    "model": "300C",
+    "he": "300C",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "LX",
+      "from": 2005,
+      "to": 2010,
+      "engines": "3.5 / 5.7 HEMI בנזין, 3.0 CRD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "dodge",
+  "name": "Dodge",
+  "models": [
+   {
+    "id": "caliber",
+    "model": "Caliber",
+    "he": "קליבר",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "PM",
+      "from": 2006,
+      "to": 2012,
+      "engines": "1.8 / 2.0 / 2.4 בנזין, 2.0 CRD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "nitro",
+    "model": "Nitro",
+    "he": "נייטרו",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "KA",
+      "from": 2007,
+      "to": 2012,
+      "engines": "2.8 CRD דיזל, 3.7 בנזין",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "saab",
+  "name": "Saab",
+  "models": [
+   {
+    "id": "9-3",
+    "model": "9-3",
+    "he": "9-3",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "YS3D",
+      "from": 2002,
+      "to": 2012,
+      "engines": "1.8t / 2.0t / 2.8 V6 בנזין, 1.9 TiD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "9-5",
+    "model": "9-5",
+    "he": "9-5",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "YS3E (דור 1)",
+      "from": 1997,
+      "to": 2010,
+      "engines": "2.0t / 2.3t / 3.0 V6 בנזין, 3.0 TiD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "daihatsu",
+  "name": "Daihatsu",
+  "models": [
+   {
+    "id": "terios",
+    "model": "Terios",
+    "he": "טריוס",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "J100",
+      "from": 1997,
+      "to": 2005,
+      "engines": "1.3 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "J200",
+      "from": 2006,
+      "to": 2016,
+      "engines": "1.5 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "sirion",
+    "model": "Sirion",
+    "he": "סיריון",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "M100",
+      "from": 1998,
+      "to": 2004,
+      "engines": "1.0 / 1.3 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "M300",
+      "from": 2004,
+      "to": 2010,
+      "engines": "1.0 / 1.3 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6.3,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "make": "lancia",
+  "name": "Lancia",
+  "models": [
+   {
+    "id": "ypsilon",
+    "model": "Ypsilon",
+    "he": "איפסילון",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "843",
+      "from": 2003,
+      "to": 2011,
+      "engines": "1.2 / 1.4 בנזין, 1.3 MultiJet דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "delta",
+    "model": "Delta",
+    "he": "דלתא",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "844",
+      "from": 2008,
+      "to": 2014,
+      "engines": "1.4 T-Jet / 1.8 בנזין, 1.6 MultiJet דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
   "make": "land-rover",
   "name": "Land Rover",
   "models": [
