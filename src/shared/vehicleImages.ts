@@ -104,11 +104,25 @@ const MODELS: Record<string, [string, string]> = {
   "tiguan": ["Volkswagen Tiguan", ""],
 };
 
+/**
+ * Models whose Wikipedia article is shared with a sister car (ProAce City = Berlingo / Rifter / Combo), so the
+ * article's lead image shows the wrong brand. These always use the pinned Commons photo instead.
+ */
+const PINNED_ONLY: Record<string, string> = {
+  "proace city": "Toyota_Proace_City_Verso_L2_Electric_Executive_\u2013_f_20102024.jpg",
+};
+const pinnedOnly = (name: string) => {
+  const n = name.toLowerCase().replace(/[-_]/g, " ");
+  const k = Object.keys(PINNED_ONLY).find((x) => n.includes(x));
+  return k ? commonsPhoto(PINNED_ONLY[k]) : null;
+};
+
 const KEYS = Object.keys(MODELS).sort((a, b) => b.length - a.length);
 const match = (name: string) => { const n = name.toLowerCase(); return KEYS.find((k) => n.includes(k)); };
 
 /** Pinned Commons fallback (synchronous). */
 export function photoFor(name: string, width?: number): VehiclePhoto | null {
+  const pin = pinnedOnly(name); if (pin) return commonsPhoto(PINNED_ONLY["proace city"], width);
   const key = match(name);
   return key && MODELS[key][1] ? commonsPhoto(MODELS[key][1], width) : null;
 }
@@ -117,6 +131,7 @@ const cache = new Map<string, Promise<VehiclePhoto | null>>();
 
 /** Wikipedia lead image for the model (async, cached per article+width). Resolves null when unavailable. */
 export function wikiPhotoFor(name: string, width = 1280): Promise<VehiclePhoto | null> {
+  if (pinnedOnly(name)) return Promise.resolve(photoFor(name, width));
   const key = match(name);
   if (!key || typeof fetch === "undefined") return Promise.resolve(null);
   const title = MODELS[key][0];
@@ -149,6 +164,7 @@ const API = "https://en.wikipedia.org/w/api.php?action=query&format=json&formatv
  * own search for "<title> car" and takes the best match — so far fewer cars end up without a photo.
  */
 export function wikiPhotoByTitle(title: string, width = 960): Promise<VehiclePhoto | null> {
+  if (pinnedOnly(title)) return Promise.resolve(photoFor(title, width));
   const id = `${title}|${width}`;
   if (typeof fetch === "undefined") return Promise.resolve(null);
   if (!cache.has(id)) {
