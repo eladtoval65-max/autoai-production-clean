@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "models": {
     "golf": {
       "Mk7": {
@@ -318,6 +318,19 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Golf ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (15.11.2016, 2016 prices — no newer itemised price found) — Used Volkswagen Golf Mk6 (2009–2013): brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
+            }
           }
         ]
       },
@@ -423,6 +436,19 @@
             "scope": "1.0/1.5 eTSI",
             "source": {
               "title": "Auto Express (17.07.2024) — Used VW Golf Mk8 (2020–) buyer's guide: all engines have a cambelt; no set interval but VW UK recommends a new belt every five years at £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 2,
+            "costIls": [
+              287,
+              287
+            ],
+            "source": {
+              "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
             }
           }
@@ -641,6 +667,32 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Polo ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%95%D7%9C%D7%95"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪266 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 2,
+            "costIls": [
+              266,
+              266
+            ],
+            "source": {
+              "title": "Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): brake fluid renewed after three years then every two years, £64; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356657/used-volkswagen-polo-mk5-2009-2017-prices-economy-emissions"
+            }
+          },
+          {
+            "he": "מילוי גז למזגן — כל שנתיים: כ-₪328 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 2,
+            "costIls": [
+              328,
+              328
+            ],
+            "source": {
+              "title": "Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): air-con regassed every two years, £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356657/used-volkswagen-polo-mk5-2009-2017-prices-economy-emissions"
             }
           }
         ]
@@ -3177,6 +3229,19 @@
             "source": {
               "title": "CarExpert Australia (25.01.2023) — 2023 VW Golf GTI review: servicing every 12 months/15,000 km; 5-year Care Plan AUD 2,800, saving AUD 786 vs capped-price servicing (= AUD 560 / 717 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2023-volkswagen-golf-gti-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 2,
+            "costIls": [
+              287,
+              287
+            ],
+            "source": {
+              "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
             }
           }
         ]

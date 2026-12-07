@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "models": {
     "spark": {
       "M300": {
@@ -805,6 +805,23 @@
             "source": {
               "title": "Fuelly – 2011 Chevrolet Colorado, ממוצע כל המנועים (17.37 MPG, 27 רכבים)",
               "url": "https://fuelly.com/car/chevrolet/colorado/2011?page=2"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי — החלפת שמן ומסנן (כל כ-12 אלף ק\"מ או שנה לפי מחשב השמן): כ-₪879–1204 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              879,
+              1204
+            ],
+            "scope": "5.3 V8",
+            "source": {
+              "title": "YourMechanic (US, viewed 07.12.2026) — 2009 Chevrolet Colorado 5.3L V8 oil and filter change: shop/dealer $284.94–390.41; KBB 2012 Colorado schedule: ~7,500 miles, up to 12 months/12,000 miles; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.yourmechanic.com/estimates/chevrolet/colorado/change-oil-and-filter"
             }
           }
         ]
@@ -1665,6 +1682,23 @@
               "url": "https://www.cars.com/articles/recall-alert-2014-chevrolet-silverado-hd-gmc-sierra-hd-chevrolet-express-gmc-savana-452775/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי — החלפת שמן ומסנן בדיזל 6.6 Duramax (כל כ-12 אלף ק\"מ או שנה לפי מחשב השמן): כ-₪1024–1436 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              1024,
+              1436
+            ],
+            "scope": "6.6 Duramax דיזל",
+            "source": {
+              "title": "YourMechanic (US, viewed 07.12.2026) — 2011 Silverado 2500 HD 6.6L turbo diesel oil and filter change: shop/dealer $331.89–465.54; KBB 2014 Silverado 2500 HD schedule: oil life system ~7,500 miles, up to 12 months/12,000 miles; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.yourmechanic.com/estimates/chevrolet/silverado-2500-hd/change-oil-and-filter"
+            }
+          }
         ]
       },
       "K2XX HD": {
@@ -1697,6 +1731,23 @@
             "source": {
               "title": "Cars.com (22.05.2014) — Recall alert: 2015 Chevy Silverado HD / GMC Sierra HD fuse block retention clip",
               "url": "https://www.cars.com/articles/recall-alert-2015-chevy-silverado-hd-2015-gmc-sierra-hd-453483/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי — החלפת שמן ומסנן בדיזל 6.6 Duramax (כל כ-12 אלף ק\"מ או שנה לפי מחשב השמן): כ-₪1048–1464 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              1048,
+              1464
+            ],
+            "scope": "6.6 Duramax דיזל",
+            "source": {
+              "title": "YourMechanic (US, viewed 07.12.2026) — 2019 Silverado 2500 HD 6.6L turbo diesel oil and filter change: shop/dealer $339.98–474.62; KBB 2016 Silverado 2500 HD schedule: oil life system ~7,500 miles, up to 12 months/12,000 miles; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.yourmechanic.com/estimates/chevrolet/silverado-2500-hd/change-oil-and-filter"
             }
           }
         ]

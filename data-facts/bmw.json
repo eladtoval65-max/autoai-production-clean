@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "models": {
     "3-series": {
       "E90": {
@@ -3483,7 +3483,23 @@
             "title": "auto.co.il (26.12.2018) — ב.מ.וו סדרה 8 בארץ: 850 xDrive קופה Elegance ₪1,250,000, Carbon Edition ₪1,300,000",
             "url": "https://www.auto.co.il/articles/car-news/local-news/131443/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי — החלפת שמן ומסנן בסוכנות (BMW קובעת את מועד הטיפול לפי מצב הרכב; חושב כטיפול שנתי): כ-₪1232–1840 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1232,
+              1840
+            ],
+            "scope": "M850i",
+            "source": {
+              "title": "YourMechanic (US, viewed 07.12.2026) — BMW M850i xDrive oil change: shop/dealer price about $399.56–596.67 (2021 model); BMW uses condition-based servicing (CarsGuide), computed here as annual; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.yourmechanic.com/estimates/bmw/m850i-xdrive"
+            }
+          }
+        ]
       }
     },
     "xm": {
@@ -3542,7 +3558,22 @@
             "title": "auto.co.il (09.06.2023) — BMW XM in Israel: ₪1,350,000, single Ultimate trim",
             "url": "https://www.auto.co.il/articles/car-news/local-news/136269/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי — החלפת שמן ומסנן בסוכנות (BMW קובעת את מועד הטיפול לפי מצב הרכב; חושב כטיפול שנתי): כ-₪700–830 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              700,
+              830
+            ],
+            "source": {
+              "title": "Kelley Blue Book (US, viewed 07.12.2026) — 2024 BMW XM oil change, dealer fair repair range $227–269 incl. parts and labour (Dallas 75201); condition-based servicing computed here as annual; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026)",
+              "url": "https://www.kbb.com/bmw/xm/2024/oil-change/"
+            }
+          }
+        ]
       }
     }
   }

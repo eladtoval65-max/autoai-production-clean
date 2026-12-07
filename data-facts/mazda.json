@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "models": {
     "mazda3": {
       "BL": {
@@ -218,6 +218,19 @@
             "source": {
               "title": "auto.co.il (12.05.2019) — Mazda 3 3rd gen used guide: LED lighting unit ≈ ₪7,300 per unit excl. fitting",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/132143/"
+            }
+          },
+          {
+            "he": "טיפול גדול כל 6 שנים (כולל מצתים, נוזלים ומסננים): כ-₪1933 — תוספת של כ-₪785 על טיפול גדול רגיל (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 6,
+            "costIls": [
+              785,
+              785
+            ],
+            "source": {
+              "title": "Auto Express (22.01.2026) — Used Mazda 3 Mk3 (2014–2019): major service £276; big service every six years £465 incl. spark plugs, fluids and filters (extra ≈ £189); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/3/357891/used-mazda-3-mk3-2014-2019-review"
             }
           }
         ]
