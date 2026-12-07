@@ -352,3 +352,13 @@ The daily market agent works through this list top to bottom and ticks items off
 - [ ] On both lists, not yet lines: Mercedes AMG GT Coupé / AMG GT 4-Door, CLE Cabrio; VW Golf R; Peugeot e-3008 (258,990 both) / e-5008 (294,990 both) — fold into 3008 / 5008?; Skoda Octavia RS (245,990 both); Toyota Highlander (carzone 339,990–449,900, cartube no price); MINI 5-door (cartube 219,000–299,000) vs our Cooper (Hatch) range; Porsche Cayenne EV / Taycan Sport/Cross Turismo; Chevrolet Silverado EV (cartube 410,200)
 - [ ] Owner: Suzuki "Vitara" range 154,990–179,990 = e Vitara on both lists (petrol Vitara carzone 159,990–169,990 / cartube 156,900); Mercedes A-Class (unverified) and VW T-Roc (unverified) listed on both with different ranges
 - [ ] Catalog: no additions this run
+
+## Done 2026-12-07
+- [x] generations.ts (2): Mercedes AMG GT 4-Door (X290, ₪999,000–1,599,900 on both lists); VW Golf R (Mk8 R only, price null — sources differ)
+
+## Seen 2026-12-07, not yet covered
+- [ ] AMG GT 4-Door: hp of 43 / 53 not verified; Golf R Mk7 (2014–2020) — sold new in Israel? verify
+- [ ] Both lists, not yet lines (prices differ): Mercedes AMG GT Coupé (929,900–1,399,900 / –1,599,900), CLE Cabrio; BMW M2 / M3 / M4 / M5, i7; Audi Q3 Sportback, S3 / RS3, S5 / RS5; Porsche Cayenne Coupé (inside Cayenne note); Citroën Jumpy, Opel Combo (commercial)
+- [ ] Owner / grouping: Audi Q4 e-tron Sportback 334,900–397,800 on both (our Q4 e-tron line 314,900–379,900 — fold?); BMW 4 Gran Coupé 455,000 both; Genesis GV70 Electrified 549,900–609,900 (both include it); Leapmotor B10 PHEV; Geely EX5 vs E5 split on carzone (EX5 161,990–167,990 both; carzone E5 to 169,490 = our top)
+- [ ] One-source only today: Kia PV5 (carzone 209,900), Chery Lepas L8 (carzone 204,900), Omoda 4 (carzone 165,000), XPENG L03 (carzone 179,990–184,990), DS N°8 (carzone 458,000)
+- [ ] Catalog: no additions this run

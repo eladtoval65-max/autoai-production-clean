@@ -11,7 +11,7 @@
  *    The site instead links to live Yad2 searches and computes monthly cost from the price the user is offered.
  */
 /** Date the current list prices were last checked against the importers' price lists (updated by the daily market agent). */
-export const PRICES_VERIFIED = "2026-12-06";
+export const PRICES_VERIFIED = "2026-12-07";
 
 export type Powertrain = "petrol" | "diesel" | "hybrid" | "phev" | "ev";
 export type Generation = {
@@ -727,6 +727,9 @@ export const MAKES: Make[] = [
       T("Mk7 GTI", 2013, 2019, "2.0 TSI טורבו בנזין", "220–230", ["petrol"], 8.2, 5, 2012, [C.history, C.inspect, C.dct], "230 כ\"ס בגרסת Performance; Clubsport / TCR נדירות"),
       T("Mk8 GTI", 2020, null, "2.0 TSI טורבו בנזין (EA888 evo4)", "245–265", ["petrol"], 7.9, 5, 2019, [C.history, C.dct, "מערכת המולטימדיה: לבדוק עדכוני תוכנה"], "מתיחת פנים 2024: 265 כ\"ס (לפני כן 245). דירוג Euro NCAP של הגולף 8"),
     ]},
+    { id: "golf-r", make: "volkswagen", model: "Golf R", he: "גולף R", body: "hatch", segment: "mass", price: null, status: "on_sale", gens: [
+      T("Mk8 R", 2021, null, "2.0 TSI טורבו בנזין, הנעה כפולה 4Motion", "320–333", ["petrol"], 9.0, 5, 2019, [C.history, C.dct, C.suspension, "מערכת המולטימדיה: לבדוק עדכוני תוכנה"], "מתיחת פנים 2024: 333 כ\"ס (לפני כן 320). דירוג Euro NCAP של הגולף 8. Golf R דור 7 לא נוסף (מכירה חדשה בישראל לא אומתה). מחיר לא מוצג: cartube ‏₪309,900 מול carzone ‏₪309,900–449,000"),
+    ]},
     { id: "tiguan", make: "volkswagen", model: "Tiguan", he: "טיגואן", body: "suv", segment: "mass", price: [209900, 249900], status: "on_sale", gens: [
       T("5N", 2010, 2016, "1.4 TSI / 2.0 TSI", "150–200", ["petrol"], 9.2, 5, 2007, [C.history, C.inspect, C.tsiChain]),
       T("AD1", 2017, 2023, "1.4/1.5/2.0 TSI", "150–220", ["petrol"], 8.0, 5, 2016, [C.history, C.inspect]),
@@ -908,6 +911,9 @@ export const MAKES: Make[] = [
     ]},
     { id: "c-class-eq", make: "mercedes", model: "C-Class EQ", he: "C קלאס חשמלית", body: "sedan", segment: "premium", price: [429900, 619900], status: "on_sale", gens: [
       T("MB.EA", 2026, null, "חשמלי, סוללה 94 קוט\"ש (C 400 4MATIC)", "421–489", ["ev"], 17.0, null, undefined, [C.ev, C.recalls, C.history], "סדאן חשמלי חדש על פלטפורמת MB.EA (משותפת ל-GLC החשמלי); C 300 ‏421 כ\"ס, C 400 ‏489 כ\"ס, טווח 690/762 ק\"מ (cartube). קוד הדור הוא שם הפלטפורמה. דירוג Euro NCAP לא אומת"),
+    ]},
+    { id: "amg-gt-4door", make: "mercedes", model: "AMG GT 4-Door", he: "AMG GT 4 דלתות", body: "sedan", segment: "premium", price: [999000, 1599900], status: "on_sale", gens: [
+      T("X290", 2019, null, "3.0 שש בשורה טורבו (43 / 53), 4.0 V8 ביטורבו (63 / 63 S), 63 S E Performance פלאג-אין (סוללה 4.8 קוט\"ש)", "585–639", ["petrol", "phev"], 14.0, null, undefined, [C.history, C.inspect, C.airSusp], "הספק אומת רק ל-63 (585 כ\"ס) ו-63 S (639 כ\"ס); גרסאות 43 / 53 לא אומתו. דור חשמלי חדש (C590) מתוכנן לשנת דגם 2027"),
     ]},
     { id: "gle-coupe", make: "mercedes", model: "GLE Coupé", he: "GLE קופה", body: "suv", segment: "premium", price: null, status: "on_sale", gens: [
       T("C292", 2015, 2019, "3.0 V6 / 5.5 V8 טורבו בנזין, 3.0 דיזל", "258–585", ["petrol", "diesel"], 10.5, null, undefined, [C.history, C.inspect, C.airSusp]),

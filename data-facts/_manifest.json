@@ -5288,6 +5288,27 @@
     ]
    },
    {
+    "id": "golf-r",
+    "model": "Golf R",
+    "he": "גולף R",
+    "status": "on_sale",
+    "price": null,
+    "gens": [
+     {
+      "code": "Mk8 R",
+      "from": 2021,
+      "to": null,
+      "engines": "2.0 TSI טורבו בנזין, הנעה כפולה 4Motion",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9,
+      "ncap": 5,
+      "checks": 4
+     }
+    ]
+   },
+   {
     "id": "tiguan",
     "model": "Tiguan",
     "he": "טיגואן",
@@ -6807,6 +6828,31 @@
        "ev"
       ],
       "cons": 17,
+      "ncap": null,
+      "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "amg-gt-4door",
+    "model": "AMG GT 4-Door",
+    "he": "AMG GT 4 דלתות",
+    "status": "on_sale",
+    "price": [
+     999000,
+     1599900
+    ],
+    "gens": [
+     {
+      "code": "X290",
+      "from": 2019,
+      "to": null,
+      "engines": "3.0 שש בשורה טורבו (43 / 53), 4.0 V8 ביטורבו (63 / 63 S), 63 S E Performance פלאג-אין (סוללה 4.8 קוט\"ש)",
+      "pt": [
+       "petrol",
+       "phev"
+      ],
+      "cons": 14,
       "ncap": null,
       "checks": 3
      }

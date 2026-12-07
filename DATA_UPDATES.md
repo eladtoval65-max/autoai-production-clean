@@ -868,3 +868,25 @@ Checked and left unchanged — needs owner review / sources disagree:
 - Grouping (unchanged): Leapmotor B10 incl. plug-in, Genesis GV70 incl. Electrified, Fiat Doblò from 168,990 = Cargo, Geely E5 / EX5.
 - Possible typos (one source): Honda HR-V top 199,990 vs cartube 199,900; Mercedes CLE top 519,990 vs 519,900.
 - Many one-source differences across the 53 makes (mostly carzone ranges with grey-import / placeholder / performance versions).
+
+## 2026-12-07 (daily agent)
+Prices checked today on carzone brand pages (https://www.carzone.co.il/<Make>) and cartube price lists (https://www.cartube.co.il/מחירון-רכב-חדש/<make>) for the 53 makes. Not read: cartube Kia, Skoda, Omoda/Jaecoo, Cupra, Chery, KGM, Deepal, Dongfeng, Chevrolet, Exlantix brand lists (not in search results / permission timed out — model pages used where possible); carzone Seat, Cupra, Honda, Land Rover brand pages. Many pages were stored copies (cartube BYD 09-22, Suzuki 09-24, Tesla / Nissan / Honda / Lexus / Volvo early October, Opel / Zeekr / ORA / XPENG / Smart / Porsche ~10-24; carzone mostly 11-22 to 12-06). `PRICES_VERIFIED` = 2026-12-07.
+Energy prices: not touched (December petrol applied 2026-12-05).
+
+Price changes (generations.ts / catalog): none — no model has both sources agreeing on a new figure.
+- Geely EX5: both lists show EX5 161,990–167,990, but carzone also lists the renamed "E5" at 161,990–169,490 (= ours; our line covers both) — left unchanged.
+Status changes: none (no on-sale model missing from both lists).
+
+Models added to generations.ts (2):
+- Mercedes-AMG GT 4-Door X290 2019–: 3.0 I6 (43/53), 4.0 V8 63 585 hp / 63 S 639 hp (https://www.auto-data.net/en/mercedes-benz-amg-gt-4-door-coupe-x290-63-v8-585hp-4matic-mct-32839, https://www.auto-data.net/en/mercedes-benz-amg-gt-4-door-coupe-x290-63-s-v8-639hp-4matic-mct-32838), 63 S E Performance 4.8 kWh (https://www.wikiwand.com/en/Mercedes-AMG_GT_4-Door_Coup%C3%A9, https://www.carwhere.com/marques/mercedes-amg/gt-4-door-coupe). NCAP null. Price ₪999,000–1,599,900 on both carzone (https://www.carzone.co.il/Mercedes-Benz/) and cartube (https://www.cartube.co.il/מחירון-רכב-חדש/מרצדס).
+- VW Golf R Mk8 2021–: 2.0 TSI 4Motion, 320 PS (https://paultan.org/2020/11/04/volkswagen-golf-r-mk8-officially-revealed), 333 PS after the 2024 facelift (https://volkswagen-newsroom.com/en/press-releases/world-premiere-for-the-most-powerful-golf-new-r-and-r-variant-launch-with-245-kw-333-ps-18467/download); NCAP = Golf 8 rating (as on the Golf / GTI lines). Price null: cartube 309,900 vs carzone 309,900–449,000.
+Models added to the recommendation catalog: none today.
+Totals now: catalog 83 cars; generations.ts 53 makes, 462 models.
+
+Checked and left unchanged — needs owner review / sources disagree:
+- Suzuki "Vitara" 154,990–179,990 = e Vitara on both lists; petrol Vitara carzone 159,990–169,990 / cartube 156,900.
+- Grouping: Audi Q4 e-tron Sportback 334,900–397,800 (both); Genesis GV70 incl. Electrified up to 609,900 (both); Leapmotor B10 incl. PHEV to 164,900; Chery FX / FX EV, BYD Atto 2 / Seal U DM-i split on carzone.
+- Status conflicts (one source "no longer marketed", other lists): VW Taigo / Touareg, MG5, Mercedes EQA, Audi A1, ORA 07, Alfa Giulia / Stelvio, Fiat 500, Toyota bZ4X (unverified), Mitsubishi Eclipse Cross, Jeep Gladiator; VW ID.3 not on cartube.
+- Both differ from ours and from each other: Zeekr 001, Jeep Avenger / Wrangler (both floors ~17% below ours), Isuzu D-Max top 312,990 on neither, Porsche every model, Land Rover (cartube only, Discovery Sport / Defender / Velar differ).
+- Possible typos (one source): Honda HR-V top 199,990 vs cartube 199,900; Renault 5 168,999 vs 168,990; Tesla Model Y carzone 242,160; Alfa Tonale carzone 249,990.
+- About 140 one-source differences across the 53 makes (mostly carzone ranges with grey-import / placeholder / performance versions).
