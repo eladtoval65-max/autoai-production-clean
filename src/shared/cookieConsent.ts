@@ -41,6 +41,6 @@ export function loadPixel() {
 }
 
 /** Standard event (e.g. "Lead") with no personal data. No-op without consent. */
-export function trackPixel(event: "Lead" | "ViewContent") {
+export function trackPixel(event: "Lead" | "ViewContent" | "PageView") {
   if (window.fbq && getConsent() === "granted") window.fbq("track", event);
 }
