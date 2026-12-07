@@ -3926,8 +3926,21 @@
     ],
     "gens": [
      {
+      "code": "6L",
+      "from": 2002,
+      "to": 2008,
+      "engines": "1.2 / 1.4 / 1.6 בנזין, 1.4 / 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "6J",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.2 / 1.4 / 1.2 TSI",
       "pt": [
@@ -4004,8 +4017,21 @@
     "price": null,
     "gens": [
      {
+      "code": "1M",
+      "from": 1999,
+      "to": 2005,
+      "engines": "1.4 / 1.6 / 1.8T בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "1P",
-      "from": 2010,
+      "from": 2005,
       "to": 2012,
       "engines": "1.2/1.4 TSI",
       "pt": [
@@ -4071,7 +4097,7 @@
     "gens": [
      {
       "code": "דור 1",
-      "from": 2010,
+      "from": 2004,
       "to": 2015,
       "engines": "1.4 / 1.6 בנזין, 1.4 / 1.8 / 2.0 TSI בנזין, 1.9 / 2.0 TDI דיזל",
       "pt": [
@@ -4091,6 +4117,19 @@
     "status": "discontinued",
     "price": null,
     "gens": [
+     {
+      "code": "Toledo III (5P)",
+      "from": 2004,
+      "to": 2009,
+      "engines": "1.6 / 2.0 בנזין, 1.9 / 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "Toledo IV (KG/NH)",
       "from": 2012,
@@ -5324,7 +5363,7 @@
     "gens": [
      {
       "code": "T84 (Gen1)",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.6 / 1.6 THP",
       "pt": [
@@ -5472,7 +5511,7 @@
     "gens": [
      {
       "code": "T87 (MPV)",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.6 / 1.6 THP",
       "pt": [
@@ -5518,7 +5557,7 @@
     "gens": [
      {
       "code": "T7",
-      "from": 2010,
+      "from": 2007,
       "to": 2013,
       "engines": "1.6 בנזין / 1.6 THP",
       "pt": [
@@ -5639,7 +5678,7 @@
     "gens": [
      {
       "code": "A7",
-      "from": 2010,
+      "from": 2006,
       "to": 2014,
       "engines": "1.4 / 1.6 VTi בנזין, 1.6 THP טורבו, 1.4 / 1.6 HDi דיזל",
       "pt": [
@@ -5653,6 +5692,72 @@
     ]
    },
    {
+    "id": "206",
+    "model": "206",
+    "he": "206",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "T1",
+      "from": 1998,
+      "to": 2012,
+      "engines": "1.1 / 1.4 / 1.6 בנזין, 1.4 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.2,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "307",
+    "model": "307",
+    "he": "307",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "T5",
+      "from": 2001,
+      "to": 2008,
+      "engines": "1.4 / 1.6 / 2.0 בנזין, 1.6 / 2.0 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "407",
+    "model": "407",
+    "he": "407",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "D2",
+      "from": 2004,
+      "to": 2010,
+      "engines": "1.8 / 2.0 / 2.2 בנזין, 1.6 / 2.0 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
     "id": "107",
     "model": "107",
     "he": "107",
@@ -5661,7 +5766,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2005,
       "to": 2014,
       "engines": "1.0 בנזין 3 צילינדרים",
       "pt": [
@@ -5703,7 +5808,7 @@
     "gens": [
      {
       "code": "B9",
-      "from": 2010,
+      "from": 2008,
       "to": 2018,
       "engines": "1.6 / 1.6 VTi בנזין, 1.6 HDi / BlueHDi דיזל",
       "pt": [
@@ -5729,6 +5834,19 @@
     "status": "discontinued",
     "price": null,
     "gens": [
+     {
+      "code": "7M",
+      "from": 1995,
+      "to": 2010,
+      "engines": "1.8T / 2.0 בנזין, 1.9 / 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "7N",
       "from": 2010,
@@ -5767,6 +5885,28 @@
     ]
    },
    {
+    "id": "new-beetle",
+    "model": "New Beetle",
+    "he": "ביטל החדש",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "9C",
+      "from": 1998,
+      "to": 2010,
+      "engines": "1.6 / 2.0 בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
     "id": "arteon",
     "model": "Arteon",
     "he": "ארטאון",
@@ -5800,8 +5940,34 @@
     ],
     "gens": [
      {
+      "code": "Mk4",
+      "from": 1998,
+      "to": 2003,
+      "engines": "1.4 / 1.6 / 1.8T / 2.0 בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "Mk5",
+      "from": 2003,
+      "to": 2008,
+      "engines": "1.4 / 1.6 / 2.0 FSI בנזין, 1.9 / 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Mk6",
-      "from": 2010,
+      "from": 2008,
       "to": 2012,
       "engines": "1.4 / 1.2 TSI / 1.4 TSI",
       "pt": [
@@ -5849,8 +6015,20 @@
     ],
     "gens": [
      {
+      "code": "Mk5 GTI",
+      "from": 2004,
+      "to": 2008,
+      "engines": "2.0 TFSI בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Mk6 GTI",
-      "from": 2010,
+      "from": 2009,
       "to": 2012,
       "engines": "2.0 TSI טורבו בנזין",
       "pt": [
@@ -5919,7 +6097,7 @@
     "gens": [
      {
       "code": "5N",
-      "from": 2010,
+      "from": 2007,
       "to": 2016,
       "engines": "1.4 TSI / 2.0 TSI",
       "pt": [
@@ -5964,8 +6142,21 @@
     "price": null,
     "gens": [
      {
+      "code": "9N",
+      "from": 2001,
+      "to": 2009,
+      "engines": "1.2 / 1.4 / 1.6 בנזין, 1.4 / 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "6R",
-      "from": 2010,
+      "from": 2009,
       "to": 2017,
       "engines": "1.2 / 1.4 / 1.2 TSI",
       "pt": [
@@ -6017,6 +6208,19 @@
     "status": "unverified",
     "price": null,
     "gens": [
+     {
+      "code": "7L",
+      "from": 2002,
+      "to": 2010,
+      "engines": "3.2 / 4.2 בנזין, 2.5 / 3.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "7P",
       "from": 2011,
@@ -6202,6 +6406,32 @@
     "price": null,
     "gens": [
      {
+      "code": "B5.5",
+      "from": 2000,
+      "to": 2005,
+      "engines": "1.6 / 1.8T / 2.0 בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "B6",
+      "from": 2005,
+      "to": 2010,
+      "engines": "1.6 / 1.8T / 2.0 FSI בנזין, 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "B7",
       "from": 2010,
       "to": 2015,
@@ -6251,6 +6481,19 @@
     "status": "discontinued",
     "price": null,
     "gens": [
+     {
+      "code": "A5 (Mk5)",
+      "from": 2005,
+      "to": 2010,
+      "engines": "1.6 / 2.0 FSI / 2.0T בנזין, 1.9 / 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.3,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "A6 (Mk6)",
       "from": 2010,
@@ -6345,7 +6588,7 @@
     "gens": [
      {
       "code": "1T",
-      "from": 2010,
+      "from": 2003,
       "to": 2015,
       "engines": "1.2 / 1.4 TSI בנזין, 1.6 / 2.0 TDI דיזל",
       "pt": [
@@ -6380,7 +6623,7 @@
     "gens": [
      {
       "code": "Mk3",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.4 / 2.0 TSI בנזין, 2.0 TDI דיזל",
       "pt": [
@@ -6710,6 +6953,32 @@
     "price": null,
     "gens": [
      {
+      "code": "W168",
+      "from": 1997,
+      "to": 2004,
+      "engines": "1.4 / 1.6 / 1.9 בנזין, A170 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "W169",
+      "from": 2004,
+      "to": 2012,
+      "engines": "A150 / A170 / A200 בנזין, A180 / A200 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W176",
       "from": 2013,
       "to": 2018,
@@ -6747,8 +7016,21 @@
     ],
     "gens": [
      {
+      "code": "W203",
+      "from": 2000,
+      "to": 2007,
+      "engines": "C180 / C200 / C230 / C240 בנזין, C200 / C220 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W204",
-      "from": 2010,
+      "from": 2007,
       "to": 2014,
       "engines": "C180 / C200 / C250",
       "pt": [
@@ -6797,8 +7079,21 @@
     ],
     "gens": [
      {
+      "code": "W211",
+      "from": 2002,
+      "to": 2009,
+      "engines": "E200 / E240 / E280 / E350 בנזין, E220 / E280 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W212",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "E200 / E250 / E300",
       "pt": [
@@ -6886,6 +7181,32 @@
     ],
     "gens": [
      {
+      "code": "W163 (ML)",
+      "from": 1998,
+      "to": 2005,
+      "engines": "ML320 / ML430 בנזין, ML270 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "W164 (ML)",
+      "from": 2005,
+      "to": 2011,
+      "engines": "ML280 / ML350 / ML500 בנזין, ML320 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 12,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W166 (ML/GLE)",
       "from": 2012,
       "to": 2018,
@@ -6949,6 +7270,50 @@
        "phev"
       ],
       "cons": 7,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "glk",
+    "model": "GLK",
+    "he": "GLK",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "X204",
+      "from": 2008,
+      "to": 2015,
+      "engines": "GLK200 / GLK250 / GLK300 / GLK350 בנזין, GLK220 / GLK250 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "b-class",
+    "model": "B-Class",
+    "he": "קלאס B",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "W245",
+      "from": 2005,
+      "to": 2011,
+      "engines": "B150 / B170 / B180 / B200 בנזין, B180 / B200 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
       "ncap": null,
       "checks": 2
      }
@@ -7156,8 +7521,21 @@
     ],
     "gens": [
      {
+      "code": "W220",
+      "from": 1998,
+      "to": 2005,
+      "engines": "S320 / S430 / S500 בנזין, S320 CDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 12,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W221",
-      "from": 2010,
+      "from": 2005,
       "to": 2013,
       "engines": "3.5 V6 / 4.7–5.5 V8 / V12 / דיזל / S400 היברידי",
       "pt": [
@@ -7309,7 +7687,7 @@
     "gens": [
      {
       "code": "R230",
-      "from": 2010,
+      "from": 2001,
       "to": 2011,
       "engines": "3.0 V6 עד 6.2 V8 בנזין",
       "pt": [
@@ -7523,8 +7901,21 @@
     ],
     "gens": [
      {
+      "code": "E46",
+      "from": 1998,
+      "to": 2005,
+      "engines": "316i / 318i / 320i / 323i / 325i / 330i בנזין, 320d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "E90",
-      "from": 2010,
+      "from": 2005,
       "to": 2011,
       "engines": "318i / 320i",
       "pt": [
@@ -7634,6 +8025,19 @@
     ],
     "gens": [
      {
+      "code": "E83",
+      "from": 2003,
+      "to": 2010,
+      "engines": "2.5i / 3.0i בנזין, 2.0d / 3.0d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 11,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "F25",
       "from": 2011,
       "to": 2017,
@@ -7685,8 +8089,21 @@
     ],
     "gens": [
      {
+      "code": "E53",
+      "from": 1999,
+      "to": 2006,
+      "engines": "3.0i / 4.4i / 4.8is בנזין, 3.0d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "E70",
-      "from": 2010,
+      "from": 2006,
       "to": 2013,
       "engines": "xDrive35i / 30d",
       "pt": [
@@ -7761,7 +8178,7 @@
     "gens": [
      {
       "code": "E84",
-      "from": 2010,
+      "from": 2009,
       "to": 2015,
       "engines": "2.0 טורבו בנזין / דיזל",
       "pt": [
@@ -7813,6 +8230,32 @@
      555000
     ],
     "gens": [
+     {
+      "code": "E39",
+      "from": 1995,
+      "to": 2003,
+      "engines": "520i / 523i / 525i / 528i / 530i בנזין, 525d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "E60",
+      "from": 2003,
+      "to": 2010,
+      "engines": "520i / 523i / 525i / 530i בנזין, 520d / 525d / 530d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.8,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "F10",
       "from": 2010,
@@ -8018,7 +8461,7 @@
     "gens": [
      {
       "code": "E71",
-      "from": 2010,
+      "from": 2008,
       "to": 2014,
       "engines": "3.0 דיזל / 3.0 טורבו / 4.4 V8",
       "pt": [
@@ -8133,8 +8576,21 @@
     ],
     "gens": [
      {
+      "code": "E65",
+      "from": 2001,
+      "to": 2008,
+      "engines": "730i / 735i / 740i / 745i בנזין, 730d דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "F01",
-      "from": 2010,
+      "from": 2008,
       "to": 2015,
       "engines": "3.0 טורבו / 4.4 V8 / V12 / 3.0 דיזל / ActiveHybrid",
       "pt": [
@@ -8228,8 +8684,20 @@
     ],
     "gens": [
      {
+      "code": "E85",
+      "from": 2002,
+      "to": 2008,
+      "engines": "2.0 / 2.2 / 2.5 / 3.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "E89",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "2.0 / 3.0 טורבו בנזין",
       "pt": [
@@ -8495,8 +8963,21 @@
     ],
     "gens": [
      {
+      "code": "8L",
+      "from": 1996,
+      "to": 2003,
+      "engines": "1.6 / 1.8T בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "8P",
-      "from": 2010,
+      "from": 2003,
       "to": 2012,
       "engines": "1.4 / 1.8 TFSI",
       "pt": [
@@ -8540,8 +9021,34 @@
     "price": null,
     "gens": [
      {
+      "code": "B6 (8E)",
+      "from": 2000,
+      "to": 2004,
+      "engines": "1.6 / 1.8T / 2.0 בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "B7 (8E/8H)",
+      "from": 2004,
+      "to": 2008,
+      "engines": "1.8T / 2.0 / 2.0T FSI בנזין, 2.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "B8",
-      "from": 2010,
+      "from": 2008,
       "to": 2015,
       "engines": "1.8 / 2.0 TFSI",
       "pt": [
@@ -8626,7 +9133,7 @@
     "gens": [
      {
       "code": "8R",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "2.0 TFSI",
       "pt": [
@@ -8709,7 +9216,7 @@
     "gens": [
      {
       "code": "4L",
-      "from": 2010,
+      "from": 2005,
       "to": 2015,
       "engines": "3.0 TFSI / 3.0 TDI",
       "pt": [
@@ -8772,7 +9279,7 @@
     "gens": [
      {
       "code": "B8 (8T)",
-      "from": 2010,
+      "from": 2007,
       "to": 2016,
       "engines": "1.8 / 2.0 / 3.0 TFSI בנזין, TDI דיזל",
       "pt": [
@@ -8898,6 +9405,32 @@
     ],
     "gens": [
      {
+      "code": "C5 (4B)",
+      "from": 1997,
+      "to": 2004,
+      "engines": "1.8T / 2.4 / 2.8 בנזין, 2.5 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "C6 (4F)",
+      "from": 2004,
+      "to": 2011,
+      "engines": "2.0 / 2.4 / 3.0 / 3.2 FSI בנזין, 2.0 / 2.7 / 3.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "C7",
       "from": 2011,
       "to": 2018,
@@ -8969,6 +9502,19 @@
     "status": "on_sale",
     "price": null,
     "gens": [
+     {
+      "code": "D3 (4E)",
+      "from": 2002,
+      "to": 2010,
+      "engines": "3.0 / 4.2 בנזין, 3.0 / 4.2 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 12,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "D4",
       "from": 2010,
@@ -9094,7 +9640,7 @@
     "gens": [
      {
       "code": "J10",
-      "from": 2010,
+      "from": 2007,
       "to": 2013,
       "engines": "2.0 בנזין / 1.6 dCi דיזל",
       "pt": [
@@ -9145,7 +9691,7 @@
     "gens": [
      {
       "code": "F15",
-      "from": 2011,
+      "from": 2010,
       "to": 2019,
       "engines": "1.6 בנזין / 1.6 DIG-T טורבו",
       "pt": [
@@ -9181,8 +9727,21 @@
     ],
     "gens": [
      {
+      "code": "T30",
+      "from": 2001,
+      "to": 2007,
+      "engines": "2.0 / 2.5 בנזין, 2.2 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "T31",
-      "from": 2010,
+      "from": 2007,
       "to": 2014,
       "engines": "2.0 / 2.5 בנזין, 2.0 dCi דיזל",
       "pt": [
@@ -9229,6 +9788,18 @@
     "price": null,
     "gens": [
      {
+      "code": "K12",
+      "from": 2002,
+      "to": 2010,
+      "engines": "1.2 / 1.4 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "K13",
       "from": 2011,
       "to": 2017,
@@ -9265,6 +9836,18 @@
      156990
     ],
     "gens": [
+     {
+      "code": "B16",
+      "from": 2006,
+      "to": 2012,
+      "engines": "1.6 / 1.8 / 2.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8.5,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "B17",
       "from": 2013,
@@ -9357,7 +9940,7 @@
     "gens": [
      {
       "code": "E11",
-      "from": 2010,
+      "from": 2006,
       "to": 2013,
       "engines": "1.4 / 1.6 בנזין, 1.5 dCi",
       "pt": [
@@ -9392,7 +9975,7 @@
     "gens": [
      {
       "code": "C11",
-      "from": 2010,
+      "from": 2004,
       "to": 2012,
       "engines": "1.6 / 1.8 בנזין",
       "pt": [
@@ -9424,6 +10007,18 @@
     "price": null,
     "gens": [
      {
+      "code": "N16",
+      "from": 2000,
+      "to": 2006,
+      "engines": "1.5 / 1.8 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "N17",
       "from": 2012,
       "to": 2019,
@@ -9452,7 +10047,7 @@
     "gens": [
      {
       "code": "Mk1",
-      "from": 2010,
+      "from": 2006,
       "to": 2014,
       "engines": "2.0 / 2.3 / 2.5 טורבו בנזין, 1.8–2.2 TDCi דיזל",
       "pt": [
@@ -9487,8 +10082,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Mk2",
+      "from": 1995,
+      "to": 2006,
+      "engines": "2.0 / 2.3 בנזין, 1.9 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Mk3",
-      "from": 2010,
+      "from": 2006,
       "to": 2015,
       "engines": "1.6 / 2.0 EcoBoost בנזין, 1.8–2.2 TDCi דיזל",
       "pt": [
@@ -9523,6 +10131,19 @@
     "price": null,
     "gens": [
      {
+      "code": "דור 1 (C214)",
+      "from": 2003,
+      "to": 2010,
+      "engines": "1.6 / 1.8 / 2.0 בנזין, 1.6 / 2.0 TDCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "דור 2",
       "from": 2010,
       "to": 2019,
@@ -9545,8 +10166,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Mk III",
+      "from": 2000,
+      "to": 2007,
+      "engines": "1.8 / 2.0 / 2.5 בנזין, 2.0 TDCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Mk IV",
-      "from": 2010,
+      "from": 2007,
       "to": 2014,
       "engines": "1.6 / 2.0 / 2.3 בנזין, 1.6 / 2.0 EcoBoost, 1.6 / 2.0 / 2.2 TDCi דיזל",
       "pt": [
@@ -9583,6 +10217,32 @@
      165900
     ],
     "gens": [
+     {
+      "code": "Mk1",
+      "from": 1998,
+      "to": 2004,
+      "engines": "1.4 / 1.6 / 1.8 / 2.0 בנזין, 1.8 TDCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "Mk2 (C307)",
+      "from": 2004,
+      "to": 2011,
+      "engines": "1.4 / 1.6 / 1.8 / 2.0 בנזין, 1.6 / 2.0 TDCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "Mk3 (C346)",
       "from": 2011,
@@ -9621,7 +10281,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2008,
       "to": 2012,
       "engines": "2.0 TDCi דיזל",
       "pt": [
@@ -9691,8 +10351,21 @@
     "price": null,
     "gens": [
      {
+      "code": "JH1/JD3",
+      "from": 2002,
+      "to": 2008,
+      "engines": "1.25 / 1.4 / 1.6 בנזין, 1.4 TDCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Mk6",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.25 / 1.4 / 1.6 בנזין, 1.0 EcoBoost, דיזל",
       "pt": [
@@ -9768,6 +10441,18 @@
     ],
     "gens": [
      {
+      "code": "PJ/PK",
+      "from": 2006,
+      "to": 2011,
+      "engines": "2.5 / 3.0 TDCi דיזל",
+      "pt": [
+       "diesel"
+      ],
+      "cons": 11,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "T6 (PX)",
       "from": 2012,
       "to": 2022,
@@ -9831,7 +10516,7 @@
     "gens": [
      {
       "code": "S197",
-      "from": 2010,
+      "from": 2005,
       "to": 2014,
       "engines": "3.7 / 4.0 V6, 4.6 / 5.0 V8",
       "pt": [
@@ -9904,7 +10589,7 @@
     "gens": [
      {
       "code": "L38",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.6 / 2.0 בנזין (CVT), 1.5 dCi דיזל",
       "pt": [
@@ -9950,8 +10635,21 @@
     ],
     "gens": [
      {
+      "code": "Clio II",
+      "from": 1998,
+      "to": 2005,
+      "engines": "1.2 / 1.4 / 1.6 בנזין, 1.5 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.2,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Clio III",
-      "from": 2010,
+      "from": 2005,
       "to": 2014,
       "engines": "1.2 / 1.4 / 1.6 בנזין, 1.5 dCi",
       "pt": [
@@ -10037,8 +10735,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Megane II",
+      "from": 2002,
+      "to": 2008,
+      "engines": "1.4 / 1.6 / 2.0 בנזין, 1.5 / 1.9 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Megane III",
-      "from": 2010,
+      "from": 2008,
       "to": 2016,
       "engines": "1.2 / 1.4 / 1.6 / 2.0 בנזין וטורבו, 1.5 dCi",
       "pt": [
@@ -10175,8 +10886,21 @@
     ],
     "gens": [
      {
+      "code": "Gen1",
+      "from": 1997,
+      "to": 2008,
+      "engines": "1.4 / 1.6 בנזין, 1.5 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2",
-      "from": 2010,
+      "from": 2008,
       "to": 2020,
       "engines": "1.6 בנזין, 1.2 TCe, 1.5 dCi דיזל, חשמלי Z.E.",
       "pt": [
@@ -10213,7 +10937,7 @@
     "gens": [
      {
       "code": "Gen1 (H45)",
-      "from": 2010,
+      "from": 2008,
       "to": 2015,
       "engines": "2.0 / 2.5 בנזין, 2.0 dCi דיזל",
       "pt": [
@@ -10280,8 +11004,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Scenic II",
+      "from": 2003,
+      "to": 2009,
+      "engines": "1.6 / 2.0 בנזין, 1.5 / 1.9 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.3,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Scenic III",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.6 / 2.0 בנזין, 1.2 / 1.4 TCe טורבו, 1.5 / 1.6 / 1.9 / 2.0 dCi דיזל",
       "pt": [
@@ -10315,8 +11052,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Laguna II",
+      "from": 2001,
+      "to": 2007,
+      "engines": "1.8 / 2.0 / 3.0 בנזין, 1.9 / 2.2 dCi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Laguna III",
-      "from": 2010,
+      "from": 2007,
       "to": 2015,
       "engines": "2.0 בנזין / 2.0 טורבו, 3.5 V6, 1.5 / 2.0 dCi דיזל, 3.0 V6 dCi",
       "pt": [
@@ -10604,8 +11354,21 @@
     "price": null,
     "gens": [
      {
+      "code": "CL/CM (דור 7)",
+      "from": 2003,
+      "to": 2008,
+      "engines": "2.0 / 2.4 בנזין, 2.2 i-CTDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.3,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "דור 8 (אירופה)",
-      "from": 2010,
+      "from": 2008,
       "to": 2015,
       "engines": "2.0 / 2.4 i-VTEC בנזין, 2.2 i-DTEC דיזל",
       "pt": [
@@ -10627,7 +11390,7 @@
     "gens": [
      {
       "code": "ZE2",
-      "from": 2010,
+      "from": 2009,
       "to": 2014,
       "engines": "1.3 היברידי (IMA)",
       "pt": [
@@ -10647,8 +11410,20 @@
     "price": null,
     "gens": [
      {
+      "code": "EU/ES (דור 7)",
+      "from": 2001,
+      "to": 2005,
+      "engines": "1.4 / 1.6 / 1.7 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "FN/FK/FD (דור 8)",
-      "from": 2010,
+      "from": 2006,
       "to": 2011,
       "engines": "1.4 / 1.8 i-VTEC בנזין, 1.3 היברידי (IMA)",
       "pt": [
@@ -10710,8 +11485,20 @@
     ],
     "gens": [
      {
+      "code": "GD",
+      "from": 2002,
+      "to": 2008,
+      "engines": "1.2 / 1.4 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "GE",
-      "from": 2010,
+      "from": 2008,
       "to": 2014,
       "engines": "1.2 / 1.5 בנזין, 1.3 היברידי (מ-2011)",
       "pt": [
@@ -10794,8 +11581,20 @@
     "price": null,
     "gens": [
      {
+      "code": "RD (דור 2)",
+      "from": 2001,
+      "to": 2006,
+      "engines": "2.0 / 2.4 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "RE (דור 3)",
-      "from": 2010,
+      "from": 2007,
       "to": 2011,
       "engines": "2.0 / 2.4 בנזין, 2.2 i-DTEC",
       "pt": [
@@ -10884,6 +11683,30 @@
     "status": "discontinued",
     "price": null,
     "gens": [
+     {
+      "code": "GD/GG",
+      "from": 2000,
+      "to": 2007,
+      "engines": "1.5 / 2.0 בנזין, WRX טורבו",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "GE/GH",
+      "from": 2007,
+      "to": 2011,
+      "engines": "1.5 / 2.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "GJ/GP",
       "from": 2012,
@@ -10985,8 +11808,32 @@
     ],
     "gens": [
      {
+      "code": "SF (דור 1)",
+      "from": 1997,
+      "to": 2002,
+      "engines": "2.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "SG (דור 2)",
+      "from": 2002,
+      "to": 2008,
+      "engines": "2.0 / 2.5 בנזין (גם טורבו)",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "דור 3",
-      "from": 2010,
+      "from": 2008,
       "to": 2012,
       "engines": "2.0 בוקסר, 2.0 דיזל",
       "pt": [
@@ -11047,8 +11894,32 @@
     ],
     "gens": [
      {
+      "code": "BH",
+      "from": 1999,
+      "to": 2003,
+      "engines": "2.5 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 11,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "BP",
+      "from": 2003,
+      "to": 2009,
+      "engines": "2.5 / 3.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "BR",
-      "from": 2010,
+      "from": 2009,
       "to": 2014,
       "engines": "2.5 / 3.6 בוקסר, 2.0 דיזל",
       "pt": [
@@ -11142,8 +12013,20 @@
     "price": null,
     "gens": [
      {
+      "code": "BL/BP",
+      "from": 2003,
+      "to": 2009,
+      "engines": "2.0 / 2.5 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "BM/BR",
-      "from": 2010,
+      "from": 2009,
       "to": 2014,
       "engines": "2.0 / 2.5 בוקסר בנזין, 2.0D בוקסר דיזל, 3.6 שישה צילינדרים",
       "pt": [
@@ -11203,8 +12086,20 @@
     "price": null,
     "gens": [
      {
+      "code": "XE10",
+      "from": 1999,
+      "to": 2005,
+      "engines": "2.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 10,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "XE20",
-      "from": 2010,
+      "from": 2005,
       "to": 2013,
       "engines": "2.5 V6 בנזין, 2.2 דיזל, 5.0 V8 (IS F)",
       "pt": [
@@ -11305,8 +12200,32 @@
     ],
     "gens": [
      {
+      "code": "XU10",
+      "from": 1998,
+      "to": 2003,
+      "engines": "3.0 V6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 12.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "XU30",
+      "from": 2003,
+      "to": 2008,
+      "engines": "3.0 / 3.3 / 3.5 בנזין, 400h היברידי",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 11.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "AL10",
-      "from": 2010,
+      "from": 2008,
       "to": 2015,
       "engines": "3.5 V6 / 3.5 היברידי (450h), 2.7",
       "pt": [
@@ -11358,7 +12277,7 @@
     "gens": [
      {
       "code": "XV40",
-      "from": 2010,
+      "from": 2006,
       "to": 2012,
       "engines": "2.4 / 3.5 V6",
       "pt": [
@@ -11537,7 +12456,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "2.0 טורבו / T5 / T6 בנזין, D4 / D5 דיזל",
       "pt": [
@@ -11577,7 +12496,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2002,
       "to": 2014,
       "engines": "2.5T / 3.2 / V8 בנזין, D5 דיזל",
       "pt": [
@@ -11685,6 +12604,19 @@
     "price": null,
     "gens": [
      {
+      "code": "Gen1",
+      "from": 2000,
+      "to": 2009,
+      "engines": "2.4 / 2.5T בנזין, 2.4D דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2",
       "from": 2010,
       "to": 2018,
@@ -11709,6 +12641,28 @@
       "cons": 7.8,
       "ncap": 5,
       "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "s40",
+    "model": "S40",
+    "he": "S40",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "Gen2",
+      "from": 2004,
+      "to": 2012,
+      "engines": "1.6 / 1.8 / 2.0 / 2.4 / T5 בנזין, 1.6D / 2.0D דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.3,
+      "ncap": null,
+      "checks": 2
      }
     ]
    },
@@ -11810,8 +12764,21 @@
     ],
     "gens": [
      {
+      "code": "Gen1",
+      "from": 2002,
+      "to": 2009,
+      "engines": "1.1 / 1.4 / 1.6 בנזין, 1.4 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.1 / 1.4 / 1.6 VTi, 1.4 / 1.6 HDi",
       "pt": [
@@ -11861,6 +12828,19 @@
      129990
     ],
     "gens": [
+     {
+      "code": "Gen1",
+      "from": 2004,
+      "to": 2010,
+      "engines": "1.4 / 1.6 / 2.0 בנזין, 1.6 / 2.0 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "Gen2",
       "from": 2011,
@@ -11941,8 +12921,21 @@
     ],
     "gens": [
      {
+      "code": "Gen1 (M49)",
+      "from": 1996,
+      "to": 2008,
+      "engines": "1.4 / 1.6 בנזין, 1.9 D / 1.6 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2",
-      "from": 2010,
+      "from": 2008,
       "to": 2018,
       "engines": "1.6 בנזין, 1.6 HDi / BlueHDi",
       "pt": [
@@ -12017,7 +13010,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2006,
       "to": 2013,
       "engines": "1.6 VTi / 1.6 THP בנזין, 1.6 HDi / 2.0 HDi דיזל",
       "pt": [
@@ -12077,8 +13070,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Gen1 (X3/X4)",
+      "from": 2001,
+      "to": 2008,
+      "engines": "1.8 / 2.0 / 3.0 בנזין, 1.6 / 2.0 / 2.2 HDi דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "X7",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.6 VTi / 1.6 THP בנזין, 1.6 / 2.0 / 2.2 HDi / 2.0 BlueHDi / 3.0 V6 HDi דיזל",
       "pt": [
@@ -12122,7 +13128,7 @@
     "gens": [
      {
       "code": "C1 I",
-      "from": 2010,
+      "from": 2005,
       "to": 2014,
       "engines": "1.0 בנזין 3 צילינדרים",
       "pt": [
@@ -12155,7 +13161,7 @@
     "gens": [
      {
       "code": "Gen1",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.4 / 1.6 VTi בנזין, 1.2 PureTech, 1.6 HDi / BlueHDi דיזל",
       "pt": [
@@ -12313,7 +13319,7 @@
     "gens": [
      {
       "code": "A",
-      "from": 2010,
+      "from": 2008,
       "to": 2017,
       "engines": "1.4 / 1.6 / 2.0 טורבו, 1.8 בנזין, 2.0 CDTI דיזל",
       "pt": [
@@ -12347,6 +13353,19 @@
     "price": null,
     "gens": [
      {
+      "code": "A",
+      "from": 2003,
+      "to": 2010,
+      "engines": "1.4 / 1.6 / 1.8 בנזין, 1.3 / 1.7 CDTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "B",
       "from": 2010,
       "to": 2017,
@@ -12372,8 +13391,21 @@
     ],
     "gens": [
      {
+      "code": "Corsa C",
+      "from": 2000,
+      "to": 2006,
+      "engines": "1.0 / 1.2 / 1.4 בנזין, 1.3 CDTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Corsa D",
-      "from": 2010,
+      "from": 2006,
       "to": 2014,
       "engines": "1.2 / 1.4 בנזין, 1.3 CDTI",
       "pt": [
@@ -12423,6 +13455,32 @@
      167990
     ],
     "gens": [
+     {
+      "code": "Astra G",
+      "from": 1998,
+      "to": 2004,
+      "engines": "1.4 / 1.6 / 1.8 בנזין, 2.0 DTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "Astra H",
+      "from": 2004,
+      "to": 2010,
+      "engines": "1.4 / 1.6 / 1.8 בנזין, 1.7 / 1.9 CDTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.8,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "Astra J",
       "from": 2010,
@@ -12611,6 +13669,63 @@
       "cons": 7.8,
       "ncap": null,
       "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "zafira",
+    "model": "Zafira",
+    "he": "זפירה",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "A",
+      "from": 1999,
+      "to": 2005,
+      "engines": "1.6 / 1.8 / 2.2 בנזין, 2.0 / 2.2 DTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "B",
+      "from": 2005,
+      "to": 2014,
+      "engines": "1.6 / 1.8 / 2.2 בנזין, 1.7 / 1.9 CDTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.8,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "vectra",
+    "model": "Vectra",
+    "he": "וקטרה",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "C",
+      "from": 2002,
+      "to": 2008,
+      "engines": "1.6 / 1.8 / 2.2 בנזין, 1.9 CDTI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8.8,
+      "ncap": null,
+      "checks": 2
      }
     ]
    },
@@ -13237,8 +14352,20 @@
     "price": null,
     "gens": [
      {
+      "code": "W450 (City-Coupé)",
+      "from": 1998,
+      "to": 2007,
+      "engines": "0.6 / 0.7 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 5.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "W451",
-      "from": 2010,
+      "from": 2007,
       "to": 2014,
       "engines": "1.0 בנזין / 1.0 טורבו, תיבה רובוטית 5",
       "pt": [
@@ -13454,8 +14581,20 @@
     ],
     "gens": [
      {
+      "code": "R50/R53",
+      "from": 2001,
+      "to": 2006,
+      "engines": "1.6 בנזין (Cooper / Cooper S)",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "R56",
-      "from": 2010,
+      "from": 2006,
       "to": 2013,
       "engines": "1.6 בנזין / 1.6 טורבו (Cooper S)",
       "pt": [
@@ -13511,8 +14650,20 @@
     "price": null,
     "gens": [
      {
+      "code": "R52",
+      "from": 2004,
+      "to": 2008,
+      "engines": "1.6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "R57",
-      "from": 2010,
+      "from": 2009,
       "to": 2015,
       "engines": "1.6 בנזין / 1.6 טורבו (Cooper S, JCW)",
       "pt": [
@@ -13664,7 +14815,7 @@
     "gens": [
      {
       "code": "MK49",
-      "from": 2010,
+      "from": 2007,
       "to": 2016,
       "engines": "2.0 / 2.4 בנזין",
       "pt": [
@@ -13712,8 +14863,20 @@
     ],
     "gens": [
      {
+      "code": "TJ",
+      "from": 1996,
+      "to": 2006,
+      "engines": "2.4 / 4.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 14,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "JK",
-      "from": 2010,
+      "from": 2007,
       "to": 2018,
       "engines": "3.6 V6 בנזין / 2.8 דיזל",
       "pt": [
@@ -13749,6 +14912,32 @@
      414900
     ],
     "gens": [
+     {
+      "code": "WJ",
+      "from": 1999,
+      "to": 2005,
+      "engines": "4.0 / 4.7 בנזין, 2.7 CRD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 14,
+      "ncap": null,
+      "checks": 2
+     },
+     {
+      "code": "WK",
+      "from": 2005,
+      "to": 2010,
+      "engines": "3.0 CRD דיזל, 3.7 / 5.7 בנזין",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 13,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "WK2",
       "from": 2011,
@@ -13836,7 +15025,7 @@
     "gens": [
      {
       "code": "169",
-      "from": 2010,
+      "from": 2003,
       "to": 2012,
       "engines": "1.1 / 1.2 / 1.4 בנזין, 1.3 Multijet דיזל",
       "pt": [
@@ -13898,6 +15087,19 @@
     ],
     "gens": [
      {
+      "code": "223",
+      "from": 2000,
+      "to": 2010,
+      "engines": "1.4 / 1.6 בנזין, 1.3 / 1.9 JTD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "263",
       "from": 2010,
       "to": 2022,
@@ -13956,7 +15158,7 @@
     "gens": [
      {
       "code": "312",
-      "from": 2010,
+      "from": 2007,
       "to": null,
       "engines": "1.2 / 1.4 בנזין, 0.9 TwinAir טורבו, 1.3 MultiJet דיזל",
       "pt": [
@@ -13989,8 +15191,21 @@
     "price": null,
     "gens": [
      {
+      "code": "Punto II (188)",
+      "from": 1999,
+      "to": 2010,
+      "engines": "1.2 / 1.4 בנזין, 1.3 JTD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 6.8,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Grande Punto (199)",
-      "from": 2010,
+      "from": 2005,
       "to": 2012,
       "engines": "1.2 / 1.4 בנזין, 1.4 T-Jet טורבו, 1.3 / 1.6 MultiJet דיזל",
       "pt": [
@@ -14185,6 +15400,18 @@
     ],
     "gens": [
      {
+      "code": "Gen1 (TFR/TFS)",
+      "from": 2002,
+      "to": 2011,
+      "engines": "2.5 / 3.0 דיזל",
+      "pt": [
+       "diesel"
+      ],
+      "cons": 10.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2",
       "from": 2011,
       "to": 2019,
@@ -14338,7 +15565,7 @@
     "gens": [
      {
       "code": "L320",
-      "from": 2010,
+      "from": 2005,
       "to": 2013,
       "engines": "3.0 דיזל / 5.0 V8",
       "pt": [
@@ -14388,7 +15615,7 @@
     "gens": [
      {
       "code": "L322",
-      "from": 2010,
+      "from": 2002,
       "to": 2012,
       "engines": "5.0 V8 / 4.4 TDV8 דיזל",
       "pt": [
@@ -14443,7 +15670,7 @@
     "gens": [
      {
       "code": "L319",
-      "from": 2010,
+      "from": 2004,
       "to": 2016,
       "engines": "2.7 / 3.0 דיזל, 5.0 V8, 3.0 סופרצ'רג'ר",
       "pt": [
@@ -14522,6 +15749,19 @@
      1507000
     ],
     "gens": [
+     {
+      "code": "955/957",
+      "from": 2002,
+      "to": 2010,
+      "engines": "3.2 / 3.6 / 4.5 / 4.8 בנזין, 3.0 TDI דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 15,
+      "ncap": null,
+      "checks": 2
+     },
      {
       "code": "92A",
       "from": 2010,
@@ -14631,8 +15871,20 @@
     "price": null,
     "gens": [
      {
+      "code": "996",
+      "from": 1997,
+      "to": 2004,
+      "engines": "3.4 / 3.6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 12.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "997",
-      "from": 2010,
+      "from": 2004,
       "to": 2012,
       "engines": "3.6 / 3.8 בנזין, 3.6 / 3.8 טורבו",
       "pt": [
@@ -14677,8 +15929,20 @@
     "price": null,
     "gens": [
      {
+      "code": "986",
+      "from": 1996,
+      "to": 2004,
+      "engines": "2.5 / 2.7 / 3.2 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 11.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "987",
-      "from": 2010,
+      "from": 2004,
       "to": 2012,
       "engines": "2.9 / 3.4 שישה צילינדרים בוקסר",
       "pt": [
@@ -14849,6 +16113,94 @@
       "cons": 7,
       "ncap": 5,
       "checks": 3
+     }
+    ]
+   },
+   {
+    "id": "147",
+    "model": "147",
+    "he": "147",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "937",
+      "from": 2000,
+      "to": 2010,
+      "engines": "1.6 / 2.0 T.Spark / 3.2 GTA בנזין, 1.9 JTD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "156",
+    "model": "156",
+    "he": "156",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "932",
+      "from": 1997,
+      "to": 2007,
+      "engines": "1.6 / 1.8 / 2.0 / 2.5 בנזין, 1.9 JTD דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.3,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "159",
+    "model": "159",
+    "he": "159",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "939",
+      "from": 2005,
+      "to": 2011,
+      "engines": "1.8 / 2.2 / 3.2 בנזין, 1.9 / 2.4 JTDM דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 9.5,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
+    "id": "mito",
+    "model": "MiTo",
+    "he": "מיטו",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "955",
+      "from": 2008,
+      "to": 2018,
+      "engines": "1.4 בנזין / 1.4 T, 1.3 JTDM דיזל",
+      "pt": [
+       "petrol",
+       "diesel"
+      ],
+      "cons": 7.2,
+      "ncap": null,
+      "checks": 2
      }
     ]
    }
@@ -15079,6 +16431,18 @@
     "price": null,
     "gens": [
      {
+      "code": "M200 (Matiz)",
+      "from": 2005,
+      "to": 2010,
+      "engines": "0.8 / 1.0 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 6,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "M300",
       "from": 2010,
       "to": 2015,
@@ -15112,6 +16476,18 @@
     "price": null,
     "gens": [
      {
+      "code": "Gen1 (T200/T250)",
+      "from": 2003,
+      "to": 2011,
+      "engines": "1.2 / 1.4 / 1.6 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 7.5,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "Gen2 (Sonic)",
       "from": 2011,
       "to": 2020,
@@ -15126,6 +16502,27 @@
     ]
    },
    {
+    "id": "lacetti",
+    "model": "Lacetti",
+    "he": "לאצ'טי",
+    "status": "discontinued",
+    "price": null,
+    "gens": [
+     {
+      "code": "J200",
+      "from": 2003,
+      "to": 2009,
+      "engines": "1.4 / 1.6 / 1.8 בנזין",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 8,
+      "ncap": null,
+      "checks": 2
+     }
+    ]
+   },
+   {
     "id": "cruze",
     "model": "Cruze",
     "he": "קרוז",
@@ -15134,7 +16531,7 @@
     "gens": [
      {
       "code": "J300",
-      "from": 2010,
+      "from": 2009,
       "to": 2016,
       "engines": "1.6 בנזין / 1.4 טורבו / 1.8 בנזין, אוטומטית 6",
       "pt": [
@@ -15155,7 +16552,7 @@
     "gens": [
      {
       "code": "Gen7",
-      "from": 2010,
+      "from": 2008,
       "to": 2012,
       "engines": "2.4 בנזין, אוטומטית",
       "pt": [
@@ -15200,7 +16597,7 @@
     "gens": [
      {
       "code": "C100/C140",
-      "from": 2010,
+      "from": 2006,
       "to": 2018,
       "engines": "2.4 בנזין / 3.0 V6 / 2.2 דיזל, אוטומטית 6",
       "pt": [
@@ -15261,7 +16658,7 @@
     "gens": [
      {
       "code": "GMT355",
-      "from": 2010,
+      "from": 2004,
       "to": 2012,
       "engines": "2.9 / 3.7 / 5.3 V8 בנזין, 2.5 / 3.0 טורבו דיזל (Isuzu)",
       "pt": [
@@ -15398,8 +16795,20 @@
     "price": null,
     "gens": [
      {
+      "code": "GMT800",
+      "from": 2000,
+      "to": 2006,
+      "engines": "5.3 V8",
+      "pt": [
+       "petrol"
+      ],
+      "cons": 17,
+      "ncap": null,
+      "checks": 2
+     },
+     {
       "code": "GMT900",
-      "from": 2010,
+      "from": 2007,
       "to": 2014,
       "engines": "4.8 / 5.3 / 6.2 V8 בנזין, 6.0 היברידי",
       "pt": [
