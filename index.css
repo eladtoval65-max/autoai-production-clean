@@ -110,7 +110,7 @@
 @keyframes story-progress { from { width: 0; } to { width: 100%; } }
 
 /* Homepage brand strip: slow endless scroll; paused on hover/focus; plain scrollable row for reduced motion. */
-@keyframes brand-marquee { to { transform: translateX(50%); } }
+@keyframes brand-marquee { to { transform: translateX(-50%); } }
 .brand-track { display: flex; width: max-content; animation: brand-marquee 60s linear infinite; }
 .brand-strip:hover .brand-track, .brand-strip:focus-within .brand-track { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
