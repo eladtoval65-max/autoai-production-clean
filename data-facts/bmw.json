@@ -1624,7 +1624,13 @@
               "url": "https://www.autoexpress.co.uk/bmw/x2/356611/used-bmw-x2-mk1-2017-2023-review"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2015,
+          "url": "https://euroncap.com/en/results/bmw/x1-/-x2/30140",
+          "note": "5 כוכבים — דירוג Euro NCAP של ה-X1 (2015) חל גם על ה-X2 לפי Euro NCAP (נבדקו בנפרד צד, עמוד ורגל ל-X2; הגנת חזה מעט פחותה)"
+        }
       },
       "U10": {
         "issues": [
