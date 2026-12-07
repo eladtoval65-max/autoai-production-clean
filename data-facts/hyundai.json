@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -314,6 +314,63 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 06.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
+        ]
+      },
+      "JM": {
+        "issues": [
+          {
+            "he": "התראת שחיקת רפידות הבלמים לא תמיד פועלת, ורפידות שחוקות עלולות להרוס את הדיסקים. בדקו עובי רפידות ומצב דיסקים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Hyundai Tucson (2004–2010) review, 'What to watch out for' (brake pad wear chime)",
+              "url": "https://www.honestjohn.co.uk/hyundai/tucson/2004"
+            }
+          },
+          {
+            "he": "דווחו חלודה בתת-המסגרת האחורית ומקרה של שבר בתת-המסגרת הקדמית. בדקו מתחת לרכב, בעיקר מאחור.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Hyundai Tucson (2004–2010) review, 'What to watch out for' (rear subframe rust; front subframe break report)",
+              "url": "https://www.honestjohn.co.uk/hyundai/tucson/2004"
+            }
+          },
+          {
+            "he": "שחיקת צמיגים מהירה מדווחת (בעיקר בחישוקי 17 אינץ׳). בדקו את מצב הצמיגים ותקצבו החלפה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Hyundai Tucson (2004–2010) review, 'What to watch out for' (high tyre wear)",
+              "url": "https://www.honestjohn.co.uk/hyundai/tucson/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין ידני",
+            "pt": "petrol",
+            "hp": 141,
+            "cons": 10.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Hyundai Tucson fuel consumption (user-reported; 2004 2.0i CVVT 141hp MT 2WD/4WD 10.3 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Tucson"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪576–730 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              576,
+              730
+            ],
+            "scope": "2.0 / 2.7 V6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Hyundai Tucson full service, 2.0/2.7 model years 2004–2010: independent garage £134–170 (franchise £217–260); interval 10,000 miles taken from Honest John review of the twin Kia Sportage 2004–2010 (Tucson page gives none); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/tucson/full-service"
             }
           }
         ]
@@ -1776,6 +1833,63 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          }
+        ]
+      },
+      "FD": {
+        "issues": [
+          {
+            "he": "דווח על כשלי תיבה אוטומטית (רעידות, אובדן כוח, אין רוורס). בנסיעת המבחן בדקו החלפות הילוך ורוורס כשהתיבה חמה.",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John — Hyundai i30 (2007–2012) review, 'What to watch out for' (automatic transmission failures)",
+              "url": "https://honestjohn.co.uk/hyundai/i30/2007"
+            }
+          },
+          {
+            "he": "דווח על נעילת עמוד ההגה / תקלה בהגה הכוח החשמלי. בדקו שההגה קל וחלק לאורך כל הסיבוב ושאין נורת אזהרה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Hyundai i30 (2007–2012) review, 'What to watch out for' (EPS column locking / seizing)",
+              "url": "https://honestjohn.co.uk/hyundai/i30/2007"
+            }
+          },
+          {
+            "he": "מפתח מתקפל: הציר נשבר לעיתים קרובות. בדקו את המפתח (ויש לשאול אם יש מפתח רזרבי).",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Hyundai i30 (2007–2012) review, 'What to watch out for' (folding key failures)",
+              "url": "https://honestjohn.co.uk/hyundai/i30/2007"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 אוטומט",
+            "pt": "petrol",
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Hyundai i30 fuel consumption (user-reported; 1.6 AT listings 2008–2012: 9.1, 8.6, 7.8, 7.7, 7.5 l/100km — mean 8.1)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-i30"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪563–670 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "costIls": [
+              563,
+              670
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Hyundai i30 full service, 1.6 model years 2007–2012: independent garage £131–156 (franchise £213–243); interval 12,500–20,000 miles per Honest John i30 2007–2012 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/hyundai/i30/full-service"
             }
           }
         ]

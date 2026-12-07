@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -704,6 +704,75 @@
             "source": {
               "title": "Walla Cars (19.12.2013) — Mitsubishi Lancer 2007–2013 used guide: Hilukh Shishi service-network prices 15k–75k km incl. VAT (2013 prices)",
               "url": "https://cars.walla.co.il/item/2704021"
+            }
+          }
+        ]
+      },
+      "CS": {
+        "issues": [
+          {
+            "he": "דליפות שמן ממכסה השסתומים נפוצות. בדקו סימני שמן על המנוע; תיקון האטם זול יחסית.",
+            "level": "widely_reported",
+            "scope": "נבדק בגרסאות 2.0/2.4 בניו זילנד",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Lancer 2002–2009 used car review (rocker cover oil leaks)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "רעש או רעידות חזקות מתא המנוע בסרק או בהאצה עלולים להעיד על תושבות מנוע שחוקות.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Lancer 2002–2009 used car review (worn engine mounts)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "מנגנוני החלונות החשמליים ידועים כבעייתיים. בדקו את כל החלונות.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Lancer 2002–2009 used car review (electric window regulators)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 אוטומט",
+            "pt": "petrol",
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Mitsubishi Lancer fuel consumption (user-reported; 2004 1.6i 16V AT 8.8 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mitsubishi-Lancer"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול במוסך (מחיר סוכנות בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪686 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              686,
+              686
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Lancer 2002–2009 used review: service every six months or 10,000 km, one dealer quoted NZ$390; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון, משאבת מים ומותחן — כל 100,000 ק״מ, החל מכ-₪1,056 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1056,
+              1056
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Lancer 2002–2009 used review: cambelt, water pump and tensioner every 100,000 km, from NZ$600 (NZ-market 2.0/2.4 engines); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
             }
           }
         ]

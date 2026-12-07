@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "golf": {
       "Mk7": {
@@ -450,6 +450,57 @@
             "source": {
               "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+            }
+          }
+        ]
+      },
+      "Mk5": {
+        "issues": [
+          {
+            "he": "מנוע 1.6 FSI רגיש לאיכות הדלק: דווחו בעיות ראש מנוע סביב גיל 4 עם דלק באוקטן נמוך, וגם כשלי סלילי הצתה, חיישני למדא וממיר קטליטי. בדקו גמגום ונורת מנוע.",
+            "level": "widely_reported",
+            "scope": "1.6 FSI",
+            "source": {
+              "title": "Honest John — Volkswagen Golf (2004–2008) review, 'What to watch out for' (FSI fuel sensitivity, coil packs, lambda/cat)",
+              "url": "https://honestjohn.co.uk/volkswagen/golf/2004"
+            }
+          },
+          {
+            "he": "ב-1.4 TSI דווחו שוב ושוב כשלי שרשרת תזמון ומותחן, לעיתים לפני 100 אלף ק״מ — קשור להחלפות שמן נדירות. רעש שקשוק בהתנעה קרה הוא סימן אזהרה.",
+            "level": "widely_reported",
+            "scope": "1.4 TSI",
+            "source": {
+              "title": "Honest John — Volkswagen Golf (2004–2008) review, 'What to watch out for' (1.4 TSI timing chain/tensioner failures)",
+              "url": "https://honestjohn.co.uk/volkswagen/golf/2004"
+            }
+          },
+          {
+            "he": "מודול ABS/ESP (ATE Mk60) נוטה לכשל — נורות ABS/ESP דולקות. תיקון יקר; לבדוק בסריקה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Volkswagen Golf (2004–2008) review, 'What to watch out for' (ESP/ABS module failures)",
+              "url": "https://honestjohn.co.uk/volkswagen/golf/2004"
+            }
+          },
+          {
+            "he": "דווחו כשלי מדחס מיזוג, רעשי מסרק הגה וחלודה סביב קשתות הגלגלים הקדמיות. בדקו שהמזגן מקרר, האזינו להגה ובדקו את הקשתות.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Volkswagen Golf (2004–2008) review, 'What to watch out for' (A/C compressor, steering rack noise, front arch rust)",
+              "url": "https://honestjohn.co.uk/volkswagen/golf/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 FSI אוטומט",
+            "pt": "petrol",
+            "hp": 116,
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Volkswagen Golf fuel consumption (user-reported; Golf V 1.6 FSI 116hp AT 8.1 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-golf"
             }
           }
         ]

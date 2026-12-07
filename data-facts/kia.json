@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "sportage": {
       "NQ5": {
@@ -288,6 +288,64 @@
             }
           }
         ]
+      },
+      "KM": {
+        "issues": [
+          {
+            "he": "התראת שחיקת רפידות הבלמים לא תמיד פועלת, ורפידות שחוקות עלולות להרוס את הדיסקים. בדקו עובי רפידות ומצב דיסקים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Kia Sportage (2004–2010) review, 'What to watch out for' (brake pad wear chime)",
+              "url": "https://www.honestjohn.co.uk/kia/sportage/2004/"
+            }
+          },
+          {
+            "he": "בדגמי 2006 חיישני כריות האוויר עלולים להיכשל בגלל צמת חיווט מתוחה. ודאו שנורית כריות האוויר כבה אחרי ההתנעה.",
+            "level": "widely_reported",
+            "scope": "2006",
+            "source": {
+              "title": "Honest John — Kia Sportage (2004–2010) review, 'What to watch out for' (airbag sensors, tight wiring loom)",
+              "url": "https://www.honestjohn.co.uk/kia/sportage/2004/"
+            }
+          },
+          {
+            "he": "דווחו חלודה חמורה בסרן ובתת-המסגרת האחוריים (2.7 V6) ומקרה של גל הינע שהשתחרר בגרסת 4X4. בדקו מתחת לרכב והאזינו לרעידות.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Kia Sportage (2004–2010) review, 'What to watch out for' (rear axle/subframe rust, propshaft report)",
+              "url": "https://www.honestjohn.co.uk/kia/sportage/2004/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין ידני",
+            "pt": "petrol",
+            "hp": 141,
+            "cons": 9.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Kia Sportage fuel consumption (user-reported; 2.0 CVVT 141–142hp MT: 2004 10.7, 2007 9.8, 2008 9.7 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Kia-Sportage"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪558–790 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              558,
+              790
+            ],
+            "scope": "2.0 / 2.7 V6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Sportage full service, 2.0/2.7 model years 2004–2010: independent garage £130–184 (franchise £207–275); interval every 10,000 miles per Honest John Sportage 2004–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/sportage/full-service"
+            }
+          }
+        ]
       }
     },
     "picanto": {
@@ -451,6 +509,87 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the Kia importer) — 'Kia Picanto' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪178 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/"
+            }
+          }
+        ]
+      },
+      "SA": {
+        "issues": [
+          {
+            "he": "בורג גלגלת גל הארכובה עלול להשתחרר או להישבר (בעיקר 2004–2006), ודווח גם על גלגלת ההגה הכוח שנתלשת. רעש או חריקות מקדמת המנוע — לבדוק מיד.",
+            "level": "widely_reported",
+            "scope": "2004–2006",
+            "source": {
+              "title": "Honest John — Kia Picanto (2004–2011) review, 'What to watch out for' (crankshaft pulley bolt; PS belt pulley)",
+              "url": "https://honestjohn.co.uk/kia/picanto/2004"
+            }
+          },
+          {
+            "he": "דווח על קורוזיה באגן השמן ובמשאבת השמן עד כדי נעילת מנוע. בדקו מפלס שמן וחלודה באגן מתחת לרכב.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Kia Picanto (2004–2011) review, 'What to watch out for' (sump and oil pump corrosion)",
+              "url": "https://honestjohn.co.uk/kia/picanto/2004"
+            }
+          },
+          {
+            "he": "דווח על כשלי תיבה אוטומטית (קוד תקלה P0760). בנסיעת המבחן בדקו החלפות חלקות ובקשו סריקת תקלות.",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John — Kia Picanto (2004–2011) review, 'What to watch out for' (automatic transmission failure, P0760)",
+              "url": "https://honestjohn.co.uk/kia/picanto/2004"
+            }
+          },
+          {
+            "he": "שני המנועים (1.0/1.1) עם רצועת תזמון — בקשו הוכחה להחלפה במועד; קריעה גורמת נזק כבד למנוע.",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Kia Picanto (2004–2011) review (1.0 and 1.1 'belt cam' engines)",
+              "url": "https://honestjohn.co.uk/kia/picanto/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.1 אוטומט",
+            "pt": "petrol",
+            "cons": 7.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Kia Picanto fuel consumption (user-reported; 1.1 AT: 2004 7.0, 2007 7.5 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Kia-Picanto"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪520–593 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              520,
+              593
+            ],
+            "scope": "1.0 / 1.1",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Picanto full service, 1.0/1.1 model years 2004–2011: independent garage £121–138 (franchise £196–230); interval every 10,000 miles per Honest John Picanto 2004–2011 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/picanto/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים): כ-₪773–889",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 6,
+            "costIls": [
+              773,
+              889
+            ],
+            "scope": "1.0 / 1.1",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Picanto timing belt and water pump replacement, 1.0/1.1 2004–2011: independent £180–207 (franchise £265–304); interval 72 months / 60,000 miles as quoted by a Kia dealer in Honest John Ask HJ #70153; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/picanto/timing-belt-and-water-pump-replacement"
             }
           }
         ]

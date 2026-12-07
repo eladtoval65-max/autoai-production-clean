@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "corolla": {
       "E150": {
@@ -349,6 +349,75 @@
             }
           }
         ]
+      },
+      "E120": {
+        "issues": [
+          {
+            "he": "מנועי 1.4/1.6 VVT-i שיוצרו עד אמצע 2005 עלולים לצרוך שמן (עד ליטר לכ-1,000 ק״מ אחרי 60–70 אלף ק״מ) בגלל תכנון בוכנות וטבעות; טויוטה תיקנה בבוכנות וטבעות חדשות. בדקו מפלס שמן ועשן כחול, ושאלו אם בוצע התיקון.",
+            "level": "manufacturer",
+            "scope": "1.4/1.6 VVT-i, עד אמצע 2005",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review, 'What to watch out for' (VVT-i oil consumption; redesigned pistons/rings, cars built after ~July 2005 fixed)",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          },
+          {
+            "he": "במנוע 1.6 חלקים פנימיים בסעפת היניקה עלולים להשתחרר אחרי 3–4 שנים ואז יש להחליף את הסעפת. רעש נקישות מאזור הסעפת או ירידה בביצועים — לבדוק במוסך.",
+            "level": "widely_reported",
+            "scope": "1.6",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review, 'What to watch out for' (1.6 inlet manifold internals)",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          },
+          {
+            "he": "דווח על סדרת מנועי 1.6 משנת 2006 עם גבעולי שסתומים שלא הוקשו כראוי ונפגעים — תיקון יקר. ברכב 2006 בקשו היסטוריית טיפולים והאזינו לרעשי מנוע.",
+            "level": "widely_reported",
+            "scope": "1.6, 2006",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review, 'What to watch out for' (2006 batch 1.6 valve stems)",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          },
+          {
+            "he": "דווח על כיבוי מנוע פתאומי לסירוגין ב-1.4/1.6, ככל הנראה מתג ניתוק דלק תקול. בנסיעת המבחן שימו לב לגמגום או כיבוי בנסיעה.",
+            "level": "widely_reported",
+            "scope": "1.4/1.6",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review, 'What to watch out for' (intermittent cut-outs)",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 VVT-i אוטומט",
+            "pt": "petrol",
+            "cons": 8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Toyota Corolla fuel consumption (user-reported; 1.6 VVT-i AT, 2004 hatchback/wagon/sedan listings: 8.0 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/toyota-corolla"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון מוסך לפי ק״מ, קורולה 1.6 שנים 2003–2007, כולל מע״מ): ₪385 לטיפול קטן עד ₪850 לטיפול הגדול ביותר; פעם בשנה או כל 15,000 ק״מ",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              385,
+              850
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה: טבלת טיפולים 2003–2007 מנוע 1.6, ₪385–850 כולל מע״מ (מחירי 2021), פעם בשנה או 15,000 ק״מ; לא צוין אם מוסך יבואן",
+              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
+          }
+        ]
       }
     },
     "yaris": {
@@ -554,6 +623,63 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Toyota Yaris ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%99%D7%90%D7%A8%D7%99%D7%A1"
+            }
+          }
+        ]
+      },
+      "XP90": {
+        "issues": [
+          {
+            "he": "דווח על דליפות שמן מאטם מכסה שרשרת התזמון. בדקו סימני שמן בצד המנוע ומתחתיו.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Toyota Yaris (2006–2011) review, 'What to watch out for' (timing chain cover gasket oil leaks)",
+              "url": "https://honestjohn.co.uk/toyota/yaris/2006"
+            }
+          },
+          {
+            "he": "בתיבה הרובוטית (MMT) דווחו תקלות במפעיל ובמצמד. בנסיעת מבחן בדקו החלפות הילוך חלקות וזינוקים בלי קפיצות; תיבה אוטומטית רגילה לא נכללת.",
+            "level": "widely_reported",
+            "scope": "תיבה רובוטית MMT",
+            "source": {
+              "title": "Honest John — Toyota Yaris (2006–2011) review, 'What to watch out for' (MMT actuator and clutch failures)",
+              "url": "https://honestjohn.co.uk/toyota/yaris/2006"
+            }
+          },
+          {
+            "he": "ניקוזי מים סתומים עלולים להכניס מים למערכות החשמל. בדקו רטיבות בשטיחים ותקלות חשמל.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Toyota Yaris (2006–2011) review, 'What to watch out for' (blocked drains, water into electrics)",
+              "url": "https://honestjohn.co.uk/toyota/yaris/2006"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.3 VVT-i אוטומט",
+            "pt": "petrol",
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Toyota Yaris fuel consumption (user-reported; 1.3 VVT-i AT: 2005 6.6, 2009 5.8, 2011 5.7–5.8 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Yaris"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪533–687 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              533,
+              687
+            ],
+            "scope": "1.3 / 1.33",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Yaris full service, 1.3/1.33 model years 2007–2011: independent garage £124–160 (franchise £217–273); interval every 10,000 miles per Honest John Yaris 2006–2011 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/toyota/yaris/full-service?p=1"
             }
           }
         ]

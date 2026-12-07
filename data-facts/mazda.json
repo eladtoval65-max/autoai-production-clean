@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "mazda3": {
       "BL": {
@@ -338,6 +338,72 @@
             "source": {
               "title": "Auto Express (10.02.2023) — Used Mazda 3 Mk4 (2019–) review: services every 12 months/12,500 miles; the sixth service costs the most (£364 petrol) because of extra parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/mazda/3/359637/used-mazda-3-mk4-2019-date-review"
+            }
+          }
+        ]
+      },
+      "BK": {
+        "issues": [
+          {
+            "he": "שרשרת התזמון או המובילים הפלסטיים שלה עלולים להירעש. נקישות מתכתיות בהתנעה קרה — לבדוק לפני קנייה (המובילים זולים, השרשרת פחות).",
+            "level": "widely_reported",
+            "scope": "בנזין",
+            "source": {
+              "title": "CarAdvice — Used car review: Mazda3 2004–2009 (noisy timing chains / plastic guides)",
+              "url": "https://www.caradvice.com.au/news/used-car-review-mazda3-20042009-20121101-28nlf/"
+            }
+          },
+          {
+            "he": "חלונות חשמליים עלולים להפסיק לעבוד ללא סיבה נראית. בדקו את כל החלונות.",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarAdvice — Used car review: Mazda3 2004–2009 (power windows)",
+              "url": "https://www.caradvice.com.au/news/used-car-review-mazda3-20042009-20121101-28nlf/"
+            }
+          },
+          {
+            "he": "בתיבה האוטומטית: נקישות או החלפות הילוך קשות הן סימן רע. בדקו בנסיעת המבחן מעברים בין הילוכים כשהמנוע חם.",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "CarAdvice — Used car review: Mazda3 2004–2009 (automatic clunks / harsh shifts)",
+              "url": "https://www.caradvice.com.au/news/used-car-review-mazda3-20042009-20121101-28nlf/"
+            }
+          },
+          {
+            "he": "דווח על חלודה בקשתות הגלגלים האחוריות (בעיקר 2004–2005) ועל תקלות במערכת בקרת היציבות (DSC) ברכבים מעל 4 שנים. בדקו קשתות אחוריות ונורות אזהרה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mazda 3 (2004–2009) review, 'What to watch out for' (rear arch rust, DSC faults)",
+              "url": "https://honestjohn.co.uk/mazda/3/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 אוטומט",
+            "pt": "petrol",
+            "cons": 8.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Mazda 3 fuel consumption (user-reported; 1.6 AT: 2003 9.2, 2006 8.7 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mazda-3"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪563–722 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "costIls": [
+              563,
+              722
+            ],
+            "scope": "1.6 / 2.0",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mazda3 full service, 1.6/2.0 model years 2004–2009: independent garage £131–168 (franchise £229–277); interval every 12,500 miles per Honest John Mazda 3 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mazda/mazda3/full-service?p=1"
             }
           }
         ]

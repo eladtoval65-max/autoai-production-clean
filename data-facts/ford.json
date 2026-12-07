@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -200,6 +200,78 @@
             "source": {
               "title": "Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: coolant replaced every 10 years at £45; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/ford/focus/356795/used-ford-focus-mk4-2018-date-review"
+            }
+          }
+        ]
+      },
+      "Mk2 (C307)": {
+        "issues": [
+          {
+            "he": "במנועי 1.6 בנזין דווחו גמגום ורעידות בנסיעה עירונית בגלל חיישן MAF/MAP תקול, לעיתים בלי נורת אזהרה. בנסיעת המבחן נסעו לאט בעיר והרגישו רעידות.",
+            "level": "widely_reported",
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "Parkers — Ford Focus Mk2 (2005–2011) used buying guide (1.6 petrol misfire/judder, MAF/MAP sensor)",
+              "url": "https://www.parkers.co.uk/used-cars/ford-focus-mk2-buying-guide/"
+            }
+          },
+          {
+            "he": "תותבי זרועות המתלה האחוריות נשחקים ברכבים שנהגו בהם קשה. הקשיבו לנקישות מאחור ובדקו שחיקה לא אחידה בצמיגים האחוריים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Parkers — Ford Focus Mk2 (2005–2011) used buying guide (rear wishbone bushes)",
+              "url": "https://www.parkers.co.uk/used-cars/ford-focus-mk2-buying-guide/"
+            }
+          },
+          {
+            "he": "חיווט עדין לשמשה המחוממת ולמגב האחורי (בכבלים בדלת תא המטען) עלול להיקרע. בדקו שהחימום והמגב האחורי עובדים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Parkers — Ford Focus Mk2 (2005–2011) used buying guide (heated screen wiring, tailgate loom)",
+              "url": "https://www.parkers.co.uk/used-cars/ford-focus-mk2-buying-guide/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 אוטומט",
+            "pt": "petrol",
+            "cons": 8.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Ford Focus fuel consumption (user-reported; 1.6 AT: 2004–2005 9.1–9.4, 2008 8.6–8.7 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-focus"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחירון מוסך לפי ק״מ, פוקוס 1.6 שנים 2006–2011, כולל מע״מ): ₪380 לטיפול קטן עד ₪765 לטיפול גדול (בלי רצועת תזמון); פעם בשנה או כל 15,000 ק״מ",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              380,
+              765
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 18.01.2022 — המדריך לבעלי פורד פוקוס: טבלת טיפולים 2006–2011 מנוע 1.6, ₪380–765 לטיפול רגיל כולל מע״מ (מחירי 2022), פעם בשנה או 15,000 ק״מ; לא צוין אם מוסך יבואן",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
+            }
+          },
+          {
+            "he": "החלפת ערכת רצועת תזמון — בטיפול 120,000 ק״מ (הטיפול כולו ₪1,750; תוספת הרצועה כ-₪985 מעל טיפול גדול רגיל)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              985,
+              1750
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 18.01.2022 — פורד פוקוס 1.6 2006–2011: טיפול 120,000 ק״מ כולל ערכת רצועת תזמון ₪1,750; טיפול 180,000 עם אותם פריטים בלי רצועה ₪765 (ההפרש ≈ ₪985 מחושב); מחירי 2022 כולל מע״מ",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
           }
         ]
