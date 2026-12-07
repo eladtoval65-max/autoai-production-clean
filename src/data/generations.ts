@@ -66,6 +66,13 @@ export const MAKES: Make[] = [
     { id: "verso", make: "toyota", model: "Verso", he: "ורסו", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
       T("AR20", 2010, 2018, "1.6 / 1.8 Valvematic בנזין, 1.6 / 2.0 / 2.2 D-4D דיזל", "—", ["petrol", "diesel"], 7.6, 5, 2010, [C.history, C.inspect, "בגרסה האוטומטית (Multidrive S): " + C.cvt], "תיבת Multidrive S; מתיחת פנים 2012. הספקים לא אומתו"),
     ]},
+    { id: "corolla-verso", make: "toyota", model: "Corolla Verso", he: "קורולה ורסו", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("E120 Verso", 2001, 2004, "1.6 / 1.8 בנזין, 2.0 D-4D דיזל", "—", ["petrol", "diesel"], 8.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+      T("AR10", 2004, 2009, "1.6 / 1.8 בנזין, 2.2 D-4D דיזל", "—", ["petrol", "diesel"], 8.3, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "celica", make: "toyota", model: "Celica", he: "סליקה", body: "hatch", segment: "mass", price: null, status: "discontinued", gens: [
+      T("T230", 1999, 2006, "1.8 VVT-i בנזין", "—", ["petrol"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
     { id: "corolla", make: "toyota", model: "Corolla", he: "קורולה", body: "sedan", segment: "mass", price: [159990, 159990], status: "on_sale", gens: [
       T("E120", 2001, 2007, "1.4 / 1.6 בנזין, 1.4 D-4D דיזל", "97–110", ["petrol", "diesel"], 7.9, null, undefined, [C.history, C.inspect, "תיבה אוטומטית ישנה: לבדוק החלפות הילוך חלקות"], "הדור נמכר בין 2001 ל-2007. הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("E150", 2007, 2013, "1.6 בנזין, אוטומטית 4", "124–132", ["petrol"], 7.6, null, undefined, [C.history, C.inspect, "תיבה אוטומטית ישנה: לבדוק החלפות הילוך חלקות"], "הדור הושק ב-2007; נתוני 2007–2009 לא אומתו"),
@@ -112,11 +119,13 @@ export const MAKES: Make[] = [
       T("XV80", 2025, null, "2.5 היברידי", "230", ["hybrid"], 5.3, null, undefined, [C.toyHybrid, C.recalls]),
     ]},
     { id: "land-cruiser", make: "toyota", model: "Land Cruiser", he: "לנד קרוזר", body: "suv7", segment: "premium", price: [414990, 527990], status: "on_sale", gens: [
+      T("J100", 1998, 2007, "4.5 / 4.7 V8 בנזין, 4.2 דיזל", "—", ["petrol", "diesel"], 15.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("J120 (Prado)", 2002, 2009, "3.0 טורבו דיזל / 4.0 V6 בנזין", "164–245", ["diesel", "petrol"], 11.5, null, undefined, [C.history, C.inspect, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("J150 (Prado)", 2009, 2023, "3.0 / 2.8 טורבו דיזל", "173–204", ["diesel"], 10.5, null, undefined, [C.history, C.inspect, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"]),
       T("J250", 2024, null, "2.8 טורבו דיזל מיילד-היברידי / 2.4 טורבו היברידי", "204–326", ["diesel", "hybrid"], 10.4, null, undefined, [C.history, C.recalls, "שימוש בשטח: לבדוק תחתית, מתלים ומערכת 4X4"]),
     ]},
     { id: "hilux", make: "toyota", model: "Hilux", he: "היילקס", body: "pickup", segment: "mass", price: [309990, 359990], status: "on_sale", gens: [
+      T("N140/N170", 1997, 2005, "2.4 / 2.7 בנזין, 2.5 / 3.0 D-4D דיזל", "—", ["petrol", "diesel"], 10.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("AN10/AN20 (דור 7)", 2005, 2015, "2.5 / 3.0 טורבו דיזל", "144–171", ["diesel"], 10.0, null, undefined, [C.history, C.inspect, "רכב עבודה: לבדוק בלאי ארגז, וו גרירה ותחתית"]),
       T("AN120/AN130 (דור 8)", 2016, null, "2.4 / 2.8 טורבו דיזל", "150–204", ["diesel"], 9.9, null, undefined, [C.history, C.inspect, C.recalls, "רכב עבודה: לבדוק בלאי ארגז, וו גרירה ותחתית"]),
     ]},
@@ -343,6 +352,12 @@ export const MAKES: Make[] = [
     { id: "mazda5", make: "mazda", model: "Mazda5", he: "מאזדה 5", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
       T("CR", 2005, 2010, "1.8 / 2.0 בנזין, 2.0 דיזל", "—", ["petrol", "diesel"], 8.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("CW", 2010, 2015, "1.8 / 2.0 בנזין, 1.6 טורבו דיזל", "—", ["petrol", "diesel"], 8.3, null, undefined, [C.history, C.inspect, C.suspension], "דלתות אחוריות נגררות. הוסר מהשוק האירופי ב-2015. הספקים לא אומתו"),
+    ]},
+    { id: "premacy", make: "mazda", model: "Premacy", he: "פרמסי", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("CP", 1999, 2005, "1.8 / 2.0 בנזין", "—", ["petrol"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "tribute", make: "mazda", model: "Tribute", he: "טריביוט", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("EP", 2000, 2008, "2.0 / 3.0 בנזין", "—", ["petrol"], 11.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
     ]},
     { id: "mazda3", make: "mazda", model: "Mazda3", he: "מאזדה 3", body: "hatch", segment: "mass", price: [169900, 214900], status: "on_sale", gens: [
       T("BK", 2003, 2009, "1.6 / 2.0 בנזין", "105–150", ["petrol"], 8.6, null, undefined, [C.history, C.inspect, "חלודה בקשתות ובתחתית בדגמים ישנים"], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
@@ -679,6 +694,9 @@ export const MAKES: Make[] = [
       T("CW", 2006, 2012, "2.0 / 2.4 / 3.0 בנזין, 2.2 דיזל", "—", ["petrol", "diesel"], 9.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("GF/GG", 2013, 2021, "2.0 / 2.4 בנזין / פלאג-אין", "150–224", ["petrol", "phev"], 9.0, 5, 2012, [C.history, C.inspect, C.cvt, "בגרסת הפלאג-אין: " + C.phev]),
       T("GN", 2022, null, "1.5 טורבו / 2.4 פלאג-אין", "163–306", ["petrol", "phev"], 8.0, null, undefined, [C.history]),
+    ]},
+    { id: "grandis", make: "mitsubishi", model: "Grandis", he: "גרנדיס", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("NA", 2003, 2011, "2.4 בנזין", "—", ["petrol"], 10.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
     ]},
     { id: "asx", make: "mitsubishi", model: "ASX", he: "ASX", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
       T("GA", 2010, 2022, "1.6 / 2.0 בנזין", "117–150", ["petrol"], 8.2, 5, 2011, [C.history, C.inspect, C.cvt]),
@@ -1242,6 +1260,18 @@ export const MAKES: Make[] = [
       T("N16", 2000, 2006, "1.5 / 1.8 בנזין", "—", ["petrol"], 8.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
       T("N17", 2012, 2019, "1.5 בנזין / 1.2 בנזין", "—", ["petrol"], 7, null, undefined, [C.history, C.inspect, C.cvt], "תיבה אוטומטית 4 הילוכים או CVT לפי שוק; שנת סיום לפי ייצור בתאילנד (משתנה לפי שוק)"),
     ]},
+    { id: "primera", make: "nissan", model: "Primera", he: "פרימרה", body: "sedan", segment: "mass", price: null, status: "discontinued", gens: [
+      T("P12", 2002, 2008, "1.6 / 1.8 / 2.0 בנזין, 2.2 dCi דיזל", "—", ["petrol", "diesel"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "navara", make: "nissan", model: "Navara", he: "נאוורה", body: "pickup", segment: "mass", price: null, status: "discontinued", gens: [
+      T("D40", 2005, 2015, "2.5 dCi דיזל, 4.0 V6 בנזין", "—", ["petrol", "diesel"], 11.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "patrol", make: "nissan", model: "Patrol", he: "פטרול", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("Y61", 1997, 2013, "3.0 / 4.2 דיזל, 4.8 בנזין", "—", ["petrol", "diesel"], 15.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
+    { id: "pathfinder", make: "nissan", model: "Pathfinder", he: "פאת'פיינדר", body: "suv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("R51", 2005, 2012, "2.5 dCi דיזל, 4.0 V6 בנזין", "—", ["petrol", "diesel"], 12.5, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
+    ]},
   ]},
 
   { id: "ford", name: "Ford", he: "פורד", models: [
@@ -1413,6 +1443,9 @@ export const MAKES: Make[] = [
       T("GE", 2008, 2014, "1.2 / 1.5 בנזין, 1.3 היברידי (מ-2011)", "90–118", ["petrol", "hybrid"], 6.3, null, undefined, [C.history, C.inspect]),
       T("GK", 2015, 2020, "1.3 / 1.5 בנזין, 1.5 היברידי", "98–135", ["petrol", "hybrid"], 6.0, null, undefined, [C.history, C.inspect, "בגרסה עם CVT: " + C.cvt]),
       T("GR", 2020, null, "1.5 e:HEV היברידי", "109", ["hybrid"], 4.8, 5, 2020, [C.hyHybrid, C.history]),
+    ]},
+    { id: "stream", make: "honda", model: "Stream", he: "סטרים", body: "mpv", segment: "mass", price: null, status: "discontinued", gens: [
+      T("RN", 2001, 2006, "1.7 / 2.0 בנזין", "—", ["petrol"], 9.0, null, undefined, [C.history, C.inspect], "הספקים והמנועים הנמכרים בישראל לא אומתו"),
     ]},
     { id: "hr-v", make: "honda", model: "HR-V", he: "HR-V", body: "suv", segment: "mass", price: [184900, 199990], status: "on_sale", gens: [
       T("RU", 2015, 2021, "1.5 i-VTEC בנזין, 1.6 i-DTEC", "118–130", ["petrol", "diesel"], 7.0, 5, 2015, [C.history, C.inspect, C.cvt]),
