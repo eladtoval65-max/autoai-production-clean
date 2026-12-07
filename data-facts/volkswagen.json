@@ -747,6 +747,58 @@
             }
           }
         ]
+      },
+      "9N": {
+        "issues": [
+          {
+            "he": "דווחו כשלי תיבה אוטומטית. בנסיעת המבחן חפשו רעידות, החלפות קשות, היתקעות בהילוך ומכה בהורדת הילוך.",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Volkswagen Polo 2002–2009 used car review (automatic transmission failures)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "רצועת תזמון ומשאבת מים מוחלפות כל 6 שנים או 120,000 ק״מ — בקשו הוכחת החלפה; אם אין, תקצבו את העבודה מיד.",
+            "level": "manufacturer",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Volkswagen Polo 2002–2009 used car review (cambelt and water pump every six years or 120,000 km)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; כל 12 חודשים או 15,000 ק״מ. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              616,
+              616
+            ],
+            "scope": "1.4",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Volkswagen Polo 2002–2009 used review: VW recommends servicing the 1.4 every 12 months or 15,000 km, services cost $350 each (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל 6 שנים או 120,000 ק״מ: כ-₪2,112 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              2112,
+              2112
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Volkswagen Polo 2002–2009 used review: cambelt and water pump every six years or 120,000 km, around $1,200 (NZD); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+            }
+          }
+        ]
       }
     },
     "t-roc": {

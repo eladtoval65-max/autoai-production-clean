@@ -163,6 +163,77 @@
             }
           }
         ]
+      },
+      "CW": {
+        "issues": [
+          {
+            "he": "מנועי 4 צילינדרים של מיצובישי נוטים לפתח רעש ממערכת השסתומים עם הגיל — פחות בעייתי ברכב שטופל בקביעות. האזינו למנוע ובקשו היסטוריית טיפולים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Outlander 2006–2012 used car review (valve train noise)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          },
+          {
+            "he": "קפיצי המתלה האחוריים עלולים להישבר בשימוש כבד. בדקו שהרכב לא שקוע מאחור.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Outlander 2006–2012 used car review (rear springs breaking)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          },
+          {
+            "he": "בדקו חלודה בקורה התחתונה הקדמית, בתת-המסגרת האחורית ובתוך קשתות הגלגלים — תיקון יקר; עדיף לוותר על רכב עם בועות חלודה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Mitsubishi Outlander 2006–2012 used car review (underbody / wheel arch corrosion)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי בסוכנות (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; פעם בשנה או 15,000 ק״מ. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              616,
+              616
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: service every year or 15,000 km, standard service $350 at a Mitsubishi dealer (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 90,000 ק״מ: כ-₪440 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              440,
+              440
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: spark plugs every 90,000 km, $250 (NZD); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          },
+          {
+            "he": "בדיקת/טיפול בתיבת CVT — כל 105,000 ק״מ: כ-₪440 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 105000,
+            "costIls": [
+              440,
+              440
+            ],
+            "scope": "CVT",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: CVT check every 105,000 km, $250 (NZD); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+            }
+          }
+        ]
       }
     },
     "asx": {

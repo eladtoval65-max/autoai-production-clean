@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "qashqai": {
       "J11": {
@@ -661,6 +661,84 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Micra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%9E%D7%99%D7%A7%D7%A8%D7%94"
+            }
+          }
+        ]
+      },
+      "K12": {
+        "issues": [
+          {
+            "he": "שרשרת התזמון במנועי הבנזין נוטה להימתח אם השמן לא מוחלף בתדירות (מומלץ לפחות פעם בשנה). רעש שקשוק בהתנעה קרה הוא סימן אזהרה; בקשו היסטוריית החלפות שמן.",
+            "level": "widely_reported",
+            "scope": "בנזין",
+            "source": {
+              "title": "Honest John — Nissan Micra (2003–2010) review, 'What to watch out for' (timing chain stretch with infrequent oil changes)",
+              "url": "https://honestjohn.co.uk/nissan/micra/2003"
+            }
+          },
+          {
+            "he": "תקלות בחיישן גל הארכובה גרמו לריצה לא חלקה או לאי-התנעה; ניסאן הוציאה הודעת שירות (TSB) באוגוסט 2007. התניעו כמה פעמים ובדקו שהמנוע עובד חלק.",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Nissan Micra (2003–2010) review, 'What to watch out for' (crankshaft sensor malfunctions, TSB August 2007)",
+              "url": "https://honestjohn.co.uk/nissan/micra/2003"
+            }
+          },
+          {
+            "he": "חיישן זרימת האוויר המשולב בגוף המצערת נכשל (החלפת גוף מצערת יקרה) ודווח על כיבוי מנוע במהירות נמוכה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Nissan Micra (2003–2010) review, 'What to watch out for' (MAF sensor in throttle body, stalling)",
+              "url": "https://honestjohn.co.uk/nissan/micra/2003"
+            }
+          },
+          {
+            "he": "מודול ABS/ESP נכשל מגיל 3–4 שנים. ודאו שנורות ה-ABS כבות אחרי ההתנעה; מומלץ להחליף נוזל בלמים כל שנתיים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Nissan Micra (2003–2010) review, 'What to watch out for' (ABS/ESP module failures)",
+              "url": "https://honestjohn.co.uk/nissan/micra/2003"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 אוטומט",
+            "pt": "petrol",
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Nissan Micra fuel consumption (user-reported; 1.4 AT: 2005 7.8, 2008 8.2–8.4 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Nissan-Micra"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪511–610 לטיפול. בגלל שרשרת התזמון כדאי להחליף שמן לפחות פעם בשנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              511,
+              610
+            ],
+            "scope": "1.2 / 1.4",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Nissan Micra full service, 1.2/1.4 model years 2003–2010: independent garage £119–142 (franchise £203–236); interval 12,500 miles and oil at least every 12 months per Honest John Micra 2003–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/nissan/micra/full-service?p=1"
+            }
+          },
+          {
+            "he": "תקלת מודול ABS/ESP — החלפה כ-₪1,718–12,888 (מחיר בריטי מומר, לייחוס)",
+            "kind": "risk",
+            "costIls": [
+              1718,
+              12888
+            ],
+            "source": {
+              "title": "Honest John — Nissan Micra (2003–2010) review: ABS/ESP module failures from 3–4 years, replacement about £400 to £3,000; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
+              "url": "https://honestjohn.co.uk/nissan/micra/2003"
             }
           }
         ]

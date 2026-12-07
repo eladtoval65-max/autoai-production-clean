@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -238,6 +238,36 @@
             "source": {
               "title": "auto.co.il (05.12.2022) — SEAT Ibiza 2008–2017 used-car guide: maintenance and gearbox costs (Israeli garage prices)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135645/"
+            }
+          }
+        ]
+      },
+      "6L": {
+        "issues": [
+          {
+            "he": "גלגלות פלסטיק של רצועת התזמון במנועי 1.4/1.6 16V נכשלות. יש להחליף רצועה, מותחנים וגלגלות כל 4 שנים — בקשו הוכחה.",
+            "level": "widely_reported",
+            "scope": "1.4/1.6 16V",
+            "source": {
+              "title": "Honest John — SEAT Ibiza (2002–2009) review, 'What to watch out for' (plastic timing belt pulleys failing; change every 4 years)",
+              "url": "https://honestjohn.co.uk/seat/ibiza/2002"
+            }
+          },
+          {
+            "he": "במנוע 1.2 תלת-צילינדרי דווחו תקלות חוזרות בשסתום EGR ושרשראות תזמון שנקרעות. רעש שקשוק או גמגום — לבדוק במוסך.",
+            "level": "widely_reported",
+            "scope": "1.2",
+            "source": {
+              "title": "Honest John — SEAT Ibiza (2002–2009) review, 'What to watch out for' (1.2 EGR valves, timing chains snapping)",
+              "url": "https://honestjohn.co.uk/seat/ibiza/2002"
+            }
+          },
+          {
+            "he": "סלילי הצתה מייצור 2002 נכשלו עם הגיל. גמגום או נורת מנוע מהבהבת — סימן לסליל תקול.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — SEAT Ibiza (2002–2009) review, 'What to watch out for' (ignition coil failures)",
+              "url": "https://honestjohn.co.uk/seat/ibiza/2002"
             }
           }
         ]

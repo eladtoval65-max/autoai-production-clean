@@ -2013,6 +2013,68 @@
             }
           }
         ]
+      },
+      "XW20": {
+        "issues": [
+          {
+            "he": "מצבר העזר 12V עלול להתרוקן לגמרי ואז הרכב לא מתניע (המערכת ההיברידית לא נדלקת). בדקו את גיל מצבר ה-12V.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Toyota Prius (2004–2009) review, 'What to watch out for' (12V auxiliary battery goes flat)",
+              "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
+            }
+          },
+          {
+            "he": "טויוטה החליפה משאבת מים במסגרת קריאת שירות וולונטרית (TSB). בדקו אם בוצעה.",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Toyota Prius (2004–2009) review, 'What to watch out for' (voluntary TSB recall to replace water pump)",
+              "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית מחזיקה בדרך כלל לאורך שנים, אך ברכב בן 15+ שנים יש סיכוי להחלפה. בקשו בדיקת סוללה במוסך היברידי לפני קנייה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Toyota Prius (2004–2009) review, 'What to watch out for' (hybrid battery failure reports at 60,000 miles and 10 years)",
+              "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
+            }
+          },
+          {
+            "he": "דווחו גניבות ממיר קטליטי מפריוס דור 2. בדקו שהממיר במקומו ושהרכב לא רועש מהפליטה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Toyota Prius (2004–2009) review, 'What to watch out for' (catalytic converter thefts)",
+              "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.5 היברידי",
+            "pt": "hybrid",
+            "cons": 5.2,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Toyota Prius (2003–2009) 1.5 VVT-i: 54.1 mpg (UK) average = 5.2 l/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/toyota/prius-2003"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "החלפת סוללת הנעה היברידית — כ-₪6,014–10,310 (הצעות מחיר בבריטניה מומרות לשקלים, לייחוס)",
+            "kind": "risk",
+            "costIls": [
+              6014,
+              10310
+            ],
+            "source": {
+              "title": "Honest John — Toyota Prius (2004–2009) review: hybrid battery replacement quoted £1,400 by a Toyota dealer (2014), £1,250+VAT and £2,000+VAT (2018); FOREIGN prices converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
+              "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
+            }
+          }
+        ]
       }
     },
     "hilux": {

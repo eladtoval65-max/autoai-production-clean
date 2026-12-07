@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -533,6 +533,78 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+            }
+          }
+        ]
+      },
+      "Astra H": {
+        "issues": [
+          {
+            "he": "רעידות מצמד (ג׳אדר) נפוצות ב-1.6/1.8 ידניים, ייתכן מגלגל תנופה כפול; החלקים שונו באמצע 2007. בדקו זינוק בהילוך ראשון ורוורס.",
+            "level": "widely_reported",
+            "scope": "1.6/1.8 ידני",
+            "source": {
+              "title": "Honest John — Vauxhall Astra (2004–2009) review, 'What to watch out for' (clutch judder, DMF; parts changed mid-2007)",
+              "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
+            }
+          },
+          {
+            "he": "בתיבה הרובוטית Easytronic הכשלים מתרבים עם הגיל. בדקו החלפות הילוך חלקות וזינוק בלי קפיצות.",
+            "level": "widely_reported",
+            "scope": "Easytronic",
+            "source": {
+              "title": "Honest John — Vauxhall Astra (2004–2009) review, 'What to watch out for' (Easytronic failures)",
+              "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
+            }
+          },
+          {
+            "he": "באוטומט: חיבורי מחליף החום במיכל הרדיאטור עלולים לדלוף ולהכניס נוזל קירור לשמן התיבה — נזק יקר מאוד. בדקו את צבע שמן התיבה ומפלס נוזל הקירור.",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John — Vauxhall Astra (2004–2009) review, 'What to watch out for' (radiator heat exchanger joints, coolant into ATF, £4,000)",
+              "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 ידני/אוטומט",
+            "pt": "petrol",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — Real Opel Astra fuel consumption (user-reported; 1.6 105/115hp 2004–2007 MT and AT: 7.3–7.7 l/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-astra"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪606–1,018 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "costIls": [
+              606,
+              1018
+            ],
+            "scope": "1.6 / 1.8",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Vauxhall Astra full service, 1.6/1.8 model years 2004–2008: independent garage £141–237 (franchise £223–338); interval every 20,000 miles per Honest John Astra 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/astra/full-service?p=2"
+            }
+          },
+          {
+            "he": "דליפת מחליף חום לתיבה האוטומטית — החלפת תיבה כ-₪17,184 (מחיר בריטי מומר, לייחוס)",
+            "kind": "risk",
+            "costIls": [
+              17184,
+              17184
+            ],
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John — Vauxhall Astra (2004–2009) review: coolant into transmission via radiator heat-exchanger joints, £4,000 replacement; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
+              "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
             }
           }
         ]
