@@ -660,6 +660,68 @@
             "scope": "1.2 TSI / 1.8 TSI, 2010–2012"
           }
         ]
+      },
+      "1M": {
+        "issues": [
+          {
+            "he": "מנוע 1.4: אוורור בית הארכובה ניזוק בקור — הותקן אוורור מחומם במבצע שירות; לכל מנועי הבנזין צריכת שמן גבוהה יחסית",
+            "level": "manufacturer",
+            "scope": "1.4",
+            "source": {
+              "title": "Gebrauchtwagenberater — Seat Leon I 1M 1999–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/seat-leon-mk1-probleme/"
+            }
+          },
+          {
+            "he": "תיבה ידנית 02K: מסמרת חלשה עלולה להיקרע ולגרום לנזק לתיבה — 1.4/1.6 ישנים ו-1.9 SDI עד יולי 2001",
+            "level": "widely_reported",
+            "scope": "עד 07/2001",
+            "source": {
+              "title": "Gebrauchtwagenberater — Seat Leon I 1M: Getriebe 02K Niete",
+              "url": "https://gebrauchtwagenberater.de/seat-leon-mk1-probleme/"
+            }
+          },
+          {
+            "he": "חלונות נופלים — תקלה נפוצה מאוד; גם מיקרו-מתגים בדלתות (אזעקה/תאורה), מד זרימת אוויר ומחשב מנוע — לבדוק כל חלון",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Seat Leon I 1M 1999–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/seat-leon-mk1-probleme/"
+            }
+          },
+          {
+            "he": "1.8 טורבו: סלילי הצתה פגומים בשנים 2001–2003 — לבדוק גמגום",
+            "level": "widely_reported",
+            "scope": "1.8T, 2001–2003",
+            "source": {
+              "title": "Gebrauchtwagenberater — Seat Leon I 1M 1999–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/seat-leon-mk1-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 16V בנזין",
+            "pt": "petrol",
+            "hp": 105,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Seat Leon I fuel consumption, 1.6 16V 105 HP manual 7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/seat-leon"
+            }
+          },
+          {
+            "name": "1.4 16V בנזין",
+            "pt": "petrol",
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Seat Leon I fuel consumption, 1.4 16V manual 7.6–7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/seat-leon"
+            }
+          }
+        ]
       }
     },
     "ateca": {

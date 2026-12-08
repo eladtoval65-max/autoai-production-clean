@@ -291,6 +291,91 @@
             }
           }
         ]
+      },
+      "Corsa C": {
+        "issues": [
+          {
+            "he": "שרשרת תזמון: מותחן פגום מאפשר מתיחה שעלולה לגרום לנזק כבד למנוע (בכל מנועי הבנזין חוץ מ-1.4 16V ו-1.8 16V; פחות נפוץ מ-2003) — להקשיב לשקשוק בהתנעה קרה",
+            "level": "widely_reported",
+            "scope": "1.0 / 1.2 בנזין",
+            "source": {
+              "title": "Gebrauchtwagenberater — Opel Corsa C 2000–2006 Probleme und Krankheiten",
+              "url": "https://gebrauchtwagenberater.de/opel-corsa-c-probleme/"
+            }
+          },
+          {
+            "he": "מתג לחץ שמן עלול לדלוף ולהעביר שמן דרך החיווט אל מחשב המנוע — לבדוק שמן סביב המתג ובמחברים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Opel Corsa C 2000–2006 Probleme und Krankheiten",
+              "url": "https://gebrauchtwagenberater.de/opel-corsa-c-probleme/"
+            }
+          },
+          {
+            "he": "תיבה רובוטית Easytronic: איבוד הנעה ודמימת מנוע בעמידה — מופיעה בסטטיסטיקת התקלות של ADAC; בידנית עד 2005 הילוכים 1/2/אחורי נכנסים בקושי",
+            "level": "widely_reported",
+            "scope": "Easytronic / ידנית עד 2005",
+            "source": {
+              "title": "Gebrauchtwagenberater — Opel Corsa C: Getriebe (Easytronic, Schaltgestänge)",
+              "url": "https://gebrauchtwagenberater.de/opel-corsa-c-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מתז מים מחומם פגום עלול לגרום לשריפה ברכב — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 2004–2006",
+            "source": {
+              "title": "Gebrauchtwagenberater — Opel Corsa C: Rückruf beheizbare Waschwasserdüse (KBA)",
+              "url": "https://gebrauchtwagenberater.de/opel-corsa-c-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: סדקים זעירים בבית המצבר עלולים לדלוף חומצה ולפגוע בחיווט המנוע — לוודא ביצוע",
+            "level": "recall",
+            "scope": "שנתונים 2001–2002",
+            "source": {
+              "title": "Gebrauchtwagenberater — Opel Corsa C: Rückruf Batteriegehäuse",
+              "url": "https://gebrauchtwagenberater.de/opel-corsa-c-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.2 16V בנזין",
+            "pt": "petrol",
+            "cons": 6.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Corsa C fuel consumption, 1.2-16V 2000–2006 user rows 6.4–7.0 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-corsa"
+            }
+          },
+          {
+            "name": "1.4 16V בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Corsa C fuel consumption, 1.4-16V automatic 7.2–8.5 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-corsa"
+            }
+          },
+          {
+            "name": "1.4 16V בנזין ידנית",
+            "pt": "petrol",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Corsa C fuel consumption, 1.4-16V manual 6.7–7.1 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-corsa"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2000,
+          "url": "https://cdn.euroncap.com/media/9796/euroncap_opel_corsa_2000_3stars.pdf"
+        }
       }
     },
     "astra": {
@@ -608,6 +693,82 @@
             }
           }
         ]
+      },
+      "Astra G": {
+        "issues": [
+          {
+            "he": "חלודה — הבעיה העיקרית: בעיקר קשתות הגלגלים האחוריות ותת-המסגרת של הסרן הקדמי; לבדוק מתחת לרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Opel Astra G (1998–2006): Rost",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
+            }
+          },
+          {
+            "he": "מנועי 1.8 16V נוטים לצריכת שמן מוגברת בקילומטראז׳ גבוה — לבדוק מפלס שמן",
+            "level": "widely_reported",
+            "scope": "1.8 16V",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Opel Astra G (1998–2006): Ölverbrauch 1.8 16V",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
+            }
+          },
+          {
+            "he": "ריקול 2008: ממברנה של חיישן לחץ השמן עלולה להיסדק ולגרום לדליפה ולחיווי שגוי — לוודא ביצוע",
+            "level": "recall",
+            "scope": "מנוע 1.6 (XEP)",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Opel Astra G: Rückruf 4/2008 Öldruckgeber 1.6 XEP",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
+            }
+          },
+          {
+            "he": "בסטטיסטיקת התקלות של ADAC: מתנע, צינורות קירור/חימום ומתג התנעה בשנתונים שונים — לבדוק התנעה ונזילות",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Opel Astra G: Pannenschwerpunkte",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 16V בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 100,
+            "cons": 8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Astra G fuel consumption, 1.6i-16V 100 HP automatic 8.0–8.8 L/100km (hatch 8.0)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-astra"
+            }
+          },
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Astra G fuel consumption, 1.6 manual hatch 7.3–7.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-astra"
+            }
+          },
+          {
+            "name": "1.8 16V בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Astra G fuel consumption, 1.8i-16V automatic 8.7–9.1 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/opel-astra"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 1999,
+          "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
+        }
       }
     },
     "grandland": {

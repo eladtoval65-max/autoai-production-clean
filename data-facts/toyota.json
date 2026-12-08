@@ -683,6 +683,66 @@
             }
           }
         ]
+      },
+      "XP10": {
+        "issues": [
+          {
+            "he": "מנועי 1.0/1.3 VVT-i מתחילים עם השנים לצרוך שמן, ודליפות שמן באטם גל הארכובה — לבדוק מפלס שמן וכתמים מתחת לרכב",
+            "level": "widely_reported",
+            "scope": "1.0 / 1.3 VVT-i",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota Yaris I XP1 1998–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/toyota-yaris-xp1-probleme/"
+            }
+          },
+          {
+            "he": "חלודה בדלת תא המטען ובספים, ופנסים אחוריים שדולפים מים לתא המטען — לבדוק רטיבות מתחת לשטיח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota Yaris I XP1 1998–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/toyota-yaris-xp1-probleme/"
+            }
+          },
+          {
+            "he": "תיבה רובוטית MMT: בלאי מצמד מהיר — עדיף ידנית; גם מיסבי גלגלים ואלטרנטור נוטים להתבלות",
+            "level": "widely_reported",
+            "scope": "MMT",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota Yaris I XP1 1998–2006 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/toyota-yaris-xp1-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מחולל הגז של כרית האוויר של הנוסע עלול להיפתח בלי שליטה — לוודא ביצוע",
+            "level": "recall",
+            "scope": "שנתונים 2000–2004",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota Yaris I XP1: Rückruf Beifahrerairbag (KBA)",
+              "url": "https://gebrauchtwagenberater.de/toyota-yaris-xp1-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: נעילת משענות הראש עלולה להשתחרר בתאונה — לוודא ביצוע",
+            "level": "recall",
+            "scope": "שנתונים 2005–2006",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota Yaris I XP1: Rückruf Kopfstützenverriegelung (KBA)",
+              "url": "https://gebrauchtwagenberater.de/toyota-yaris-xp1-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.0 / 1.3 בנזין VVT-i",
+            "pt": "petrol",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 1999 Toyota Yaris: 31.86 mpg (US) average from 18 vehicles / 1,578 fuel-ups ≈ 7.4 L/100km (engines mixed)",
+              "url": "https://fuelly.com/car/toyota/yaris/1999"
+            }
+          }
+        ]
       }
     },
     "yaris-cross": {
@@ -1169,6 +1229,78 @@
             "source": {
               "title": "auto.co.il (29.07.2026) — RAV4 (new 6th gen, launched in Israel 13.05.2026) vs Sportage vs Tucson cost comparison at 15,000 km/yr, figures requested from the importers: RAV4 manufacturer-schedule services ₪1,110 (1 yr), ₪3,728 (3 yrs), ₪7,618 (5 yrs); ₪ per visit = 1-year cost and 5-year total ÷ 5 (2026 prices)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/rav4-sportage-tucson-hybrid/"
+            }
+          }
+        ]
+      },
+      "XA20": {
+        "issues": [
+          {
+            "he": "מנוע 2.0 VVT-i (1AZ-FE): אטם ראש מנוע פגום, בעיקר בדגמים הוותיקים (150 כ״ס) — לבדוק אובדן נוזל קירור ועשן לבן; החלפה מוקדמת חוסכת נזק למנוע",
+            "level": "widely_reported",
+            "scope": "2.0 VVT-i",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota RAV4 bekannte Probleme (RAV4 II XA20 2000–2006)",
+              "url": "https://gebrauchtwagenberater.de/toyota-rav4-bekannte-probleme-krankheiten-benziner-diesel-hybrid/"
+            }
+          },
+          {
+            "he": "מנוע 1.8 (1ZZ-FE): צריכת שמן גבוהה נפוצה — לבדוק מפלס שמן ועשן כחול",
+            "level": "widely_reported",
+            "scope": "1.8 VVT-i",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota RAV4 bekannte Probleme (RAV4 II XA20)",
+              "url": "https://gebrauchtwagenberater.de/toyota-rav4-bekannte-probleme-krankheiten-benziner-diesel-hybrid/"
+            }
+          },
+          {
+            "he": "מיכל פחם פעיל (EVAP) עלול להיכשל — גמגום מנוע וריח דלק; לבדוק בנסיעת מבחן",
+            "level": "widely_reported",
+            "scope": "1.8 / 2.0 בנזין",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota RAV4 bekannte Probleme (RAV4 II XA20)",
+              "url": "https://gebrauchtwagenberater.de/toyota-rav4-bekannte-probleme-krankheiten-benziner-diesel-hybrid/"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית 4 הילוכים 2001–2003: יחידת בקרה פגומה גרמה להחלפות הילוכים גרועות — טופל במבצע שירות; לוודא שבוצע ולבדוק החלפות חלקות",
+            "level": "manufacturer",
+            "scope": "אוטומטית, 2001–2003",
+            "source": {
+              "title": "Gebrauchtwagenberater — Toyota RAV4 II: Serviceaktion Automatikgetriebe-Steuergerät 2001–2003",
+              "url": "https://gebrauchtwagenberater.de/toyota-rav4-bekannte-probleme-krankheiten-benziner-diesel-hybrid/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין 4X4 אוטומטית",
+            "pt": "petrol",
+            "cons": 10.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota RAV4 II fuel consumption, 2.0 VVT-i 4WD automatic 10.1–10.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/toyota-rav4"
+            }
+          },
+          {
+            "name": "2.0 בנזין 4X4 ידנית",
+            "pt": "petrol",
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota RAV4 II fuel consumption, 2.0 VVT-i 4WD manual 9.4–9.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/toyota-rav4"
+            }
+          },
+          {
+            "name": "1.8 בנזין 4X2 ידנית",
+            "pt": "petrol",
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota RAV4 II fuel consumption, 1.8 VVT-i 2WD manual 7.4–7.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/toyota-rav4"
             }
           }
         ]
@@ -3386,6 +3518,74 @@
             }
           }
         ]
+      }
+    },
+    "corolla-verso": {
+      "AR10": {
+        "issues": [
+          {
+            "he": "מנועי 1.6/1.8 VVT-i עלולים להתחיל לצרוך עד ליטר שמן לכ-1,000 ק״מ אחרי כ-65 אלף ק״מ — לבדוק מפלס שמן ועשן כחול",
+            "level": "widely_reported",
+            "scope": "1.6 / 1.8 VVT-i",
+            "source": {
+              "title": "HonestJohn — Toyota Corolla Verso (2004–2009) review: what to watch out for",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla-verso"
+            }
+          },
+          {
+            "he": "תיבה רובוטית MMT: תקלה באקטואטור עלולה להשאיר את הרכב בלי הילוכים; טויוטה הרחיבה אחריות. עדיף ידנית או אוטומטית רגילה — לבדוק זינוק וחילופי הילוכים",
+            "level": "manufacturer",
+            "scope": "1.8 MMT",
+            "source": {
+              "title": "HonestJohn — Toyota Corolla Verso (2004–2009) review: MMT actuator, extended warranty",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla-verso"
+            }
+          },
+          {
+            "he": "ריקול 2006: כריות האוויר של הנוסע עלולות להיפתח בכיבוי הרכב — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 2004–2006",
+            "source": {
+              "title": "HonestJohn — Toyota Corolla Verso (2004–2009): 2006 passenger airbag recall",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla-verso"
+            }
+          },
+          {
+            "he": "במזג אוויר חם דלק מקציף סוגר דש פלסטיק בצינור המילוי והמשאבה בתחנה נעצרת שוב ושוב — תיקון פשוט (הסרת הדש)",
+            "level": "widely_reported",
+            "source": {
+              "title": "HonestJohn — Toyota Corolla Verso (2004–2009): fuel filler flap",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla-verso"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין VVT-i אוטומטית",
+            "pt": "petrol",
+            "cons": 8.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota Corolla Verso (2004) fuel consumption: 1.8 VVT-i automatic 8.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Corolla-Verso"
+            }
+          },
+          {
+            "name": "1.6 בנזין VVT-i ידנית",
+            "pt": "petrol",
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota Corolla Verso (2004) fuel consumption: 1.6 VVT-i manual 7.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Corolla-Verso"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10068/euroncap_toyota_corolla_verso_2004_5stars.pdf"
+        }
       }
     }
   }

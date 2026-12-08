@@ -1315,6 +1315,82 @@
             }
           }
         ]
+      },
+      "ED": {
+        "issues": [
+          {
+            "he": "שרשרת תזמון במנועי 1.4/1.6 CVVT בשנתוני 2009–2010 מופיעה בסטטיסטיקת התקלות של ADAC — להקשיב לרעש שקשוק בהנעה קרה ולשאול על החלפה",
+            "level": "widely_reported",
+            "scope": "1.4 / 1.6 CVVT, 2009–2010",
+            "source": {
+              "title": "Gebrauchtwagenberater — Kia Ceed I ED 2006–2013 Probleme und Schwachstellen (citing ADAC Pannenstatistik)",
+              "url": "https://gebrauchtwagenberater.de/kia-ceed-ed-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: רצועות האחיזה של מיכל הדלק עלולות להחליד, והמיכל עלול לרדת — לוודא לפי מספר שלדה שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "עד שנתון 2010",
+            "source": {
+              "title": "Gebrauchtwagenberater — Kia Ceed I ED: Rückruf Tankhaltebänder (KBA)",
+              "url": "https://gebrauchtwagenberater.de/kia-ceed-ed-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: בגרסאות עם ESP מעגל הבלמים הראשי עלול לכשול — לוודא ביצוע הקריאה אצל היבואן",
+            "level": "recall",
+            "scope": "שנתונים 2008–2009 עם ESP",
+            "source": {
+              "title": "Gebrauchtwagenberater — Kia Ceed I ED: Rückruf ESP / Bremskreis (KBA)",
+              "url": "https://gebrauchtwagenberater.de/kia-ceed-ed-probleme/"
+            }
+          },
+          {
+            "he": "חלודה בעיקר במסגרות הדלתות, בעיקר לפני מתיחת הפנים (סוף 2009) — לבדוק מתחת לגומיות הדלתות",
+            "level": "widely_reported",
+            "scope": "עד 2009",
+            "source": {
+              "title": "Gebrauchtwagenberater — Kia Ceed I ED 2006–2013 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/kia-ceed-ed-probleme/"
+            }
+          },
+          {
+            "he": "בתיבה ידנית המצמד לא מחזיק הרבה — לבדוק החלקה בהילוכים גבוהים; בבדיקות רישוי נפוצים גומיות סרן קרועות ומוטות היגוי פגומים",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Gebrauchtwagenberater — Kia Ceed I ED 2006–2013 Probleme und Schwachstellen (TÜV)",
+              "url": "https://gebrauchtwagenberater.de/kia-ceed-ed-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין CVVT",
+            "pt": "petrol",
+            "hp": 126,
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "HonestJohn Real MPG — Kia Cee'd (2007–2010) 1.6: 37.2 mpg (UK) real-world average ≈ 7.6 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/kia/ceed-2007/16"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2007,
+          "url": "https://www.fleetnews.co.uk/news/2007/8/29/fiat-kia-and-peugeot-win-five-stars-in-crash-tests/25530/"
+        },
+        "launchPrice": {
+          "ils": 111000,
+          "year": 2008,
+          "note": "1.6 אוטומטית 126 כ״ס, גימור בסיס (גימור מאובזר: +5,000)",
+          "source": {
+            "title": "וואלה רכב (05.08.2008) — קיה סיד בישראל: 111,000 ש״ח",
+            "url": "https://cars.walla.co.il/item/1324857"
+          }
+        }
       }
     },
     "stonic": {

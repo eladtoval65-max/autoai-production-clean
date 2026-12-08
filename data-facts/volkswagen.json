@@ -504,6 +504,93 @@
             }
           }
         ]
+      },
+      "Mk4": {
+        "issues": [
+          {
+            "he": "מנוע 1.4 עד 2002: אוורור בית הארכובה עלול לקפוא ולגרום לנזק — היה מבצע שירות (ינואר 2003) להתקנת אוורור מחומם; ב-1.4 וב-2.0 גם צריכת שמן",
+            "level": "manufacturer",
+            "scope": "1.4 עד 2002",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Golf IV 1J Schwachstellen Kaufberatung",
+              "url": "https://gebrauchtwagenberater.de/vw-golf-iv-1j-schwachstellen-kaufberatung/"
+            }
+          },
+          {
+            "he": "מסמרת חלשה מדי בתיבת ההילוכים עלולה להיקרע ולגרום לנזק לתיבה — בעיקר 1.4/1.6 בנזין ו-1.9 SDI עד יולי 2001; להקשיב לרעשים מהתיבה",
+            "level": "widely_reported",
+            "scope": "1.4 / 1.6 / 1.9 SDI עד 07/2001",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Golf IV 1J Schwachstellen Kaufberatung",
+              "url": "https://gebrauchtwagenberater.de/vw-golf-iv-1j-schwachstellen-kaufberatung/"
+            }
+          },
+          {
+            "he": "1.8 טורבו (כ-2001 עד תחילת 2003): סלילי הצתה פגומים — לבדוק גמגום מנוע",
+            "level": "widely_reported",
+            "scope": "1.8T",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Golf IV 1J Schwachstellen Kaufberatung",
+              "url": "https://gebrauchtwagenberater.de/vw-golf-iv-1j-schwachstellen-kaufberatung/"
+            }
+          },
+          {
+            "he": "מנגנוני חלונות: חלון לא נפתח/נסגר או נופל מעצמו; מיקרו-מתגים בדלתות גורמים לאזעקה ולתאורה פנימית תקולה — לבדוק כל חלון ודלת",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Golf IV 1J Schwachstellen Kaufberatung",
+              "url": "https://gebrauchtwagenberater.de/vw-golf-iv-1j-schwachstellen-kaufberatung/"
+            }
+          },
+          {
+            "he": "ריקול: מחולל הגז של כרית האוויר של הנהג עלול להתפוצץ ולפזר רסיסים — לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "שנתונים 2001–2002",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Golf IV 1J: Rückruf Fahrerairbag (KBA)",
+              "url": "https://gebrauchtwagenberater.de/vw-golf-iv-1j-schwachstellen-kaufberatung/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 101,
+            "cons": 9.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Golf IV fuel consumption, 1.6 100/101 HP automatic ≈9.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-golf"
+            }
+          },
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 101,
+            "cons": 8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Golf IV fuel consumption, 1.6 100/101 HP manual ≈8.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-golf"
+            }
+          },
+          {
+            "name": "1.4 16V בנזין",
+            "pt": "petrol",
+            "cons": 7.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Golf IV fuel consumption, 1.4 16V manual ≈7.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-golf"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 1998,
+          "url": "https://cdn.euroncap.com/media/9743/euroncap_vw_golf_1998_4stars.pdf"
+        }
       }
     },
     "polo": {
@@ -1515,6 +1602,106 @@
             }
           }
         ]
+      },
+      "B6": {
+        "issues": [
+          {
+            "he": "מנועי TSI (בעיקר 1.4, פחות 1.8/2.0): מתיחת שרשרת תזמון וצריכת שמן גבוהה (ליטר לכ-1,000 ק״מ אינו חריג) — לבדוק מפלס ולהקשיב לשקשוק בהתנעה קרה",
+            "level": "widely_reported",
+            "scope": "1.4 / 1.8 / 2.0 TSI",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Passat B6 2005–2010 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/vw-passat-b6-probleme/"
+            }
+          },
+          {
+            "he": "תיבת DSG 7 (DQ200): טלטולים בזינוק, החלפות גסות עד נזק לתיבה ובלאי מצמדים מהיר בעיר; מבצע שירות להחלפת השמן הסינתטי — לוודא ביצוע ולבדוק בנסיעת מבחן",
+            "level": "manufacturer",
+            "scope": "DSG7",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Passat B6: DSG DQ200, Serviceaktion Getriebeöl",
+              "url": "https://gebrauchtwagenberater.de/vw-passat-b6-probleme/"
+            }
+          },
+          {
+            "he": "1.6 FSI / 2.0 FSI: משקעים ממזרקה ישירה — עלייה בצריכה וירידה בכוח בקילומטראז׳ גבוה",
+            "level": "widely_reported",
+            "scope": "1.6 / 2.0 FSI",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Passat B6 2005–2010 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/vw-passat-b6-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מחולל גז פגום בכריות האוויר עלול לגרום לפתיחה בלי שליטה ולרסיסי מתכת — לוודא ביצוע",
+            "level": "recall",
+            "scope": "שנתונים 2005–2009",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Passat B6: Rückruf Airbag-Gasgenerator (KBA)",
+              "url": "https://gebrauchtwagenberater.de/vw-passat-b6-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: חדירת מים למנוע המגבים בגשם כבד — לוודא ביצוע",
+            "level": "recall",
+            "scope": "2005–2007",
+            "source": {
+              "title": "Gebrauchtwagenberater — VW Passat B6: Rückruf Wischermotor (KBA)",
+              "url": "https://gebrauchtwagenberater.de/vw-passat-b6-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 TSI בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 160,
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Passat (2005–2010) fuel consumption, 1.8 TSI 160 HP automatic 7.8–8.4 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Volkswagen-VW-Passat"
+            }
+          },
+          {
+            "name": "1.6 FSI בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 116,
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Passat (2005) fuel consumption, 1.6 FSI 116 HP automatic 8.2 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Volkswagen-VW-Passat"
+            }
+          },
+          {
+            "name": "2.0 FSI בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 9.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Passat (2005) fuel consumption, 2.0 FSI 150 HP automatic 9.7–10.0 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Volkswagen-VW-Passat"
+            }
+          },
+          {
+            "name": "1.4 TSI בנזין DSG",
+            "pt": "petrol",
+            "hp": 122,
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Passat (2009–2010) fuel consumption, 1.4 TSI DSG 6.8–6.9 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Volkswagen-VW-Passat"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2005,
+          "url": "https://cdn.euroncap.com/media/8698/euroncap_vw_passat_2005_5stars.pdf"
+        }
       }
     },
     "jetta": {

@@ -986,6 +986,175 @@
             }
           }
         ]
+      },
+      "GH": {
+        "issues": [
+          {
+            "he": "ריקול: מחולל הגז של כרית האוויר של הנהג עלול לשחרר חלקיקי מתכת בפתיחה — לוודא שהוחלף",
+            "level": "recall",
+            "scope": "עד שנתון 2011",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 II GH 2008–2012 Probleme und Schwachstellen: Rückruf Fahrerairbag (KBA)",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk2-2008-2012-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: יחידת כוונון גובה המושב עלולה להיקרע — לבדוק שכוונון הגובה עובד ושהקריאה בוצעה",
+            "level": "recall",
+            "scope": "ייצור 08/2007–08/2010",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 II GH: Rückruf Sitzverstellung (≈28,745 Fahrzeuge)",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk2-2008-2012-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: בולמי הגז של תא המטען עלולים להישבר מקורוזיה והדלת תיפול — לבדוק שהדלת נשארת פתוחה",
+            "level": "recall",
+            "scope": "ייצור 10/2007–08/2008",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 II GH: Rückruf Heckklappen-Gasdruckfedern",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk2-2008-2012-probleme/"
+            }
+          },
+          {
+            "he": "מושבים מתנדנדים בגלל ריתוכים סדוקים ומושב נהג חורק — לשבת ולנענע את המושב בבדיקה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 II GH 2008–2012 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk2-2008-2012-probleme/"
+            }
+          },
+          {
+            "he": "מנועי הבנזין נחשבים עמידים; בתיבה ידנית המצמד נשחק מוקדם והילוך ראשון עלול להיכנס בקושי",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 II GH 2008–2012 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk2-2008-2012-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 147,
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mazda 6 fuel consumption, 2008–2012 2.0 automatic (user reports, ≈8.3 L/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mazda-6"
+            }
+          },
+          {
+            "name": "2.5 בנזין",
+            "pt": "petrol",
+            "hp": 170,
+            "cons": 8.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mazda 6 fuel consumption, 2008–2012 2.5 (user reports, manual+auto ≈8.4 L/100km)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mazda-6"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2009,
+          "url": "https://cdn.euroncap.com/media/7488/euroncap_mazda_6_2009_5stars.pdf"
+        },
+        "launchPrice": {
+          "ils": 151000,
+          "year": 2007,
+          "note": "Executive 2.0 147 כ״ס (Premium 2.5: מ-176,000)",
+          "source": {
+            "title": "וואלה רכב (06.11.2007) — מאזדה 6 החדשה בישראל",
+            "url": "https://cars.walla.co.il/item/1191345"
+          }
+        }
+      },
+      "GG": {
+        "issues": [
+          {
+            "he": "מנוע 2.3: צריכת שמן גבוהה (כליטר ל-2,000 ק״מ) ונזקי מיסבי טלטלים — לבדוק מפלס שמן ולהקשיב לנקישות; מנועי 1.8/2.0 נחשבים אמינים",
+            "level": "widely_reported",
+            "scope": "2.3 MZR",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 I GG 2002–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk1-2002-2008-probleme/"
+            }
+          },
+          {
+            "he": "חלודה בדלתות, ספים, קשתות גלגלים, מכסה מנוע ותא מטען — בעיקר עד סוף 2006; לבדוק היטב גם מתחת לרכב",
+            "level": "widely_reported",
+            "scope": "בעיקר עד 2006",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 I GG 2002–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk1-2002-2008-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מחולל הגז של כרית האוויר של הנוסע עלול להיפתח בלי שליטה — לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "שנתונים 2002–2005",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 I GG: Rückruf Beifahrerairbag (KBA)",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk1-2002-2008-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מגן חום פגום עלול לעוות את מיכל הדלק ולגרום לדליפה — לוודא ביצוע הקריאה",
+            "level": "recall",
+            "scope": "שנתונים 2002–2004",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 I GG: Rückruf Kraftstofftank-Hitzeschild (KBA)",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk1-2002-2008-probleme/"
+            }
+          },
+          {
+            "he": "מיסבי גלגלים וזרועות קדמיות נשחקים, פנסים אחוריים דולפים ובולמי גז של תא המטען נחלשים — לבדוק רעשים בנסיעה ורטיבות בתא המטען",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 6 I GG 2002–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-6-mk1-2002-2008-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 141,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Mazda 6 I user fuel reports: 2.0 MZR 141KM avg 8.5 L/100km (78 reports)",
+              "url": "https://www.autocentrum.pl/spalanie/mazda/6/i/strona-59/"
+            }
+          },
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 120,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Mazda 6 I user fuel reports: 1.8 MZR 120KM avg 8.5 L/100km (124 reports)",
+              "url": "https://www.autocentrum.pl/spalanie/mazda/6/i/strona-59/"
+            }
+          },
+          {
+            "name": "2.3 בנזין",
+            "pt": "petrol",
+            "hp": 166,
+            "cons": 9.4,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Mazda 6 I user fuel reports: 2.3 MZR 166KM avg 9.4 L/100km (51 reports)",
+              "url": "https://www.autocentrum.pl/spalanie/mazda/6/i/strona-59/"
+            }
+          }
+        ]
       }
     },
     "cx-3": {
@@ -1369,6 +1538,62 @@
             }
           }
         ]
+      },
+      "DY": {
+        "issues": [
+          {
+            "he": "מנועי הבנזין (1.25/1.4/1.6 ממקור פורד): התקלה העיקרית היא משאבת המים — לבדוק דליפת נוזל קירור וסימנים סביב המשאבה; יש גם מקרים של איבוד שמן",
+            "level": "widely_reported",
+            "scope": "1.25 / 1.4 / 1.6 בנזין",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 2 DY 2003–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-2-dy-probleme/"
+            }
+          },
+          {
+            "he": "אלטרנטור, מצבר וסלילי הצתה הם נקודות תורפה בעיקר ברכבים ותיקים — לבדוק נורית טעינה וגמגום מנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 2 DY 2003–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/mazda-2-dy-probleme/"
+            }
+          },
+          {
+            "he": "בסטטיסטיקת התקלות של ADAC: תיבה רובוטית, קפיצי סרן קדמי ואחורי ומצתים; בבדיקות רישוי בולמים אחוריים נפסלים לעתים — לבדוק את הבולמים והקפיצים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Mazda 2 DY 2003–2007 (TÜV / ADAC Pannenstatistik)",
+              "url": "https://gebrauchtwagenberater.de/mazda-2-dy-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "HonestJohn Real MPG — Mazda 2 (2003–2007) 1.4: 41.0 mpg (UK) real-world ≈ 6.9 L/100km",
+              "url": "https://honestjohn.co.uk/realmpg/mazda/2-2003"
+            }
+          },
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "HonestJohn Real MPG — Mazda 2 (2003–2007) 1.6: 38.0 mpg (UK) real-world ≈ 7.4 L/100km",
+              "url": "https://honestjohn.co.uk/realmpg/mazda/2-2003"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10050/euroncap_mazda_2_2004_4stars.pdf"
+        }
       }
     },
     "cx-90": {

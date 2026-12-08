@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "107": {
       "Gen1": {
@@ -194,6 +194,50 @@
             "source": {
               "title": "Auto Express (26.9.2018) — Used Peugeot 108 review: brake fluid £59 every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
               "url": "https://www.autoexpress.co.uk/peugeot/108/104416/used-peugeot-108-review"
+            }
+          }
+        ]
+      }
+    },
+    "206": {
+      "T1": {
+        "issues": [
+          {
+            "he": "דגמים מוקדמים עם בעיות אלקטרוניקה; בשנתונים מאוחרים ביצועים מתחת לממוצע בבדיקות רישוי ובסטטיסטיקת התקלות — לבדוק את כל המערכות החשמליות",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Peugeot 206 'Bestseller aus Frankreich': Schwächen",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/peugeot-206-44/"
+            }
+          },
+          {
+            "he": "רצועת תזמון מופיעה בסטטיסטיקת התקלות של ADAC (שנתונים 2004–2006) — לדרוש תיעוד החלפה; גם מערכת פליטה חלודה ואיבוד שמן נפוצים",
+            "level": "widely_reported",
+            "scope": "2004–2006",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Peugeot 206: Pannenschwerpunkte (Zahnriemen, Auspuff, Ölverlust)",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/peugeot-206-44/"
+            }
+          },
+          {
+            "he": "ריקול: צנרת החזרה של המזרקים בדיזל 1.6 HDi עלולה לדלוף — לוודא ביצוע",
+            "level": "recall",
+            "scope": "1.6 HDi, ייצור 07–12/2004",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Peugeot 206: Rückruf 2005 Einspritz-Rücklaufleitungen 1.6 HDi",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/peugeot-206-44/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "cons": 6.3,
+            "unit": "L",
+            "source": {
+              "title": "HonestJohn Real MPG — Peugeot 206 (1998–2006) 1.4: 45.0 mpg (UK) real-world ≈ 6.3 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/peugeot/206-1998"
             }
           }
         ]
@@ -653,6 +697,83 @@
             }
           }
         ]
+      }
+    },
+    "307": {
+      "T5": {
+        "issues": [
+          {
+            "he": "מנועי בנזין 1.4/1.6: אטם ראש מנוע הוא נקודת התורפה המוכרת — לבדוק אובדן נוזל קירור, עשן לבן ושמן 'חלבי'",
+            "level": "widely_reported",
+            "scope": "1.4 / 1.6 בנזין",
+            "source": {
+              "title": "Gebrauchtwagenberater — Peugeot 307 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/peugeot-307-probleme/"
+            }
+          },
+          {
+            "he": "תקלות חשמל: דלת תא מטען שלא ננעלת, נעילה מרכזית ואיתותים שמפסיקים לעבוד עם אורות דולקים — לרוב יחידת מיתוג פגומה (BSI); לבדוק את כל הפונקציות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Gebrauchtwagenberater — Peugeot 307 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/peugeot-307-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: חיבור חשמלי של משאבת ההגה הכוח עלול להחליד ולגרום לקצר ושריפה — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 2001–2003",
+            "source": {
+              "title": "Gebrauchtwagenberater — Peugeot 307: Rückruf Servopumpe (KBA)",
+              "url": "https://gebrauchtwagenberater.de/peugeot-307-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: כיסוי לא מספק של יחידת הבקרה של ABS/ESP עלול לגרום לקצר, לכשל המערכת ולסכנת שריפה — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 2003–2006",
+            "source": {
+              "title": "Gebrauchtwagenberater — Peugeot 307: Rückruf ABS/ESP-Steuergerät (KBA)",
+              "url": "https://gebrauchtwagenberater.de/peugeot-307-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: שסתום משאבת הוואקום עלול להחליש את מגבר הבלמים — לבדוק תחושת דוושה ולוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 07/2005–12/2006",
+            "source": {
+              "title": "Gebrauchtwagenberater — Peugeot 307: Rückruf Vakuumpumpe (KBA)",
+              "url": "https://gebrauchtwagenberater.de/peugeot-307-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין 16V",
+            "pt": "petrol",
+            "hp": 110,
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "HonestJohn Real MPG — Peugeot 307 SW (2002–2008) 1.6 16V: 36.1 mpg (UK) real-world ≈ 7.8 L/100km (same engine as the hatchback)",
+              "url": "https://www.honestjohn.co.uk/realmpg/peugeot/307-sw-2002"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9856/euroncap_peugeot_307_2001_4stars.pdf"
+        },
+        "launchPrice": {
+          "ils": 99000,
+          "year": 2001,
+          "note": "XR 1.6 אוטומטית (ידנית: כ-5,000 פחות)",
+          "source": {
+            "title": "וואלה רכב (28.08.2001) — פיג'ו 307: טיפטרוניק להמונים",
+            "url": "https://cars.walla.co.il/item/143152"
+          }
+        }
       }
     },
     "308": {

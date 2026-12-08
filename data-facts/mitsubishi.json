@@ -234,6 +234,49 @@
             }
           }
         ]
+      },
+      "CU": {
+        "issues": [
+          {
+            "he": "קריאת שירות: הלחמה בבקר מאוורר הרדיאטור עלולה לקצר ולגרום להתחממות יתר — לוודא שהבקר הוחלף ולבדוק שהמאוורר עובד",
+            "level": "recall",
+            "scope": "2003–2004",
+            "source": {
+              "title": "Consumer Guide — Used 2003–06 Mitsubishi Outlander: trouble spots (radiator fan controller, voluntary recall)",
+              "url": "https://consumerguide.com/used/2003-06-mitsubishi-outlander"
+            }
+          },
+          {
+            "he": "רעידות/גמגום ב-55–80 קמ״ש בגלל נוזל תיבה שהתפרק ומצמד ממיר המומנט — לבדוק בנסיעת מבחן ולשאול על החלפת נוזל תיבה",
+            "level": "widely_reported",
+            "scope": "אוטומטית, 2003",
+            "source": {
+              "title": "Consumer Guide — Used 2003–06 Mitsubishi Outlander: trouble spots (transmission)",
+              "url": "https://consumerguide.com/used/2003-06-mitsubishi-outlander"
+            }
+          },
+          {
+            "he": "חוגת טמפרטורת המיזוג עלולה להיתקע (מסילה מלוכלכת/מוט כפוף) — לבדוק שהחימום והקירור מתחלפים",
+            "level": "widely_reported",
+            "scope": "2003",
+            "source": {
+              "title": "Consumer Guide — Used 2003–06 Mitsubishi Outlander: trouble spots (climate control)",
+              "url": "https://consumerguide.com/used/2003-06-mitsubishi-outlander"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין 4X4",
+            "pt": "petrol",
+            "cons": 10.5,
+            "unit": "L",
+            "source": {
+              "title": "Consumer Guide — Used 2003–06 Mitsubishi Outlander: AWD averaged 22.3 mpg (US) in testing ≈ 10.5 L/100km",
+              "url": "https://consumerguide.com/used/2003-06-mitsubishi-outlander"
+            }
+          }
+        ]
       }
     },
     "asx": {

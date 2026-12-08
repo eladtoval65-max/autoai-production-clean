@@ -376,6 +376,73 @@
             }
           }
         ]
+      },
+      "Mk1 (1U)": {
+        "issues": [
+          {
+            "he": "מצמד נשחק מהר — לבדוק החלקה בהאצה בהילוך גבוה ולשאול מתי הוחלף",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Skoda Octavia (1997–2010) Benziner: Pannenschwerpunkte",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0405-skoda-octavia-1997-2010-benziner-bericht.pdf"
+            }
+          },
+          {
+            "he": "מתג ההתנעה (צילינדר המפתח) פגום גורם לתקיעות — לבדוק התנעה חוזרת כמה פעמים; היו גם ריקולים למתג ההתנעה, לאלטרנטור ולמזרקים",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Skoda Octavia (1997–2010) Benziner: Zündschloss, Rückrufe",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0405-skoda-octavia-1997-2010-benziner-bericht.pdf"
+            }
+          },
+          {
+            "he": "חלודה בדלת תא המטען ובכנפיים הקדמיות, ותאורה תקולה — לבדוק את כל הפנסים ומתחת לגומיות",
+            "level": "widely_reported",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Skoda Octavia (1997–2010) Benziner",
+              "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0405-skoda-octavia-1997-2010-benziner-bericht.pdf"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין 102 כ״ס ידנית",
+            "pt": "petrol",
+            "hp": 102,
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Octavia I fuel consumption, 1.6 102 HP manual 2000–2004 user rows 7.4–7.6 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Skoda-Octavia"
+            }
+          },
+          {
+            "name": "1.6 בנזין 102 כ״ס אוטומטית",
+            "pt": "petrol",
+            "hp": 102,
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Octavia I fuel consumption, 1.6 102 HP automatic 2004 ≈8.1 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Skoda-Octavia"
+            }
+          },
+          {
+            "name": "1.8 טורבו בנזין 150 כ״ס",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Octavia I fuel consumption, 1.8 Turbo 150 HP manual 2000–2005 ≈8.3–8.6 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Skoda-Octavia"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0405-skoda-octavia-1997-2010-benziner-bericht.pdf"
+        }
       }
     },
     "kodiaq": {
@@ -1237,6 +1304,92 @@
             }
           }
         ]
+      },
+      "6Y": {
+        "issues": [
+          {
+            "he": "מנועי 1.0/1.2 HTP תלת-צילינדר: שרשרת התזמון עלולה להימתח מוקדם ולגרום לנזק כבד למנוע — להקשיב לרעש שקשוק בהתנעה קרה",
+            "level": "widely_reported",
+            "scope": "1.2 HTP",
+            "source": {
+              "title": "Gebrauchtwagenberater — Skoda Fabia I 6Y 1999–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/skoda-fabia-6y-probleme/"
+            }
+          },
+          {
+            "he": "מנוע 1.4 MPI: אטמי ראש מנוע נכשלו בהמוניהם — סימן אזהרה: נורית נוזל קירור; לבדוק מפלס ועשן לבן",
+            "level": "widely_reported",
+            "scope": "1.4 MPI",
+            "source": {
+              "title": "Gebrauchtwagenberater — Skoda Fabia I 6Y 1999–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/skoda-fabia-6y-probleme/"
+            }
+          },
+          {
+            "he": "מנוע 1.4 16V: גלגלות מתיחה שחוקות עלולות להשתחרר ולפגוע ברצועת התזמון — לוודא החלפת רצועה וגלגלות לפי הספר",
+            "level": "widely_reported",
+            "scope": "1.4 16V",
+            "source": {
+              "title": "Gebrauchtwagenberater — Skoda Fabia I 6Y 1999–2007 Probleme und Schwachstellen",
+              "url": "https://gebrauchtwagenberater.de/skoda-fabia-6y-probleme/"
+            }
+          },
+          {
+            "he": "לפני מתיחת הפנים מים מצטברים מעל רתמת החיווט של המנוע וגורמים לקורוזיה ולתקלות חשמל (מבצע שירות 97J7); גם דלתות דולפות לרצפה — לבדוק רטיבות בשטיחים",
+            "level": "manufacturer",
+            "scope": "לפני מתיחת הפנים",
+            "source": {
+              "title": "Gebrauchtwagenberater — Skoda Fabia I 6Y: Kabelbaum, Serviceaktion 97J7",
+              "url": "https://gebrauchtwagenberater.de/skoda-fabia-6y-probleme/"
+            }
+          },
+          {
+            "he": "ריקול: מחולל הגז של כרית האוויר של הנהג עלול להתפוצץ ולפזר רסיסים — לוודא שהקריאה בוצעה",
+            "level": "recall",
+            "scope": "שנתונים 2001–2002",
+            "source": {
+              "title": "Gebrauchtwagenberater — Skoda Fabia I 6Y: Rückruf Fahrerairbag (KBA)",
+              "url": "https://gebrauchtwagenberater.de/skoda-fabia-6y-probleme/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Fabia I fuel consumption, 1.4 16V manual 2000–2007 user rows 6.7–7.4 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/skoda-fabia"
+            }
+          },
+          {
+            "name": "1.4 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Fabia I fuel consumption, 1.4 16V 75 HP automatic 8.2–8.3 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/skoda-fabia"
+            }
+          },
+          {
+            "name": "1.2 בנזין HTP",
+            "pt": "petrol",
+            "cons": 6.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Skoda Fabia I fuel consumption, 1.2 6V/12V manual 6.4–6.7 L/100km",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/skoda-fabia"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2000,
+          "url": "https://cdn.euroncap.com/media/9806/euroncap_skoda_fabia_2000_4stars.pdf"
+        }
       }
     },
     "superb": {
