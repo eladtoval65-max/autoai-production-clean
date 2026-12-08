@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-11-29",
+  "updated": "2026-12-08",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -201,6 +201,38 @@
             "source": {
               "title": "CarExpert Australia (20.09.2023) — 2024 Subaru Impreza capped-price servicing AUD 346.25 / 473.47 / 420.60 / 771.74 / 361.13 for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2024-subaru-impreza-price-and-specs"
+            }
+          }
+        ]
+      },
+      "GE/GH": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪648 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              648,
+              648
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Subaru Impreza 2007–2011 used review: the 2-litre requires a service every six months or at 10,000 km; a Subaru dealer quoted $368 for a standard service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 100,000 ק״מ: כ-₪2,112–2,640 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              2112,
+              2640
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Subaru Impreza 2007–2011 used review: last Impreza with a cambelt; replace every 100,000 km at a cost of $1,200 to $1,500 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
             }
           }
         ]
@@ -1023,6 +1055,39 @@
             "source": {
               "title": "CarExpert Australia (28.11.2025) — 2026 Subaru Outback capped-price servicing AUD 347.92–702.60 per visit (first five), every 12 months/12,500 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2026-subaru-outback-price-and-specs-new-gen-suv-range-includes-rugged-wilderness"
+            }
+          }
+        ]
+      },
+      "BP": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪648 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              648,
+              648
+            ],
+            "scope": "3.0R",
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 20.11.2026) — Subaru Outback 3.0R 2003–2009 used review: regular services every year or 10,000 km at a cost of $368 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-outback-3-0r-2003-2009-used-car-review"
+            }
+          },
+          {
+            "he": "טיפול גדול כל 50,000 ק״מ: מכ-₪1,760 ומעלה (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 50000,
+            "costIls": [
+              1760,
+              1760
+            ],
+            "scope": "3.0R",
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 20.11.2026) — Subaru Outback 3.0R 2003–2009 used review: major services needed every 50,000 km, costing upwards of $1,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-outback-3-0r-2003-2009-used-car-review"
             }
           }
         ]

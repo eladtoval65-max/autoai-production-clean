@@ -240,6 +240,22 @@
               "url": "https://www.honestjohn.co.uk/realmpg/peugeot/206-1998"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪537–653 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "costIls": [
+              537,
+              653
+            ],
+            "scope": "1.4 / 1.6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Peugeot 206 full service, 1.4/1.6 model years 2000–2009: independent garage £125–152 (franchise £215–252); interval 20,000 miles per Honest John 206 1998–2006 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/peugeot/206/full-service?p=1"
+            }
+          }
         ]
       }
     },
@@ -773,7 +789,23 @@
             "title": "וואלה רכב (28.08.2001) — פיג'ו 307: טיפטרוניק להמונים",
             "url": "https://cars.walla.co.il/item/143152"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪537–692 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "costIls": [
+              537,
+              692
+            ],
+            "scope": "1.4 / 1.6 / 2.0",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Peugeot 307 full service, 1.4/1.6/2.0 model years 2001–2008: independent garage £125–161 (franchise £219–262); interval 12,000–20,000 miles per Honest John 307 2001–2007 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/peugeot/307/full-service"
+            }
+          }
+        ]
       }
     },
     "308": {

@@ -516,6 +516,38 @@
             }
           }
         ]
+      },
+      "EU/ES (דור 7)": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪509 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              509,
+              509
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Honda Civic hatch 2000–2005 used review: Honda recommends servicing every 12 months or 10,000 km; a Honda dealer quoted $289 for that service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/honda-civic-hatch-2000-2005-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (עם משאבת מים לפי הצורך) — כל 5 שנים או 100,000 ק״מ: כ-₪880–1,936 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              880,
+              1936
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Honda Civic hatch 2000–2005 used review: cam belt needs replacing every five years or 100,000 km, bill varying from $500 to $1,100 with extras such as the water pump (NZD; note the page's reliability section elsewhere mentions a timing chain); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/honda-civic-hatch-2000-2005-used-car-review"
+            }
+          }
+        ]
       }
     },
     "hr-v": {
@@ -949,6 +981,22 @@
             "source": {
               "title": "Samarins — Honda CR-V 2002–2006: EVAP valve, Honda TSB 08-016",
               "url": "https://www.samarins.com/reviews/cr-v02.html"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪567–709 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "costIls": [
+              567,
+              709
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Honda CR-V full service, 2.0 model years 2001–2006: independent garage £132–165 (franchise £227–268); interval 12,500 miles per Honest John CR-V 2002–2006 review (chain-cam engines); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/honda/cr-v/full-service"
             }
           }
         ]

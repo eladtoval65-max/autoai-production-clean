@@ -270,6 +270,22 @@
               "url": "https://honestjohn.co.uk/seat/ibiza/2002"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪546–649 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              546,
+              649
+            ],
+            "scope": "1.2 / 1.4 / 1.6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — SEAT Ibiza full service, 1.2/1.4/1.6 model years 2002–2003 (later years not priced): independent garage £127–151 (franchise £217–259); interval 10,000 miles per Honest John Ibiza 2002–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/seat/ibiza/full-service?p=2"
+            }
+          }
         ]
       }
     },

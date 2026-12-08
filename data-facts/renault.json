@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "clio": {
       "Clio IV": {
@@ -633,6 +633,24 @@
             "source": {
               "title": "auto.co.il (01.07.2024) — used family cars under ₪60,000: Octavia 2017+ and Mégane Grand Coupé maintenance costs",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/137256/"
+            }
+          }
+        ]
+      },
+      "Megane II": {
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪550–709 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 14500,
+            "costIls": [
+              550,
+              709
+            ],
+            "scope": "1.4 / 1.6 / 2.0",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Renault Megane full service, 1.4/1.6/2.0 model years 2002–2006: independent garage £128–165 (franchise £207–255); interval 9,000–18,000 miles per Honest John Megane 2002–2008 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/megane/full-service?p=2"
             }
           }
         ]

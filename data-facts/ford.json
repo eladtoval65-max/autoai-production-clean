@@ -900,6 +900,24 @@
             }
           }
         ]
+      },
+      "JH1/JD3": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪396 לטיפול; פעם בשנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              396,
+              396
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Ford Fiesta 2004–2008 used review: Ford recommends servicing every year; the standard service is $225 (NZD); cambelt every 150,000 km or ten years; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/ford-fiesta-2004-2008-used-car-review"
+            }
+          }
+        ]
       }
     },
     "ranger": {

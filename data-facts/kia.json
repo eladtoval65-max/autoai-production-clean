@@ -1390,7 +1390,23 @@
             "title": "וואלה רכב (05.08.2008) — קיה סיד בישראל: 111,000 ש״ח",
             "url": "https://cars.walla.co.il/item/1324857"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪541–662 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              541,
+              662
+            ],
+            "scope": "1.4 / 1.6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia cee'd full service, 1.4/1.6 model years 2007–2012: independent garage £126–154 (franchise £205–239); interval 10,000–12,500 miles per Honest John Kia Cee'd 2007–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/kia/ceed/full-service"
+            }
+          }
+        ]
       }
     },
     "stonic": {
@@ -1800,6 +1816,24 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Kia Sorento' periodic-service deal page, no model years stated, petrol cars only (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs extra. Interval: Kia Israel schedule once a year or every 15,000 km (as in the Walla Cars 12/2024 and ynet 08.04.2020 importer service-cost comparisons used for other Kia entries)",
               "url": "https://ad-raanana.co.il/%d7%a7%d7%99%d7%94-%d7%a1%d7%95%d7%a8%d7%a0%d7%98%d7%95/"
+            }
+          }
+        ]
+      },
+      "BL": {
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪610–902 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              610,
+              902
+            ],
+            "scope": "2.5 CRDi / 3.3 / 3.5 V6",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Sorento full service, 2.5/3.3/3.5 model years 2002–2009: independent garage £142–210 (franchise £224–316); interval 10,000 miles per Honest John Sorento 2003–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/kia/sorento/full-service"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "c3": {
       "Gen3": {
@@ -427,6 +427,24 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
+      },
+      "Gen1": {
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪550–709 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "costIls": [
+              550,
+              709
+            ],
+            "scope": "1.4 / 1.6 / 2.0",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Citroen C4 full service, 1.4/1.6/2.0 model years 2004–2010: independent garage £128–165 (franchise £209–258); interval 12,500–20,000 miles per Honest John C4 2004–2010 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/citroen/c4/full-service"
             }
           }
         ]

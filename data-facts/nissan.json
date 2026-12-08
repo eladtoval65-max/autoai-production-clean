@@ -1016,6 +1016,36 @@
               "url": "https://honestjohn.co.uk/nissan/x-trail/2001"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              616,
+              616
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Nissan X-Trail 2000–2007 used review: Nissan recommends servicing every 12 months or 15,000 km, each time around $350 (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-x-trail-2000-2007-used-car-review"
+            }
+          },
+          {
+            "he": "טיפול בתיבת ההילוכים האוטומטית — כל 5 שנים: כ-₪528–880 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              528,
+              880
+            ],
+            "scope": "אוטומט",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Nissan X-Trail 2000–2007 used review: a transmission service is required every five years at a cost of between $300 and $500 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-x-trail-2000-2007-used-car-review"
+            }
+          }
         ]
       }
     },
@@ -1759,6 +1789,104 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Tiida' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%98%D7%99%D7%93%D7%94"
+            }
+          }
+        ]
+      }
+    },
+    "pathfinder": {
+      "R51": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪484–1,760 לטיפול (טיפול גדול עם שמני תיבה ודיפרנציאל — עד הגבוה); כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              484,
+              1760
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Nissan Pathfinder 2005–2012 used review: petrol version requires a service every year or 10,000 km, from $275 a time; occasional services incl. transmission and differential oils up to $1,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-pathfinder-2005-2012-used-car-review"
+            }
+          }
+        ]
+      }
+    },
+    "navara": {
+      "D40": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪827–1,760 לטיפול (טיפול גדול עם שמני תיבה ודיפרנציאל — עד הגבוה); כל 20,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              827,
+              1760
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 23.11.2026) — Nissan Navara D40 2005–2015 used review: Nissan recommends servicing every 12 months or 20,000 km (details table says 12,000 km); a standard service costs $470, a larger one incl. transmission and differential oils up to $1,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-navara-d40-2005-2015-used-ute-review"
+            }
+          },
+          {
+            "he": "החלפת מצמד וגלגל תנופה דו-מסה (דיזל ידני) כשנשחקים: כ-₪2,112–3,520 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "risk",
+            "costIls": [
+              2112,
+              3520
+            ],
+            "scope": "דיזל, ידני",
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 23.11.2026) — Nissan Navara D40 used review: clutch/dual-mass flywheel replacement unit between $1,200 and $2,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-navara-d40-2005-2015-used-ute-review"
+            }
+          },
+          {
+            "he": "שרשרת תזמון שכשלה בק״מ גבוה — לרוב מנוע משומש כ-₪10,560 + עבודה רבה (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "risk",
+            "costIls": [
+              10560,
+              10560
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 23.11.2026) — Nissan Navara D40 used review: high-mileage engines known to suffer failed timing chains; a second-hand unit around $6,000, very labour-intensive (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-navara-d40-2005-2015-used-ute-review"
+            }
+          }
+        ]
+      }
+    },
+    "primera": {
+      "P12": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪528 לטיפול בממוצע; כל 12,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "intervalYears": 1,
+            "costIls": [
+              528,
+              528
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Nissan Primera 2001–2008 used review: Nissan recommends servicing every 12 months or 12,000 km; service costs vary, with an average of $300 (NZD); 2.0 engine uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-primera-2001-2008-used-car-review"
+            }
+          },
+          {
+            "he": "תיבת CVT תקולה — החלפה בתיבה משומשת כ-₪3,520 (מחיר ניו זילנדי מומר, לייחוס); לבדוק היטב לפני קנייה",
+            "kind": "risk",
+            "costIls": [
+              3520,
+              3520
+            ],
+            "scope": "CVT",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Nissan Primera 2001–2008 used review: the CVT automatic needs to be checked closely before purchase; replacing it with a used unit around $2,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/nissan-primera-2001-2008-used-car-review"
             }
           }
         ]

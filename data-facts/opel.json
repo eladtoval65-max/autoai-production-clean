@@ -1317,6 +1317,24 @@
             }
           }
         ]
+      },
+      "A": {
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪537–649 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 32000,
+            "costIls": [
+              537,
+              649
+            ],
+            "scope": "1.4 / 1.6 / 1.8",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Vauxhall (Opel) Meriva full service, 1.4/1.6/1.8 model years 2006–2010: independent garage £125–151 (franchise £203–246); interval 20,000 miles per Honest John Meriva 2003–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/vauxhall/meriva/full-service"
+            }
+          }
+        ]
       }
     },
     "insignia": {

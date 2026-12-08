@@ -1303,6 +1303,22 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/toyota-rav4"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪634 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              634,
+              634
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 30.11.2026) — Toyota RAV4 2000–2005 used review: Toyota recommends servicing every 12 months or 15,000 km, services cost around $360 each (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-rav4-2000-2005-used-car-review"
+            }
+          }
         ]
       }
     },
@@ -1887,6 +1903,25 @@
             "source": {
               "title": "CarExpert Australia (19.09.2024) — 2025 Toyota Camry hybrid service pricing AUD 255 per visit for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2025-toyota-camry-price-and-specs"
+            }
+          }
+        ]
+      },
+      "XV30": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪458 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              458,
+              458
+            ],
+            "scope": "2.4",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Toyota Camry 2001–2006 used review: Toyota recommends servicing every 12 months or 15,000 km, services cost around $260 each (NZD); 2.4 four-cylinder uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-camry-2001-2006-used-car-review"
             }
           }
         ]
@@ -2966,6 +3001,24 @@
             }
           }
         ]
+      },
+      "T250": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              493,
+              493
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Toyota Avensis 2003–2009 used review: Toyota recommends servicing every year or 15,000 km; a dealer quoted $280 for this service (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-avensis-2003-2009-used-car-review"
+            }
+          }
+        ]
       }
     },
     "verso": {
@@ -3585,7 +3638,23 @@
           "stars": 5,
           "year": 2004,
           "url": "https://cdn.euroncap.com/media/10068/euroncap_toyota_corolla_verso_2004_5stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪558–683 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 16000,
+            "costIls": [
+              558,
+              683
+            ],
+            "scope": "1.6 / 1.8",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Toyota Corolla Verso full service, 1.6/1.8 model years 2004–2009: independent garage £130–159 (franchise £224–259); interval 10,000 miles per Honest John Corolla Verso 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/toyota/corolla-verso/full-service"
+            }
+          }
+        ]
       }
     }
   }

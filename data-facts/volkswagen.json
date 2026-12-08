@@ -1701,7 +1701,24 @@
           "stars": 5,
           "year": 2005,
           "url": "https://cdn.euroncap.com/media/8698/euroncap_vw_passat_2005_5stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪567–765 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              567,
+              765
+            ],
+            "scope": "1.4 / 1.6 / 1.8 / 2.0",
+            "source": {
+              "title": "ClickMechanic UK (viewed 08.12.2026) — Volkswagen Passat full service, 1.4–2.0 model years 2007–2010: independent garage £132–178 (franchise £254–309); interval 12 months or 15,000 km per Trade Me Motors Passat 2005–2010 used review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/volkswagen/passat/full-service?p=1"
+            }
+          }
+        ]
       }
     },
     "jetta": {
@@ -3578,6 +3595,53 @@
             "source": {
               "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+            }
+          }
+        ]
+      },
+      "Mk5 GTI": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪704 לטיפול; כל 15,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "costIls": [
+              704,
+              704
+            ],
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Volkswagen Golf GTi 2004–2008 used review: VW recommends servicing every 15,000 km or six months; a local VW dealer quoted $400 for the regular service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-golf-gti-2004-2008-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל 100,000 ק״מ או 5 שנים: כ-₪2,112 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              2112,
+              2112
+            ],
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Volkswagen Golf GTi 2004–2008 used review: $1,200 every 100,000 km or five years to replace the cambelt and water pump (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-golf-gti-2004-2008-used-car-review"
+            }
+          },
+          {
+            "he": "טיפול בתיבת DSG (החלפת שמן ומסנן) — כל 60,000 ק״מ: כ-₪1,760 (מחיר ניו זילנדי מומר, לייחוס)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1760,
+              1760
+            ],
+            "scope": "DSG",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Volkswagen Golf GTi 2004–2008 used review: $1,000 every 60,000 km for an additional (DSG) transmission service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-golf-gti-2004-2008-used-car-review"
             }
           }
         ]

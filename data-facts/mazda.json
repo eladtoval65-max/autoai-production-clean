@@ -1154,6 +1154,22 @@
               "url": "https://www.autocentrum.pl/spalanie/mazda/6/i/strona-59/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪352 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              352,
+              352
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mazda6 2002–2008 used review: Mazda recommends servicing every 12 months or 10,000 km; a local Mazda dealer says the service starts from $200 (NZD); engine uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mazda6-2002-2008-used-car-review"
+            }
+          }
         ]
       }
     },
@@ -1593,7 +1609,22 @@
           "stars": 4,
           "year": 2004,
           "url": "https://cdn.euroncap.com/media/10050/euroncap_mazda_2_2004_4stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              493,
+              493
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, stored copy 25.11.2026) — Mazda Demio (Mazda2) 2002–2007 used review: service required every six months or at 10,000 km, $280 at a Mazda dealer (NZD); cam chain, conventional automatic; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mazda-demio-2002-2007-used-car-review"
+            }
+          }
+        ]
       }
     },
     "cx-90": {
@@ -1763,6 +1794,25 @@
             "source": {
               "title": "Reim Afula — authorized Mazda service centre, 'Mazda 5 (up to 2014)' service page (modified 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices; page title says ₪550, body ₪600 — higher used). Interval 15,000 km / 12 months per Mazda owner's manual, as for the other Mazda entries",
               "url": "https://reimafula.co.il/treatments/mazda/%D7%9E%D7%90%D7%96%D7%93%D7%94-5-%D7%A2%D7%93-%D7%A9%D7%A0%D7%AA-2014/"
+            }
+          }
+        ]
+      },
+      "CR": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪651 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              651,
+              651
+            ],
+            "scope": "2.0",
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mazda Premacy (Mazda5) 2004–2010 used review: Mazda suggests servicing every 12 months or 10,000 km; a local Mazda dealer says the service should cost from $370 (NZD); 2.0 engine uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mazda-premacy-2004-2010-used-car-review"
             }
           }
         ]
@@ -1997,6 +2047,24 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mazda MX-5 full service: franchise-dealer estimate £233–285 (1.8 / 2.0, model years 2005–2013 = NC), independent £134–178; annual service 'an absolute must' (MX5 Parts UK routine servicing page); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/mazda/mx-5/full-service"
+            }
+          }
+        ]
+      },
+      "NB": {
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              493,
+              493
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated) — Mazda MX-5 (Roadster) 1998–2005 used review: Mazda recommends servicing every 12 months or 10,000 km (details table: 10,000 km or six months); services cost around $280 a time (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/mazda-mx-5-roadster-1998-2005-used-car-review"
             }
           }
         ]
