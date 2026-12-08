@@ -2987,6 +2987,24 @@
             }
           }
         ]
+      },
+      "E65": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,558–1,866 לטיפול; ב-760i (V12) עד כ-₪2,500. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1558,
+              1866
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 7 Series full service, model years 2003–2008 (E65/E66) (3.0–4.4; 760i 6.0 up to £605): franchise-dealer estimate £375–449; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/table/bmw/7-series/full-service?p=1"
+            }
+          }
+        ]
       }
     },
     "z4": {
@@ -3091,6 +3109,24 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): Z4 AUD 2,415 for 5 years/80,000 km (≈ AUD 483 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      },
+      "E85": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,480–1,837 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1480,
+              1837
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW Z4 full service, model years 2006–2008 (E85) (3.0/3.2; no priced rows for 2.0/2.5): franchise-dealer estimate £356–442; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/z4/full-service"
             }
           }
         ]

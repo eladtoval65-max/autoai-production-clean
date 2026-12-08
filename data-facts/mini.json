@@ -876,6 +876,24 @@
             }
           }
         ]
+      },
+      "R52": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,255–1,513 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1255,
+              1513
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — MINI (hatch R50/R53, same 1.6 engines as Cabrio R52) full service, model years 2004–2008 (1.6): franchise-dealer estimate £302–364; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/mini/mini/full-service"
+            }
+          }
+        ]
       }
     }
   }

@@ -1164,6 +1164,35 @@
               "url": "https://carsguide.com.au/car-reviews/used-ford-ranger-review-2009-2011-67799"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר ממוצע בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪970 לטיפול, פעם בשנה או כל 10,000 ק״מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "intervalYears": 1,
+            "costIls": [
+              968,
+              968
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated, viewed 08.12.2026) — Ford Ranger 2006–2011 used ute review: service every year or 10,000 km, costs around NZD 550; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "url": "https://www.trademe.co.nz/c/motors/review/ford-ranger-2006-2011-used-ute-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון כל 100,000 ק״מ (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): קצת מעל ₪1,760.",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1760,
+              1760
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated, viewed 08.12.2026) — Ford Ranger 2006–2011 used ute review: cambelt every 100,000 km, \"expect a bill of just over $1,000\" (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS",
+              "url": "https://www.trademe.co.nz/c/motors/review/ford-ranger-2006-2011-used-ute-review"
+            }
+          }
         ]
       }
     },
@@ -2360,6 +2389,24 @@
           "url": "https://www.webwire.com/ViewPressRel.asp?aId=21161",
           "note": "5 כוכבים להגנת נוסעים מבוגרים (Euro NCAP, ספטמבר 2006, שיטת הדירוג הישנה); 4 כוכבים להגנת ילדים, 2 להולכי רגל. מקור: הודעת פורד"
         }
+      },
+      "Mk2": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪881–1,110 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              881,
+              1110
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Ford Galaxy full service, model years 1999–2002 (1.9 TDI/2.0/2.3/2.8): franchise-dealer estimate £212–267; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/table/ford/galaxy/full-service?p=2"
+            }
+          }
+        ]
       }
     }
   }

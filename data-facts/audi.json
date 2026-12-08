@@ -1994,6 +1994,24 @@
             }
           }
         ]
+      },
+      "D3 (4E)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,347–1,812 לטיפול; ב-W12 עד כ-₪2,500. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1347,
+              1812
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A8 full service, model years 2004–2010 (D3) (2.8–4.2; W12 6.0 up to £601): franchise-dealer estimate £324–436; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/audi/a8/full-service"
+            }
+          }
+        ]
       }
     },
     "q8": {

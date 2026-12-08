@@ -509,6 +509,24 @@
             }
           }
         ]
+      },
+      "WJ": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪914–1,035 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              914,
+              1035
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Jeep Grand Cherokee full service, model years 2003 4.7 V8 (WJ; only priced row) (4.7): franchise-dealer estimate £220–249; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/jeep/grand-cherokee/full-service?model=4-7-2003"
+            }
+          }
+        ]
       }
     },
     "avenger": {

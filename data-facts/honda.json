@@ -1329,6 +1329,26 @@
           }
         ]
       }
+    },
+    "stream": {
+      "RN": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪948–1,139 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              948,
+              1139
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Honda Stream full service, model years 2001–2006 (1.7/2.0): franchise-dealer estimate £228–274; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/honda/stream/full-service"
+            }
+          }
+        ]
+      }
     }
   }
 }

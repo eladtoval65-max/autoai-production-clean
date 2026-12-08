@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "models": {
     "718": {
       "981": {
@@ -84,6 +84,24 @@
             "source": {
               "title": "PistonHeads (20.08.2020) — Porsche Cayman (981) used buying guide: PASM damper about £600 per corner; FOREIGN (UK, 2020) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-cayman-981--ph-used-buying-guide/42952"
+            }
+          }
+        ]
+      },
+      "986": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,051–1,450 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1051,
+              1450
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Porsche Boxster full service, model years 1999–2004 (986) (2.5/2.7/3.2): franchise-dealer estimate £253–349; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/porsche/boxster/full-service"
             }
           }
         ]

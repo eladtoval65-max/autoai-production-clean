@@ -3307,6 +3307,24 @@
             }
           }
         ]
+      },
+      "7M": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,072–1,347 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1072,
+              1347
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volkswagen Sharan full service, model years 1999–2003 (7M) (1.8T/1.9 TDI/2.0/2.8 VR6): franchise-dealer estimate £258–324; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/table/volkswagen/sharan/full-service?p=2"
+            }
+          }
+        ]
       }
     },
     "taigo": {

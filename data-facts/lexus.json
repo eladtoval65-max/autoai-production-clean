@@ -1,6 +1,6 @@
 {
   "make": "lexus",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "models": {
     "nx": {
       "AZ10": {
@@ -315,6 +315,42 @@
               1538,
               1538
             ]
+          }
+        ]
+      },
+      "XU10": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,434–1,775 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1434,
+              1775
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus RX full service, model years 2000–2003 (RX300) (3.0): franchise-dealer estimate £345–427; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/lexus/rx/full-service"
+            }
+          }
+        ]
+      },
+      "XU30": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,371–1,687 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1371,
+              1687
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus RX full service, model years 2004–2008 (RX300/RX350/RX400h) (3.0/3.5; 3.3 hybrid not priced): franchise-dealer estimate £330–406; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/lexus/rx/full-service"
+            }
           }
         ]
       }
@@ -989,6 +1025,24 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022; 2022 prices, model years not stated) — Lexus capped-price servicing: IS AUD 495 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
+            }
+          }
+        ]
+      },
+      "XE10": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,230–1,484 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1230,
+              1484
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus IS full service, model years 1999–2004 (IS200/IS300) (2.0/3.0): franchise-dealer estimate £296–357; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://clickmechanic.com/price-estimates/lexus/is/full-service"
             }
           }
         ]

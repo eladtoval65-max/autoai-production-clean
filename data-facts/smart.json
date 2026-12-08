@@ -1,6 +1,6 @@
 {
   "make": "smart",
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "models": {
     "1": {
       "HX11": {
@@ -430,6 +430,24 @@
             "source": {
               "title": "Auto Express (14.03.2023) — Used Smart ForTwo Mk3 (2015–) review: Smart booking line prices valid for all Mk3 ForTwos (incl. EQ), alternating minor ≈£200 / major ≈£300; interval stated for petrol cars 12 months/12,500 miles; FOREIGN price converted to ₪ at 1 GBP = 4.327 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://autoexpress.co.uk/smart/fortwo/359793/used-smart-fortwo-mk3-2015-date-review"
+            }
+          }
+        ]
+      },
+      "W450 (City-Coupé)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪864–1,060 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              864,
+              1060
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Smart fortwo full service, model years 1999–2007 (W450) (0.6/0.7/0.8 CDI): franchise-dealer estimate £208–255; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/smart/fortwo/full-service"
             }
           }
         ]

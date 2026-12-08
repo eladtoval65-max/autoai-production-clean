@@ -2064,6 +2064,24 @@
             }
           }
         ]
+      },
+      "Laguna II": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪877–1,122 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              877,
+              1122
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Laguna full service, model years 2001–2002 (Laguna II; later years not priced) (1.6–3.0): franchise-dealer estimate £211–270; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/laguna/full-service?p=2"
+            }
+          }
+        ]
       }
     },
     "megane-e-tech": {

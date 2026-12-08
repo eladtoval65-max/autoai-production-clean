@@ -508,6 +508,24 @@
             }
           }
         ]
+      },
+      "W169": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,234–1,463 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1234,
+              1463
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz A-Class full service, model years 2005–2012 (W169) (1.5/1.7/2.0): franchise-dealer estimate £297–352; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/a-class/full-service?p=1"
+            }
+          }
+        ]
       }
     },
     "e-class": {
@@ -1786,6 +1804,24 @@
             }
           }
         ]
+      },
+      "W163 (ML)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,388–2,356 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1388,
+              2356
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz M-Class full service, model years 1999–2003 (W163) (2.7 CDI–5.0): franchise-dealer estimate £334–567; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/m-class/full-service?p=2"
+            }
+          }
+        ]
       }
     },
     "s-class": {
@@ -2028,6 +2064,24 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: S-Class average AUD 1133.33 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
+      },
+      "W220": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,766–2,340 לטיפול; בגרסאות AMG עד כ-₪3,400. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1766,
+              2340
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz S-Class full service, model years 2000–2005 (W220) (2.8–5.0; AMG 5.5/5.8 up to £820): franchise-dealer estimate £425–563; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/s-class/full-service?p=2"
             }
           }
         ]
