@@ -1,6 +1,79 @@
 {
   "make": "alfa-romeo",
   "models": {
+    "147": {
+      "937": {
+        "issues": [
+          {
+            "he": "רצועת התזמון במנועי טווין ספארק נקרעת לעיתים קרובות מאוד (גם ב-40 אלף ק״מ) — אלפא קיצרה את המרווח ל-58 אלף ק״מ או 4 שנים; להחליף רצועה, מותחנים ומשאבת מים ולוודא תיעוד",
+            "level": "manufacturer",
+            "scope": "1.6 / 2.0 טווין ספארק",
+            "source": {
+              "title": "Honest John Classics — Alfa Romeo 147 buying guide: TSB Sept 2002, timing belts every 36,000 miles instead of 72,000",
+              "url": "https://classics.honestjohn.co.uk/reviews/alfa-romeo/147/"
+            }
+          },
+          {
+            "he": "בתיבה הרובוטית Selespeed תקלות במפעיל (אקטואטור) וקושי לשלב הילוך — לבדוק את כל ההילוכים בנסיעת מבחן",
+            "level": "widely_reported",
+            "scope": "Selespeed",
+            "source": {
+              "title": "Honest John Classics — Alfa Romeo 147 buying guide: Selespeed actuator problems",
+              "url": "https://classics.honestjohn.co.uk/reviews/alfa-romeo/147/"
+            }
+          },
+          {
+            "he": "קריאת שירות (2007) — הבלמים עלולים להיכשל בטווח שלדות מסוים. לוודא שבוצעה",
+            "level": "recall",
+            "scope": "147/GT/159/Brera/Spider, טווח שלדות 2007 (בריטניה, R/2007/174)",
+            "source": {
+              "title": "Honest John Classics — Alfa Romeo 147 buying guide: recall R/2007/174 brakes",
+              "url": "https://classics.honestjohn.co.uk/reviews/alfa-romeo/147/"
+            }
+          },
+          {
+            "he": "מד זרימת האוויר (MAF) נכשל לעיתים קרובות — חוסר כוח ונורת מנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Alfa Romeo 147 buying guide: Bosch hot film MAF sensors fail regularly",
+              "url": "https://classics.honestjohn.co.uk/reviews/alfa-romeo/147/"
+            }
+          }
+        ]
+      }
+    },
+    "159": {
+      "939": {
+        "issues": [
+          {
+            "he": "שרשרת התזמון במנועי 2.2 ו-3.2 בנזין עלולה להימתח או להיקרע בגלל בוצה ממרווחי טיפול ארוכים — לבדוק רעשי שרשרת בהתנעה קרה; מומלץ להחליף שמן כל 16 אלף ק״מ",
+            "level": "widely_reported",
+            "scope": "2.2 JTS / 3.2 V6",
+            "source": {
+              "title": "Honest John — Alfa Romeo 159 (2006–2011) review: sludge stretches/snaps timing chains in 2.2 and 3.2 petrol (2012)",
+              "url": "https://www.honestjohn.co.uk/alfa-romeo/159"
+            }
+          },
+          {
+            "he": "במנוע 1.9 JTDM משאבת מים כושלת עלולה להפיל את רצועת התזמון כבר ב-64 אלף ק״מ ולהרוס את המנוע; גם תקלות בדשי מערבולת — להחליף רצועה, מותחנים ומשאבה כל כ-64 אלף ק״מ",
+            "level": "widely_reported",
+            "scope": "1.9 JTDM דיזל",
+            "source": {
+              "title": "Honest John — Alfa Romeo 159 (2006–2011) review: 1.9 JTDM water pump throws timing belt; swirl actuator",
+              "url": "https://www.honestjohn.co.uk/alfa-romeo/159"
+            }
+          },
+          {
+            "he": "קורוזיה, בעיקר בתת-השלדה הקדמית — לבדוק על הרמה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Alfa Romeo 159 (2006–2011) review: corrosion mainly front subframe (2012)",
+              "url": "https://www.honestjohn.co.uk/alfa-romeo/159"
+            }
+          }
+        ]
+      }
+    },
     "stelvio": {
       "949": {
         "issues": [
@@ -496,5 +569,5 @@
       }
     }
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-08"
 }

@@ -134,6 +134,24 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חובה להחליף את רצועת התזמון כל כ-64 אלף ק״מ — ברכב עם קילומטראז׳ גבוה לבקש הוכחה בספר הטיפולים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Chevrolet Matiz 2005–2010 reliability: vital the cambelt was changed after 40,000 miles",
+              "url": "https://www.whatcar.com/chevrolet/matiz/hatchback/used-review/n278/reliability"
+            }
+          },
+          {
+            "he": "האלטרנטור נכשל לעיתים — בנסיעת מבחן ארוכה לוודא שהמצבר נטען ואין נורת טעינה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Chevrolet Matiz 2005–2010 reliability: alternators can fail occasionally",
+              "url": "https://www.whatcar.com/chevrolet/matiz/hatchback/used-review/n278/reliability"
+            }
+          }
         ]
       }
     },
@@ -208,6 +226,50 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Chevrolet Aveo full service: franchise-dealer estimate £222–280 (1.2–1.4 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/chevrolet/aveo/full-service"
+            }
+          }
+        ]
+      },
+      "Gen1 (T200/T250)": {
+        "issues": [
+          {
+            "he": "רצועת התזמון במנוע 1.6 נקרעת אצל לא מעט בעלים (בממוצע סביב 118 אלף ק״מ) וגורמת לנזק כבד למנוע — לוודא שהרצועה הוחלפה לפי הספר, ואם אין הוכחה לתקצב החלפה מיד",
+            "level": "widely_reported",
+            "scope": "1.6, שנתונים אמריקאיים 2004–2005",
+            "source": {
+              "title": "CarComplaints — 2004 Chevrolet Aveo timing belt failure: 57 complaints, average 73,450 miles, typical repair $2,210",
+              "url": "https://m.carcomplaints.com/Chevrolet/Aveo/2004/engine/timing_belt_failure.shtml"
+            }
+          },
+          {
+            "he": "מודול תאורת היום (DRL) עלול להתחמם ולהימס — סכנת שריפה. לבדוק שבוצעה קריאת השירות",
+            "level": "recall",
+            "scope": "דגמי ארה״ב 2004–2008 עם תאורת יום",
+            "source": {
+              "title": "Cars.com — Recall alert: 2004-2008 Chevrolet Aveo (DRL module, GM recall 14236; NHTSA 14V-261)",
+              "url": "https://www.cars.com/articles/recall-alert-2004-2008-chevrolet-aveo-1420663015618/"
+            }
+          },
+          {
+            "he": "צינור הדלק בתא המנוע עלול להיסדק בתאונה חזיתית ומשאבת הדלק ממשיכה לפעול — הוחלפו תיבת נתיכים וקטע צינור. לבדוק שבוצעה קריאת השירות",
+            "level": "recall",
+            "scope": "1.6, יוצרו 12/2005–09/2006 (דגמי ארה״ב 2007)",
+            "source": {
+              "title": "NHTSA 06V398000 via Justia — 2007 Chevrolet Aveo fuel line",
+              "url": "https://auto-recalls.justia.com/chevrolet/aveo/2007/06v398000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין 8V",
+            "pt": "petrol",
+            "hp": 83,
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "AutoCentrum.pl — Chevrolet Aveo T200 (2002–2006) 1.4 i 83 KM: user-reported petrol average, 41 reports",
+              "url": "https://www.autocentrum.pl/spalanie/chevrolet/aveo/t200/"
             }
           }
         ]
@@ -1829,6 +1891,30 @@
             "source": {
               "title": "CarsGuide Australia (undated, viewed 06.12.2026) — Chevrolet (GMSV) service costs, indicative average of two dealers: Corvette Stingray AUD 1,464.17 per year over 3 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/chevrolet-capped-price-servicing-cost-schedule-and-info-89438"
+            }
+          }
+        ]
+      }
+    },
+    "lacetti": {
+      "J200": {
+        "issues": [
+          {
+            "he": "מתג הפנסים או מודול תאורת היום (בצד שמאל של עמוד ההגה) עלולים להתחמם ולהימס — סכנת שריפה. לבדוק שבוצעה קריאת השירות",
+            "level": "recall",
+            "scope": "התאום האמריקאי (Suzuki Forenza/Reno) שיוצר ע״י דייהו 09/2003–07/2008",
+            "source": {
+              "title": "Autoblog — Suzuki recalling 184k GM-built models (Forenza/Reno 2004–2008, NHTSA 14V262000)",
+              "url": "https://www.autoblog.com/2014/05/23/suzuki-recalling-184k-gm-built-models-fire-risk/"
+            }
+          },
+          {
+            "he": "מגע רופף בחיבורי חוטי הפנסים עלול להמיס את מחבר המעגל — הפנסים מהבהבים או כבים. לבדוק שהפנסים הקדמיים פועלים יציב ושבוצעה קריאת השירות",
+            "level": "recall",
+            "scope": "התאום האמריקאי (Suzuki Forenza 2004–2006 / Reno 2005–2006)",
+            "source": {
+              "title": "Cars.com — Recall alert: 2004-06 Suzuki Forenza, 2005-06 Suzuki Reno (headlamp splice pack)",
+              "url": "https://www.cars.com/articles/2012/08/recall-alert-2004-06-suzuki-forenza-2005-06-suzuki-reno"
             }
           }
         ]

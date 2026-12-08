@@ -1334,7 +1334,31 @@
               "url": "https://autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
             }
           }
-        ]
+        ],
+        "issues": [
+          {
+            "he": "ריקול: תקלת חיווט עלולה לגרום לכרית אוויר וילון להיפתח בצד הלא נכון; לוודא ביצוע",
+            "level": "recall",
+            "scope": "בריטניה 07/2007, ייצור עד 05/2007",
+            "source": {
+              "title": "Carbuyer — Used Skoda Fabia buying guide 2007–2014 (Mk2)",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155049/used-skoda-fabia-buying-guide-2007-2014-mk2"
+            }
+          },
+          {
+            "he": "חלק מהמנועים הקטנים עלולים לצרוך כליטר שמן לכל 1,600 ק״מ — לבדוק מפלס שמן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Carbuyer — Used Skoda Fabia buying guide 2007–2014 (Mk2)",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155049/used-skoda-fabia-buying-guide-2007-2014-mk2"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2007,
+          "url": "https://cdn.euroncap.com/media/8803/euroncap_skoda_fabia_2007_4stars.pdf"
+        }
       },
       "6Y": {
         "issues": [

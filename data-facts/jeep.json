@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "compass": {
       "Gen2": {
@@ -454,6 +454,44 @@
           "url": "https://www.euroncap.com/en/results/jeep/grand+cherokee/47749",
           "note": "5 כוכבים (Euro NCAP, פורסם 21.12.2022); נבדקה גרסת 2.0 פלאג-אין Overland"
         }
+      },
+      "WK": {
+        "issues": [
+          {
+            "he": "קריאת שירות — מצב ״חניה״ בתיבה האוטומטית (רכבים שיוצרו עד 03/2010). לוודא שבוצעה ולבדוק שהרכב לא זז במצב P",
+            "level": "recall",
+            "scope": "יוצרו עד 03/2010 (בריטניה)",
+            "source": {
+              "title": "Carbuyer — Used Jeep Grand Cherokee buying guide 2005–2010 (Mk3): automatic gearbox park recall",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155220/used-jeep-grand-cherokee-buying-guide-2005-2010-mk3"
+            }
+          },
+          {
+            "he": "קריאת שירות לבדיקת בלמים (יוצרו 01/2006–10/2007) וקריאה לגופי חימום המושבים (עד 12/2005) — לוודא שבוצעו",
+            "level": "recall",
+            "scope": "2005–2007 (בריטניה)",
+            "source": {
+              "title": "Carbuyer — Used Jeep Grand Cherokee buying guide 2005–2010 (Mk3): brake inspection and heated seat recalls",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155220/used-jeep-grand-cherokee-buying-guide-2005-2010-mk3"
+            }
+          },
+          {
+            "he": "בולמי זעזועים ותותבי מוט המייצב הם נקודות תורפה — לבדוק נקישות ונדנוד",
+            "level": "widely_reported",
+            "source": {
+              "title": "Carbuyer — Used Jeep Grand Cherokee buying guide 2005–2010 (Mk3): shock absorbers and anti-roll bar bushes weak spots",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155220/used-jeep-grand-cherokee-buying-guide-2005-2010-mk3"
+            }
+          },
+          {
+            "he": "תאורת לוח המחוונים עלולה להיכשל ותיקונה יקר; חלקי פלסטיק פנימיים נשברים — לבדוק את הלוח בלילה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Carbuyer — Used Jeep Grand Cherokee buying guide 2005–2010 (Mk3): dashboard dial illumination, interior trim",
+              "url": "https://www.carbuyer.co.uk/tips-and-advice/155220/used-jeep-grand-cherokee-buying-guide-2005-2010-mk3"
+            }
+          }
+        ]
       }
     },
     "avenger": {

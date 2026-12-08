@@ -1,0 +1,38 @@
+{
+  "make": "dodge",
+  "updated": "2026-12-08",
+  "models": {
+    "caliber": {
+      "PM": {
+        "issues": [
+          {
+            "he": "מפרקים כדוריים קדמיים ומוטות היגוי נשחקים מוקדם — לבדוק נקישות ומשחק בהגה",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarAdvice — Dodge Caliber used car review (2014): early front ball-joint replacement, tie-rod wear",
+              "url": "https://www.caradvice.com.au/news/dodge-caliber-used-car-review-20140307-34bjs/"
+            }
+          },
+          {
+            "he": "בתיבת ה-CVT יללה, צרימה או אובדן הנעה הם סימן רע מאוד — לבדוק בנסיעת מבחן; דווחו גם תקלות במצערת",
+            "level": "widely_reported",
+            "scope": "CVT; מצערת במנועי בנזין",
+            "source": {
+              "title": "CarAdvice — Dodge Caliber used car review (2014): CVT noise/loss of drive; throttle-body problems",
+              "url": "https://www.caradvice.com.au/news/dodge-caliber-used-car-review-20140307-34bjs/"
+            }
+          },
+          {
+            "he": "קריאות שירות: דוושת תאוצה שעלולה להיתקע (דגמי 2007) ותוכנת ABS שעלולה לנעול גלגלים אחוריים (ייצור 2006) — לוודא שבוצעו",
+            "level": "recall",
+            "scope": "2006–2007 (אוסטרליה)",
+            "source": {
+              "title": "CarAdvice — Dodge Caliber used car review (2014): recalls for sticking accelerator (2007) and ABS software (2006)",
+              "url": "https://www.caradvice.com.au/news/dodge-caliber-used-car-review-20140307-34bjs/"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

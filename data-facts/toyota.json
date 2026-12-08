@@ -1941,6 +1941,34 @@
               "url": "https://www.trademe.co.nz/c/motors/review/toyota-camry-2001-2006-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "צריכת שמן מוגברת (כליטר לכ-1,600 ק״מ) בעיקר במנוע 2.4 — לבדוק מפלס שמן ועשן כחול",
+            "level": "widely_reported",
+            "scope": "2.4",
+            "source": {
+              "title": "CarComplaints — 2002 Toyota Camry: consumes oil at one quart per 1000 miles",
+              "url": "https://www.carcomplaints.com/Toyota/Camry/2002/engine/consumes_oil_at_one_quart_per_1000_miles.shtml"
+            }
+          },
+          {
+            "he": "הברגות ברגי ראש המנוע בבלוק 2.4 עלולות להיהרס (תיקון יקר, היצרן פרסם עלון שירות) — לבדוק דליפות נוזל קירור והתחממות",
+            "level": "manufacturer",
+            "scope": "2.4",
+            "source": {
+              "title": "Samarins — 2002–2006 Toyota Camry problems (Toyota bulletin T-SB-0015-11)",
+              "url": "https://www.samarins.com/reviews/camry.html"
+            }
+          },
+          {
+            "he": "דליפות שמן מאטם מכסה השסתומים — לחפש סימני שמן על המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — 2002–2006 Toyota Camry: problems, pros and cons",
+              "url": "https://www.samarins.com/reviews/camry.html"
+            }
+          }
         ]
       }
     },
@@ -2582,6 +2610,52 @@
             }
           }
         ]
+      },
+      "J120 (Prado)": {
+        "issues": [
+          {
+            "he": "כשלי תיבה אוטומטית ברכבים מוקדמים, בעיקר עם גרירה/עומס; מצנן תיבה סדוק עלול להכניס נוזל קירור לשמן התיבה — לבדוק את שמן התיבה",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Toyota Land Cruiser Prado 2002–2009 used car review",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "סדקים בלוח המחוונים — אין תיקון קבוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Toyota Land Cruiser Prado 2002–2009 used car review",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "סדקים בדלת האחורית לאורך צד הצירים בגרסה הארוכה, וסדקים בבטנות הכנפיים — לבדוק תפרים וקשתות",
+            "level": "widely_reported",
+            "scope": "גרסה ארוכה",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Toyota Land Cruiser Prado 2002–2009 used car review",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 בנזין / ₪554 דיזל; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              493,
+              554
+            ],
+            "source": {
+              "title": "Trade Me Motors (NZ, undated, viewed 08.12.2026) — Toyota Land Cruiser Prado 2002–2009 used review: service every 12 months/15,000 km, petrol ~$280, diesel ~$315 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (same rate used elsewhere in this file)",
+              "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
+            }
+          }
+        ]
       }
     },
     "aygo-x": {
@@ -3047,6 +3121,42 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated) — Toyota Avensis 2003–2009 used review: Toyota recommends servicing every year or 15,000 km; a dealer quoted $280 for this service (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/toyota-avensis-2003-2009-used-car-review"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "צריכת שמן מוגברת במנועי 1.8/2.0 VVT-i מוקדמים (עד ליטר ל-1,000 ק״מ); טויוטה הרחיבה אחריות; רכבים מיולי 2005 לא אמורים להיפגע — לבדוק מפלס שמן",
+            "level": "manufacturer",
+            "scope": "1.8/2.0 VVT-i, ייצור עד 07/2005",
+            "source": {
+              "title": "Honest John — Toyota Avensis (2003–2009) review",
+              "url": "https://www.honestjohn.co.uk/toyota/avensis/2003/"
+            }
+          },
+          {
+            "he": "בתי נורות הפנסים הקדמיים נמסים — טויוטה הרחיבה אחריות; לבדוק שהפנסים תקינים",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Toyota Avensis (2003–2009) review",
+              "url": "https://www.honestjohn.co.uk/toyota/avensis/2003/"
+            }
+          },
+          {
+            "he": "רעשי נקישה מעמוד ההגה/תיבת ההגה — נקראו לתיקון; לוודא ביצוע",
+            "level": "recall",
+            "source": {
+              "title": "Honest John — Toyota Avensis (2003–2009) review",
+              "url": "https://www.honestjohn.co.uk/toyota/avensis/2003/"
+            }
+          },
+          {
+            "he": "מצמד עלול להישחק מוקדם ודווחו בעיות מיסבים בתיבה הידנית — לבדוק בנסיעה רעשים ונקודת אחיזה",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Honest John — Toyota Avensis (2003–2009) review",
+              "url": "https://www.honestjohn.co.uk/toyota/avensis/2003/"
             }
           }
         ]
@@ -3683,6 +3793,36 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Toyota Corolla Verso full service, 1.6/1.8 model years 2004–2009: independent garage £130–159 (franchise £224–259); interval 10,000 miles per Honest John Corolla Verso 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/toyota/corolla-verso/full-service"
+            }
+          }
+        ]
+      },
+      "E120 Verso": {
+        "issues": [
+          {
+            "he": "צריכת שמן מוגברת במנועי 1.4/1.6/1.8 VVT-i שיוצרו 2000 עד אמצע 2005 (עד ליטר ל-1,000 ק״מ); חלק תוקנו באחריות — לבדוק מפלס שמן",
+            "level": "manufacturer",
+            "scope": "מנועי VVT-i המשותפים לקורולה",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review (VVT-i oil consumption; Verso models listed)",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          },
+          {
+            "he": "בדיזל 2.0 D-4D יש להחליף משאבת מים עם רצועת התזמון — משאבה כושלת עלולה להפיל את הרצועה",
+            "level": "widely_reported",
+            "scope": "2.0 D-4D",
+            "source": {
+              "title": "Honest John — Toyota Corolla (2002–2007) review",
+              "url": "https://www.honestjohn.co.uk/toyota/corolla/2002"
+            }
+          },
+          {
+            "he": "אם הוצאו המושבים האחוריים — לבדוק נזק לעיגונים ותקינות מנגנון הקיפול",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Toyota Corolla Verso (2001–2004) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/toyota/corolla/corolla-verso-2001-2004/"
             }
           }
         ]

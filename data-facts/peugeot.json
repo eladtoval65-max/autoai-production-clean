@@ -1117,6 +1117,45 @@
         ]
       }
     },
+    "407": {
+      "D2": {
+        "issues": [
+          {
+            "he": "קריאת שירות להחלפת מגבר הבלמים (סרבו) ב-2008 — לוודא שבוצעה ולבדוק שדוושת הבלם לא קשה",
+            "level": "recall",
+            "source": {
+              "title": "Honest John — Peugeot 407 (2004–2011) review: 2008 brake servo recall",
+              "url": "https://honestjohn.co.uk/peugeot/407"
+            }
+          },
+          {
+            "he": "מפרקי המתלה וההיגוי הקדמיים נשחקים מהר (גם ב-50 אלף ק״מ) ומסבי הגלגל הקדמיים בדגמים המוקדמים — לבדוק נקישות בבורות ובפניות",
+            "level": "widely_reported",
+            "scope": "בעיקר דגמים מוקדמים",
+            "source": {
+              "title": "Honest John — Peugeot 407 (2004–2011) review: front suspension/steering joints and lower hub bearings wear",
+              "url": "https://honestjohn.co.uk/peugeot/407"
+            }
+          },
+          {
+            "he": "צינור ההגה הכוח מחליד ודולף על הצמיג הקדמי הימני — לבדוק סימני שמן ומפלס נוזל הגה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Peugeot 407 (2004–2011) review: power steering hose corrodes and leaks (~30,000 miles)",
+              "url": "https://honestjohn.co.uk/peugeot/407"
+            }
+          },
+          {
+            "he": "תצוגת המרכז בדשבורד עלולה להיכשל, וגם חיישני לחץ האוויר בצמיגים מחלידים — לבדוק שהמסך וחיווי הצמיגים תקינים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Peugeot 407 (2004–2011) review: central dash display and TPMS sensor failures",
+              "url": "https://honestjohn.co.uk/peugeot/407"
+            }
+          }
+        ]
+      }
+    },
     "408": {
       "P54": {
         "issues": [

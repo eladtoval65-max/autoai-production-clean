@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "models": {
     "xc60": {
       "Gen1": {
@@ -718,6 +718,34 @@
             }
           }
         ]
+      },
+      "Gen1": {
+        "issues": [
+          {
+            "he": "סרק לא יציב במנועי בנזין מעיד לרוב על חיישן זרימת אוויר (תיקון זול יחסית); בדיזל D5 על מזרקים (יקר) — לבדוק סרק חלק",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volvo S60 Saloon 2000–2009 reliability: lumpy idle — air mass sensor (petrol) / injectors (D5)",
+              "url": "https://www.whatcar.com/volvo/s60/saloon/used-review/n735/reliability"
+            }
+          },
+          {
+            "he": "דווחו תקלות בנעילה המרכזית ובבקרת השיוט — לבדוק את שתיהן",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volvo S60 Saloon 2000–2009 reliability: central locking and cruise control problems",
+              "url": "https://www.whatcar.com/volvo/s60/saloon/used-review/n735/reliability"
+            }
+          },
+          {
+            "he": "הצמיגים הקדמיים נשחקים מהר (סט יכול להחזיק כ-19 אלף ק״מ) — לתקצב צמיגים ולבדוק את מצבם",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volvo S60 Saloon 2000–2009 reliability: front tyre wear",
+              "url": "https://www.whatcar.com/volvo/s60/saloon/used-review/n735/reliability"
+            }
+          }
+        ]
       }
     },
     "v60": {
@@ -1218,6 +1246,47 @@
             "source": {
               "title": "CarsGuide Australia (21.02.2018) — Volvo V40 T4 review: Volvo Smartcare capped-price plan AUD 1,600 for three years (≈ AUD 533 a year; interval not stated, one service a year assumed); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-reviews/volvo-v40-67437"
+            }
+          }
+        ]
+      }
+    },
+    "s40": {
+      "Gen2": {
+        "issues": [
+          {
+            "he": "המפתח האלקטרוני עלול להיתקע בלוח המחוונים — וולוו החליפה מפתחות; לבדוק הכנסה והוצאה חלקה",
+            "level": "manufacturer",
+            "scope": "דגמים מוקדמים (עד 2006)",
+            "source": {
+              "title": "Honest John — Volvo S40 (2004–2012) review: electronic key sticking, Volvo replacements until May 2006",
+              "url": "https://honestjohn.co.uk/volvo/s40"
+            }
+          },
+          {
+            "he": "מעבה המזגן נכשל בגלל קורוזיה — וולוו החליפה בחינם עד גיל 5; לבדוק שהמזגן מקרר",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Volvo S40 (2004–2012) review: A/C condenser failures, replaced free up to 5 years",
+              "url": "https://honestjohn.co.uk/volvo/s40"
+            }
+          },
+          {
+            "he": "נעילת עמוד ההגה עלולה למנוע התנעה (הודעת TURN STEERING WHEEL) — לבדוק כמה התנעות חוזרות",
+            "level": "widely_reported",
+            "scope": "בעיקר עד 2005",
+            "source": {
+              "title": "Honest John — Volvo S40 (2004–2012) review: steering column lock prevents starting, common up to 2005",
+              "url": "https://honestjohn.co.uk/volvo/s40"
+            }
+          },
+          {
+            "he": "נורת ESP/ABS עקב חיישן לחץ ביחידת ה-ABS (תקלה תלוית גיל) — לוודא שאין נורות אזהרה",
+            "level": "widely_reported",
+            "scope": "עד שנת דגם 2007",
+            "source": {
+              "title": "Honest John — Volvo S40 (2004–2012) review: ESP light, Teves Mk60 ABS unit pressure sensor",
+              "url": "https://honestjohn.co.uk/volvo/s40"
             }
           }
         ]

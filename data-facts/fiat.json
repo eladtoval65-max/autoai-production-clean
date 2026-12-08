@@ -185,6 +185,45 @@
       }
     },
     "doblo": {
+      "223": {
+        "issues": [
+          {
+            "he": "תקלות טורבו נפוצות מאוד ומסנני חלקיקים סתומים — לבדוק עשן, שריקות ונורת מנוע; תיקון יקר",
+            "level": "widely_reported",
+            "scope": "1.9 Multijet דיזל",
+            "source": {
+              "title": "Honest John — Fiat Doblo (2001–2010) review: failed turbos on 1.9 Multijet very common; choked DPFs",
+              "url": "https://www.honestjohn.co.uk/fiat/doblo/2001"
+            }
+          },
+          {
+            "he": "דשי המערבולת בסעפת היניקה עלולים להישבר ולהיבלע במנוע — לוודא שטופלו",
+            "level": "widely_reported",
+            "scope": "1.9 דיזל",
+            "source": {
+              "title": "Honest John — Fiat Doblo (2001–2010) review: inlet manifold swirl flaps break and get ingested",
+              "url": "https://www.honestjohn.co.uk/fiat/doblo/2001"
+            }
+          },
+          {
+            "he": "רצועת תזמון נקרעת לרוב בגלל משאבת מים שנתקעה — להחליף רצועה, מותחנים, גלגלות ומשאבה יחד כל כ-58–64 אלף ק״מ",
+            "level": "widely_reported",
+            "scope": "כל המנועים חוץ מ-1.3 Multijet",
+            "source": {
+              "title": "Honest John — Fiat Doblo (2001–2010) review: timing belt failures (seized water pumps); change every 36–40k miles",
+              "url": "https://www.honestjohn.co.uk/fiat/doblo/2001"
+            }
+          },
+          {
+            "he": "מחשב המנוע רגיש לחדירת לחות ועלול לגרום לבעיות נסיעה קשות — לבדוק שהמנוע עובד חלק ואין נורת מנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Fiat Doblo (2001–2010) review: ECU vulnerable to moisture ingress (2011)",
+              "url": "https://www.honestjohn.co.uk/fiat/doblo/2001"
+            }
+          }
+        ]
+      },
       "263": {
         "issues": [
           {
@@ -874,6 +913,42 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Fiat Punto ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תקלות בהגה הכוח החשמלי ובעמוד ההגה (ברכבים שיוצרו 02–05/2001) — לבדוק שההגה קל ואחיד ואין נורת אזהרה; תיקון מנוע ההגה יקר",
+            "level": "manufacturer",
+            "scope": "יוצרו 12.2.2001–18.5.2001; גם תקלות מנוע הגה בכלל",
+            "source": {
+              "title": "Honest John — Fiat Punto (1999–2006) review: electric power steering / column problems",
+              "url": "https://honestjohn.co.uk/fiat/punto/1999"
+            }
+          },
+          {
+            "he": "משאבת מים שורקת עלולה להוביל לקריעת רצועת התזמון — להחליף רצועה ומשאבה יחד ולוודא תיעוד",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Fiat Punto (1999–2006) review: squealing water pumps leading to timing belt failure",
+              "url": "https://honestjohn.co.uk/fiat/punto/1999"
+            }
+          },
+          {
+            "he": "דווח על שריפת אטם ראש סביב 56 אלף ק״מ — לבדוק אובדן נוזל קירור ועשן לבן",
+            "level": "widely_reported",
+            "scope": "1.2 8V 60 כ״ס",
+            "source": {
+              "title": "Honest John — Fiat Punto (1999–2006) review: head gasket failure on 1.2 60bhp 8v at around 35k miles",
+              "url": "https://honestjohn.co.uk/fiat/punto/1999"
+            }
+          },
+          {
+            "he": "אגן השמן מחליד כבר אחרי 5 שנים וצירי הדלתות נכשלים — לבדוק דליפות שמן מלמטה וסגירת דלתות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Fiat Punto (1999–2006) review: oil sump pans rust through; door hinges fail at ~4 years",
+              "url": "https://honestjohn.co.uk/fiat/punto/1999"
             }
           }
         ]

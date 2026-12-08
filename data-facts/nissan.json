@@ -1645,6 +1645,33 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A1%D7%A0%D7%98%D7%A8%D7%94"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "תיבת CVT רגישה לטיפול: יש להחליף נוזל בזמן ורק בנוזל ניסאן ייעודי — לבקש תיעוד",
+            "level": "manufacturer",
+            "scope": "CVT",
+            "source": {
+              "title": "autoTRADER.ca — Used vehicle review: Nissan Sentra 2007–2012",
+              "url": "https://www.autotrader.ca/editorial/expert-reviews/nissan/sentra/used-vehicle-review-nissan-sentra-2007-2012/"
+            }
+          },
+          {
+            "he": "ממיר קטליטי סתום ושריפת שמן ברכבים עם קילומטראז׳ גבוה — לסרוק קודי תקלה ולחפש עשן כחול",
+            "level": "widely_reported",
+            "source": {
+              "title": "autoTRADER.ca — Used vehicle review: Nissan Sentra 2007–2012",
+              "url": "https://www.autotrader.ca/editorial/expert-reviews/nissan/sentra/used-vehicle-review-nissan-sentra-2007-2012/"
+            }
+          },
+          {
+            "he": "תקלות בחיישני גל ארכובה ובמנעולי הדלתות החשמליים",
+            "level": "widely_reported",
+            "source": {
+              "title": "autoTRADER.ca — Used vehicle review: Nissan Sentra 2007–2012",
+              "url": "https://www.autotrader.ca/editorial/expert-reviews/nissan/sentra/used-vehicle-review-nissan-sentra-2007-2012/"
+            }
+          }
         ]
       }
     },
@@ -1722,6 +1749,26 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Nissan Almera (synthetic oil + original Nissan oil filter + air filter) ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%90%D7%9C%D7%9E%D7%A8%D7%94"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "ריקול: בעיה בגל הארכובה/גל הזיזים עלולה לגרום לכיבוי מנוע ולאי-התנעה — לוודא ביצוע",
+            "level": "recall",
+            "scope": "בנזין, ייצור 03/2000–07/2001 (בריטניה)",
+            "source": {
+              "title": "What Car? — Used Nissan Almera 2000–2006 reliability (recalls)",
+              "url": "https://www.whatcar.com/nissan/almera/hatchback/used-review/n515/reliability"
+            }
+          },
+          {
+            "he": "ריקול: בלם היד עלול להשתחרר מעצמו — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 12/2000–09/2001 (בריטניה)",
+            "source": {
+              "title": "What Car? — Used Nissan Almera 2000–2006 reliability (recalls)",
+              "url": "https://www.whatcar.com/nissan/almera/hatchback/used-review/n515/reliability"
             }
           }
         ]
@@ -1892,6 +1939,42 @@
               "url": "https://www.trademe.co.nz/c/motors/review/nissan-navara-d40-2005-2015-used-ute-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קורוזיה בשלדה שעלולה לגרום לסדקים — ניסאן הכירה בבעיה (2017) והשיקה תוכנית בדיקה; לבדוק את השלדה ולבקש מסמכים",
+            "level": "manufacturer",
+            "scope": "ייצור 2005–2008",
+            "source": {
+              "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
+              "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
+            }
+          },
+          {
+            "he": "שרשרת התזמון עלולה להימתח ולהישבר (עלול לחייב שיפוץ מנוע) — להאזין לרעשים ולבדוק היסטוריה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
+              "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
+            }
+          },
+          {
+            "he": "בדיזל 2.5 dCi: תקלות בשסתומי סולנואיד הטורבו ובשסתום לחץ מסילת הדלק (תיקון יקר)",
+            "level": "widely_reported",
+            "scope": "2.5 dCi",
+            "source": {
+              "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
+              "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
+            }
+          },
+          {
+            "he": "גל הינע ללא שימון שוחק את המפרקים — לבדוק רעידות ולבקש תיעוד שימון",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
+              "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
+            }
+          }
         ]
       }
     },
@@ -1923,6 +2006,34 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated) — Nissan Primera 2001–2008 used review: the CVT automatic needs to be checked closely before purchase; replacing it with a used unit around $2,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/nissan-primera-2001-2008-used-car-review"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "חיישן גל ארכובה תקול גורם לגמגום פתאומי או אי-התנעה במנועי בנזין",
+            "level": "widely_reported",
+            "scope": "בנזין",
+            "source": {
+              "title": "Honest John — Nissan Primera (2002–2006) review",
+              "url": "https://honestjohn.co.uk/nissan/primera"
+            }
+          },
+          {
+            "he": "קליפרים אחוריים נוטים להיתפס — לבדוק בלימה אחידה וחום בגלגלים אחרי נסיעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Nissan Primera (2002–2006) review",
+              "url": "https://honestjohn.co.uk/nissan/primera"
+            }
+          },
+          {
+            "he": "תיבה ידנית ומצמד עלולים להיכשל מוקדם — לבדוק העברות ונקודת אחיזה",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Honest John — Nissan Primera (2002–2006) review",
+              "url": "https://honestjohn.co.uk/nissan/primera"
             }
           }
         ]

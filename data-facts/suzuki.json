@@ -1323,6 +1323,42 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מותחן שרשרת התזמון עלול להיכשל (תקתוק) — להאזין למנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto123 — 1999–2005 Suzuki Grand Vitara pre-owned",
+              "url": "https://www.auto123.com/en/news/1999-2005-suzuki-grand-vitara-pre-owned/49929/?page=2"
+            }
+          },
+          {
+            "he": "דליפת שמן מאטם מכסה התזמון בשנים הראשונות — חלק זול אך עבודה יקרה; לחפש שמן בחזית המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto123 — 1999–2005 Suzuki Grand Vitara pre-owned",
+              "url": "https://www.auto123.com/en/news/1999-2005-suzuki-grand-vitara-pre-owned/49929/?page=2"
+            }
+          },
+          {
+            "he": "ריקול: דוושת הגז עלולה להיסדק במעבר דרך הדופן ולהיתקע — לוודא ביצוע",
+            "level": "recall",
+            "scope": "קריאה בצפון אמריקה — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "auto123 — 1999–2005 Suzuki Grand Vitara pre-owned (recalls)",
+              "url": "https://www.auto123.com/en/news/1999-2005-suzuki-grand-vitara-pre-owned/49929/?page=2"
+            }
+          },
+          {
+            "he": "ריקול: בלמים קדמיים עלולים להיסדק בנהיגה קיצונית — לוודא ביצוע",
+            "level": "recall",
+            "scope": "קריאה בצפון אמריקה — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "auto123 — 1999–2005 Suzuki Grand Vitara pre-owned (recalls)",
+              "url": "https://www.auto123.com/en/news/1999-2005-suzuki-grand-vitara-pre-owned/49929/?page=2"
+            }
+          }
         ]
       }
     },

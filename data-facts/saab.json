@@ -1,0 +1,36 @@
+{
+  "make": "saab",
+  "updated": "2026-12-08",
+  "models": {
+    "9-3": {
+      "YS3D": {
+        "issues": [
+          {
+            "he": "דווחו תקלות במחשב המנוע ובחלונות החשמליים — לבדוק שאין נורת מנוע ושכל החלונות פועלים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Saab 9-3 Saloon 2002–2012 reliability: engine ECU and electric window faults",
+              "url": "https://www.whatcar.com/saab/9-3/saloon/used-review/n597/reliability"
+            }
+          },
+          {
+            "he": "החלקת מצמד ותקלות בתיבת ההילוכים — לבדוק בנסיעת מבחן בהאצה בהילוך גבוה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Saab 9-3 Saloon 2002–2012 reliability: clutch slip and gearbox troubles",
+              "url": "https://www.whatcar.com/saab/9-3/saloon/used-review/n597/reliability"
+            }
+          },
+          {
+            "he": "בלאי לא אחיד בצמיגים עלול להעיד על כיוון מתלים לקוי — לבדוק את הצמיגים הקדמיים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Saab 9-3 Saloon 2002–2012 reliability: uneven tyre wear / suspension alignment",
+              "url": "https://www.whatcar.com/saab/9-3/saloon/used-review/n597/reliability"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

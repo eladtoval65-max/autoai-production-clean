@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "a3": {
       "8V": {
@@ -250,6 +250,60 @@
           "url": "https://www.fleetnews.co.uk/news/2003/12/2/latest-crash-tests-single-out-seatbelt-alarm-lapses/15441/",
           "note": "4 כוכבים להגנת נוסעים מבוגרים (Euro NCAP 2003, שיטת הדירוג הישנה); 3 כוכבים להגנת ילדים, כוכב אחד להולכי רגל. מקור: Fleet News"
         }
+      },
+      "8L": {
+        "issues": [
+          {
+            "he": "רצועת תזמון נקרעת סביב 110–130 אלף ק״מ והמנוע נהרס; ב-1.8 20V מוקדם משאבת מים עם מאייד מפלסטיק — להחליף רצועה ומשאבה (מתכת) ולבקש הוכחה",
+            "level": "widely_reported",
+            "scope": "1.8 20V, TDI",
+            "source": {
+              "title": "Honest John Classics — Audi A3 (1996–2001) buying guide: timing belt snaps 70–80k miles, plastic water pump impeller",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a3-and-s3/"
+            }
+          },
+          {
+            "he": "מד ספיקת אוויר (MAF) נכשל לעיתים קרובות — חוסר כוח ונורת מנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Audi A3 (1996–2001) buying guide: Bosch hot-film MAF failures",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a3-and-s3/"
+            }
+          },
+          {
+            "he": "קריאת שירות: מפרק כדורי תחתון אחורי עלול להחליד ולהיתפס עד שבירת הזרוע — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "quattro ו-S3, ייצור עד 03.2000",
+            "source": {
+              "title": "Honest John Classics — Audi A3 buying guide: rear hub carrier ball joint recall (25.09.2001)",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a3-and-s3/"
+            }
+          },
+          {
+            "he": "חלודה בתפר הגג ובשולי הכנף האחורית ובתיקוני פחחות לא מקצועיים — לבדוק פח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Audi A3 buying guide: corrosion at roof seam / rear quarter edge",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a3-and-s3/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,193–1,384 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1193,
+              1384
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A3 full service, model years 1999–2002 (8L; 2003 rows excluded as they mix in the 8P) franchise-dealer estimate £287–333 (independent garage £130–169); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a3/full-service?p=2"
+            }
+          }
+        ]
       }
     },
     "a4": {
@@ -399,6 +453,118 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A4 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      },
+      "B6 (8E)": {
+        "issues": [
+          {
+            "he": "תיבת מולטיטרוניק (CVT): מכות בהכנסה ל-D/R ורעידות בסיבובים נמוכים; החלפת מצמדים יקרה — לבדוק בנסיעת מבחן ולבקש תיעוד החלפת שמן תיבה",
+            "level": "widely_reported",
+            "scope": "מולטיטרוניק",
+            "source": {
+              "title": "Honest John Classics — Audi A4 B6 (2001–2005) buying guide: Multitronic faults, clutch fix ≈£2,200",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a4-and-s4-b6/"
+            }
+          },
+          {
+            "he": "סלילי הצתה במנוע 1.8 טורבו נכשלים — גמגום ונורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.8T, ייצור 08.2001–10.2002",
+            "source": {
+              "title": "Honest John Classics — Audi A4 B6 buying guide: 1.8T ignition coil failures",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a4-and-s4-b6/"
+            }
+          },
+          {
+            "he": "רצועת תזמון: להחליף עם המותח כל 4 שנים או 96 אלף ק״מ (ב-2.5 TDI גם משאבת מים) — לבקש הוכחת החלפה",
+            "level": "manufacturer",
+            "scope": "2.0 20V, 2.5 V6 TDI",
+            "source": {
+              "title": "Honest John Classics — Audi A4 B6 buying guide: timing belt 4 years/60,000 miles",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a4-and-s4-b6/"
+            }
+          },
+          {
+            "he": "קריאת שירות (2010): ניקוז פתחי האוורור שנסתמים עלול לגרום לחלודה במגבר הבלמים — לוודא שבוצעה",
+            "level": "recall",
+            "source": {
+              "title": "Honest John Classics — Audi A4 B6 buying guide: 2010 voluntary recall, plenum drains / brake servo corrosion",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a4-and-s4-b6/"
+            }
+          },
+          {
+            "he": "2.0 FSI עלול לצרוך הרבה שמן — לבדוק מפלס ולשאול על הוספות",
+            "level": "widely_reported",
+            "scope": "2.0 FSI",
+            "source": {
+              "title": "Honest John Classics — Audi A4 B6 buying guide: 2.0 FSI oil consumption",
+              "url": "https://classics.honestjohn.co.uk/reviews/audi/audi-a4-and-s4-b6/"
+            }
+          }
+        ]
+      },
+      "B7 (8E/8H)": {
+        "issues": [
+          {
+            "he": "הצטברות פחמן על שסתומי היניקה (הזרקה ישירה) — סרק לא יציב, גמגום ואובדן כוח; לבדוק נסיעה חלקה",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Audi A4 B7 reliability guide: 2.0T FSI intake valve carbon build-up",
+              "url": "https://europremiumparts.com/en-au/blogs/audi-buying-guides/audi-a4-b7-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "משאבת דלק בלחץ גבוה נכשלת — התנעה קשה וגמגום בעומס",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Audi A4 B7: 2.0T FSI high-pressure fuel pump failure",
+              "url": "https://europremiumparts.com/en-au/blogs/audi-buying-guides/audi-a4-b7-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "שסתום PCV עם ממברנה סדוקה — צריכת שמן ועשן כחול בהתנעה",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Audi A4 B7: 2.0T FSI PCV valve diaphragm",
+              "url": "https://europremiumparts.com/en-au/blogs/audi-buying-guides/audi-a4-b7-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "שחיקת מותח ומסילות שרשרת התזמון במנוע V6 — להקשיב לרעש שרשרת",
+            "level": "widely_reported",
+            "scope": "3.2 FSI",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Audi A4 B7: 3.2 FSI chain tensioner/guide wear",
+              "url": "https://europremiumparts.com/en-au/blogs/audi-buying-guides/audi-a4-b7-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "תותבי זרועות מתלה קדמיות שחוקים — היגוי רופף ונקישות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Audi A4 B7: control arm bushings",
+              "url": "https://europremiumparts.com/en-au/blogs/audi-buying-guides/audi-a4-b7-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,218–1,708 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1218,
+              1708
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service, model years 2006–2008 (B7) franchise-dealer estimate £293–411 (independent garage £137–227); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=1"
             }
           }
         ]
@@ -1117,6 +1283,70 @@
             "source": {
               "title": "Audi UK — Standard Service Plan (viewed 30.11.2026): cars 0–3 years old, 2 services (1 oil service + 1 oil & inspection service with pollen filter) for £719.76 (2.0L and under) / £863.76 (over 2.0L) ≈ £360 / £432 per service; servicing every year or 9,300 miles; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://www.audi.co.uk/en/owners/service-and-maintenance/service-plans/standard/"
+            }
+          }
+        ]
+      },
+      "C6 (4F)": {
+        "issues": [
+          {
+            "he": "מצנן שמן נכשל ושמן מתערבב בנוזל הקירור — לבדוק שאין שמן במיכל ההתפשטות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Haynes — Audi A6 common problems (2004–2011): oil cooler failure",
+              "url": "https://haynes.com/en-gb/tips-tutorials/audi-a6-common-problems-2004-2011"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית: רעידות ומצב חירום כשנוזל קירור חודר לשמן התיבה דרך מצנן ATF ברדיאטור — לבדוק העברות בנסיעת מבחן",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Haynes — Audi A6 common problems (2004–2011): transmission judder/limp mode, coolant in ATF",
+              "url": "https://haynes.com/en-gb/tips-tutorials/audi-a6-common-problems-2004-2011"
+            }
+          },
+          {
+            "he": "נורת לחץ שמן — בדרך כלל דליפה ממכסה/בית מסנן השמן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Haynes — Audi A6 common problems (2004–2011): oil filter housing leak, oil pressure warning",
+              "url": "https://haynes.com/en-gb/tips-tutorials/audi-a6-common-problems-2004-2011"
+            }
+          },
+          {
+            "he": "יללה ב-50–65 קמ״ש בגרסאות קוואטרו — מיסב מרכזי שחוק בגל ההינע",
+            "level": "widely_reported",
+            "scope": "quattro",
+            "source": {
+              "title": "Haynes — Audi A6 common problems (2004–2011): quattro centre propshaft bearing whine",
+              "url": "https://haynes.com/en-gb/tips-tutorials/audi-a6-common-problems-2004-2011"
+            }
+          },
+          {
+            "he": "קריאות שירות לכריות אוויר, משאבת קירור נוספת ומסילות דלק — לבדוק לפי מספר שלדה שבוצעו",
+            "level": "recall",
+            "source": {
+              "title": "Haynes — Audi A6 common problems (2004–2011): recalls (airbags, additional coolant pump, fuel rails)",
+              "url": "https://haynes.com/en-gb/tips-tutorials/audi-a6-common-problems-2004-2011"
+            }
+          }
+        ]
+      },
+      "C5 (4B)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,222–1,654 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1222,
+              1654
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A6 full service, model years 2000–2004 (C5) franchise-dealer estimate £294–398 (independent garage £136–223); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://clickmechanic.com/price-estimates/table/audi/a6/full-service?p=2"
             }
           }
         ]

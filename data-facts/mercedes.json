@@ -273,6 +273,43 @@
               "url": "https://www.trademe.co.nz/c/motors/review/mercedes-benz-c200-2001-2007-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מותח שרשרת התזמון ושן גלגל גל האיזון (פלסטיק) במנוע M271 נשחקים — רעשי שרשרת בהנעה קרה הם סימן אזהרה, תיקון יקר",
+            "level": "widely_reported",
+            "scope": "M271 (C180/C200 קומפרסור, C230)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Mercedes C-Class W203 reliability guide: M271 timing chain tensioner & balance shaft sprocket",
+              "url": "https://europremiumparts.com/en-gb/blogs/mercedes-buying-guides/mercedes-benz-c-class-w203-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית 722.6: תקלת לוח מוליכים (conductor plate) גורמת להעברות קשות או מצב חירום — לבדוק העברות חלקות בנסיעת מבחן",
+            "level": "widely_reported",
+            "scope": "תיבה אוטומטית 5 הילוכים",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Mercedes C-Class W203 reliability guide: 722.6 conductor plate",
+              "url": "https://europremiumparts.com/en-gb/blogs/mercedes-buying-guides/mercedes-benz-c-class-w203-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "צינורות קירור מפלסטיק במנוע V6 נסדקים ונוזל הקירור יורד — לבדוק דליפות ומפלס נוזל",
+            "level": "widely_reported",
+            "scope": "M112 V6 (C240/C320)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Mercedes C-Class W203 reliability guide: M112 coolant crossover pipes",
+              "url": "https://europremiumparts.com/en-gb/blogs/mercedes-buying-guides/mercedes-benz-c-class-w203-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "תותבי זרוע תחתונה קדמית נשחקים — נקישות מקדימה מעל מהמורות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — Mercedes C-Class W203 reliability guide: front lower control arm bushings",
+              "url": "https://europremiumparts.com/en-gb/blogs/mercedes-buying-guides/mercedes-benz-c-class-w203-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          }
         ]
       }
     },
@@ -450,6 +487,24 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: A-Class average AUD 800.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
+      },
+      "W168": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,189–1,446 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1189,
+              1446
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz A-Class full service, model years 1999–2004 (W168) franchise-dealer estimate £286–348 (independent garage £121–162); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/a-class/full-service?p=2"
             }
           }
         ]
@@ -708,6 +763,53 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated) — Mercedes-Benz E350 2002–2009 used review: expect a bill from $4,000 for balance shaft sprocket failure on the 3.5-litre engine (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/mercedes-benz-e350-2002-2009-used-car-review"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מערכת בלמים אלקטרו-הידראולית SBC: היחידה נשחקת (כ-300 אלף לחיצות) ותיקונה יקר; היו קריאות שירות ב-2004 וב-2005 — לוודא שבוצעו ולבדוק נורות אזהרת בלמים",
+            "level": "recall",
+            "scope": "2002–2006 (לפני מתיחת הפנים)",
+            "source": {
+              "title": "Honest John — Mercedes-Benz E-Class (2002–2009): SBC failures, 2004/2005 SBC recalls",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
+            }
+          },
+          {
+            "he": "צינורות בלם חלודים — נפוץ; לבדוק את הצנרת מתחת לרכב",
+            "level": "widely_reported",
+            "scope": "2002–2006",
+            "source": {
+              "title": "Honest John — Mercedes-Benz E-Class (2002–2009): corroded brake pipes",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
+            }
+          },
+          {
+            "he": "בלאי גלגלי שיניים של גל האיזון/שרשרת התזמון במנוע V6 בנזין — תיקון של אלפי פאונד; לבקש בדיקת קודי תקלה ותיעוד",
+            "level": "manufacturer",
+            "scope": "M272 V6 בנזין (E280/E350)",
+            "source": {
+              "title": "Honest John — Mercedes-Benz E-Class (2002–2009): M272 balance shaft sprocket wear, Mercedes bulletin",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
+            }
+          },
+          {
+            "he": "מזרקים ואטמי מזרקים בדיזל 3.2/3.0 CDI נכשלים — לבדוק עשן, ריח סולר בתא המנוע והתנעה קשה",
+            "level": "widely_reported",
+            "scope": "E280/E320 CDI",
+            "source": {
+              "title": "Honest John — Mercedes-Benz E-Class (2002–2009): CDI injector and injector seal failures",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
+            }
+          },
+          {
+            "he": "מתלי אוויר (Airmatic) — כשלי בולמים/כריות; לבדוק שהרכב לא שוקע בחניה",
+            "level": "widely_reported",
+            "scope": "2003–2006, היכן שמותקן",
+            "source": {
+              "title": "Honest John — Mercedes-Benz E-Class (2002–2009): Airmatic damper failures",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
             }
           }
         ]
@@ -1651,6 +1753,19 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLE average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          }
+        ]
+      },
+      "W164 (ML)": {
+        "issues": [
+          {
+            "he": "בלאי גלגלי שיניים של גל האיזון/שרשרת התזמון במנוע V6 בנזין — תיקון של אלפי פאונד; לבקש בדיקת קודי תקלה ותיעוד",
+            "level": "manufacturer",
+            "scope": "M272 V6 בנזין (ML350)",
+            "source": {
+              "title": "Honest John — Mercedes-Benz M-Class (2005–2012): V6 balancer shaft sprocket wear, Mercedes bulletin (≈£4,000)",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/m-class/2005"
             }
           }
         ]
@@ -3211,6 +3326,62 @@
             "source": {
               "title": "CarsGuide Australia (05.07.2019) — Mercedes-AMG GT 4-Door review: servicing every 12 months/20,000 km; GT 63 S first three services AUD 6,450 prepaid / 7,150 pay-as-you-go (= AUD 2,150–2,383 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026 — same rate as other entries in this dataset)",
               "url": "https://www.carsguide.com.au/luxury/mercedes-amg-gt-4-door-75287"
+            }
+          }
+        ]
+      }
+    },
+    "b-class": {
+      "W245": {
+        "issues": [
+          {
+            "he": "תיבת CVT (Autotronic): כשלי גוף שסתומים ותיבות שהוחלפו בעלות של אלפי פאונד — בנסיעת מבחן לבדוק טלטולים, החלקה או נורת תקלה; לבקש תיעוד החלפת שמן תיבה",
+            "level": "widely_reported",
+            "scope": "Autotronic CVT",
+            "source": {
+              "title": "Honest John — Mercedes-Benz B-Class (2005–2012): Autotronic CVT failures (valve body ≈£1,250; gearbox £4,200–5,355)",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/b-class/2005"
+            }
+          },
+          {
+            "he": "חדירת מים מפתחי האוורור/מגש המגבים לתא המצבר ולגומחת הגלגל הרזרבי — לבדוק רטיבות מתחת לרצפת תא המטען ולנקות ניקוזים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mercedes-Benz B-Class (2005–2012): water ingress via blocked vent wells and cabin vent seals",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/b-class/2005"
+            }
+          },
+          {
+            "he": "ברגי משאבת המים עלולים להשתחרר (הגישה דורשת הוצאת מנוע) — לבדוק דליפת נוזל קירור",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mercedes-Benz B-Class (2005–2012): water pump bolts loosening",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/b-class/2005"
+            }
+          },
+          {
+            "he": "מצתי להט בדיזל מחלידים לתוך ראש המנוע בנסיעות קצרות — לבדוק התנעה קרה",
+            "level": "widely_reported",
+            "scope": "B180/B200 CDI",
+            "source": {
+              "title": "Honest John — Mercedes-Benz B-Class (2005–2012): diesel glow plugs corroding into head",
+              "url": "https://www.honestjohn.co.uk/mercedes-benz/b-class/2005"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,238–1,467 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1238,
+              1467
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz B-Class full service, model years 2005–2011 (W245) franchise-dealer estimate £298–353 (independent garage £134–177); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/b-class/full-service"
             }
           }
         ]

@@ -1296,7 +1296,39 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94"
             }
           }
-        ]
+        ],
+        "issues": [
+          {
+            "he": "דיווחי בעלים על החלקת תיבת הילוכים אוטומטית סביב 100 אלף ק״מ — בנסיעת מבחן לבדוק העברות חלקות וללא עיכוב או ״החלקה״",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "CarComplaints — 2001 Hyundai Elantra: worst problem 'transmission slipping' (avg. ~60,000 mi, ~$2,200)",
+              "url": "https://carcomplaints.com/Hyundai/Elantra/2001"
+            }
+          },
+          {
+            "he": "כיוון גלגלים שלא מחזיק ובלאי צמיגים לא אחיד — לבדוק שהרכב נוסע ישר ושהצמיגים נשחקים באופן שווה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Hyundai Elantra 2001–2006 reliability: avoid cars with uneven tyre wear or that don't drive straight",
+              "url": "https://www.whatcar.com/hyundai/elantra/saloon/used-review/n390/reliability"
+            }
+          },
+          {
+            "he": "מיזוג אוויר — לוודא שהמזגן מקרר היטב; תיקון עלול להיות יקר",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Hyundai Elantra 2001–2006 reliability: check the air-con blows cold",
+              "url": "https://www.whatcar.com/hyundai/elantra/saloon/used-review/n390/reliability"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9838/euroncap_hyundai_elantra_2001_3stars.pdf"
+        }
       },
       "HD": {
         "maintenance": [
@@ -1312,6 +1344,44 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Elantra ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "ריקול: יחידת ההגה החשמלי עלולה לנתק את סיוע ההגה — ״הגה כבד״ הוא התלונה הנפוצה ביותר בדור הזה; לוודא ביצוע הקריאה ולבדוק שההגה קל בנסיעה",
+            "level": "recall",
+            "scope": "קריאה בארה״ב 15V100, ייצור 06/2008–04/2010 — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Elantra 2007–2010 reliability (NHTSA recall 15V100, complaints data)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/elantra/2007-2010/"
+            }
+          },
+          {
+            "he": "ריקול: חיישן משקל במושב הנוסע (מערכת זיהוי נוסע לכרית האוויר) עלול להתקלקל — לוודא שנורית כרית האוויר כבויה ושהקריאה בוצעה",
+            "level": "recall",
+            "scope": "קריאה בארה״ב 11V143, שנים 2007–2009",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Elantra 2007–2010 reliability (NHTSA recall 11V143)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/elantra/2007-2010/"
+            }
+          },
+          {
+            "he": "ריקול: מתג אורות הבלם עלול לתקול ואורות הבלם לא יידלקו — לבדוק שאורות הבלם עובדים",
+            "level": "recall",
+            "scope": "קריאה בארה״ב 13V113 — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Elantra 2007–2010 reliability (NHTSA recall 13V113)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/elantra/2007-2010/"
+            }
+          },
+          {
+            "he": "ריקול: מים עלולים לחדור ליחידת ה-ABS ולגרום לקצר — לוודא ביצוע הקריאה",
+            "level": "recall",
+            "scope": "קריאה בארה״ב 20V061",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Elantra 2007–2010 reliability (NHTSA recall 20V061)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/elantra/2007-2010/"
             }
           }
         ]
@@ -2519,6 +2589,25 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%A0%D7%98%D7%94%D7%A4%D7%94"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "שסתום EGR סתום בדיזל גורם לתגובת מצערת חלשה — לבדוק האם טופל בטיפולים",
+            "level": "widely_reported",
+            "scope": "2.2 דיזל",
+            "source": {
+              "title": "Trade Me Motors (NZ) — Hyundai Santa Fe 2006–2012 used car review",
+              "url": "https://www.trademe.co.nz/c/motors/review/hyundai-santa-fe-2006-2012-used-car-review"
+            }
+          },
+          {
+            "he": "מיזוג אוויר עלול לדרוש מילוי גז תוך פחות משנתיים, ולעיתים תקלה ברצועת המדחס — לבדוק שהמזגן מקרר",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Hyundai Santa Fe 2006–2012 reliability",
+              "url": "https://www.whatcar.com/hyundai/santa-fe/4x4/used-review/n394/reliability"
+            }
+          }
         ]
       }
     },
@@ -2818,6 +2907,35 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Sonata ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%95%D7%A0%D7%98%D7%94"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "ריקול: מערכת זיהוי הנוסע במושב הקדמי עלולה לנטרל או להפעיל שלא כראוי את כרית האוויר; נורית כרית אוויר דולקת היא תלונה נפוצה — לוודא ביצוע הקריאה ושהנורית כבויה",
+            "level": "recall",
+            "scope": "קריאה בארה״ב 08V161, שנים 2006–2008",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Sonata 2006–2010 reliability (NHTSA recall 08V161)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/sonata/2006-2010/"
+            }
+          },
+          {
+            "he": "ריקול: מתג אורות הבלם עלול לתקול — אורות בלם לא נדלקים או קושי להעביר מ-P; לבדוק שאורות הבלם עובדים",
+            "level": "recall",
+            "scope": "קריאות בארה״ב 09V122 / 13V113 — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Sonata 2006–2010 reliability (NHTSA recalls 09V122, 13V113)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/sonata/2006-2010/"
+            }
+          },
+          {
+            "he": "במנוע V6 3.3 דווחו דליפת שמן ממכסה השסתומים על האלטרנטור ורעש מותחן שרשרת התזמון בהתנעה קרה — להאזין להתנעה קרה ולחפש סימני שמן",
+            "level": "widely_reported",
+            "scope": "3.3 V6",
+            "source": {
+              "title": "The Weekly Driver — Hyundai Sonata 2006–2010 reliability (NHTSA owner complaints)",
+              "url": "https://theweeklydriver.com/reliability/hyundai/sonata/2006-2010/"
             }
           }
         ]

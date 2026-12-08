@@ -1,0 +1,69 @@
+{
+  "make": "chrysler",
+  "updated": "2026-12-08",
+  "models": {
+    "pt-cruiser": {
+      "PT": {
+        "issues": [
+          {
+            "he": "קריאת שירות לשינוי צינור הדלק ברכבים שיוצרו 2000–2001 — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "יוצרו 2000–2001 (בריטניה)",
+            "source": {
+              "title": "What Car? — Used Chrysler PT Cruiser 2000–2008 reliability: fuel line recall (built 2000–2001)",
+              "url": "https://www.whatcar.com/chrysler/pt-cruiser/estate/used-review/n285/reliability"
+            }
+          },
+          {
+            "he": "קריאת שירות להתקנת אטם משני על משאבת הדלק (סכנת דליפה בהתהפכות) בכל הרכבים שיוצרו עד 2003 — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "יוצרו עד 2003 (בריטניה)",
+            "source": {
+              "title": "What Car? — Used Chrysler PT Cruiser 2000–2008 reliability: fuel pump secondary seal recall (built up to 2003)",
+              "url": "https://www.whatcar.com/chrysler/pt-cruiser/estate/used-review/n285/reliability"
+            }
+          },
+          {
+            "he": "בעלים מדווחים על תקלות במתלים ובתיבת ההילוכים ועל תקלות בכריות האוויר שקשה לתקן — לבדוק החלפות הילוכים, נקישות במתלים ושאין נורת כרית אוויר",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Chrysler PT Cruiser 2000–2008 reliability: suspension and gearbox problems; airbag faults",
+              "url": "https://www.whatcar.com/chrysler/pt-cruiser/estate/used-review/n285/reliability"
+            }
+          }
+        ]
+      }
+    },
+    "300c": {
+      "LX": {
+        "issues": [
+          {
+            "he": "נקישות בדרך משובשת — זרועות בקרה קדמיות, מפרקים כדוריים ומוטות היגוי; לבדוק על הרמה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Chrysler 300C (2005–2010) review: rattles fixed by control arm, lower ball joint, tie rod (redesigned 2010)",
+              "url": "https://honestjohn.co.uk/chrysler/300c/2005"
+            }
+          },
+          {
+            "he": "חיישן המצערת בדיזל נכשל ומכניס למצב חירום; מנוע דשי המערבולת נכשל (עלון שירות לתיקון חינם) — לבדוק נורות ותגובת מנוע",
+            "level": "manufacturer",
+            "scope": "3.0 CRD דיזל",
+            "source": {
+              "title": "Honest John — Chrysler 300C (2005–2010) review: diesel throttle sensor limp mode; swirl flap motor TSB (2015)",
+              "url": "https://honestjohn.co.uk/chrysler/300c/2005"
+            }
+          },
+          {
+            "he": "שסתומי חיישני לחץ האוויר בצמיגים מחלידים ונכשלים — לבדוק שאין נורת TPMS; להשתמש בפקקי פלסטיק",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Chrysler 300C (2005–2010) review: TPMS valves prone to corrosion failure",
+              "url": "https://honestjohn.co.uk/chrysler/300c/2005"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

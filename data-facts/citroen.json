@@ -257,6 +257,37 @@
             }
           }
         ]
+      },
+      "Gen1": {
+        "issues": [
+          {
+            "he": "בתיבה הרובוטית SensoDrive מצב ״שלג״ עלול להיתקע ולנעול את התיבה בהילוך שני — בנסיעת מבחן לבדוק את כל ההילוכים",
+            "level": "widely_reported",
+            "scope": "SensoDrive",
+            "source": {
+              "title": "Honest John — Citroen C3 (2002–2010) review: SensoDrive snow mode fault",
+              "url": "https://www.honestjohn.co.uk/citroen/c3/2002"
+            }
+          },
+          {
+            "he": "בעיות חשמל בדגמים המוקדמים (לרוב מתחילות ברדיו), ובישנים גם תקלות בנעילה המרכזית — לבדוק נעילה, רדיו וחלונות",
+            "level": "widely_reported",
+            "scope": "דגמים מוקדמים",
+            "source": {
+              "title": "Honest John — Citroen C3 (2002–2010) review: early C3 electrical problems; central locking deadlock on older cars",
+              "url": "https://www.honestjohn.co.uk/citroen/c3/2002"
+            }
+          },
+          {
+            "he": "רעש יללה מאזור הרצועות עלול להעיד על מותחן רצועת תזמון כושל — להחליף רצועה, מותחן ומשאבת מים יחד",
+            "level": "widely_reported",
+            "scope": "1.4 HDi",
+            "source": {
+              "title": "Honest John — Citroen C3 (2002–2010) review: whirring whine = failing timing belt tensioner",
+              "url": "https://www.honestjohn.co.uk/citroen/c3/2002"
+            }
+          }
+        ]
       }
     },
     "c4": {
@@ -445,6 +476,42 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Citroen C4 full service, 1.4/1.6/2.0 model years 2004–2010: independent garage £128–165 (franchise £209–258); interval 12,500–20,000 miles per Honest John C4 2004–2010 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/citroen/c4/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "צמות החוטים האחוריות מחלידות (לרוב פנסי הרוורס מפסיקים לעבוד ראשונים) — לבדוק את כל הפנסים האחוריים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Citroen C4 (2004–2010) review: rear wiring looms corrode (£480), reversing lights fail first",
+              "url": "https://honestjohn.co.uk/citroen/c4/2004"
+            }
+          },
+          {
+            "he": "בתיבה הרובוטית EGS המצמד עלול להישחק כבר ב-40 אלף ק״מ — בנסיעת מבחן לבדוק זינוק חלק בלי רעידות",
+            "level": "widely_reported",
+            "scope": "EGS רובוטית",
+            "source": {
+              "title": "Honest John — Citroen C4 (2004–2010) review: EGS clutch life as short as 24,000 miles",
+              "url": "https://honestjohn.co.uk/citroen/c4/2004"
+            }
+          },
+          {
+            "he": "דיסקי הבלם נשחקים מהר — לבדוק עובי דיסקים ורעידות בבלימה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Citroen C4 (2004–2010) review: brake discs wear quickly",
+              "url": "https://honestjohn.co.uk/citroen/c4/2004"
+            }
+          },
+          {
+            "he": "קריאות שירות בבריטניה למחשב כריות האוויר ולאימובילייזר (2006) — לוודא שבוצעו",
+            "level": "recall",
+            "scope": "דגמים מוקדמים (2005–2006)",
+            "source": {
+              "title": "Honest John — Citroen C4 (2004–2010) review: owner logs, XYD airbag ECU recall and XYT immobiliser recall (2006)",
+              "url": "https://honestjohn.co.uk/citroen/c4/2004"
             }
           }
         ]
@@ -956,6 +1023,34 @@
             }
           }
         ]
+      },
+      "Gen1 (M49)": {
+        "issues": [
+          {
+            "he": "כשליש מהתקלות חשמליות (לוח מחוונים, פנסי ערפל) ולעיתים המנוע נכבה בלי סיבה ברורה — לבדוק את כל המערכות בנסיעת מבחן ארוכה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Citroën Berlingo Multispace 2002–2008 reliability: electrics cause about a third of faults; engine stalling",
+              "url": "https://www.whatcar.com/citroen/berlingo-multispace/estate/used-review/n287/reliability"
+            }
+          },
+          {
+            "he": "אנטנת הגג ואטם דלת הנוסע עלולים להכניס מים לתא — לבדוק כתמי רטיבות וריח עובש",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Citroën Berlingo Multispace 2002–2008 reliability: roof aerial and passenger door seal leaks",
+              "url": "https://www.whatcar.com/citroen/berlingo-multispace/estate/used-review/n287/reliability"
+            }
+          },
+          {
+            "he": "ציפויי הפלסטיק בקשתות הגלגלים משתחררים ומשתפשפים בצמיג — לבדוק שהם מחוברים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Citroën Berlingo Multispace 2002–2008 reliability: wheelarch linings loosen and rub tyres",
+              "url": "https://www.whatcar.com/citroen/berlingo-multispace/estate/used-review/n287/reliability"
+            }
+          }
+        ]
       }
     },
     "c4-picasso": {
@@ -1414,6 +1509,35 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          }
+        ]
+      },
+      "Gen1 (X3/X4)": {
+        "issues": [
+          {
+            "he": "עד מחצית מהתקלות חשמליות (לוח מחוונים, רדיו, מזגן) ונוטות להופיע פתאום — לבדוק את כל המערכות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Citroën C5 2001–2008 reliability: up to 50% of problems are electrical",
+              "url": "https://www.whatcar.com/citroen/c5/hatchback/used-review/n297/advice"
+            }
+          },
+          {
+            "he": "המתלה ההידרו-פנאומטי עלול להיכשל ומשאבת ההידראוליקה דורשת החלפה — לבדוק שגובה הרכב עולה ויורד תקין ונשאר קבוע אחרי חניה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Citroën C5 2001–2008 reliability: hydropneumatic suspension and pump failures",
+              "url": "https://www.whatcar.com/citroen/c5/hatchback/used-review/n297/advice"
+            }
+          },
+          {
+            "he": "התיבה האוטומטית נכנסת ל״מצב תקלה״ והמוסכים מתקשים למצוא סיבה — בנסיעת מבחן לבדוק החלפות ושאין נורת תיבה",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "What Car? — Used Citroën C5 2001–2008 reliability: automatic gearboxes slip into failure mode",
+              "url": "https://www.whatcar.com/citroen/c5/hatchback/used-review/n297/advice"
             }
           }
         ]

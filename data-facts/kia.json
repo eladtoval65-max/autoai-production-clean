@@ -1105,6 +1105,32 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "דליפות שמן נפוצות — לבדוק היטב את תא המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Used car review: Kia Rio 2000–2004",
+              "url": "https://www.carsguide.com.au/car-reviews/used-car-review-kia-rio-2000-2004-13282"
+            }
+          },
+          {
+            "he": "רצועת תזמון — לבקש הוכחה להחלפה בספר הטיפולים; ברכב בגיל הזה סביר שההחלפה כבר נדרשת",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Used car review: Kia Rio 2000–2004",
+              "url": "https://www.carsguide.com.au/car-reviews/used-car-review-kia-rio-2000-2004-13282"
+            }
+          },
+          {
+            "he": "איכות הרכבה משתנה: חריקות ורעשים מהמרכב ורעשי מתלים — לבדוק בנסיעת מבחן",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Used car review: Kia Rio 2000–2004",
+              "url": "https://www.carsguide.com.au/car-reviews/used-car-review-kia-rio-2000-2004-13282"
+            }
+          }
         ]
       }
     },
@@ -1852,6 +1878,41 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Sorento full service, 2.5/3.3/3.5 model years 2002–2009: independent garage £142–210 (franchise £224–316); interval 10,000 miles per Honest John Sorento 2003–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/kia/sorento/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תקלות גלגל תנופה דו-מסתי ומצמד בדיזל ידני, במיוחד ברכבים שגררו — לבדוק רעידות ורעשים בשחרור המצמד",
+            "level": "widely_reported",
+            "scope": "2.5 CRDi ידני",
+            "source": {
+              "title": "Honest John — Kia Sorento (2003–2009) review: dual mass flywheel and clutch failures",
+              "url": "https://www.honestjohn.co.uk/kia/sorento/2003/"
+            }
+          },
+          {
+            "he": "ציפוי מיכל הדלק עלול להתקלף ולסתום את מערכת הדלק (כיבויי מנוע); קיה החליפה מיכלים — לבדוק היסטוריה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Kia Sorento (2003–2009) review: fuel tank lining delamination, Kia paid for replacement tanks",
+              "url": "https://www.honestjohn.co.uk/kia/sorento/2003/"
+            }
+          },
+          {
+            "he": "קורוזיה בתושבות זרועות המתלה האחוריות — היצרן פרסם הוראת בדיקה; לבדוק מתחת לרכב",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Kia Sorento (2003–2009) review: rear trailing arm bracket corrosion TSB",
+              "url": "https://www.honestjohn.co.uk/kia/sorento/2003/"
+            }
+          },
+          {
+            "he": "מפעיל הנעה 4X4 שלא משלב את הגלגלים הקדמיים ורעשי דיפרנציאל אחורי — לבדוק שילוב 4X4 ולהאזין לזמזום מאחור",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto123 — 2003–2009 Kia Sorento pre-owned",
+              "url": "https://www.auto123.com/en/news/2003-2009-kia-sorento-pre-owned/50262/?page=2"
             }
           }
         ]
@@ -3204,7 +3265,39 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
           }
-        ]
+        ],
+        "issues": [
+          {
+            "he": "מנוע עם רצועת תזמון — מומלץ להחליף גם את משאבת המים יחד עם הרצועה (סביב 100 אלף ק״מ); לבקש הוכחה בספר הטיפולים",
+            "level": "widely_reported",
+            "source": {
+              "title": "carsales (AU) — Buying used: Kia Cerato 2004–12 (pre-2009 models have a timing belt)",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-kia-cerato-2004-12-108372"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית 4 הילוכים איטית בהעברות; בהעברות גסות או עיכוב בהכנסה ל-D/R — לבצע בדיקה מקצועית",
+            "level": "widely_reported",
+            "scope": "אוטומטית 4 הילוכים",
+            "source": {
+              "title": "carsales (AU) — Buying used: Kia Cerato 2004–12",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-kia-cerato-2004-12-108372"
+            }
+          },
+          {
+            "he": "התחממות בסרק או עם מזגן מעידה על צורך בשטיפת מערכת הקירור/רדיאטור — לבדוק רמת נוזל ושכבה שמנונית בפתח המילוי",
+            "level": "widely_reported",
+            "source": {
+              "title": "carsales (AU) — Buying used: Kia Cerato 2004–12",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-kia-cerato-2004-12-108372"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2006,
+          "url": "https://cdn.euroncap.com/media/8726/euroncap_kia-cerato_2006_3stars.pdf"
+        }
       }
     }
   }

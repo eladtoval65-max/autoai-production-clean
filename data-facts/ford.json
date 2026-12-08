@@ -933,6 +933,42 @@
               "url": "https://www.trademe.co.nz/c/motors/review/ford-fiesta-2004-2008-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "תקלות נפוצות במצערת האלקטרונית (חיישן מיקום מצערת) — נורת מנוע ואובדן כוח. בנסיעת מבחן לבדוק תגובת דוושה חלקה ושאין נורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.25 / 1.4 בנזין",
+            "source": {
+              "title": "Honest John — Ford Fiesta (2002–2008) review: what to watch out for (EAC / throttle position sensor failures)",
+              "url": "https://www.honestjohn.co.uk/ford/fiesta/2002"
+            }
+          },
+          {
+            "he": "קפיצים קדמיים נשברים כבר אחרי 3–4 שנים — לבדוק גובה שווה של שני הצדדים ורעשי נקישה מהמתלה הקדמי",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Ford Fiesta (2002–2008) review: front coil spring failures common by 2008/2009",
+              "url": "https://www.honestjohn.co.uk/ford/fiesta/2002"
+            }
+          },
+          {
+            "he": "תיבה רובוטית Durashift עלולה לאבד הנעה; מודול התיבה והמפעילים נכשלים אחרי 4–5 שנים (תיקון של כ-1,200–1,600 ליש״ט בבריטניה). בגרסה זו להעדיף רכב עם תיעוד תיקון",
+            "level": "widely_reported",
+            "scope": "1.4 Durashift",
+            "source": {
+              "title": "Honest John — Ford Fiesta (2002–2008) review: Durashift ASM module/actuator failures",
+              "url": "https://www.honestjohn.co.uk/ford/fiesta/2002"
+            }
+          },
+          {
+            "he": "אטם מסנן האבקה (מזגן) מותקן לעיתים לא נכון ומים מציפים את רצפת הנוסע — לבדוק לחות מתחת לשטיח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Ford Fiesta (2002–2008) review: incorrectly fitted pollen filter seals flood passenger footwell",
+              "url": "https://www.honestjohn.co.uk/ford/fiesta/2002"
+            }
+          }
         ]
       }
     },
@@ -1095,6 +1131,37 @@
             "source": {
               "title": "Ad Raanana service centre (authorised Ford/Mazda service centre, not the importer itself) — 'Ford Ranger 3L' basic service ₪1,450 list / ₪1,300 club, and 'Ranger Raptor 2.0 diesel' ₪1,520 / ₪1,370, incl. labour and VAT (viewed 11/2026; pages state no years). Interval: Ford UK service & maintenance schedule (06/2024) — Ranger 2.0/3.0 EcoBlue every 12,500 miles ≈ 20,000 km",
               "url": "https://ad-raanana.co.il/%d7%98%d7%a0%d7%93%d7%a8-%d7%a4%d7%95%d7%a8%d7%93-%d7%a8%d7%99%d7%99%d7%a0%d7%92%d7%a8-3-%d7%9c%d7%99%d7%98%d7%a8/"
+            }
+          }
+        ]
+      },
+      "PJ/PK": {
+        "issues": [
+          {
+            "he": "המצמד נשחק בקילומטראז׳ נמוך יחסית ולעיתים מוחלף יחד עם גלגל תנופה דו-מסתי (יקר) — לבדוק נקודת אחיזה והחלקה",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "CarsGuide — Used Ford Ranger review 2009–2011 (PK): clutch replacement, often with dual-mass flywheel",
+              "url": "https://carsguide.com.au/car-reviews/used-ford-ranger-review-2009-2011-67799"
+            }
+          },
+          {
+            "he": "קריאת שירות (2010) — סדק עייפות סביב תפס מכסה המנוע, המכסה עלול להיפתח בנסיעה. לוודא שבוצעה",
+            "level": "recall",
+            "scope": "PK (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide — Used Ford Ranger review 2009–2011 (PK): 2010 bonnet striker recall",
+              "url": "https://carsguide.com.au/car-reviews/used-ford-ranger-review-2009-2011-67799"
+            }
+          },
+          {
+            "he": "קריאת שירות (2012) — סדק אפשרי סביב לשון וו הגרירה. לבדוק את הוו ושבוצעה הקריאה",
+            "level": "recall",
+            "scope": "PK (אוסטרליה)",
+            "source": {
+              "title": "CarsGuide — Used Ford Ranger review 2009–2011 (PK): 2012 towbar tongue recall",
+              "url": "https://carsguide.com.au/car-reviews/used-ford-ranger-review-2009-2011-67799"
             }
           }
         ]
@@ -1717,6 +1784,43 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "צירי דשי המערבולת בסעפת היניקה נשחקים ודש שבור עלול להיבלע ולהרוס את המנוע — לשמוע לנקישות; בדגמים מ-2003 הסעפת שונתה",
+            "level": "widely_reported",
+            "scope": "1.8 / 2.0 בנזין, 2000–2003",
+            "source": {
+              "title": "Honest John Classics — Ford Mondeo Mk3 and ST220: inlet manifold swirl flap failures (fixed 2003)",
+              "url": "https://classics.honestjohn.co.uk/reviews/ford/mondeo-mk-3-and-st220/"
+            }
+          },
+          {
+            "he": "בתיבה האוטומטית 4 הילוכים רצועת הילוך שני מתפרקת סביב 100–145 אלף ק״מ — בנסיעת מבחן לבדוק החלפות חלקות ללא החלקה",
+            "level": "widely_reported",
+            "scope": "אוטומטית 4 הילוכים",
+            "source": {
+              "title": "Honest John Classics — Ford Mondeo Mk3: 4-speed autobox second gear band life about 60k–90k miles",
+              "url": "https://classics.honestjohn.co.uk/reviews/ford/mondeo-mk-3-and-st220/"
+            }
+          },
+          {
+            "he": "צינורות הבלם הגמישים מלפנים עלולים להשתפשף ולהיקרע, וצנרת הבלם האחורית מעל מיכל הדלק מחלידה — לבדוק במוסך על הרמה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Ford Mondeo Mk3: front brake hoses chafe; rear brake pipes corrode over fuel tank",
+              "url": "https://classics.honestjohn.co.uk/reviews/ford/mondeo-mk-3-and-st220/"
+            }
+          },
+          {
+            "he": "קריאת שירות בבריטניה לכיוון מנגנון בלם היד (כ-60,000 רכבים שיוצרו 01–11/2001) — לבדוק שבלם היד מחזיק בעלייה",
+            "level": "recall",
+            "scope": "יוצרו 01/2001–11/2001 (בריטניה)",
+            "source": {
+              "title": "Honest John Classics — Ford Mondeo Mk3 recalls: 20-4-2002 parking brake ratchet adjustment",
+              "url": "https://classics.honestjohn.co.uk/reviews/ford/mondeo-mk-3-and-st220/"
+            }
+          }
         ]
       }
     },
@@ -1790,6 +1894,34 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Ford C-MAX full service: franchise-dealer estimate £247–360 (1.0–2.0 engines, model years 2010–2015; independent garage £160–254); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/ford/c-max/full-service"
+            }
+          }
+        ]
+      },
+      "דור 1 (C214)": {
+        "issues": [
+          {
+            "he": "תקלה במתג גוף המצערת גורמת לרעידות ולהגבלת מהירות — פורד מכירה בתקלה. בנסיעת מבחן לבדוק האצה חלקה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Ford C-MAX (2003–2010) review: Throttle Body Switch fault acknowledged by Ford",
+              "url": "https://honestjohn.co.uk/ford/c-max/2003"
+            }
+          },
+          {
+            "he": "תותבי זרועות המתלה הקדמיות התחתונות נכשלים אחרי כ-5 שנים — לבדוק רעשי נקישה וסטייה בבלימה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Ford C-MAX (2003–2010) review: front lower suspension arm bushes fail after about 5 years",
+              "url": "https://honestjohn.co.uk/ford/c-max/2003"
+            }
+          },
+          {
+            "he": "נורת ESP דולקת בדרך כלל מחיישן לחץ בלמים תקול — לוודא שאין נורות אזהרה בלוח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Ford C-MAX (2003–2010) review: ESP warning light / brake pressure sensor",
+              "url": "https://honestjohn.co.uk/ford/c-max/2003"
             }
           }
         ]

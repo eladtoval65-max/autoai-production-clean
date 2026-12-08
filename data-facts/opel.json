@@ -1366,6 +1366,43 @@
               "url": "https://clickmechanic.com/price-estimates/vauxhall/meriva/full-service"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חיישן המומנט/מנוע ההגה החשמלי נכשל — תקלה נפוצה מאוד; היצרן החליף בחינם עד גיל 5–6 שנים. לבדוק שאין נורת EPS ושההגה קל באופן אחיד",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Vauxhall Meriva (2003–2009) review: steering torque sensor/EPS failures; free replacement up to 5–6 years (2010–2011)",
+              "url": "https://honestjohn.co.uk/vauxhall/meriva/2003"
+            }
+          },
+          {
+            "he": "ברגי גל הזיזים במנועי הבנזין עלולים להשתחרר ולגרום לשבירת גל הזיזים — היצרן שלח מכתבי בדיקה; לוודא שנבדקו והודקו",
+            "level": "manufacturer",
+            "scope": "בנזין",
+            "source": {
+              "title": "Honest John — Vauxhall Meriva (2003–2009) review: petrol camshaft retaining bolts slacken; Vauxhall letters offering checks (2011)",
+              "url": "https://honestjohn.co.uk/vauxhall/meriva/2003"
+            }
+          },
+          {
+            "he": "צינור החזרה במנוע 1.4 עלול להיתלש ממשאבת המים ולגרום לשריפת אטם ראש — לבדוק מפלס נוזל קירור ושאין התחממות",
+            "level": "widely_reported",
+            "scope": "1.4 Z14XEP, מנועים מוקדמים",
+            "source": {
+              "title": "Honest John — Vauxhall Meriva (2003–2009) review: Z14XEP return hose shears off water pump",
+              "url": "https://honestjohn.co.uk/vauxhall/meriva/2003"
+            }
+          },
+          {
+            "he": "צינורות הניקוז של חלון הגג נסתמים ומים נכנסים לתא המטען — לבדוק לחות בתא המטען",
+            "level": "widely_reported",
+            "scope": "עם חלון גג",
+            "source": {
+              "title": "Honest John — Vauxhall Meriva (2003–2009) review: sunroof drain hoses kink, water in boot",
+              "url": "https://honestjohn.co.uk/vauxhall/meriva/2003"
+            }
+          }
         ]
       }
     },
@@ -1763,6 +1800,107 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Opel Adam ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      }
+    },
+    "zafira": {
+      "B": {
+        "issues": [
+          {
+            "he": "נגד מאוורר המיזוג עלול להתחמם ולגרום לשריפה — לוודא שבוצעה קריאת השירות (הותקן נגד חדש)",
+            "level": "recall",
+            "scope": "2005–2010 (בריטניה)",
+            "source": {
+              "title": "Honest John — Vauxhall Zafira (2005–2014) review: heater fan resistor fire recall, 2015–2016",
+              "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
+            }
+          },
+          {
+            "he": "תקלות בתיבת ההילוכים הידנית כבר מגיל 4 שנים — לבדוק רעשים ושילוב חלק של כל ההילוכים",
+            "level": "manufacturer",
+            "scope": "ידנית",
+            "source": {
+              "title": "Honest John — Vauxhall Zafira (2005–2014) review: manual gearbox failures; Vauxhall offered up to 80% of parts",
+              "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
+            }
+          },
+          {
+            "he": "חיישן מיקום המצערת נכשל אחרי כ-7 שנים (חוסר כוח, מצב חירום) — לבדוק שאין נורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.8 בנזין",
+            "source": {
+              "title": "Honest John — Vauxhall Zafira (2005–2014) review: 1.8i throttle position sensor failures",
+              "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
+            }
+          },
+          {
+            "he": "הצופר עלול לא לפעול כשהפנסים דולקים — תיקון חינם אצל היצרן; לבדוק את הצופר עם אורות דולקים",
+            "level": "manufacturer",
+            "scope": "2005–2007",
+            "source": {
+              "title": "Honest John — Vauxhall Zafira (2005–2014) review: horn failure with headlights on, free fix (BBC Watchdog 2010)",
+              "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
+            }
+          }
+        ]
+      },
+      "A": {
+        "issues": [
+          {
+            "he": "לוודא שרצועות התזמון הוחלפו בזמן (כל כ-64 אלף ק״מ) — לא רלוונטי למנוע 2.2 בנזין עם שרשרת",
+            "level": "widely_reported",
+            "scope": "כל המנועים חוץ מ-2.2 בנזין ו-2.0 דיזל",
+            "source": {
+              "title": "What Car? — Used Vauxhall Zafira MPV 1999–2005 reliability: cambelts must be replaced on time; Common Zafira problems (every 40,000 miles)",
+              "url": "https://www.whatcar.com/vauxhall/zafira/mpv/used-review/n705/reliability"
+            }
+          },
+          {
+            "he": "מים חודרים דרך רווחים במחיצה הקדמית ומרטיבים את השטיחים — לבדוק רטיבות; התיקון פשוט (איטום)",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Vauxhall Zafira MPV 1999–2005 reliability: damp carpets through bulkhead gaps",
+              "url": "https://www.whatcar.com/vauxhall/zafira/mpv/used-review/n705/reliability"
+            }
+          },
+          {
+            "he": "תפסי ההחלקה של ספסל המושבים האמצעי נכשלים לעיתים קרובות ומשאירים את המושב לא נעול — לבדוק נעילה של כל מושב",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Vauxhall Zafira MPV 1999–2005 reliability: middle bench slide latches often fail",
+              "url": "https://www.whatcar.com/vauxhall/zafira/mpv/used-review/n705/reliability"
+            }
+          }
+        ]
+      }
+    },
+    "vectra": {
+      "C": {
+        "issues": [
+          {
+            "he": "קריאת שירות בבריטניה — זיז הסרן האחורי בחלק מהרכבים לא לפי המפרט. לוודא שבוצעה",
+            "level": "recall",
+            "source": {
+              "title": "What Car? — Used Vauxhall Vectra Saloon 2002–2009 reliability: rear axle stub recall",
+              "url": "https://www.whatcar.com/vauxhall/vectra/saloon/used-review/n702/reliability"
+            }
+          },
+          {
+            "he": "דווחו תקלות בבלם היד — לבדוק שהוא מחזיק ברכב בעלייה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Vauxhall Vectra (2002–2008) review: reports of parking brake failures",
+              "url": "https://www.honestjohn.co.uk/vauxhall/vectra"
+            }
+          },
+          {
+            "he": "נקישות מהמתלים בנסיעת מבחן הן סימן אזהרה — לבדוק על הרמה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Vauxhall Vectra Saloon 2002–2009 reliability: suspension clonk",
+              "url": "https://www.whatcar.com/vauxhall/vectra/saloon/used-review/n702/reliability"
             }
           }
         ]

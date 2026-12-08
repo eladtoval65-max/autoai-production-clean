@@ -1798,6 +1798,51 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "רצועת תזמון במנוע 1.8 20V נקרעת סביב 110–130 אלף ק״מ והמנוע נהרס — להחליף לפני 4 שנים או 96 אלף ק״מ ולבקש הוכחת החלפה",
+            "level": "widely_reported",
+            "scope": "1.8 20V / 1.8T",
+            "source": {
+              "title": "Honest John — Volkswagen Passat (2001–2005) review: 1.8 20V timing belt snaps at 70–80k miles",
+              "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
+            }
+          },
+          {
+            "he": "סלילי הצתה במנוע 1.8 טורבו נכשלים — גמגום ונורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.8T, ייצור 08.2001–10.2002",
+            "source": {
+              "title": "Honest John — Volkswagen Passat (2001–2005): 1.8T ignition coil failures",
+              "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
+            }
+          },
+          {
+            "he": "ניקוזי תא האוורור נסתמים ומים חודרים למגבר הבלמים (חלודה וירידה בבלימה) — לבדוק שהניקוזים נקיים ושאין מים ברצפה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — Volkswagen Passat (2001–2005): blocked plenum drains, brake servo corrosion, VW TSB 2007 (≈£980 repair)",
+              "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
+            }
+          },
+          {
+            "he": "גלגל תנופה דו-מסתי בדיזל נכשל בשיעור גבוה — לבדוק רעידות ונקישות בהתנעה/כיבוי ובזינוק",
+            "level": "widely_reported",
+            "scope": "דיזל",
+            "source": {
+              "title": "Honest John — Volkswagen Passat (2001–2005): dual mass flywheel failures (diesels)",
+              "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
+            }
+          },
+          {
+            "he": "רדיאטור נכשל בגיל כשש שנים, וחלודה בכנפיים הקדמיות — לבדוק נוזל קירור ופח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Volkswagen Passat (2001–2005): radiator failure ≈6 years, front wing rust",
+              "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
+            }
+          }
         ]
       }
     },
@@ -1912,6 +1957,34 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Volkswagen Jetta ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "דווח על כשלי מותח רצועת התזמון במנועי 1.6 בנזין — לבקש הוכחת החלפת רצועה ומותח",
+            "level": "widely_reported",
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "What Car? — Used Volkswagen Jetta saloon 2006–2011 review: 1.6 petrol timing belt tensioner failures",
+              "url": "https://www.whatcar.com/volkswagen/jetta/saloon/used-review/n713/advice"
+            }
+          },
+          {
+            "he": "משאבת דלק בדיזל נוטה לדלוף — לחפש ריח סולר וכתמים",
+            "level": "widely_reported",
+            "scope": "דיזל",
+            "source": {
+              "title": "What Car? — Used Volkswagen Jetta 2006–2011: diesel fuel pumps prone to leaking",
+              "url": "https://www.whatcar.com/volkswagen/jetta/saloon/used-review/n713/advice"
+            }
+          },
+          {
+            "he": "חלק מהרכבים נזקקו לתיקון תיבת הגה — להקשיב לנקישות ולבדוק חופש בהגה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volkswagen Jetta 2006–2011: some cars needed steering rack repairs",
+              "url": "https://www.whatcar.com/volkswagen/jetta/saloon/used-review/n713/advice"
             }
           }
         ]
@@ -2358,6 +2431,26 @@
             "source": {
               "title": "CarExpert Australia (04.06.2023) — 2023 VW Touareg 170TDI: servicing every 12 months/15,000 km; 5-year Care Plan AUD 3,200, saving AUD 743 vs pay-per-service (= AUD 640 / 789 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2023-volkswagen-touareg-170tdi-review"
+            }
+          }
+        ]
+      },
+      "7L": {
+        "issues": [
+          {
+            "he": "מיסב מרכזי בגל ההינע נכשל — נפוץ; להקשיב לרעידות/זמזום בנסיעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Volkswagen Touareg (2003–2010): propshaft centre bearing failure common",
+              "url": "https://www.honestjohn.co.uk/volkswagen/touareg/2003"
+            }
+          },
+          {
+            "he": "דיווחים על תקלות חשמל ובדיפרנציאל הקדמי — לבדוק את כל המערכות החשמליות ורעשים מהסרן הקדמי",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Volkswagen Touareg (2003–2010): reports of electrical and front diff problems",
+              "url": "https://www.honestjohn.co.uk/volkswagen/touareg/2003"
             }
           }
         ]
@@ -3742,6 +3835,52 @@
               "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-golf-gti-2004-2008-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מכטרוניק (יחידת השליטה) בתיבת DSG עלול להיכשל כשהחלפות שמן התיבה הוזנחו — לבדוק טלטול בזינוק ולבקש תיעוד החלפות שמן DSG",
+            "level": "widely_reported",
+            "scope": "DSG",
+            "source": {
+              "title": "Autocar — Volkswagen Golf GTI Mk5 (2004–2008) used car buying guide: DSG mechatronic unit",
+              "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
+            }
+          },
+          {
+            "he": "בוכנת מגע (cam follower) של משאבת הדלק בלחץ גבוה נשחקת ועלולה לשחוק את גל הזיזים — לבקש שנבדקה/הוחלפה (חלק זול, תיקון גל זיזים יקר)",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Autocar — Volkswagen Golf GTI Mk5 used buying guide: cam follower wear (≈£30 part)",
+              "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
+            }
+          },
+          {
+            "he": "שסתום עוקף טורבו (diverter valve) נכשל ומוריד הרבה כוח — לבדוק תאוצה מלאה בנסיעת מבחן",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Autocar — Volkswagen Golf GTI Mk5 used buying guide: diverter valve failure (≈£60)",
+              "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
+            }
+          },
+          {
+            "he": "הצטברות פחמן על שסתומי היניקה (הזרקה ישירה) — גמגום וצריכת שמן; לבדוק סרק חלק ולשאול על ניקוי שסתומים",
+            "level": "widely_reported",
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "Autocar — Volkswagen Golf GTI Mk5 used buying guide: inlet valve carbon build-up, oil use",
+              "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
+            }
+          },
+          {
+            "he": "חלודה בקשתות הגלגלים הקדמיות — לבדוק מתחת לשוליים",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autocar — Volkswagen Golf GTI Mk5 used buying guide: front wheel arch rust",
+              "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
+            }
+          }
         ]
       }
     },
@@ -3875,6 +4014,52 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Volkswagen Beetle ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מותח רצועת תזמון מפלסטיק במנוע 1.6 נכשל באופן קבוע אם לא הוחלף סביב 65 אלף ק״מ — לבקש הוכחת החלפה של רצועה ומותח",
+            "level": "widely_reported",
+            "scope": "1.6 16V",
+            "source": {
+              "title": "Honest John Classics — Volkswagen New Beetle (1998–2011) buying guide: 1.6 16V plastic timing belt tensioner",
+              "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
+            }
+          },
+          {
+            "he": "סלילי הצתה במנוע 1.8 טורבו נכשלים — גמגום ונורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.8T, ייצור 08.2001–10.2002",
+            "source": {
+              "title": "Honest John Classics — VW New Beetle buying guide: 1.8 20V turbo ignition coil failures",
+              "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
+            }
+          },
+          {
+            "he": "תקלות במערכת הדלק (משאבה/מצוף מיכל, חיישני אוויר, מזרקים) ובחיישן חמצן במנוע 2.0 — לבדוק נורת מנוע ומד דלק אמין",
+            "level": "widely_reported",
+            "scope": "בנזין",
+            "source": {
+              "title": "Honest John Classics — VW New Beetle buying guide: petrol fuel system faults, 2.0 8V lambda probe",
+              "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
+            }
+          },
+          {
+            "he": "נורת ABS/ESP מהבהבת — לפעמים רק נתיך רופף, אבל גם תקלה ביחידת ה-ABS — לבדוק לפני קנייה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — VW New Beetle buying guide: ABS/ESP warning light (fuse or ATE Mk60 unit)",
+              "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
+            }
+          },
+          {
+            "he": "רצועת התזמון ב-1.8 טורבו מניעה גם את משאבת המים והעבודה יקרה במנוע הרוחבי — לתקצב החלפה של שניהם יחד",
+            "level": "widely_reported",
+            "scope": "1.8T",
+            "source": {
+              "title": "Honest John Classics — VW New Beetle buying guide: 1.8 20V timing belt drives water pump, labour-intensive",
+              "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
             }
           }
         ]

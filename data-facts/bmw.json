@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "3-series": {
       "E90": {
@@ -286,6 +286,69 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 3 Series AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      },
+      "E46": {
+        "issues": [
+          {
+            "he": "מותח שרשרת תזמון מפלסטיק במנועי 4 צילינדרים נכשל והשרשרת עלולה לקפוץ שן — להקשיב לרעשי שרשרת ולבקש תיעוד",
+            "level": "widely_reported",
+            "scope": "N42/N46 (318i/320i 4 צילינדרים)",
+            "source": {
+              "title": "Honest John Classics — BMW 3-Series E46 (1998–2005) buying guide: N42/N46 timing chain tensioner",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/3-series-e46/"
+            }
+          },
+          {
+            "he": "מאוורר רדיאטור שנכשל עלול לגרום להתחממות ולשריפת ראש מנוע — לוודא שהמאוורר החשמלי עובד ולבדוק שאין 'מיונז' מתחת למכסה השמן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — BMW 3-Series E46 buying guide: radiator fan, head gasket check",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/3-series-e46/"
+            }
+          },
+          {
+            "he": "קפיצים אחוריים נשברים ותושבת המרכב האחורית/הדיפרנציאל עלולה להיתלש מהרצפה — נקישות מאחור דורשות בדיקה במוסך",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — BMW 3-Series E46 buying guide: rear springs, rear subframe/diff mounting tearing",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/3-series-e46/"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית 'שמן לכל החיים' נכשלת לעיתים סביב 190–240 אלף ק״מ — לבדוק העברות ולשאול על החלפת שמן תיבה",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John Classics — BMW 3-Series E46 buying guide: sealed-for-life automatic failures 120–150k miles",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/3-series-e46/"
+            }
+          },
+          {
+            "he": "קריאת שירות לכריות אוויר Takata — לוודא לפי מספר שלדה שבוצעה",
+            "level": "recall",
+            "scope": "1999–2006",
+            "source": {
+              "title": "Honest John Classics — BMW 3-Series E46 buying guide: Takata airbag recall R/2013/071",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/3-series-e46/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,288–1,787 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1288,
+              1787
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 3 Series full service, model years 1999–2002 (E46) franchise-dealer estimate £310–430 (independent garage £125–223); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/bmw/3-series/full-service?p=2"
             }
           }
         ]
@@ -1199,6 +1262,61 @@
             }
           }
         ]
+      },
+      "E83": {
+        "issues": [
+          {
+            "he": "מפעיל המצמד בתיבת ההעברה (xDrive) נשחק — רעידות במהירות נמוכה, 'נעילה' בסיבובים חדים ונורת 4X4; לבדוק בפניות חדות בחניון",
+            "level": "widely_reported",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW X3 E83 reliability guide: transfer case actuator",
+              "url": "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-x3-e83-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "חלקי קירור מפלסטיק (מיכל התפשטות, בית תרמוסטט, רדיאטור) מתפרקים; ב-3.0si משאבת המים החשמלית נכשלת בלי התראה — לבדוק התחממות ונוזל קירור",
+            "level": "widely_reported",
+            "scope": "בנזין M54 / N52",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW X3 E83 reliability guide: cooling system, N52 electric water pump",
+              "url": "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-x3-e83-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "ממברנת אוורור בית הארכובה (CCV) נסדקת — סרק לא יציב, עשן וצריכת שמן",
+            "level": "widely_reported",
+            "scope": "M54 (2.5i/3.0i עד 2006)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW X3 E83 reliability guide: CCV membrane",
+              "url": "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-x3-e83-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          },
+          {
+            "he": "אטם בית מסנן השמן דולף על האלטרנטור — לחפש שמן בצד המנוע",
+            "level": "widely_reported",
+            "scope": "N52 (3.0si מ-2006)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW X3 E83 reliability guide: N52 oil filter housing gasket",
+              "url": "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-x3-e83-reliability-guide-everything-you-need-to-know-before-buying"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,409–1,829 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1409,
+              1829
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW X3 full service, model years 2003–2010 (E83) franchise-dealer estimate £339–440 (independent garage £147–232); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
+            }
+          }
+        ]
       }
     },
     "5-series": {
@@ -1395,6 +1513,109 @@
             }
           }
         ]
+      },
+      "E60": {
+        "issues": [
+          {
+            "he": "מערכת הקירור מזדקנת (משאבת מים חשמלית, תרמוסטט, מיכל התפשטות, רדיאטור) — לבדוק התחממות ונוזל קירור",
+            "level": "widely_reported",
+            "scope": "6 צילינדרים בנזין (M54/N52/N53)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW 5 Series E60/E61 reliability buying guide: cooling system",
+              "url": "https://europremiumparts.com/en-gb/blogs/bmw-buying-guides/buying-guide-bmw-5-series-e60-e61-reliability-as-a-used-car"
+            }
+          },
+          {
+            "he": "דליפות שמן מאטם מכסה שסתומים ובית מסנן השמן — לחפש שמן על המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW 5 Series E60/E61: valve cover & oil filter housing gasket leaks",
+              "url": "https://europremiumparts.com/en-gb/blogs/bmw-buying-guides/buying-guide-bmw-5-series-e60-e61-reliability-as-a-used-car"
+            }
+          },
+          {
+            "he": "דיזל N47: שרשרת תזמון נכשלת — להימנע מרכב בלי תיעוד החלפה; להקשיב לרעש מאחורי המנוע",
+            "level": "widely_reported",
+            "scope": "דיזל N47 (520d מ-2007)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW 5 Series E60/E61: N47 timing chain failure",
+              "url": "https://europremiumparts.com/en-gb/blogs/bmw-buying-guides/buying-guide-bmw-5-series-e60-e61-reliability-as-a-used-car"
+            }
+          },
+          {
+            "he": "מנוע V8: אטמי גבעול שסתום שחוקים (עשן כחול אחרי סרק) וצריכת שמן גבוהה",
+            "level": "widely_reported",
+            "scope": "N62 V8 (545i/550i)",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW 5 Series E60/E61: N62 valve stem seals, oil consumption",
+              "url": "https://europremiumparts.com/en-gb/blogs/bmw-buying-guides/buying-guide-bmw-5-series-e60-e61-reliability-as-a-used-car"
+            }
+          },
+          {
+            "he": "מערכת iDrive מוקדמת (CCC) — מסך שחור ואתחולים חוזרים; לבדוק את המסך והמערכת",
+            "level": "widely_reported",
+            "scope": "2003–2007",
+            "source": {
+              "title": "Euro Premium Parts (parts retailer) — BMW 5 Series E60/E61: early CCC iDrive blank screens/reboots",
+              "url": "https://europremiumparts.com/en-gb/blogs/bmw-buying-guides/buying-guide-bmw-5-series-e60-e61-reliability-as-a-used-car"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,376–1,920 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1376,
+              1920
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 5 Series full service, model years 2004–2010 (E60) franchise-dealer estimate £331–462 (independent garage £141–250); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/5-series/full-service"
+            }
+          }
+        ]
+      },
+      "E39": {
+        "issues": [
+          {
+            "he": "תיבה אוטומטית 'שמן לכל החיים' נכשלת לעיתים סביב 190–240 אלף ק״מ (תיקון יקר) — לבדוק העברות ולשאול על החלפת שמן תיבה",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John Classics — BMW 5-Series E39 (1996–2003) buying guide: sealed-for-life automatic failures 120–150k miles (≈£3.5k + VAT)",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+            }
+          },
+          {
+            "he": "דפי מערבולת (swirl flaps) בסעפת היניקה עלולים להישבר ולהיבלע במנוע ולהרוס אותו — לבקש תיעוד הסרה/החלפה",
+            "level": "widely_reported",
+            "scope": "דיזל M57 (525d/530d), 2001–2004",
+            "source": {
+              "title": "Honest John Classics — BMW E39 buying guide: M57 swirl flap breakage",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+            }
+          },
+          {
+            "he": "שחיקת צילינדרים מוקדמת במנועי 6 צילינדרים מוקדמים (ניקסיל) — לבדוק צריכת שמן, דחיסה והתנעה קרה",
+            "level": "widely_reported",
+            "scope": "M52 (520i/523i/528i) עד 09.1998",
+            "source": {
+              "title": "Honest John Classics — BMW E39 buying guide: M52 premature bore wear",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+            }
+          },
+          {
+            "he": "נורת כרית אוויר — בדרך כלל חיבור משטח החיישן במושב הנוסע; לוודא שהנורה כבויה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — BMW E39 buying guide: airbag light, passenger seat mat",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+            }
+          }
+        ]
       }
     },
     "x5": {
@@ -1543,6 +1764,46 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X5 AUD 3,275 for 5 years/80,000 km (≈ AUD 655 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          }
+        ]
+      },
+      "E53": {
+        "issues": [
+          {
+            "he": "תיבה אוטומטית נכשלת לעיתים סביב 190–240 אלף ק״מ (בעיקר 3.0d) — לבדוק העברות חלקות ולבקש תיעוד שמן תיבה",
+            "level": "widely_reported",
+            "scope": "אוטומט",
+            "source": {
+              "title": "Honest John Classics — BMW X5 E53 buying guide: automatic gearbox failures 120–150k miles (≈£3,500 + VAT)",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/x5-x53/"
+            }
+          },
+          {
+            "he": "דפי מערבולת (swirl flaps) בדיזל עלולים להישבר ולהרוס את המנוע — סרק לא יציב הוא סימן ראשון; לבקש תיעוד טיפול",
+            "level": "widely_reported",
+            "scope": "3.0d",
+            "source": {
+              "title": "Honest John Classics — BMW X5 E53 buying guide: diesel swirl flap breakage",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/x5-x53/"
+            }
+          },
+          {
+            "he": "חיישן ספיקת אוויר ומזרקים בדיזל — חוסר כוח וגמגום",
+            "level": "widely_reported",
+            "scope": "3.0d",
+            "source": {
+              "title": "Honest John Classics — BMW X5 E53 buying guide: 3.0d air mass sensor, injector misfires",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/x5-x53/"
+            }
+          },
+          {
+            "he": "קריאת שירות (2002): ציר דוושת הבלם עלול להשתחרר — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "ייצור 1999–2001",
+            "source": {
+              "title": "Honest John Classics — BMW X5 E53 buying guide: brake pedal shaft recall (August 2002, ≈56,000 cars)",
+              "url": "https://classics.honestjohn.co.uk/reviews/bmw/x5-x53/"
             }
           }
         ]

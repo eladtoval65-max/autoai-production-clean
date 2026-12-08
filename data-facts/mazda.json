@@ -1831,6 +1831,40 @@
               "url": "https://www.trademe.co.nz/c/motors/review/mazda-premacy-2004-2010-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מצמד חשמלי של מדחס המזגן נוטה להיכשל — לוודא שהמזגן מקרר",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — Mazda 5 2006–2015: common problems (2006–2010 A/C compressor clutch)",
+              "url": "https://www.samarins.com/reviews/mazda5.html"
+            }
+          },
+          {
+            "he": "תקלה ידועה ביחידת ה-ABS — לרוב מספיק לשפץ את חיישן לחץ הבלם ולא להחליף את כל היחידה; לבדוק נורית ABS",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mazda 5 (2005–2010) review",
+              "url": "https://www.honestjohn.co.uk/mazda/5/2005"
+            }
+          },
+          {
+            "he": "בלאי צמיגים מוגבר בגרסאות ספורט — לבדוק מצב צמיגים וכיוון",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mazda 5 (2005–2010) review",
+              "url": "https://www.honestjohn.co.uk/mazda/5/2005"
+            }
+          },
+          {
+            "he": "תושבת מנוע עליונה עלולה להיכשל ולגרום לרעידות בסרק",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — Mazda 5 2006–2015: common problems",
+              "url": "https://www.samarins.com/reviews/mazda5.html"
+            }
+          }
         ]
       }
     },
@@ -2083,7 +2117,38 @@
               "url": "https://www.trademe.co.nz/c/motors/review/mazda-mx-5-roadster-1998-2005-used-car-review"
             }
           }
-        ]
+        ],
+        "issues": [
+          {
+            "he": "חלודה עלולה להיות בעיה רצינית — לבדוק ספים, קשתות גלגלים ותחתית",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mazda MX-5 (1998–2005) review",
+              "url": "https://classics.honestjohn.co.uk/reviews/mazda/mx-5-mk2-nb/"
+            }
+          },
+          {
+            "he": "רעידות מצמד (clutch judder) בחלק מהגרסאות — לבדוק בזינוק",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mazda MX-5 (1998–2005) review",
+              "url": "https://classics.honestjohn.co.uk/reviews/mazda/mx-5-mk2-nb/"
+            }
+          },
+          {
+            "he": "תקלת משאבת ABS: דוושת בלם קשה, נקישות בבלימה ונורית ABS — לוודא שהנורית כבויה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mazda MX-5 (1998–2005) review",
+              "url": "https://classics.honestjohn.co.uk/reviews/mazda/mx-5-mk2-nb/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9897/euroncap_mazda-mx5_2002_4stars.pdf"
+        }
       }
     },
     "cx-6e": {
@@ -2139,6 +2204,15 @@
         "ncap": {
           "stars": null,
           "note": "not tested — CarExpert (06.10.2026) and auto.co.il (18.11.2026) say Euro NCAP/ANCAP have not assessed the CX-6e; no result found on euroncap.com (the Mazda 6e rating does not list the CX-6e)"
+        }
+      }
+    },
+    "premacy": {
+      "CP": {
+        "ncap": {
+          "stars": 3,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9840/euroncap_mazda_premacy_2001_3stars.pdf"
         }
       }
     }

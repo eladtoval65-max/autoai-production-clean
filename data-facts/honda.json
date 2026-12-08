@@ -561,6 +561,25 @@
               "url": "https://www.trademe.co.nz/c/motors/review/honda-civic-hatch-2000-2005-used-car-review"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "תקלות תיבה אוטומטית דווחו על ידי בעלים רבים — לבדוק העברות חלקות",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "Samarins — 2001–2005 Honda Civic: problems",
+              "url": "https://www.samarins.com/reviews/civic.html"
+            }
+          },
+          {
+            "he": "דליפת אטם ראש היא תקלה נפוצה וגורמת להתחממות — לבדוק נוזל קירור ומד חום",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — 2001–2005 Honda Civic: problems",
+              "url": "https://www.samarins.com/reviews/civic.html"
+            }
+          }
         ]
       }
     },
@@ -1196,6 +1215,34 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' 'annual service 10,000/15,000' list page (viewed 08.12.2026; no model years stated): Honda Accord ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מנוע 2.4 עלול לצרוך שמן בקילומטראז׳ גבוה — לבדוק מפלס שמן",
+            "level": "widely_reported",
+            "scope": "2.4",
+            "source": {
+              "title": "Samarins — Honda Accord 2003–2007: common problems",
+              "url": "https://www.samarins.com/reviews/accord_03.html"
+            }
+          },
+          {
+            "he": "תקלות תיבה אוטומטית רבות, בעיקר בדגמי V6 2003–2004 — לבדוק העברות בנסיעה",
+            "level": "widely_reported",
+            "scope": "V6 אוטומטי 2003–2004",
+            "source": {
+              "title": "Samarins — Honda Accord 2003–2007: common problems",
+              "url": "https://www.samarins.com/reviews/accord_03.html"
+            }
+          },
+          {
+            "he": "מזגן: ממסר/מצמד מדחס תקול ודליפות בקילומטראז׳ גבוה — לבדוק שהמזגן מקרר",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — Honda Accord 2003–2007: common problems",
+              "url": "https://www.samarins.com/reviews/accord_03.html"
             }
           }
         ]

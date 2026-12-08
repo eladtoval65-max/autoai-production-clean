@@ -835,6 +835,34 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "בעיות בתיבה הידנית (כניסה לרוורס, מעבר 4–5) ומצמד שנשחק מוקדם — לבדוק בנסיעה",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Honest John — Subaru Forester (2002–2008) review",
+              "url": "https://www.honestjohn.co.uk/subaru/forester/2002"
+            }
+          },
+          {
+            "he": "נזק למנוע מהתחממות לאחר אובדן נוזל קירור — לבדוק מפלס ונזילות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Subaru Forester (2002–2008) review",
+              "url": "https://www.honestjohn.co.uk/subaru/forester/2002"
+            }
+          },
+          {
+            "he": "מנועים שהוסבו לגז (LPG) עלולים לסבול משקיעת מושבי שסתומים — להימנע או לבדוק דחיסה",
+            "level": "widely_reported",
+            "scope": "הסבות גפ״מ",
+            "source": {
+              "title": "Honest John — Subaru Forester (2002–2008) review",
+              "url": "https://www.honestjohn.co.uk/subaru/forester/2002"
+            }
+          }
         ]
       }
     },
