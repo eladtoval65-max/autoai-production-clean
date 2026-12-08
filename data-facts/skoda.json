@@ -1694,6 +1694,54 @@
             }
           }
         ]
+      },
+      "3U (B5)": {
+        "issues": [
+          {
+            "he": "1.8 טורבו 150 כ״ס: מד זרימת האוויר (MAF) עלול להיכשל — אובדן כוח והתנעה חמה קשה; חלק זול יחסית",
+            "level": "widely_reported",
+            "scope": "1.8T",
+            "source": {
+              "title": "AutoScout24 — Gebrauchtwagen-Kaufberater: Skoda Superb I (2001–2008) 'Der Lange'",
+              "url": "https://www.autoscout24.de/informieren/testberichte/skoda/superb/gebrauchtwagen-kaufberater-skoda-superb-i-2001-2008/"
+            }
+          },
+          {
+            "he": "מושבים קדמיים מתרופפים עם הגיל והקילומטראז׳, ורעשי חריקה וחלקי פלסטיק רופפים — לבדוק את המושבים ולהקשיב לרעשים בנסיעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "AutoScout24 — Gebrauchtwagen-Kaufberater: Skoda Superb I (2001–2008)",
+              "url": "https://www.autoscout24.de/informieren/testberichte/skoda/superb/gebrauchtwagen-kaufberater-skoda-superb-i-2001-2008/"
+            }
+          },
+          {
+            "he": "2.0 TDI עם מסנן חלקיקים (מ-2005): בנסיעות קצרות המסנן נסתם; דיזלים עם שבב כוח מעמיסים על הטורבו ורצועת התזמון — להימנע מרכב 'משופר'",
+            "level": "widely_reported",
+            "scope": "2.0 TDI",
+            "source": {
+              "title": "AutoScout24 — Gebrauchtwagen-Kaufberater: Skoda Superb I (2001–2008)",
+              "url": "https://www.autoscout24.de/informieren/testberichte/skoda/superb/gebrauchtwagen-kaufberater-skoda-superb-i-2001-2008/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין 115 כ״ס",
+            "pt": "petrol",
+            "hp": 115,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "AutoScout24 — Gebrauchtwagen-Kaufberater: Skoda Superb I (2001–2008): 2.0 petrol 'knapp neun Liter' per 100 km in practice",
+              "url": "https://www.autoscout24.de/informieren/testberichte/skoda/superb/gebrauchtwagen-kaufberater-skoda-superb-i-2001-2008/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/10011/euroncap_skoda_superb_2003_4stars.pdf"
+        }
       }
     },
     "rapid": {

@@ -915,6 +915,43 @@
             }
           }
         ]
+      },
+      "RD (דור 2)": {
+        "issues": [
+          {
+            "he": "מדחס המזגן עלול להתפרק מבפנים ולפזר שבבי מתכת במערכת — תיקון יקר; לבדוק שהמזגן מקרר היטב",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — Honda CR-V 2002–2006: problems (A/C compressor)",
+              "url": "https://www.samarins.com/reviews/cr-v02.html"
+            }
+          },
+          {
+            "he": "נוזל דיפרנציאל אחורי ישן גורם לרעידות בפניות איטיות — לשאול על החלפת נוזל (עלות נמוכה) ולבדוק בפנייה חדה",
+            "level": "widely_reported",
+            "scope": "4X4",
+            "source": {
+              "title": "Samarins — Honda CR-V 2002–2006: problems (rear differential fluid)",
+              "url": "https://www.samarins.com/reviews/cr-v02.html"
+            }
+          },
+          {
+            "he": "מוטות מייצב שחוקים (נקישות בבורות), תושבת מנוע ומפרק בגל ההנעה שגורמים לרעידות — לבדוק בנסיעת מבחן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Samarins — Honda CR-V 2002–2006: problems (stabilizer links, engine mount, drive shaft)",
+              "url": "https://www.samarins.com/reviews/cr-v02.html"
+            }
+          },
+          {
+            "he": "שסתום EVAP חסום מדליק נורית מנוע — הונדה פרסמה עלון שירות (TSB 08-016) עם ערכת תיקון",
+            "level": "manufacturer",
+            "source": {
+              "title": "Samarins — Honda CR-V 2002–2006: EVAP valve, Honda TSB 08-016",
+              "url": "https://www.samarins.com/reviews/cr-v02.html"
+            }
+          }
+        ]
       }
     },
     "zr-v": {

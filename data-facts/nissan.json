@@ -979,6 +979,44 @@
             }
           }
         ]
+      },
+      "T30": {
+        "issues": [
+          {
+            "he": "2.5 בנזין (מ-2003): סעפת הפליטה מחלידה סביב חיישני הלמבדה — החלפה יקרה; לבדוק רעש פליטה ונורית מנוע",
+            "level": "widely_reported",
+            "scope": "2.5 בנזין",
+            "source": {
+              "title": "HonestJohn — Nissan X-Trail (2001–2007) review: what to watch out for",
+              "url": "https://honestjohn.co.uk/nissan/x-trail/2001"
+            }
+          },
+          {
+            "he": "חלודה בקשתות הגלגלים האחוריות; גומיות הדלתות נשחקות והתפסנים החשופים מחלידים ומשפשפים את הספים — לבדוק מתחת לגומיות",
+            "level": "widely_reported",
+            "source": {
+              "title": "HonestJohn — Nissan X-Trail (2001–2007) review: rust, door seals",
+              "url": "https://honestjohn.co.uk/nissan/x-trail/2001"
+            }
+          },
+          {
+            "he": "ריקול כריות אוויר Takata — לוודא אצל היבואן לפי מספר שלדה שבוצע ושנורית כרית האוויר כבויה",
+            "level": "recall",
+            "source": {
+              "title": "HonestJohn — Nissan X-Trail (2001–2007): Takata airbag recall",
+              "url": "https://honestjohn.co.uk/nissan/x-trail/2001"
+            }
+          },
+          {
+            "he": "דיזל 2.2: שרשרת תזמון רועשת ואובדן כוח (2001–2003), ובגרסת 136 כ״ס תקלות מזרקים, טורבו ואינטרקולר — ניסאן הרחיבה אחריות לטורבו",
+            "level": "manufacturer",
+            "scope": "2.2 דיזל",
+            "source": {
+              "title": "HonestJohn — Nissan X-Trail (2001–2007): 2.2 diesel chain, turbo warranty extension",
+              "url": "https://honestjohn.co.uk/nissan/x-trail/2001"
+            }
+          }
+        ]
       }
     },
     "note": {
