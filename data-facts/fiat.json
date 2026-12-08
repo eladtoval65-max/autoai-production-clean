@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "models": {
     "500": {
       "312": {
@@ -855,6 +855,24 @@
             ],
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — Fiat category page, 'annual service for Fiat Punto' ₪499 (viewed 29.11.2026; no model years or engines stated; engine oil + filters)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
+            }
+          }
+        ]
+      },
+      "Punto II (188)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Fiat Punto ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
             }
           }

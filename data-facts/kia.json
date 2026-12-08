@@ -1088,6 +1088,24 @@
             }
           }
         ]
+      },
+      "DC": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Kia Rio ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          }
+        ]
       }
     },
     "ceed": {
@@ -2435,6 +2453,24 @@
             }
           }
         ]
+      },
+      "MG": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Kia Optima ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          }
+        ]
       }
     },
     "venga": {
@@ -3148,6 +3184,24 @@
             "source": {
               "title": "Abira service centre, Jerusalem (not a Kia importer garage) — 'Kia Forte service': brake-fluid change ₪178 incl. labour and VAT, every two years (page undated, checked 11/2026)",
               "url": "https://abira.co.il/deals/7594/"
+            }
+          }
+        ]
+      },
+      "LD": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Kia Forte ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
           }
         ]

@@ -1,0 +1,82 @@
+{
+  "make": "daihatsu",
+  "updated": "2026-12-08",
+  "models": {
+    "sirion": {
+      "M100": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' 'annual service 10,000/15,000' list page (viewed 08.12.2026; no model years stated): Daihatsu Sirion ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      },
+      "M300": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' 'annual service 10,000/15,000' list page (viewed 08.12.2026; no model years stated): Daihatsu Sirion ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      }
+    },
+    "terios": {
+      "J100": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' 'annual service 10,000/15,000' list page (viewed 08.12.2026; no model years stated): Daihatsu Terios ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      },
+      "J200": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' 'annual service 10,000/15,000' list page (viewed 08.12.2026; no model years stated): Daihatsu Terios ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

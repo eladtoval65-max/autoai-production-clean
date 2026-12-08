@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "models": {
     "spark": {
       "M300": {
@@ -114,6 +114,24 @@
             "source": {
               "title": "auto.co.il long-term test (10.02.2020) — Chevrolet Spark, 15,000/45,000 km service at UMI central garage: ₪489.65 incl. VAT (2020 price)",
               "url": "https://www.auto.co.il/articles/test-drives/road-tests/133312/"
+            }
+          }
+        ]
+      },
+      "M200 (Matiz)": {
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
+            "source": {
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Chevrolet Spark ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98"
             }
           }
         ]
