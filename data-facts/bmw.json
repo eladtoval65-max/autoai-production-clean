@@ -1615,6 +1615,23 @@
               "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,366–1,821 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1366,
+              1821
+            ],
+            "scope": "520i–530i, 525d (בלי 535i/540i)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 5 Series full service: franchise-dealer estimate £321–428 (2.0–3.0 engines, model years 1999–2003, excl. 3.5/4.4); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/bmw/5-series/full-service?p=2"
+            }
+          }
         ]
       }
     },
@@ -1804,6 +1821,22 @@
             "source": {
               "title": "Honest John Classics — BMW X5 E53 buying guide: brake pedal shaft recall (August 2002, ≈56,000 cars)",
               "url": "https://classics.honestjohn.co.uk/reviews/bmw/x5-x53/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,498–1,906 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1498,
+              1906
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW X5 full service: franchise-dealer estimate £352–448 (3.0–4.8 engines, model years 2000–2006); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/bmw/x5/full-service"
             }
           }
         ]

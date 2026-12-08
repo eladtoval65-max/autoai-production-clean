@@ -2453,6 +2453,22 @@
               "url": "https://www.honestjohn.co.uk/volkswagen/touareg/2003"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,238–1,643 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1238,
+              1643
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — VW Touareg full service: franchise-dealer estimate £291–386 (2.5–4.2 engines, model years 2003–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/volkswagen/touareg/full-service"
+            }
+          }
         ]
       }
     },

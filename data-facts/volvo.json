@@ -745,6 +745,22 @@
               "url": "https://www.whatcar.com/volvo/s60/saloon/used-review/n735/reliability"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,123–1,362 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1123,
+              1362
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volvo S60 full service: franchise-dealer estimate £264–320 (2.0–2.5 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/volvo/s60/full-service?p=1"
+            }
+          }
         ]
       }
     },
@@ -1287,6 +1303,22 @@
             "source": {
               "title": "Honest John — Volvo S40 (2004–2012) review: ESP light, Teves Mk60 ABS unit pressure sensor",
               "url": "https://honestjohn.co.uk/volvo/s40"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,077–1,391 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1077,
+              1391
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volvo S40 full service: franchise-dealer estimate £253–327 (1.6–2.5 engines, model years 2004–2012); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/volvo/s40/full-service?p=1"
             }
           }
         ]

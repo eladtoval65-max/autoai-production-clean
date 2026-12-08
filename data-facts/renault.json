@@ -1238,6 +1238,23 @@
               "url": "https://www.whatcar.com/renault/kangoo/estate/used-review/n568/reliability"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪877–1,043 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              877,
+              1043
+            ],
+            "scope": "1.4 / 1.6 / 1.5 dCi",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Kangoo full service: franchise-dealer estimate £206–245 (1.4/1.5/1.6/1.9 engines, model years 1999–2008); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/kangoo/full-service?p=1"
+            }
+          }
         ]
       }
     },
@@ -1969,6 +1986,22 @@
             "source": {
               "title": "Honest John — Renault Scenic (2003–2009) review: petrol coil packs disabled by water penetration",
               "url": "https://www.honestjohn.co.uk/renault/scenic/2003/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪877–1,132 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              877,
+              1132
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Grand Scenic (long-wheelbase Scenic II) full service: franchise-dealer estimate £206–266 (1.4–2.0 engines, model years 2005–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/renault/grand-scenic/full-service"
             }
           }
         ]

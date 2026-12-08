@@ -1844,6 +1844,22 @@
               "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪855–1,085 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              855,
+              1085
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Vauxhall (Opel) Zafira full service: franchise-dealer estimate £201–255 (1.6–2.2 engines, model years 2006–2013); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=1"
+            }
+          }
         ]
       },
       "A": {
@@ -1871,6 +1887,22 @@
             "source": {
               "title": "What Car? — Used Vauxhall Zafira MPV 1999–2005 reliability: middle bench slide latches often fail",
               "url": "https://www.whatcar.com/vauxhall/zafira/mpv/used-review/n705/reliability"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪864–1,098 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              864,
+              1098
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Vauxhall (Opel) Zafira full service: franchise-dealer estimate £203–258 (1.6–2.2 engines, model years 1999–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=2"
             }
           }
         ]

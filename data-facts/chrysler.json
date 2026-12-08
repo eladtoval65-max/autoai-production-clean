@@ -31,6 +31,22 @@
               "url": "https://www.whatcar.com/chrysler/pt-cruiser/estate/used-review/n285/reliability"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,060–1,340 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1340
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chrysler PT Cruiser full service: franchise-dealer estimate £249–315 (2.0/2.2/2.4 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/chrysler/pt-cruiser/full-service"
+            }
+          }
         ]
       }
     },
@@ -60,6 +76,22 @@
             "source": {
               "title": "Honest John — Chrysler 300C (2005–2010) review: TPMS valves prone to corrosion failure",
               "url": "https://honestjohn.co.uk/chrysler/300c/2005"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,162–1,838 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1162,
+              1838
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chrysler 300C full service: franchise-dealer estimate £273–432 (3.0/3.5/5.7 engines, model years 2005–2010); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chrysler/300c/full-service"
             }
           }
         ]

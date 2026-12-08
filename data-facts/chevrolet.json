@@ -272,6 +272,23 @@
               "url": "https://www.autocentrum.pl/spalanie/chevrolet/aveo/t200/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪940–1,077 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              940,
+              1077
+            ],
+            "scope": "1.2 / 1.4",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chevrolet Aveo full service: franchise-dealer estimate £221–253 (1.2/1.4 engines, model years 2008–2011 (T250), petrol); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/chevrolet/aveo/full-service"
+            }
+          }
         ]
       }
     },

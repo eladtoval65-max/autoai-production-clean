@@ -2213,7 +2213,23 @@
           "stars": 3,
           "year": 2001,
           "url": "https://cdn.euroncap.com/media/9840/euroncap_mazda_premacy_2001_3stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪979–1,187 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              979,
+              1187
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mazda Premacy full service: franchise-dealer estimate £230–279 (1.8/2.0 engines, model years 1999–2005); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/mazda/premacy/full-service"
+            }
+          }
+        ]
       }
     }
   }

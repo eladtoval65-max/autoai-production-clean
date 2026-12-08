@@ -21,7 +21,23 @@
           "stars": 3,
           "year": 2000,
           "url": "https://cdn.euroncap.com/media/9775/euroncap_-daewoo_matiz_2000_3stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪885–1,021 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              885,
+              1021
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Daewoo Matiz full service: franchise-dealer estimate £208–240 (0.8/1.0 engines, model years 1999–2005); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/daewoo/matiz/full-service"
+            }
+          }
+        ]
       }
     },
     "lanos": {
@@ -82,6 +98,22 @@
             "source": {
               "title": "NHTSA 02V257000 via Justia — 2000 Daewoo Nubira front brake hoses",
               "url": "https://auto-recalls.justia.com/daewoo/nubira/2000/02v257000"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪919–1,119 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              919,
+              1119
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Daewoo Nubira full service: franchise-dealer estimate £216–263 (1.6–2.0 engines, model years 1999–2003); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/daewoo/nubira/full-service"
             }
           }
         ]
