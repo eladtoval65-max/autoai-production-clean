@@ -351,7 +351,23 @@
           "stars": 4,
           "year": 1999,
           "url": "https://cdn.euroncap.com/media/9749/euroncap_ford_focus_1999_4stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1168
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Ford (incl. Focus) Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/ford"
+            }
+          }
+        ]
       }
     },
     "kuga": {

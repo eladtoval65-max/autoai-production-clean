@@ -375,7 +375,23 @@
           "stars": 3,
           "year": 2000,
           "url": "https://cdn.euroncap.com/media/9796/euroncap_opel_corsa_2000_3stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1060
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Vauxhall (Opel) Corsa Full Service from £246.95 (0–1400cc engine band); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/vauxhall/corsa"
+            }
+          }
+        ]
       }
     },
     "astra": {
@@ -768,7 +784,23 @@
           "stars": 4,
           "year": 1999,
           "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0533-opels-astra-1998-2006-bericht.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1168
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Vauxhall (Opel) Astra Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/vauxhall/astra"
+            }
+          }
+        ]
       }
     },
     "grandland": {

@@ -442,7 +442,38 @@
         "ncap": {
           "stars": 4,
           "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0405-skoda-octavia-1997-2010-benziner-bericht.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1168,
+              1168
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Skoda Octavia Full Service from £271.95 (1401–2000cc engine band); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/skoda/octavia"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומותחנים — כל 4 שנים או כ-96,000 ק\"מ (המוקדם): כ-₪674–1,370 במוסך עצמאי (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              674,
+              1370
+            ],
+            "scope": "1.6 / 1.9 TDI",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Skoda Octavia timing belt replacement, model years 2000–2004: 1.6 £157–200, 1.9 TDI £265–319 at an independent garage; interval per Honest John Classics Octavia (1U) buying guide: all engines need new timing belts and tensioners every 4 years or 60,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/skoda/octavia/timing-belt-or-chain-replacement?p=2"
+            }
+          }
+        ]
       }
     },
     "kodiaq": {
@@ -1757,7 +1788,23 @@
           "stars": 4,
           "year": 2003,
           "url": "https://cdn.euroncap.com/media/10011/euroncap_skoda_superb_2003_4stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168–1,254. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1168,
+              1254
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Skoda Superb Full Service from £271.95–£291.95 (1401–2000cc / 2001–3000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/skoda/superb"
+            }
+          }
+        ]
       }
     },
     "rapid": {

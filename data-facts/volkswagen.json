@@ -503,6 +503,52 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-golf"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1168
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Volkswagen Golf Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/volkswagen/golf"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת DSG — כל 4 שנים או כ-64,000 ק\"מ: כ-₪769 (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 64000,
+            "intervalYears": 4,
+            "costIls": [
+              769,
+              769
+            ],
+            "scope": "DSG",
+            "source": {
+              "title": "Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: DSG fresh oil every four years or 40,000 miles at £179; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/2"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע 2.0 FSI/TFSI — כל 4 שנים או כ-193,000 ק\"מ: כ-₪1,713 (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 193000,
+            "intervalYears": 4,
+            "costIls": [
+              1713,
+              1713
+            ],
+            "scope": "2.0 FSI / 2.0 TFSI",
+            "source": {
+              "title": "Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: 2.0 FSI/TFSI cambelt every four years or 120,000 miles at £399; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/2"
+            }
+          }
         ]
       },
       "Mk4": {
@@ -590,7 +636,23 @@
           "stars": 4,
           "year": 1998,
           "url": "https://cdn.euroncap.com/media/9743/euroncap_vw_golf_1998_4stars.pdf"
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1060,
+              1168
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Volkswagen Golf Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/volkswagen/golf"
+            }
+          }
+        ]
       }
     },
     "polo": {

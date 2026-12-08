@@ -1071,7 +1071,23 @@
             "title": "וואלה רכב (06.11.2007) — מאזדה 6 החדשה בישראל",
             "url": "https://cars.walla.co.il/item/1191345"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168–1,254. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1168,
+              1254
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Mazda 6 Full Service from £271.95–£291.95 (1401–2000cc / 2001–3000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/mazda/6"
+            }
+          }
+        ]
       },
       "GG": {
         "issues": [
