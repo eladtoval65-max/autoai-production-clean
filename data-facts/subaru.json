@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -233,6 +233,94 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated) — Subaru Impreza 2007–2011 used review: last Impreza with a cambelt; replace every 100,000 km at a cost of $1,200 to $1,500 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          }
+        ]
+      },
+      "GD/GG": {
+        "issues": [
+          {
+            "he": "קריאת שירות (ארה\"ב): מנפח כרית האוויר של הנוסע (Takata) עלול להתפוצץ בפתיחה. בבדיקה: לבדוק לפי מספר שלדה אצל היבואן אם הרכב כלול ואם הוחלף.",
+            "level": "recall",
+            "scope": "2004–2005",
+            "source": {
+              "title": "NHTSA recall 15V-323 (Subaru WQR-53) — 2004–2005 Impreza/WRX/STI passenger air-bag inflator",
+              "url": "https://static.nhtsa.gov/odi/rcl/2015/RCRIT-15V323-5107.pdf"
+            }
+          },
+          {
+            "he": "ב-WRX טורבו: הרעבת שמן בפניות חדות עלולה לפגוע בבוכנות/מסבים. בנסיעת מבחן: להקשיב לנקישות בהתנעה קרה שנמשכות — סימן לשיפוץ מנוע; לבקש היסטוריית החלפות שמן.",
+            "level": "widely_reported",
+            "scope": "WRX טורבו",
+            "source": {
+              "title": "Classics World — Subaru Impreza GD/GG buyer's guide (EJ20 oil surge, rod knock)",
+              "url": "https://classicsworld.co.uk/guides/subaru-impreza-gd-gg-buyers-guide/"
+            }
+          },
+          {
+            "he": "חלודה בקשתות הגלגלים האחוריות (ואז הקדמיות ותחתית הרכב), לעיתים מוסתרת בצבע. בבדיקה: ללחוץ על הפח בקשתות ולבדוק מלמטה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Classics World — Subaru Impreza GD/GG buyer's guide (rust in rear arches, front arches, underside)",
+              "url": "https://classicsworld.co.uk/guides/subaru-impreza-gd-gg-buyers-guide/"
+            }
+          },
+          {
+            "he": "תיבת 5 הילוכים ב-WRX רגישה יותר; מצמד חלש יקר להחלפה. בנסיעת מבחן: לבדוק אחיזת מצמד ומעברי הילוכים, ולשאול מתי הוחלף שמן הגיר והדיפרנציאל האחורי.",
+            "level": "widely_reported",
+            "scope": "WRX / ידנית",
+            "source": {
+              "title": "Classics World — Subaru Impreza GD/GG buyer's guide (WRX 5-speed gearbox, gearbox/rear diff oil)",
+              "url": "https://classicsworld.co.uk/guides/subaru-impreza-gd-gg-buyers-guide/"
+            }
+          },
+          {
+            "he": "קילומטראז' מזויף נפוץ, ושינויי כוונון (טיונינג) לא מקוריים. בבדיקה: בדיקת מומחה מלאה וחשדנות כלפי רכבים משופצים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Subaru Impreza Saloon 2002–2007: what to look for",
+              "url": "https://www.whatcar.com/subaru/impreza/saloon/used-review/n628/advice"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.5 בנזין 4X4",
+            "pt": "petrol",
+            "hp": 105,
+            "cons": 9.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Subaru Impreza 1.5 Kombi Allrad (GD/GG, 2000–2007, 105 PS): user-reported average ('Gemeldeter Durchschnitt') 9.1 l/100 km from 25 reports",
+              "url": "https://www.autokostencheck.de/Subaru/Subaru-Impreza/Impreza/subaru-impreza-1-5-kombi-allrad-gd-gg_11923/verbrauch/"
+            }
+          },
+          {
+            "name": "WRX 2.0 טורבו בנזין 4X4",
+            "pt": "petrol",
+            "hp": 218,
+            "cons": 11.2,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Subaru Impreza 2.0 Stufenheck Allrad (GD/GG, 2000–2007, 218 PS = WRX): site's stored practical consumption ('Praxisverbrauch') 11.2 l/100 km",
+              "url": "https://www.autokostencheck.de/Subaru/Subaru-Impreza/Impreza/subaru-impreza-2-0-stufenheck-allrad-gd-gg_12005.html"
+            }
+          }
+        ],
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים (מנוע בוקסר — עבודה ארוכה; מחיר בריטי מומר לשקלים): כ-₪1,750–3,230.",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 4,
+            "costIls": [
+              1754,
+              3225
+            ],
+            "source": {
+              "title": "ClickMechanic UK (viewed 11.12.2026) — Subaru Impreza timing belt and water pump, 2.0 model years 2000–2007: independent £422–573, franchise £554–776; interval 100,000 km or 4 years per CarsGuide (Subaru recommendation); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/subaru/impreza/timing-belt-and-water-pump-replacement"
             }
           }
         ]

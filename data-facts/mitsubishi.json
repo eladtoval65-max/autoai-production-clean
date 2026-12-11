@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -1038,6 +1038,73 @@
             }
           }
         ]
+      },
+      "K9 (Challenger)": {
+        "issues": [
+          {
+            "he": "קריאת שירות: צינור בלם קדמי עלול להתחכך בדופן הפנימית של הכנף ולדלוף נוזל בלמים. לבדוק שהקריאה בוצעה ושאין סימני שפשוף או דליפה בצינור.",
+            "level": "recall",
+            "scope": "יוצרו 12.1997–05.1998 (אוסטרליה)",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Mitsubishi Mk.1 Challenger (PRA 1998/3652)",
+              "url": "https://australiancar.reviews/?p=47475"
+            }
+          },
+          {
+            "he": "קריאת שירות: צינור הוואקום של מגבר הבלמים עלול להיכשל ולהקשות את דוושת הבלם. לוודא שהצינור הוחלף במסגרת הקריאה.",
+            "level": "recall",
+            "scope": "3.5 V6 (ארה\"ב, Montero Sport)",
+            "source": {
+              "title": "cars.com — Mitsubishi Montero Sport recalls (NHTSA 01V027)",
+              "url": "https://www.cars.com/research/mitsubishi-montero_sport/recalls"
+            }
+          },
+          {
+            "he": "רכב שגרר הרבה או נסע בשטח: לבדוק בולמים אחוריים, נעילת דיפרנציאל שנתקעת, חלודה בדלת תא המטען ונזקי שטח למפלט, לשלדה ולמתלים. לבדוק גם דליפות דלק.",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Mitsubishi Shogun Sport/Challenger (1998–2009) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/mitsubishi/shogun/shogun-sport-challenger-1998-2009/"
+            }
+          },
+          {
+            "he": "לבדוק מתחת לרכב חלודה ומלח על קורות השלדה (נסיעות בחוף) ופגיעות שטח; עשן מהאגזוז בהאצה חזקה אחרי סרק עלול להעיד על צורך בשיפוץ מנוע יקר.",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Used Mitsubishi Challenger review: 1998-2007",
+              "url": "https://www.carsguide.com.au/car-reviews/mitsubishi-challenger-69503"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.5 TD טורבו דיזל",
+            "pt": "diesel",
+            "hp": 116,
+            "cons": 11.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mitsubishi Pajero Sport 2.5 TD 116 PS (2009 build of the same K9 model), single-vehicle log: 11.70 l/100 km over 235,884 km",
+              "url": "https://www.spritmonitor.de/en/detail/317330.html?cdetail=1"
+            }
+          },
+          {
+            "name": "3.0 V6 בנזין",
+            "pt": "petrol",
+            "hp": 177,
+            "cons": 13.3,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2000 Mitsubishi Montero Sport (US, mostly 3.0 V6): 17.63 US mpg average from 15 vehicles / 755 fill-ups, converted = 13.3 l/100 km",
+              "url": "https://fuelly.com/car/mitsubishi/montero_sport/2000"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null
       }
     },
     "pajero": {
@@ -1127,6 +1194,82 @@
             }
           }
         ]
+      },
+      "NM/NP (V60/V70)": {
+        "issues": [
+          {
+            "he": "קריאת שירות: דיאפרגמת המצבר במגבר הבלמים עלולה להיות מורכבת לא נכון, ואז ההגברה בבלימה פוחתת. לוודא ביבואן שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "שנתוני 2000–2001 (NM, אוסטרליה)",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Mitsubishi Mk.3 Pajero (PRA 2001/4852)",
+              "url": "https://www.australiancar.reviews/?p=47507"
+            }
+          },
+          {
+            "he": "קריאת שירות: סדק בהלחמה של מתג האורות עלול לגרום לפנסים או לאיתותים לכבות, לא להידלק או להישאר דולקים. לבדוק את כל האורות ושהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "NP 2005–2006 (אוסטרליה)",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Mitsubishi Mk.3 Pajero (PRA 2014/14258)",
+              "url": "https://www.australiancar.reviews/?p=47507"
+            }
+          },
+          {
+            "he": "חשוב לבדוק את מוביל שרשרת התזמון העליון (ניילון) ולהחליפו לפי הצורך — בדרך כלל מחזיק כ-115–145 אלף ק\"מ. לבקש הוכחה שנבדק או הוחלף.",
+            "level": "widely_reported",
+            "scope": "3.2 DI-D",
+            "source": {
+              "title": "Honest John — Mitsubishi Shogun (1999–2007) review: 'What to watch out for'",
+              "url": "https://honestjohn.co.uk/mitsubishi/shogun/1999"
+            }
+          },
+          {
+            "he": "דווח על בלאי מהיר של רפידות ודיסקים (במיוחד בגרירה) ועל גל הינע אחורי שמתנתק חלקית מהדיפרנציאל ומאבד שמן. לבדוק בלמים ודליפות שמן בדיפרנציאל האחורי.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Mitsubishi Shogun (1999–2007) review: 'What to watch out for'",
+              "url": "https://honestjohn.co.uk/mitsubishi/shogun/1999"
+            }
+          },
+          {
+            "he": "היסטוריית טיפולים מלאה חשובה, במיוחד בדיזל. בנסיעת מבחן להקשיב ליללה מתיבת ההילוכים ומהדיפרנציאלים, ולבדוק דליפות מההגה, המנוע, התיבה והמפרקים, וחלודה בדלת האחורית ובתחתית.",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Mitsubishi Shogun (2000–2006) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/mitsubishi/shogun/shogun-2000-2006/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.2 DI-D טורבו דיזל",
+            "pt": "diesel",
+            "hp": 165,
+            "cons": 12.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mitsubishi Pajero 3.2 DI Diesel (V60, 2000–2007, 165 PS): stored practical consumption ('Praxisverbrauch') 12.8 l/100 km; 303 user reports average 11.5",
+              "url": "https://www.autokostencheck.de/Mitsubishi/Mitsubishi-Pajero/Pajero/pajero-3-2-di-diesel-v60_15680/verbrauch/"
+            }
+          },
+          {
+            "name": "3.5 V6 בנזין",
+            "pt": "petrol",
+            "hp": 200,
+            "cons": 16.4,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2002 Mitsubishi Montero (US, 3.5 V6): 14.31 US mpg average from 17 vehicles / 2,018 fill-ups, converted = 16.4 l/100 km",
+              "url": "https://www1.fuelly.com/car/mitsubishi/montero/2002"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null
       }
     },
     "i-miev": {

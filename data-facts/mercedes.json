@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "c-class": {
       "W204": {
@@ -3453,6 +3453,113 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz B-Class full service, model years 2005–2011 (W245) franchise-dealer estimate £298–353 (independent garage £134–177); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/b-class/full-service"
+            }
+          }
+        ]
+      }
+    },
+    "glk": {
+      "X204": {
+        "issues": [
+          {
+            "he": "קריאת שירות: צינור לחץ גבוה של משאבת ההגה הכוח עלול להיות מהודק חלקית — דליפת שמן ואובדן סיוע בהיגוי. בבדיקה: לוודא אצל היבואן שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "ייצור 06/2009–02/2010",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Mercedes-Benz GLK (X204): Rückruf 10/2010, power-steering high-pressure line",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/mercedes-benz-glk-klasse-281/"
+            }
+          },
+          {
+            "he": "קריאת שירות לדיזל: מסנן דלק מחומם עלול לדלוף סולר. בבדיקה: לוודא שהמסנן הוחלף במסגרת הקריאה.",
+            "level": "recall",
+            "scope": "דיזל עם מסנן דלק מחומם, ייצור 12/2009–10/2010",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Mercedes-Benz GLK (X204): Rückruf 11/2010, heated diesel fuel filter",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/mercedes-benz-glk-klasse-281/"
+            }
+          },
+          {
+            "he": "קריאות שירות לכריות אוויר (מנפחי Takata שעלולים להתפוצץ; בארה\"ב גם יחידת בקרה שעלולה להחליד). בבדיקה: לבדוק לפי מספר שלדה אצל היבואן שכל הקריאות בוצעו.",
+            "level": "recall",
+            "scope": "2010–2015",
+            "source": {
+              "title": "CarComplaints (NHTSA data) — 2010 Mercedes-Benz GLK350 recalls 15V711000, 16V081000, 16V363000, 18V043000, 19V010000",
+              "url": "https://www.carcomplaints.com/Mercedes-Benz/GLK350/2010/recalls/"
+            }
+          },
+          {
+            "he": "נעילת הגה חשמלית (ESL) עלולה להיכשל — הרכב לא מתניע וההגה נשאר נעול, לרוב לסירוגין בהתחלה. בבדיקה: כמה התנעות חוזרות ולשאול על החלפת היחידה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Carwhere — Mercedes-Benz GLC/GLK known issues: X204 electronic steering lock no-start (2010–2015); ADAC breakdown statistics also list the ignition lock (2009–2012)",
+              "url": "https://www.carwhere.com/mercedes-benz/known-issues/glc"
+            }
+          },
+          {
+            "he": "במנועי 4 צילינדרים דווח לעיתים על מתיחת שרשרת תזמון; תקלות גם בבולמים ובבלם החניה. בבדיקה: רעש נקישות בהתנעה קרה, והיסטוריית טיפולים מלאה.",
+            "level": "widely_reported",
+            "scope": "מנועי 4 צילינדרים",
+            "source": {
+              "title": "ADAC Gebrauchtwagen-Info — Mercedes-Benz GLK (X204): weak points (timing chain stretch on 4-cyl., dampers, parking brake)",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/mercedes-benz-glk-klasse-281/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "GLK 220 CDI טורבו דיזל",
+            "pt": "diesel",
+            "hp": 163,
+            "cons": 7.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLK 220 CDI (204 X, 2009–2014, 163 PS): user-reported average ('Gemeldeter Durchschnitt') 7.5 l/100 km from 42 reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLK-Klasse/GLK-220/glk-220-cdi-204-x_34656/verbrauch/"
+            }
+          },
+          {
+            "name": "GLK 250 CDI 4MATIC טורבו דיזל",
+            "pt": "diesel",
+            "hp": 204,
+            "cons": 8.4,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLK 250 CDI 4MATIC (204 X, 2009–2015, 204 PS): user-reported average ('Gemeldeter Durchschnitt') 8.4 l/100 km from 1,069 reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLK-Klasse/GLK-250/glk-250-cdi-4matic-204-x_34674/verbrauch/"
+            }
+          },
+          {
+            "name": "GLK 350 4MATIC V6 בנזין",
+            "pt": "petrol",
+            "hp": 306,
+            "cons": 11.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mercedes GLK 350 4MATIC (204 X, 2011–2015, 306 PS): user-reported average ('Gemeldeter Durchschnitt') 11.8 l/100 km from 1,111 reports",
+              "url": "https://www.autokostencheck.de/Mercedes/Mercedes-GLK-Klasse/GLK-350/glk-350-4matic-204-x_36527/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2009,
+          "url": "https://www.euroncap.com/en/results/mercedes-benz/glk-class/11020"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (Service A/B, מחיר מוסך בגרמניה, מומר לשקלים, לייחוס בלבד): כ-₪1,400–2,100 לטיפול, פעם בשנה או 15–25 אלף ק\"מ לפי המנוע.",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1401,
+              2100
+            ],
+            "source": {
+              "title": "repareo.de (viewed 11.12.2026) — Inspektion Mercedes GLK (X204): Service A ≈ €385 (320 CDI), Service B ≈ €577 (GLK 200); first service 12 months / 25,000 km (diesel) or 15,000 km (200); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.repareo.de/inspektion-mercedes-glk-klasse/"
             }
           }
         ]

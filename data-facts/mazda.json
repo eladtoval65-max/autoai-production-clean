@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "mazda3": {
       "BL": {
@@ -2230,6 +2230,76 @@
             }
           }
         ]
+      }
+    },
+    "tribute": {
+      "EP": {
+        "issues": [
+          {
+            "he": "בגרסת 3.0 V6 עם בקרת שיוט: מכסה המנוע עלול לגעת במחבר כבל בקרת השיוט ולגרום לדוושת דלק תקועה. לוודא אצל היבואן שקריאת השירות בוצעה.",
+            "level": "recall",
+            "scope": "3.0 V6 עם בקרת שיוט, 2001–2006 (ארה״ב)",
+            "source": {
+              "title": "NHTSA recall 12V357000 (Mazda campaign 6812G) — Mazda Tribute, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/mazda/tribute/2005/12v357000"
+            }
+          },
+          {
+            "he": "קורוזיה בנקודת החיבור הקדמית של זרוע המתלה התחתונה עלולה לגרום להתנתקות הזרוע. בבדיקה על מעלית: לבדוק חלודה בתת-שלדה הקדמית ואם הותקן חיזוק (קריאת שירות בארה״ב).",
+            "level": "recall",
+            "scope": "2001–2004 (ארה״ב, מדינות קרות)",
+            "source": {
+              "title": "NHTSA recall 14V174000 (Mazda 7514D) — Mazda Tribute lower control arm corrosion, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/mazda/tribute/2001/14v174000"
+            }
+          },
+          {
+            "he": "מכסה מיכל נוזל הבלמים עלול לדלוף על מחבר החשמל של מערכת ה-ABS ולגרום לקורוזיה ואף להתחממות. לבדוק סימני נוזל בלמים סביב המיכל ושקריאת השירות בוצעה.",
+            "level": "recall",
+            "scope": "2001–2002",
+            "source": {
+              "title": "NHTSA recall 12V016000 (Mazda 6712A) — Mazda Tribute brake fluid reservoir cap / ABS connector, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/mazda/tribute/2001/12v016000"
+            }
+          },
+          {
+            "he": "תושבות מנוע שחוקות (נקישות בהאצה בפניות חדות), רעש מאוורר מנוע במהירות כביש ומתג אור בלמים בדגמים מוקדמים. בנסיעת מבחן: האצה בפנייה, נסיעה בכביש מהיר ובדיקה שאורות הבלם נדלקים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "carsales.com.au (24.12.2008) — Buying used: Mazda Tribute / Ford Escape (2001–06)",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-mazda-tribute-ford-escape-2001-06-11060"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 ארבעה צילינדרים בנזין",
+            "pt": "petrol",
+            "hp": 124,
+            "cons": 11.4,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mazda Tribute 2.0 (EP, 2000–2008, 124 PS): user-reported practical average 11.4 l/100 km (125 reports)",
+              "url": "https://www.autokostencheck.de/Mazda/Mazda-Tribute/Tribute/tribute-2-0-ep_13590/verbrauch/"
+            }
+          },
+          {
+            "name": "3.0 V6 בנזין",
+            "pt": "petrol",
+            "hp": 197,
+            "cons": 15.4,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Mazda Tribute 3.0 Allrad (EP, 197 PS): site's stored practical consumption ('Praxisverbrauch') 15.4 l/100 km",
+              "url": "https://www.autokostencheck.de/Mazda/Mazda-Tribute/Tribute/tribute-3-0-allrad-ep_13703.html"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null
       }
     }
   }

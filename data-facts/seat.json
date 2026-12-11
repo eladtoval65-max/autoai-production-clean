@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -1161,6 +1161,101 @@
             "source": {
               "title": "Auto Express (17.09.2021) — Used SEAT Toledo Mk4 (2012–2019) review: fixed regime every 12 months/9,300 miles alternating minor £189 / major £319 (flexible regime: major £319 every two years/18,600 miles) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/seat/toledo/64492/used-seat-toledo-review"
+            }
+          }
+        ]
+      },
+      "Toledo III (5P)": {
+        "issues": [
+          {
+            "he": "נורית ABS/ESP שנדלקת (תקלה ביחידת ה-ABS של Teves, לרוב בגיל 3–5 שנים) — החלפה במוסך מורשה יקרה. בבדיקה: לוודא שהנורית נכבית אחרי ההתנעה ולבקש סריקת מחשב; נורית 'מחשב מנותק' דולקת קבוע עלולה להעיד על הסתרת התקלה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — SEAT Toledo (2005–2009) review, 'What to watch out for' (Teves Mk60 ABS/ESP unit, G201 fault code; dealer replacement up to £1,500)",
+              "url": "https://www.honestjohn.co.uk/seat/toledo/2005"
+            }
+          },
+          {
+            "he": "ב-2.0 TDI (140 כ\"ס, PD) ציר ההנעה של משאבת השמן עלול להישחק אחרי כ-80 אלף ק\"מ ולגרום לנזק כבד למנוע ולטורבו. בבדיקה: לשאול אם המשאבה/הציר הוחלפו ולבקש חשבוניות.",
+            "level": "widely_reported",
+            "scope": "2.0 TDI 140 כ\"ס",
+            "source": {
+              "title": "Honest John — SEAT Toledo (2005–2009) review, 'What to watch out for' (2.0 TDI PD 140 oil-pump drive shaft rounding off after ~50,000 miles)",
+              "url": "https://www.honestjohn.co.uk/seat/toledo/2005"
+            }
+          },
+          {
+            "he": "בתיבת 6 הילוכים ידנית המעבר מ-1 ל-2 עלול להתקשות (לעיתים מספיק החלפת שמן גיר, לעיתים טבעת סינכרון). בנסיעת מבחן: להחליף הילוכים כשהמנוע קר.",
+            "level": "widely_reported",
+            "scope": "תיבה ידנית 6 הילוכים",
+            "source": {
+              "title": "Honest John — SEAT Toledo (2005–2009) review, 'What to watch out for' (stiff 1st–2nd change on 6-speed twin-shaft manuals)",
+              "url": "https://www.honestjohn.co.uk/seat/toledo/2005"
+            }
+          },
+          {
+            "he": "בכל המנועים יש רצועת תזמון שיש להחליף (עם המותחנים) כל 4 שנים או כ-96 אלף ק\"מ. בבדיקה: לבקש הוכחה להחלפה האחרונה.",
+            "level": "manufacturer",
+            "source": {
+              "title": "Honest John — SEAT Toledo (2005–2009) review (all engines: timing belt and tensioners every 4 years / 60,000 miles)",
+              "url": "https://www.honestjohn.co.uk/seat/toledo/2005"
+            }
+          },
+          {
+            "he": "מתלים שחוקים: אם הרכב 'מתנדנד' או מתאושש לאט אחרי מהמורה, או מושך לצד — לבדוק בולמים, תותבים וכיוון פרונט. לבדוק גם פגיעות בפגוש האחורי הגדול (שדה ראייה מוגבל).",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Seat Toledo Hatchback 2005–2009: what to look for",
+              "url": "https://www.whatcar.com/seat/toledo/hatchback/used-review/n607/advice"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.9 TDI טורבו דיזל",
+            "pt": "diesel",
+            "hp": 105,
+            "cons": 6.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Seat Toledo 1.9 TDI (5P, 2004–2009, 105 PS): site's stored practical consumption ('Praxisverbrauch') 6.8 l/100 km",
+              "url": "https://www.autokostencheck.de/Seat/Seat-Toledo/Toledo/toledo-1-9-tdi-5p_20763.html"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP (התאום סיאט אלטאה קיבל 5 כוכבים)",
+          "url": "https://parkers.co.uk/seat/toledo/hatchback-2005/used-review/practicality"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר ממוצע בבריטניה לסיאט אלטאה — התאומה הטכנית של הטולדו הזו — מומר לשקלים, לייחוס בלבד): טיפול ביניים כ-₪846, טיפול מלא כ-₪1,021, פעם בשנה או כ-19 אלף ק\"מ.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              846,
+              1021
+            ],
+            "source": {
+              "title": "RAC (Q4 2025) — Seat service cost guide: Altea (Toledo 5P twin) interim £203.48 / full £245.55; full service every 12 months/12,000 miles; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.rac.co.uk/car-care/car-service/cost-guide/seat"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים (מחיר מוסך פרטי בבריטניה, מומר לשקלים): כ-₪990–1,650 לפי המנוע.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              989,
+              1654
+            ],
+            "source": {
+              "title": "ClickMechanic UK (viewed 11.12.2026) — SEAT Toledo timing belt and water pump replacement, 2004–2009 (1.6/1.9/2.0): independent garage £238–398; interval 4 years/60,000 miles per Honest John; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/seat/toledo/timing-belt-and-water-pump-replacement"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "qashqai": {
       "J11": {
@@ -2037,6 +2037,65 @@
             }
           }
         ]
+      }
+    },
+    "patrol": {
+      "Y61": {
+        "issues": [
+          {
+            "he": "קריאת שירות (Takata): מנפח כרית האוויר של הנוסע עלול להתפוצץ ולפזר רסיסי מתכת. חובה לוודא ביבואן לפי מספר שלדה שהמנפח הוחלף.",
+            "level": "recall",
+            "scope": "דגמים רבים 2001–2016 עם כרית לנוסע",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Nissan GU/Y61 Patrol (PRA 2015/14752, 2016/15769, 2018/17086, 2018/17163)",
+              "url": "https://australiancar.reviews/?p=47568"
+            }
+          },
+          {
+            "he": "קריאת שירות: חיישן דוושת התאוצה עלול לאבד מגע — נורית אזהרה, תאוצה מוגבלת ואף כיבוי מנוע בעצירה. לוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "נמכרו 06.2006–07.2013 (אוסטרליה)",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Nissan GU/Y61 Patrol (PRA 2013/13761)",
+              "url": "https://australiancar.reviews/?p=47568"
+            }
+          },
+          {
+            "he": "במנוע 3.0 דיזל (ZD30) דווח על שבירת בוכנות בגלל ניהול מנוע וקפיצות לחץ טורבו. מומלצת בדיקה אצל מומחה פטרול לפני קנייה, כולל היסטוריית טיפולים.",
+            "level": "widely_reported",
+            "scope": "3.0 דיזל (ZD30)",
+            "source": {
+              "title": "CarsGuide — Nissan Patrol GU Y61 used review 1997–2015",
+              "url": "https://carsguide.com.au/car-reviews/nissan-patrol-gu-y61-used-review-1997-2015-81158"
+            }
+          },
+          {
+            "he": "הדיזלים דורשים החלפות שמן תכופות; לבדוק שהוחלף שמן דיפרנציאלים ושמפרקי הצירים הקדמיים שומנו. רכב מוזנח יקר מאוד לתיקון.",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Nissan Patrol GU Y61 used review 1997–2015",
+              "url": "https://carsguide.com.au/car-reviews/nissan-patrol-gu-y61-used-review-1997-2015-81158"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.0 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 158,
+            "cons": 12,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Nissan Patrol GR 3.0 TD (Y61, 2000–2004, 158 PS): stored practical consumption ('Praxisverbrauch') 12.0 l/100 km; 110 user reports average 11.8",
+              "url": "https://www.autokostencheck.de/Nissan/Nissan-Patrol/Patrol/patrol-gr-3-0-td-y61_16217/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null
       }
     }
   }

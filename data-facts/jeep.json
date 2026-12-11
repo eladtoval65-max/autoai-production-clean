@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "compass": {
       "Gen2": {
@@ -290,6 +290,89 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Jeep Wrangler full service: franchise-dealer estimate £303–381 (2.8 diesel engine (UK; Israel mostly 3.6 petrol), model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/jeep/wrangler/full-service"
+            }
+          }
+        ]
+      },
+      "TJ": {
+        "issues": [
+          {
+            "he": "קריאת שירות: בתיבה אוטומטית פקק שמחזיק את ציר נעילת החניה עלול לזוז, והרכב לא ייכנס ל-P ועלול להידרדר. לוודא שהותקן התושבת במסגרת הקריאה ולהשתמש בבלם יד.",
+            "level": "recall",
+            "scope": "תיבה אוטומטית 42RLE, יוצרו 09.2004–08.2005",
+            "source": {
+              "title": "Justia Auto Recalls — Jeep Wrangler 2006: NHTSA 05V460000 (automatic transmission cup plug)",
+              "url": "https://auto-recalls.justia.com/jeep/wrangler/2006/05v460000"
+            }
+          },
+          {
+            "he": "חלודה בשלדה סביב תושבות זרועות המתלה האחוריות התחתונות עלולה להגיע לכשל מבני. לבדוק היטב את קורות השלדה, תושבות המתלה ואזור מגני הגחון.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Quadratec — Used Jeep Wrangler inspection checklist by generation (TJ 1997–2006)",
+              "url": "https://www.quadratec.com/c/howto/used-jeep-wrangler-inspection-checklist-by-generation"
+            }
+          },
+          {
+            "he": "במנוע 4.0 של 2005–2006 דווח על כשל במכלול הנעת משאבת השמן (OPDA) שעלול להזיק למנוע — רעש \"צחקוק\" מהמנוע. לבקש הוכחה שהוחלף.",
+            "level": "widely_reported",
+            "scope": "4.0, 2005–2006",
+            "source": {
+              "title": "Quadratec — Used Jeep Wrangler inspection checklist by generation (TJ 1997–2006)",
+              "url": "https://www.quadratec.com/c/howto/used-jeep-wrangler-inspection-checklist-by-generation"
+            }
+          },
+          {
+            "he": "לבדוק מוטות היגוי, מפרקים כדוריים ומוט פנהרד (רעידות בהגה), דליפות שמן מאטם גל ארכובה אחורי ומהדיפרנציאלים, ומיכלי פלסטיק ברדיאטור שנוטים לדלוף סביב 160 אלף ק\"מ.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Quadratec — Used Jeep Wrangler inspection checklist by generation (TJ 1997–2006)",
+              "url": "https://www.quadratec.com/c/howto/used-jeep-wrangler-inspection-checklist-by-generation"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "hp": 143,
+            "cons": 14.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Jeep Wrangler 2.4 (TJ, 2002–2006, 143 PS): stored practical consumption ('Praxisverbrauch') 14.8 l/100 km; 224 user reports average 13.3",
+              "url": "https://www.autokostencheck.de/Jeep/Chrysler-Jeep/Jeep-Wrangler/jeep-wrangler-2-4-tj_7673/verbrauch/"
+            }
+          },
+          {
+            "name": "4.0 שישה צילינדרים בנזין",
+            "pt": "petrol",
+            "hp": 177,
+            "cons": 18,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Jeep Wrangler 4.0 (TJ, 1996–2006, 177 PS): stored practical consumption ('Praxisverbrauch') 18.0 l/100 km; 119 user reports average 16.5",
+              "url": "https://www.autokostencheck.de/Jeep/Chrysler-Jeep/Jeep-Wrangler/jeep-wrangler-4-0-tj_7736/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "החלפת מצמד (גיר ידני) — מחיר אמריקאי כולל חלקים ועבודה, מומר לשקלים, לייחוס בלבד. מצמד מחזיק בדרך כלל כ-160 אלף ק\"מ.",
+            "kind": "wear",
+            "intervalKm": 160000,
+            "costIls": [
+              5310,
+              5841
+            ],
+            "scope": "גיר ידני",
+            "source": {
+              "title": "Jerry — Jeep TJ clutch replacement: $1,600–$1,760 parts and labor, clutch lasts ~100,000 miles; FOREIGN (US) price converted at 1 USD = 3.3186 ILS (Wise mid-market)",
+              "url": "https://www.getjerry.com/car-repair/jeep-tj-clutch-replacement"
             }
           }
         ]

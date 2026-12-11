@@ -1,6 +1,6 @@
 {
   "make": "isuzu",
-  "updated": "2026-11-29",
+  "updated": "2026-12-11",
   "models": {
     "d-max": {
       "Gen2": {
@@ -156,6 +156,59 @@
             }
           }
         ]
+      },
+      "Gen1 (TFR/TFS)": {
+        "issues": [
+          {
+            "he": "קריאת שירות: משאבת הבלמים הראשית (מאסטר) עלולה להיות מורכבת לא נכון. לוודא שהקריאה בוצעה ושהדוושה יציבה.",
+            "level": "recall",
+            "scope": "שנתון 2007 (הגרסה האוסטרלית Holden Rodeo RA)",
+            "source": {
+              "title": "australiancar.reviews — Recalls: Holden RA Rodeo utility 2003–08 (PRA 2007/9507)",
+              "url": "https://www.australiancar.reviews/?p=46894"
+            }
+          },
+          {
+            "he": "שריקה גבוהה מהגלגלים הקדמיים בגלל גריז שהתייבש באטמי הרכזת — היצרן הוציא הודעת שירות. בנסיעת מבחן להקשיב לרעש מהגלגלים.",
+            "level": "manufacturer",
+            "scope": "2008–2012",
+            "source": {
+              "title": "CarsGuide — Isuzu D-Max used review 2008–2012",
+              "url": "https://carsguide.com.au/car-reviews/isuzu-d-max-used-review-2008-2012-31248"
+            }
+          },
+          {
+            "he": "חלונות חשמליים שנתקעים או נופלים דווחו על ידי בעלים. בבדיקה: להפעיל את כל החלונות עד הסוף.",
+            "level": "widely_reported",
+            "scope": "2008–2012",
+            "source": {
+              "title": "CarsGuide — Isuzu D-Max used review 2008–2012",
+              "url": "https://carsguide.com.au/car-reviews/isuzu-d-max-used-review-2008-2012-31248"
+            }
+          },
+          {
+            "he": "טנדר עבודה: לבדוק את התחתית, הספים והגלגלים לנזקי שטח ולשימוש קשה; טורבו חדש יקר — לבדוק עשן ושריקות טורבו.",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Isuzu Rodeo (2002–2012) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/isuzu/rodeo/rodeo-2002-2012/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.5 טורבו דיזל",
+            "pt": "diesel",
+            "hp": 136,
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Isuzu D-Max 2007, diesel 136 PS, single-vehicle log: 7.87 l/100 km over 38,059 km",
+              "url": "https://www.spritmonitor.de/en/detail/220280.html?cdetail=1"
+            }
+          }
+        ],
+        "launchPrice": null
       }
     }
   }

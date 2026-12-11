@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "718": {
       "981": {
@@ -537,6 +537,127 @@
           }
         ]
       },
+      "996": {
+        "issues": [
+          {
+            "he": "מיסב הציר המשני (IMS) עלול להיכשל ולגרום לנזק כבד למנוע — מיעוט קטן של הרכבים, בעיקר Carrera רגילות (לא Turbo/GT3). לבקש תיעוד אם הוחלף לגרסה משופרת; רעש נקישות בהתנעה קרה הוא סימן אזהרה.",
+            "level": "widely_reported",
+            "scope": "Carrera / Carrera 4 (3.4 ו-3.6)",
+            "source": {
+              "title": "Porsche Club GB — Porsche 911 (996) Buyers' Guide",
+              "url": "https://www.porscheclubgb.com/regions-registers/registers/classic/996/porsche-911-(996)-buyers-guide"
+            }
+          },
+          {
+            "he": "דליפת אטם ראשי אחורי (RMS) לבית המצמד — התקלה הנפוצה ביותר; לא הורסת את המנוע אבל התיקון דורש הורדת תיבה, ולכן עושים אותו יחד עם החלפת מצמד. לבדוק טפטופי שמן בין המנוע לתיבה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Porsche Club GB — Porsche 911 (996) Buyers' Guide",
+              "url": "https://www.porscheclubgb.com/regions-registers/registers/classic/996/porsche-911-(996)-buyers-guide"
+            }
+          },
+          {
+            "he": "סדקים בשרוולי הצילינדרים או שריטות בדפנות (bore scoring), וסדקים בראש המנוע. סימנים: צריכת נוזל קירור עולה, שמן בנוזל הקירור או עשן. מומלצת בדיקת בורוסקופ אצל מומחה פורשה לפני קנייה.",
+            "level": "widely_reported",
+            "scope": "Carrera 3.4 ו-3.6",
+            "source": {
+              "title": "PistonHeads (02.07.2014) — Porsche 911 (996) Buying Guide: Powertrain",
+              "url": "https://www.pistonheads.com/news/buyingguide/ph/30278"
+            }
+          },
+          {
+            "he": "רכיבי קירור מפלסטיק מתיישנים, מעבה המיזוג נוטה לכשל, וסליל/מצתים נשחקים. לבדוק שהמזגן מקרר, שאין נזילות נוזל קירור ושאין חלודה בצנרת הבלמים ובתחתית.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Parkers — Porsche 911 Coupe (1997–2004) used review",
+              "url": "https://www.parkers.co.uk/porsche/911/coupe-1997/used-review"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.4 בוקסר בנזין",
+            "pt": "petrol",
+            "hp": 300,
+            "cons": 12.9,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche 911 Carrera Cabrio 3.4 (996, 1998–2005, 300 PS): site's stored practical consumption ('Praxisverbrauch') 12.9 l/100 km",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-911/996/911-carrera-cabrio-3-4-996_18691.html"
+            }
+          },
+          {
+            "name": "3.6 בוקסר בנזין",
+            "pt": "petrol",
+            "hp": 320,
+            "cons": 13.4,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche 911 Carrera Coupe 3.6 (996, 2001–2005, 320 PS): user-reported practical average 13.4 l/100 km (431 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-911/996/911-carrera-coupe-3-6-996_18707/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול שנתי במוסך מומחה פורשה (מחיר בריטי כולל מע״מ בריטי, מומר לשקלים, לייחוס בלבד): כ-₪1,500 לטיפול קטן ועד כ-₪3,000 לגדול, בלי נוזל בלמים, מצתים וחלקי שחיקה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1496,
+              2992
+            ],
+            "source": {
+              "title": "Porsche Club GB — 911 (996) Buyers' Guide: annual services, minor/major £300–600 + VAT (excl. brake fluid, plugs, wear items); FOREIGN (UK) price with 20% VAT added (£360–720) converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.porscheclubgb.com/regions-registers/registers/classic/996/porsche-911-(996)-buyers-guide"
+            }
+          },
+          {
+            "he": "דיסקים, רפידות וחיישני שחיקה לסרן הקדמי (מחיר בריטי מומר לשקלים, לייחוס בלבד); הבלמים מחזיקים בדרך כלל 24–32 אלף ק״מ, והסרן האחורי עולה בערך אותו דבר.",
+            "kind": "wear",
+            "intervalKm": 24000,
+            "costIls": [
+              2494,
+              2494
+            ],
+            "source": {
+              "title": "Porsche Club GB — 911 (996) Buyers' Guide: front discs, pads and wear sensors £600, brakes typically last 15–20K miles; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.porscheclubgb.com/regions-registers/registers/classic/996/porsche-911-(996)-buyers-guide"
+            }
+          },
+          {
+            "he": "החלפה מונעת של מיסב IMS (מחיר אמריקאי מומר לשקלים, לייחוס בלבד) — כדאי לעשות יחד עם החלפת מצמד ותיקון אטם RMS.",
+            "kind": "risk",
+            "scope": "Carrera / Carrera 4",
+            "costIls": [
+              9252,
+              9252
+            ],
+            "source": {
+              "title": "Jalopnik (08.11.2022) — Project 996: How To Buy A 996-Generation Porsche 911: preventive IMS bearing replacement about $3,000; FOREIGN (US) price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://jalopnik.com/how-to-buy-a-996-generation-porsche-911-without-getting-1849759394"
+            }
+          },
+          {
+            "he": "שיפוץ מנוע אחרי שריטות בצילינדרים (מחיר בריטי מומר לשקלים, לייחוס בלבד) — מ-₪41,500 ומעלה.",
+            "kind": "risk",
+            "scope": "Carrera 3.4 / 3.6",
+            "costIls": [
+              41560,
+              41560
+            ],
+            "source": {
+              "title": "Parkers — Porsche 911 Coupe (1997–2004) used review: bore-scoring engine rebuild 'upwards of £10,000'; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.parkers.co.uk/porsche/911/coupe-1997/used-review"
+            }
+          }
+        ]
+      },
       "997": {
         "issues": [
           {
@@ -909,6 +1030,123 @@
             "source": {
               "title": "Porsche Netherlands — official maintenance price list (viewed 29.11.2026), Cayenne E3 ('18–'23): oil change €679–709, maintenance €1,469–1,579 (range used: cheapest oil change to largest service); interval: routine service every 10,000 miles/1 year (Porsche Livermore, 18.07.2025) ; FOREIGN price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.porsche.com/netherlands/nl/service/maintenance/prices/cayenne/"
+            }
+          }
+        ]
+      },
+      "955/957": {
+        "issues": [
+          {
+            "he": "צינורות קירור מפלסטיק במנועי V8 המוקדמים ידועים בהיסדקות ופיצוץ. לבדוק אם הוחלפו בערכת צינורות מתכת, ולחפש סימני נוזל קירור מתחת לסעפת היניקה.",
+            "level": "widely_reported",
+            "scope": "V8 (S / Turbo), שנים מוקדמות",
+            "source": {
+              "title": "Parkers (updated 29.05.2025) — What could possibly go wrong? Porsche Cayenne (955/957)",
+              "url": "https://www.parkers.co.uk/used-cars/what-could-possibly-go-wrong-porsche-cayenne"
+            }
+          },
+          {
+            "he": "מתלי אוויר (Turbo ו-Turbo S) נוטים לדליפות ולכשל — כריות אוויר או מדחס יקרים. לבדוק שהרכב לא שוקע אחרי חניה ושאין נוריות אזהרה. גם חדירת מים מניקוז הגג והתא האחורי — לחפש ריח טחב.",
+            "level": "widely_reported",
+            "scope": "Turbo / Turbo S עם מתלי אוויר",
+            "source": {
+              "title": "Parkers (updated 29.05.2025) — What could possibly go wrong? Porsche Cayenne (955/957)",
+              "url": "https://www.parkers.co.uk/used-cars/what-could-possibly-go-wrong-porsche-cayenne"
+            }
+          },
+          {
+            "he": "אוגן משאבת הדלק עלול להיסדק ולגרום לדליפת דלק. לוודא אצל היבואן שקריאת השירות (החלפת אוגנים) בוצעה.",
+            "level": "recall",
+            "scope": "2003–2006",
+            "source": {
+              "title": "NHTSA recall 17V576000 (Porsche AH10) — Cayenne fuel pump flange, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/porsche/cayenne/2005/17v576000"
+            }
+          },
+          {
+            "he": "תותב כבל בורר ההילוכים עלול להתבלות ולהתנתק — אפשר להוציא מפתח כשהתיבה לא ב-P והרכב עלול לזוז. לוודא שקריאת השירות בוצעה ולהשתמש בבלם החניה.",
+            "level": "recall",
+            "scope": "2003–2010",
+            "source": {
+              "title": "NHTSA recall 19V446000 (Porsche AKB1) — Cayenne gear selector cable bushing, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/porsche/cayenne/2005/19v446000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.2 V6 בנזין",
+            "pt": "petrol",
+            "hp": 250,
+            "cons": 14.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayenne 3.2 Allrad (9PA): user-reported practical average 14.1 l/100 km (996 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayenne/Cayenne/cayenne-3-2-allrad-9pa_18647/verbrauch/"
+            }
+          },
+          {
+            "name": "3.6 V6 בנזין",
+            "pt": "petrol",
+            "hp": 290,
+            "cons": 16.2,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayenne 3.6 Allrad (9PA, 2007–2010, 290 PS): site's stored practical consumption ('Praxisverbrauch') 16.2 l/100 km",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayenne/Cayenne/cayenne-3-6-allrad-9pa_18683.html"
+            }
+          },
+          {
+            "name": "4.5 V8 בנזין (Cayenne S)",
+            "pt": "petrol",
+            "hp": 340,
+            "cons": 17.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayenne 4.5 Allrad (9PA, 2002–2006, 340 PS): user-reported practical average 17.1 l/100 km (23 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayenne/Cayenne/cayenne-4-5-allrad-9pa_18727/verbrauch/"
+            }
+          },
+          {
+            "name": "4.8 V8 בנזין (Cayenne S)",
+            "pt": "petrol",
+            "hp": 385,
+            "cons": 17.3,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayenne S 4.8 Allrad (9PA, 2007–2010, 385 PS): user-reported practical average 17.3 l/100 km (27 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayenne/Cayenne/cayenne-s-4-8-allrad-9pa_18759/verbrauch/"
+            }
+          },
+          {
+            "name": "3.0 V6 TDI דיזל",
+            "pt": "diesel",
+            "hp": 239,
+            "cons": 11.2,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Porsche Cayenne 3.0 V6 TDI (9PA, 2009–2010, 239 PS): user-reported practical average 11.2 l/100 km (1,826 reports)",
+              "url": "https://www.autokostencheck.de/Porsche/Porsche-Cayenne/Cayenne/cayenne-3-0-v6-tdi-9pa_31033/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי במוסך מומחה פורשה (מחיר בריטי מומר לשקלים, לייחוס בלבד): טיפול קטן כ-₪1,455, גדול כ-₪1,830. טיפול קטן כל שנתיים, גדול כל ארבע שנים.",
+            "kind": "service",
+            "intervalYears": 2,
+            "costIls": [
+              1455,
+              1829
+            ],
+            "source": {
+              "title": "Parkers (updated 29.05.2025) — Porsche Cayenne (955/957): minor service every two years, major every four; specialist £350 minor / £440 major; FOREIGN (UK) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.parkers.co.uk/used-cars/what-could-possibly-go-wrong-porsche-cayenne"
             }
           }
         ]

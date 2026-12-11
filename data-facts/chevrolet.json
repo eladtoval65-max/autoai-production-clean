@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "models": {
     "spark": {
       "M300": {
@@ -1633,6 +1633,63 @@
             }
           }
         ]
+      },
+      "GMT800": {
+        "issues": [
+          {
+            "he": "אטם סעפת היניקה (פלסטיק וגומי) עלול להיסדק ולהכניס אוויר לא מדוד — נורית מנוע וסרק לא יציב. בנוסף, גוף מצערת מפויח גורם לסרק נמוך ולכיבוי. לבדוק סרק חלק ושאין קודי תקלה.",
+            "level": "widely_reported",
+            "scope": "5.3 V8",
+            "source": {
+              "title": "1A Auto — Top common engine problems, 2000–06 Chevy Tahoe",
+              "url": "https://www.1aauto.com/top-common-engine-problems-2000-06-chevy-tahoe-suv/video/53484"
+            }
+          },
+          {
+            "he": "ברכבים עם קילומטראז׳ גבוה: דליפות שמן מאגן השמן/אטם אחורי, צנרת קירור תיבה והגה כוח, אטמי סרן; צנרת ABS מאחורי מיכל הדלק עלולה להירקב; חלודה בספים ובשלדה. לבדוק על מעלית.",
+            "level": "widely_reported",
+            "source": {
+              "title": "1A Auto — Top high-mileage issues, 2000–06 Chevy Tahoe",
+              "url": "https://www.1aauto.com/top-high-mileage-issues-2000-06-chevy-tahoe-suv/video/53618"
+            }
+          },
+          {
+            "he": "שסתום הפורקן בבית מגבר הבלמים ההידראולי (Hydro-Boost) יוצר במידה לא תקינה — אטם עלול להישבר ולהכביד על ההגה ועל דוושת הבלם. לוודא שקריאת השירות בוצעה.",
+            "level": "recall",
+            "scope": "2004 (ייצור מאי–יוני 2003)",
+            "source": {
+              "title": "NHTSA recall 04V045000 (GM 04004) — Chevrolet Tahoe hydro-boost relief valve, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/chevrolet/tahoe/2004/04v045000"
+            }
+          },
+          {
+            "he": "ניתוב חגורת הבטיחות במושב האמצעי בשורה השנייה עלול להעלות את חגורת הירכיים לבטן. לוודא שקריאת השירות (תיקון לולאת ההכוונה) בוצעה.",
+            "level": "recall",
+            "scope": "2003 (ייצור 2002–2003)",
+            "source": {
+              "title": "NHTSA recall 05V163000 — Chevrolet Tahoe 2nd-row center seat belt routing, via Justia Auto Recalls",
+              "url": "https://auto-recalls.justia.com/chevrolet/tahoe/2003/05v163000"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "5.3 V8 בנזין",
+            "pt": "petrol",
+            "hp": 285,
+            "cons": 17.1,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2004 Chevrolet Tahoe (all engines): 13.77 MPG (US) average, 116 vehicles / 8,131 fuel-ups; converted 235.2/13.77 = 17.1 l/100 km",
+              "url": "https://fuelly.com/car/chevrolet/tahoe/2004"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": null,
+          "note": "הדור הזה לא נבחן ב-Euro NCAP"
+        },
+        "launchPrice": null
       }
     },
     "silverado": {

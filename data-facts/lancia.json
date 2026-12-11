@@ -1,0 +1,199 @@
+{
+  "make": "lancia",
+  "updated": "2026-12-11",
+  "models": {
+    "ypsilon": {
+      "843": {
+        "issues": [
+          {
+            "he": "קריאת שירות בגרמניה: תקלת תוכנה במזגן עלולה לגרום לקרח על המאייד ולהשבתת הקירור. בבדיקה: לוודא אצל היבואן שהעדכון בוצע.",
+            "level": "recall",
+            "scope": "ייצור 11/2005–05/2006",
+            "source": {
+              "title": "Auto Bild (10.11.2006) — Rückruf Lancia Ypsilon: A/C control software, built Nov 2005–May 2006",
+              "url": "https://www.autobild.de/artikel/rueckruf-lancia-ypsilon-58211.html"
+            }
+          },
+          {
+            "he": "דליפות שמן במנועי הבנזין 1.2 ו-1.4. בבדיקה: לבדוק סימני שמן מתחת למנוע ועל בלוק המנוע.",
+            "level": "widely_reported",
+            "scope": "1.2 / 1.4 בנזין",
+            "source": {
+              "title": "Caradisiac — Fiabilité Lancia Ypsilon 2 (2003): oil leaks on 1.2 and 1.4 petrol engines",
+              "url": "https://www.caradisiac.com/Fiabilite-45836.htm"
+            }
+          },
+          {
+            "he": "תקלות חשמל חוזרות: נעילה מרכזית, אימובילייזר וחלונות חשמליים שנתקעים. בבדיקה: לנסות את כל החלונות, הנעילה והשלטים.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Caradisiac — Fiabilité Lancia Ypsilon 2 (2003): central locking, immobiliser and power-window faults",
+              "url": "https://www.caradisiac.com/Fiabilite-45836.htm"
+            }
+          },
+          {
+            "he": "בבדיקות רישוי בהולנד נמצאו בדגמי 2003–2005 תקלות בנורית כרית אוויר/חגורות ודליפות נוזלים, ובכל השנים בולמים שחוקים ומערכת פליטה לא אטומה. בבדיקה: לוודא שנורית כרית האוויר נכבית ולבדוק בולמים ופליטה.",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autozine.nl — Lancia Ypsilon (2003–2011) betrouwbaarheid (Dutch APK inspection failure data)",
+              "url": "https://www.autozine.nl/lancia/ypsilon-2003-2011/betrouwbaarheid"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "hp": 95,
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Lancia Ypsilon 1.4 (843, 2006–2010, 95 PS): user-reported average ('Gemeldeter Durchschnitt') 8.1 l/100 km from 5 reports",
+              "url": "https://www.autokostencheck.de/Lancia/Lancia-Ypsilon/Ypsilon/lancia-ypsilon-1-4-843_32921/verbrauch/"
+            }
+          },
+          {
+            "name": "1.2 בנזין",
+            "pt": "petrol",
+            "hp": 60,
+            "cons": 6.5,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Lancia Ypsilon 1.2 (843, 2003–2010, 60 PS): site's stored practical consumption ('Praxisverbrauch') 6.5 l/100 km",
+              "url": "https://www.autokostencheck.de/Lancia/Lancia-Ypsilon/Ypsilon/lancia-ypsilon-1-2-843_32835.html"
+            }
+          },
+          {
+            "name": "1.3 מולטיג'ט טורבו דיזל",
+            "pt": "diesel",
+            "hp": 69,
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Lancia Ypsilon 1.3 JTD (843, 2003–2011, 69 PS): site's stored practical consumption ('Praxisverbrauch') 5.8 l/100 km",
+              "url": "https://www.autokostencheck.de/Lancia/Lancia-Ypsilon/Ypsilon/lancia-ypsilon-1-3-jtd-843_32843.html"
+            }
+          }
+        ],
+        "launchPrice": {
+          "ils": 115000,
+          "year": 2004,
+          "note": "טווח מחירים בהשקה כ-115–120 אלף ₪ (1.4 בנזין / 1.3 דיזל)",
+          "source": {
+            "title": "ynet (22.04.2004) — Lancia Ypsilon returns to Israel: about ₪115,000–120,000",
+            "url": "https://www.ynet.co.il/articles/0,7340,L-2906384,00.html"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (מחיר מוסך בגרמניה, מומר לשקלים, לייחוס בלבד): כ-₪1,470–2,440 לטיפול, פעם בשנה או 20–30 אלף ק\"מ לפי המנוע והשנה.",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              1474,
+              2438
+            ],
+            "source": {
+              "title": "repareo.de (undated, viewed 11.12.2026) — Inspektion Lancia Ypsilon: example inspection €405–670 (1.3 Multijet, Frankfurt); 843 intervals 12 months/20,000 km (30,000 km from 2006); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.repareo.de/inspektion-lancia-ypsilon/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים במנועי הבנזין (מחיר מוסך בגרמניה, מומר לשקלים): כ-₪1,580–2,620.",
+            "kind": "scheduled",
+            "scope": "1.2 / 1.4 בנזין",
+            "intervalKm": 120000,
+            "intervalYears": 3,
+            "costIls": [
+              1583,
+              2620
+            ],
+            "source": {
+              "title": "repareo.de (undated, viewed 11.12.2026) — Zahnriemenwechsel Lancia Ypsilon: €435–720 incl. water pump; interval for 843 1.2/1.4 120,000 km or 3 years (Inspektion page table); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-lancia-ypsilon/"
+            }
+          }
+        ]
+      }
+    },
+    "delta": {
+      "844": {
+        "issues": [
+          {
+            "he": "בדיזל 2.0 מולטיג'ט גלגל תנופה דו-מסתי ומצמד נשחקים מהר בנהיגה אגרסיבית. בנסיעת מבחן: לבדוק רעידות בהתנעה ובשחרור המצמד.",
+            "level": "widely_reported",
+            "scope": "2.0 Multijet",
+            "source": {
+              "title": "Auto Świat (2014) — Używane: Lancia Delta 2.0 Multijet od 2008 r. (dual-mass flywheel + clutch ≈ 4,000 zł)",
+              "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywane-or-lancia-delta-20-multijet-od-2008-r/3lnk3gw"
+            }
+          },
+          {
+            "he": "בדיזל 2.0 מולטיג'ט דשי סעפת היניקה עלולים להיכשל, והטורבו בעל הגאומטריה המשתנה יקר לתיקון. בבדיקה: נורית מנוע, אובדן כוח או עשן.",
+            "level": "widely_reported",
+            "scope": "2.0 Multijet",
+            "source": {
+              "title": "Auto Świat (2014) — Używane: Lancia Delta 2.0 Multijet od 2008 r. (intake manifold flaps; VGT turbo ≈ 3,700 zł)",
+              "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywane-or-lancia-delta-20-multijet-od-2008-r/3lnk3gw"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 טורבו בנזין (הזרקה ישירה)",
+            "pt": "petrol",
+            "hp": 200,
+            "cons": 9.9,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Lancia Delta 1.8 (844, 2009–2014, 200 PS): user-reported average ('Gemeldeter Durchschnitt') 9.9 l/100 km from 33 reports",
+              "url": "https://www.autokostencheck.de/Lancia/Lancia-Delta/Delta/lancia-delta-1-8-844_33294/verbrauch/"
+            }
+          },
+          {
+            "name": "1.4 T-Jet טורבו בנזין",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "autokostencheck.de — Lancia Delta 1.4 T-Jet (844, 2008–2010, 150 PS): user-reported average ('Gemeldeter Durchschnitt') 8.6 l/100 km from 38 reports",
+              "url": "https://www.autokostencheck.de/Lancia/Lancia-Delta/Delta/lancia-delta-1-4-t-jet-844_33174/verbrauch/"
+            }
+          }
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2008,
+          "url": "https://cdn.euroncap.com/media/8852/euroncap_lancia_delta_2008_5stars.pdf"
+        },
+        "launchPrice": {
+          "ils": 169000,
+          "year": 2010,
+          "note": "1.8 טורבו 200 כ\"ס, אוטומטית, רמת גימור Gold",
+          "source": {
+            "title": "cartube (04.10.2010) — לנצ'יה דלתא בישראל – עכשיו זה רשמי: מ-169,000 ₪",
+            "url": "https://www.cartube.co.il/חדשות-רכב/לנצ-יה-דלתא-בישראל-–-עכשיו-זה-רשמי"
+          }
+        },
+        "maintenance": [
+          {
+            "he": "החלפת רצועת תזמון כולל משאבת מים (מחיר מוסך בגרמניה, מומר לשקלים): כ-₪1,570–2,480. ב-1.8 המרווח 105 אלף ק\"מ.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1565,
+              2475
+            ],
+            "source": {
+              "title": "repareo.de (viewed 11.12.2026) — Zahnriemenwechsel Lancia Delta (844, 2008–2014): €430–680 incl. water pump; 120,000/140,000 km or 5–6 years (1.8: 105,000 km or 5 years); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-lancia-delta/"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
