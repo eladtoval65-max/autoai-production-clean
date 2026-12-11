@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "mazda3": {
       "BL": {
@@ -2299,7 +2299,22 @@
           "stars": null,
           "note": "הדור הזה לא נבחן ב-Euro NCAP"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי 10,000 ק\"מ במוסכים באוסטרליה (הצעות מחיר לטריביוט 2001–2005, מומרות לשקלים, לייחוס בלבד): כ-₪236–1,178, רובן כ-₪390–490. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 10000,
+            "costIls": [
+              236,
+              1178
+            ],
+            "source": {
+              "title": "AutoGuru Australia (viewed 12.12.2026) — Mazda Tribute 10,000 km / 6 months logbook service, 12 quotes/bookings for 2001–2005 cars: AUD 106.45–532.35 incl. GST (most AUD 175–223); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
+              "url": "https://autoguru.com.au/car-service/mazda/tribute/10000-kms-6-months"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "make": "lancia",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "ypsilon": {
       "843": {
@@ -190,6 +190,20 @@
             "source": {
               "title": "repareo.de (viewed 11.12.2026) — Zahnriemenwechsel Lancia Delta (844, 2008–2014): €430–680 incl. water pump; 120,000/140,000 km or 5–6 years (1.8: 105,000 km or 5 years); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
               "url": "https://www.repareo.de/zahnriemenwechsel-lancia-delta/"
+            }
+          },
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪558–1,252 (מוסך פרטי עד מוסך מורשה). המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              558,
+              1252
+            ],
+            "scope": "1.4 T-Jet / 1.6 MultiJet",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Chrysler Delta (UK-badged Lancia Delta 844) full service (oil, oil filter, air filter), 1.4 / 1.6 2011–2013: independent garage £130–165, franchise dealer £245–292; full service = annual service (Kwik-Fit: \"once every year\"); FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/chrysler/delta/full-service"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "c3": {
       "Gen3": {
@@ -285,6 +285,21 @@
             "source": {
               "title": "Honest John — Citroen C3 (2002–2010) review: whirring whine = failing timing belt tensioner",
               "url": "https://www.honestjohn.co.uk/citroen/c3/2002"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,059–1,166. במוסך בישראל המחיר עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              1059,
+              1166
+            ],
+            "source": {
+              "title": "Kwik-Fit UK (viewed 12.12.2026; 'from' prices, not year-specific) — Citroen C3 Full Service from £246.95 (0–1400cc) / £271.95 (1401–2000cc); full service \"should happen once every year\"; FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/citroen/c3"
             }
           }
         ]

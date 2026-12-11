@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -1933,6 +1933,22 @@
             "source": {
               "title": "What Car? — Used Vauxhall Vectra Saloon 2002–2009 reliability: suspension clonk",
               "url": "https://www.whatcar.com/vauxhall/vectra/saloon/used-review/n702/reliability"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (טיפול 90 אלף ק\"מ, הצעות מחיר באוסטרליה ל-Holden Vectra 2004/2006, מומרות לשקלים, לייחוס בלבד): כ-₪617–699; טיפולים כל 15,000 ק\"מ או 12 חודשים. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              617,
+              699
+            ],
+            "source": {
+              "title": "AutoGuru Australia (viewed 12.12.2026) — Holden Vectra (ZC = Opel Vectra C) 90,000 km / 72 months logbook service, quotes for 2004 (AUD 278.93, 289.54) and 2006 (AUD 316.02) cars incl. GST; logbook every 15,000 km / 12 months per AutoGuru Holden Vectra service list; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.autoguru.com.au/car-service/holden/vectra/90000-kms-72-months"
             }
           }
         ]

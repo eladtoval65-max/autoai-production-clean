@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -1104,7 +1104,23 @@
           "stars": null,
           "note": "הדור הזה לא נבחן ב-Euro NCAP"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי 15,000 ק\"מ / 12 חודשים במוסכים באוסטרליה (Challenger, הצעות מחיר לשנים 1999–2001, מומרות לשקלים, לייחוס בלבד): כ-₪530–533. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              530,
+              533
+            ],
+            "source": {
+              "title": "AutoGuru Australia (viewed 12.12.2026) — Mitsubishi Challenger (first gen = Pajero Sport K9) 15,000 km / 12 months logbook service, quotes for 1999/2001 cars: AUD 239.68–240.82 incl. GST; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.autoguru.com.au/car-service/mitsubishi/challenger/15000-kms-12-months"
+            }
+          }
+        ]
       }
     },
     "pajero": {
@@ -1269,7 +1285,23 @@
           "stars": null,
           "note": "הדור הזה לא נבחן ב-Euro NCAP"
         },
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי 15,000 ק\"מ / 12 חודשים במוסכים באוסטרליה (הצעות מחיר לפג'רו 2000–2002, מומרות לשקלים, לייחוס בלבד): כ-₪501–769. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              501,
+              769
+            ],
+            "source": {
+              "title": "AutoGuru Australia (viewed 12.12.2026) — Mitsubishi Pajero 15,000 km / 12 months logbook service, quotes for 2000–2002 cars: AUD 226.52–347.80 incl. GST; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
+              "url": "https://www.autoguru.com.au/car-service/mitsubishi/pajero/15000-kms-12-months"
+            }
+          }
+        ]
       }
     },
     "i-miev": {

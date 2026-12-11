@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "compass": {
       "Gen2": {
@@ -373,6 +373,20 @@
             "source": {
               "title": "Jerry — Jeep TJ clutch replacement: $1,600–$1,760 parts and labor, clutch lasts ~100,000 miles; FOREIGN (US) price converted at 1 USD = 3.3186 ILS (Wise mid-market)",
               "url": "https://www.getjerry.com/car-repair/jeep-tj-clutch-replacement"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בארה\"ב (הערכת מחיר, מומרת לשקלים, לייחוס בלבד): כ-₪676–1,021 (מוסך נייד עד מוסך/סוכנות). המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 12000,
+            "costIls": [
+              676,
+              1021
+            ],
+            "scope": "הערכה ל-1998 2.5 (דור TJ)",
+            "source": {
+              "title": "YourMechanic US (viewed 12.12.2026) — Jeep Wrangler oil and filter change, 1998 Wrangler 2.5L (TJ generation): estimate USD 219.11, shop/dealer USD 247.91–331.17; oil change \"usually every 5,000 to 10,000 miles\" (≈12,000 km midpoint used); FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026, as used elsewhere in these files)",
+              "url": "https://www.yourmechanic.com/estimates/jeep/wrangler/change-oil-and-filter"
             }
           }
         ]

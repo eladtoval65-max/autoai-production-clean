@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -321,6 +321,20 @@
             "source": {
               "title": "ClickMechanic UK (viewed 11.12.2026) — Subaru Impreza timing belt and water pump, 2.0 model years 2000–2007: independent £422–573, franchise £554–776; interval 100,000 km or 4 years per CarsGuide (Subaru recommendation); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/subaru/impreza/timing-belt-and-water-pump-replacement"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן (טיפול ביניים) — הערכת מחיר בבריטניה, מומרת לשקלים, לייחוס בלבד: כ-₪339–725 (מוסך פרטי עד מוסך מורשה). טיפול מלא יעלה יותר; המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              339,
+              725
+            ],
+            "scope": "1.5 / 2.0 (לא WRX)",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Subaru Impreza interim service (engine oil + oil filter), 1.5 2006–2007 / 2.0 2000–2007: independent garage £79–110, franchise dealer £132–169; annual interval per RAC Subaru service page (\"full service recommended every 12 months or 12,000 miles\"); FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/subaru/impreza/interim-service"
             }
           }
         ]

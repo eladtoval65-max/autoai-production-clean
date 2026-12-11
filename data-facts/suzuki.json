@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "swift": {
       "AZ": {
@@ -1074,11 +1074,11 @@
       "GY": {
         "issues": [
           {
-            "he": "מערכת ההנעה הכפולה עלולה לא לעבוד כראוי (להיתקע בהנעה קדמית או במצב 4X4 נעול). בבדיקה: לנסות את כל מצבי ההנעה.",
+            "he": "בדגמי 4X4: לוודא שמערכת ההנעה הכפולה עובדת כראוי בכל שלושת המצבים (הנעה קדמית נעולה, אוטומטי, 4X4 נעול) — נקודת בדיקה בהמלצות הקנייה של Parkers.",
             "level": "widely_reported",
             "scope": "4X4",
             "source": {
-              "title": "Parkers — Used Suzuki SX4 Hatchback (2006–2014) verdict: what to look for",
+              "title": "Parkers — Used Suzuki SX4 Hatchback (2006–2014) buying checks: on 4x4 models \"make sure the system is working properly\" (2WD lock / auto / 4x4 lock)",
               "url": "https://www.parkers.co.uk/suzuki/sx4/review/verdict/"
             }
           },

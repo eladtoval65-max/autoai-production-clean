@@ -1,6 +1,6 @@
 {
   "make": "daewoo",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "matiz": {
       "M100": {
@@ -83,6 +83,22 @@
             "source": {
               "title": "AutoCentrum.pl — Daewoo Lanos 1.6 i 16V 106 KM: user-reported petrol average, 229 reports",
               "url": "https://www.autocentrum.pl/spalanie/daewoo/lanos/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי 15,000 ק\"מ / 12 חודשים במוסכים באוסטרליה (הצעות מחיר, מומרות לשקלים, לייחוס בלבד): כ-₪319–948, רובן סביב ₪320–400. המחיר בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              319,
+              948
+            ],
+            "source": {
+              "title": "AutoGuru Australia (viewed 12.12.2026) — Daewoo Lanos 15,000 km / 12 months logbook service, quotes for 1997–2002 cars: AUD 144.32–428.42 incl. GST (most AUD 144–180); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
+              "url": "https://autoguru.com.au/car-service/daewoo/lanos/15000-kms-12-months"
             }
           }
         ]
