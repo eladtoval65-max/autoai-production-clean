@@ -363,6 +363,19 @@
               "title": "CarExpert Australia (31.08.2024) — Cupra Born service packs AUD 990 (3 years) / 1,590 (5 years) = AUD 318–330 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2024-cupra-born-price-and-specs"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪241 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              241,
+              241
+            ],
+            "source": {
+              "title": "Auto Express (06.04.2026) — Used Cupra Born Mk1 (2021–) buyer's guide: every two years £58 for a brake fluid change (standard service £226); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://autoexpress.co.uk/cupra/born/369307/used-cupra-born-mk1-2021-date-buyers-guide-ev-vw-id3-wishes-it-was"
+            }
           }
         ]
       }

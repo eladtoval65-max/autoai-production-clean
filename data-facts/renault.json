@@ -431,6 +431,34 @@
               "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Captur 3-year plan (purchased 1.1.2018–30.6.2020, first-gen Captur in Australia) average AUD 349 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים או 116 אלף ק\"מ: כ-₪162 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 116000,
+            "intervalYears": 3,
+            "costIls": [
+              162,
+              162
+            ],
+            "source": {
+              "title": "Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: brake fluid every three years or 72,000 miles, £39; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/captur/356276/used-renault-captur-mk1-2013-2019-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: כ-₪411 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 145000,
+            "intervalYears": 5,
+            "costIls": [
+              411,
+              411
+            ],
+            "source": {
+              "title": "Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: coolant every five years or 90,000 miles, £99; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/captur/356276/used-renault-captur-mk1-2013-2019-review"
+            }
           }
         ]
       },
@@ -1513,6 +1541,61 @@
               "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kadjar 5-year plan average AUD 477 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואחר כך כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              270,
+              270
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: brake fluid after three years, then every 24 months, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: כ-₪370 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 145000,
+            "intervalYears": 5,
+            "costIls": [
+              370,
+              370
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: coolant every five years or 90,000 miles, £89; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) במנוע 1.5 דיזל — כל 5 שנים או 96 אלף ק\"מ: כ-₪1,662 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 5,
+            "costIls": [
+              1662,
+              1662
+            ],
+            "scope": "1.5 dCi",
+            "source": {
+              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: only the 1.5 dCi has a cambelt, changed every five years or 60,000 miles, around £400; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+            }
+          },
+          {
+            "he": "טיפול במערכת המיזוג — כל שנתיים: כ-₪623 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              623,
+              623
+            ],
+            "source": {
+              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: air-con should be serviced every two years, £150; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+            }
           }
         ]
       }
@@ -1608,6 +1691,20 @@
             "source": {
               "title": "CarAdvice Australia — 2019 Renault Zoe Intens review: servicing every 12 months/15,000 km at AUD 231 each (AUD 693 over three years); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.caradvice.com.au/707274/2019-renault-zoe-intens-review/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 4 שנים או 116 אלף ק\"מ: כ-₪162 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 116000,
+            "intervalYears": 4,
+            "costIls": [
+              162,
+              162
+            ],
+            "source": {
+              "title": "Auto Express (17.10.2016, 2016 prices — no newer itemised price found) — Used Renault ZOE review: brake fluid every four years or 72,000 miles, £39; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/zoe/97403/used-renault-zoe-review"
             }
           }
         ]

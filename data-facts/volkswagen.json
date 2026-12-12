@@ -2350,6 +2350,19 @@
               "title": "iCar (12.11.2023) — EV small-service prices from the importers' price lists: VW ID.4 / Skoda Enyaq / BYD Atto 3 ₪650–820",
               "url": "https://www.icar.co.il/חדשות_רכב/h1vvzkvka/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪262 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              262,
+              262
+            ],
+            "source": {
+              "title": "Auto Express (05.11.2024) — Used VW ID.4 Mk1 (2021–) buyer's guide: service every two years regardless of mileage, £248 plus £63 for fresh brake fluid at every visit; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/id4/364939/used-volkswagen-id4-mk1-2021-date-buyers-guide-low-prices-make-ev-attractive"
+            }
           }
         ]
       }
@@ -3621,6 +3634,19 @@
             "source": {
               "title": "CarExpert Australia (10.04.2025) — 2025 VW ID.5 review: servicing every 2 years/30,000 km; capped-price totals AUD 1,785 for 6 years/90,000 km (AUD 595 per visit) and AUD 2,890 for 10 years/150,000 km (AUD 578 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2025-volkswagen-id-5-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪312 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              312,
+              312
+            ],
+            "source": {
+              "title": "Auto Express (19.04.2026) — Used VW ID.5 Mk1 (2022–) buyer's guide: service every two years regardless of mileage £250 (£320 with pollen filter); brake fluid £75, also due every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/id5/369406/used-volkswagen-id5-mk1-2022-date-buyers-guide-huge-depreciation-makes-ev"
             }
           }
         ]

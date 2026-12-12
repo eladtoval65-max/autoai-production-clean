@@ -2154,6 +2154,32 @@
               "title": "Walla Cars (01/2023) — service cost per visit, 3-year and ~100,000 km totals (₪ per visit = total ÷ visits at one service per year or 15,000 km)",
               "url": "https://cars.walla.co.il/item/3554226"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪262 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              262,
+              262
+            ],
+            "source": {
+              "title": "Auto Express (07.12.2024) — Used Skoda Enyaq Mk1 (2021–) buyer's guide: serviced every two years (no mileage cap), largely because the pollen filter and brake fluid need replacing; brake fluid £63; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/enyaq/365278/used-skoda-enyaq-mk1-2021-date-buyers-guide-low-prices-boost-evs-appeal"
+            }
+          },
+          {
+            "he": "החלפת מסנן מזגן (אבקנים) — כל שנתיים: כ-₪303 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              303,
+              303
+            ],
+            "source": {
+              "title": "Auto Express (07.12.2024) — Used Skoda Enyaq Mk1 (2021–) buyer's guide: pollen filter replaced every two years, £73; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/enyaq/365278/used-skoda-enyaq-mk1-2021-date-buyers-guide-low-prices-boost-evs-appeal"
+            }
           }
         ]
       }

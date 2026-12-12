@@ -135,6 +135,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Honda Jazz ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או 200 אלף ק\"מ, ואחר כך כל 5 שנים או 100 אלף ק\"מ: כ-₪540 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              540,
+              540
+            ],
+            "source": {
+              "title": "Auto Express (05.05.2024) — Used Honda Jazz Mk4 (2020–) review: coolant after 10 years or 125,000 miles, then every five years or 62,500 miles, £130 (brake fluid every three years, included in the major service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/honda/jazz/363028/used-honda-jazz-mk4-2020-date-review-reliable-supermini-plenty-space"
+            }
           }
         ]
       },
@@ -728,6 +742,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Honda HR-V ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או 200 אלף ק\"מ, ואחר כך כל 5 שנים או 100 אלף ק\"מ: כ-₪540 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 5,
+            "costIls": [
+              540,
+              540
+            ],
+            "source": {
+              "title": "Auto Express (21.04.2025) — Used Honda HR-V Mk3 (2021–) buyer's guide: coolant after 10 years or 125,000 miles, then every five years or 62,500 miles, £130 each time (engine chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.autoexpress.co.uk/honda/hr-v/366592/used-honda-hr-v-mk3-2021-date-buyers-guide-small-suv-suits-city"
             }
           }
         ]
