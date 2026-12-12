@@ -149,6 +149,56 @@
               "url": "https://clickmechanic.com/price-estimates/chrysler/grand-voyager/full-service"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "תיבת ההילוכים, במיוחד בדיזל, נכשלה ברכבים רבים — לבדוק העברות חלקות ולשאול אם הוחלפה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Chrysler Grand Voyager 2001–2008 reliability",
+              "url": "https://www.whatcar.com/chrysler/grand-voyager/mpv/used-review/n283/reliability"
+            }
+          },
+          {
+            "he": "רכב כבד — בלמים ומתלים נשחקים מהר; לבדוק רעידות בבלימה ונקישות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Chrysler Grand Voyager 2001–2008 reliability: brakes and suspension",
+              "url": "https://www.whatcar.com/chrysler/grand-voyager/mpv/used-review/n283/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.8 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 13.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Chrysler Grand Voyager (2001) fuel consumption: 3.8 V6 AT 13.1 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/chrysler-grand-voyager"
+            }
+          },
+          {
+            "name": "2.5 CRD דיזל ידנית",
+            "pt": "diesel",
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Chrysler Grand Voyager (2001) fuel consumption: 2.5 CRD MT 8.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/chrysler-grand-voyager"
+            }
+          },
+          {
+            "name": "2.8 CRD דיזל אוטומטית",
+            "pt": "diesel",
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Chrysler Grand Voyager (2001) fuel consumption: 2.8 CRD AT 10.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/chrysler-grand-voyager"
+            }
+          }
         ]
       }
     }

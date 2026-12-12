@@ -346,6 +346,16 @@
               "url": "https://www.fuelly.com/car/lexus/rx300"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חישוקי הסגסוגת עלולים להיאכל בקורוזיה קשה — לבדוק את החישוקים ודליפות אוויר מהצמיגים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Lexus RX 2000–2003 reliability",
+              "url": "https://www.whatcar.com/lexus/rx/4x4/used-review/n440/reliability"
+            }
+          }
         ]
       },
       "XU30": {
@@ -1114,6 +1124,46 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus IS full service, model years 1999–2004 (IS200/IS300) (2.0/3.0): franchise-dealer estimate £296–357; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/lexus/is/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תיבה אוטומטית 2000–2003: תקלה ביחידת הבקרה גורמת להעברות גסות שפוגעות בתיבה ובסוף שוברות אותה — לבדוק העברות חלקות",
+            "level": "widely_reported",
+            "scope": "אוטומטית 2000–2003",
+            "source": {
+              "title": "Honest John — Lexus IS (1999–2005) review: automatic gearbox ECU",
+              "url": "https://honestjohn.co.uk/lexus/is/1999"
+            }
+          },
+          {
+            "he": "תותבי מתלה קדמי רכים נשחקים וגורמים לשחיקת צמיגים בצד הפנימי — לבדוק את הצמיגים הקדמיים וכיוון פרונט",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Lexus IS (1999–2005) review: front bushes, tyre wear",
+              "url": "https://honestjohn.co.uk/lexus/is/1999"
+            }
+          },
+          {
+            "he": "בתיבה ידנית לבדוק היטב את פעולת המצמד והתיבה לפני קנייה",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "Honest John — Lexus IS (1999–2005) review: manual gearbox and clutch",
+              "url": "https://honestjohn.co.uk/lexus/is/1999"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין (IS200)",
+            "pt": "petrol",
+            "cons": 9.4,
+            "unit": "L",
+            "source": {
+              "title": "Honest John — Lexus IS (1999–2005) review: real-world fuel consumption \"around 30mpg\" (UK) = 9.4 L/100km",
+              "url": "https://honestjohn.co.uk/lexus/is/1999"
             }
           }
         ]

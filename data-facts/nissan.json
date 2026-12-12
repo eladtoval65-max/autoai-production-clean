@@ -1853,6 +1853,29 @@
               "url": "https://www.whatcar.com/nissan/almera/hatchback/used-review/n515/reliability"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.5 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 98,
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Nissan Almera (2002) fuel consumption: 1.5 98 HP MT 7.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/nissan-almera"
+            }
+          },
+          {
+            "name": "1.8 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 9.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Nissan Almera (2002) fuel consumption: 1.8 AT 9.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/nissan-almera"
+            }
+          }
         ]
       }
     },
@@ -2115,6 +2138,30 @@
             "source": {
               "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
               "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.5 dCi דיזל (190 כ״ס)",
+            "pt": "diesel",
+            "hp": 190,
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Nissan Navara (2005–2016) 2.5 dCi 190: 27.9 mpg (UK) = 10.1 L/100km",
+              "url": "https://honestjohn.co.uk/realmpg/nissan/navara-2005"
+            }
+          },
+          {
+            "name": "2.5 dCi דיזל (140 כ״ס)",
+            "pt": "diesel",
+            "hp": 140,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Nissan Navara (2005–2016) 2.5 dCi 140: 32.8 mpg (UK) = 8.6 L/100km",
+              "url": "https://honestjohn.co.uk/realmpg/nissan/navara-2005"
             }
           }
         ]

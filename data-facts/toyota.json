@@ -2687,6 +2687,28 @@
               "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "3.0 D-4D טורבו דיזל",
+            "pt": "diesel",
+            "cons": 10.2,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Toyota Land Cruiser (2003–2009) 3.0 D-4D: 27.6 mpg (UK) = 10.2 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/toyota/land-cruiser-2003/30-d-4d"
+            }
+          },
+          {
+            "name": "4.0 V6 בנזין",
+            "pt": "petrol",
+            "cons": 13.2,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Toyota Land Cruiser (2003–2009) 4.0 V6: 21.4 mpg (UK) = 13.2 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/toyota/land-cruiser-2003/30-d-4d"
+            }
+          }
         ]
       },
       "J100": {
@@ -3941,6 +3963,38 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Corolla Verso full service: franchise-dealer estimate £224–290 (1.6/1.8/2.0 engines, model years 2001–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/toyota/corolla-verso/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 VVT-i בנזין ידנית",
+            "pt": "petrol",
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota Corolla Verso (2001) fuel consumption: 1.6 16v VVT-i MT 7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Corolla-Verso"
+            }
+          },
+          {
+            "name": "1.8 VVT-i בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota Corolla Verso (2001) fuel consumption: 1.8 16v VVT-i AT 9.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Corolla-Verso"
+            }
+          },
+          {
+            "name": "2.0 D-4D דיזל ידנית",
+            "pt": "diesel",
+            "cons": 6.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Toyota Corolla Verso (2001) fuel consumption: 2.0 D4-D MT 6.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Toyota-Corolla-Verso"
             }
           }
         ]

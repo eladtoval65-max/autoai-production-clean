@@ -2639,6 +2639,17 @@
               "url": "https://www.spritmonitor.de/en/overview/19-Hyundai/185-Santa_Fe.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=76&power_e=86&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "בדגמים מוקדמים עם תיבה ידנית המצמד עלול לגמגם; תוקן באמצע 2003 בגלגל תנופה משופר — לבדוק זינוק חלק",
+            "level": "manufacturer",
+            "scope": "ידנית, עד אמצע 2003",
+            "source": {
+              "title": "What Car? — Used Hyundai Santa Fe 2001–2006 reliability",
+              "url": "https://whatcar.com/hyundai/santa-fe/4x4/used-review/n393/reliability"
+            }
+          }
         ]
       },
       "CM": {
@@ -2971,6 +2982,62 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Sonata ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%95%D7%A0%D7%98%D7%94"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תיבה אוטומטית 4 הילוכים: תקלות חיישנים ואלקטרוניקה — העברות גסות, לא סדירות או מהססות מחייבות בדיקה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto123 — 1999–2005 Hyundai Sonata pre-owned",
+              "url": "https://www.auto123.com/en/news/1999-2005-hyundai-sonata-pre-owned/50170/?page=2"
+            }
+          },
+          {
+            "he": "רצועת תזמון — חובה להחליף בזמן, קריעה גורמת נזק חמור למנוע; לבקש הוכחת החלפה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Auto123 — 1999–2005 Hyundai Sonata pre-owned: timing belt",
+              "url": "https://www.auto123.com/en/news/1999-2005-hyundai-sonata-pre-owned/50170/?page=2"
+            }
+          },
+          {
+            "he": "חלונות חשמליים ומיזוג אוויר לא חפים מתקלות ויקרים לתיקון — לבדוק את כולם",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto123 — 1999–2005 Hyundai Sonata pre-owned: power windows, A/C",
+              "url": "https://www.auto123.com/en/news/1999-2005-hyundai-sonata-pre-owned/50170/?page=2"
+            }
+          },
+          {
+            "he": "קריאות שירות על תקלה אפשרית במערכת הדלק ועל כיבוי מנוע לסירוגין — לבדוק ביצוע לפי מספר שלדה אצל היבואן",
+            "level": "recall",
+            "source": {
+              "title": "Auto123 — 1999–2005 Hyundai Sonata pre-owned: recalls",
+              "url": "https://www.auto123.com/en/news/1999-2005-hyundai-sonata-pre-owned/50170/?page=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Hyundai Sonata (2001) fuel consumption: 2.0i MT 8.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Sonata"
+            }
+          },
+          {
+            "name": "2.7 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 11.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Hyundai Sonata (2001) fuel consumption: 2.7i V6 AT 11.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Sonata"
             }
           }
         ]
@@ -3502,6 +3569,66 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Accent ₪449 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%A7%D7%A1%D7%A0%D7%98"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "רצועת תזמון — לוודא שהוחלפה לפי לוח הטיפולים; הזנחה מסכנת את המנוע",
+            "level": "manufacturer",
+            "source": {
+              "title": "CarsGuide — Used Hyundai Accent review 2000–2003: timing belt",
+              "url": "https://www.carsguide.com.au/car-reviews/used-hyundai-accent-review-2000-2003-71941"
+            }
+          },
+          {
+            "he": "מערכת החשמל היא נקודת התורפה: רתמות מתוחות, חוטים קצרים ומגעים מאוכלים — לבדוק את כל המערכות החשמליות",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarsGuide — Used Hyundai Accent review 2000–2003: electrics",
+              "url": "https://www.carsguide.com.au/car-reviews/used-hyundai-accent-review-2000-2003-71941"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית שנתקעת בהילוך שלישי — בדרך כלל חיישן מהירות (pulse generator) תקול",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "CarsGuide — Used Hyundai Accent review 2000–2003: automatic transmission",
+              "url": "https://www.carsguide.com.au/car-reviews/used-hyundai-accent-review-2000-2003-71941"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.3 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 6.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Hyundai Accent (2003) fuel consumption: 1.3 MT 6.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Accent"
+            }
+          },
+          {
+            "name": "1.5 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 102,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Hyundai Accent (2000) fuel consumption: 1.5 16V 102 HP MT 7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Accent"
+            }
+          },
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Hyundai Accent (2003) fuel consumption: 1.6 MT 7.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Hyundai-Accent"
             }
           }
         ]

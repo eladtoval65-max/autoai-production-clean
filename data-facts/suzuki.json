@@ -1490,6 +1490,39 @@
               "url": "https://www.auto123.com/en/news/1999-2005-suzuki-grand-vitara-pre-owned/49929/?page=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 9.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Suzuki Grand Vitara (2000) fuel consumption: 1.6 MT 9.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Suzuki-Grand-Vitara"
+            }
+          },
+          {
+            "name": "2.0 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 10.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Suzuki Grand Vitara (1998) fuel consumption: 2.0 MT 10.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Suzuki-Grand-Vitara"
+            }
+          },
+          {
+            "name": "2.5 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 144,
+            "cons": 12.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Suzuki Grand Vitara (1998) fuel consumption: 2.5 V6 144 HP AT 12.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Suzuki-Grand-Vitara"
+            }
+          }
         ]
       }
     },

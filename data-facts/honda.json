@@ -1412,6 +1412,33 @@
               "url": "https://www.spritmonitor.de/es/vista_previa/18-Honda/171-Stream.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=87&power_e=97&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: תקלה אפשרית באור הנמוך ברכבים שיוצרו 06/2000–10/2001 — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 06/2000–10/2001",
+            "source": {
+              "title": "What Car? — Used Honda Stream 2001–2005 reliability: headlight recall",
+              "url": "https://www.whatcar.com/honda/stream/estate/used-review/n383/reliability"
+            }
+          },
+          {
+            "he": "תותבי מתלים דורשים החלפה בסביבות 80 אלף ק״מ — לבדוק נקישות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Honda Stream 2001–2005 reliability: suspension bushes",
+              "url": "https://www.whatcar.com/honda/stream/estate/used-review/n383/reliability"
+            }
+          },
+          {
+            "he": "מערכת הפליטה נרקבת ברכבים שנסעו בעיקר נסיעות קצרות — לבדוק חורים ורעש מהמפלט",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Honda Stream 2001–2005 reliability: exhaust",
+              "url": "https://www.whatcar.com/honda/stream/estate/used-review/n383/reliability"
+            }
+          }
         ]
       }
     }

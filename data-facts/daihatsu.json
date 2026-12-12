@@ -70,6 +70,24 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "יש לבדוק את מפלס נוזל הקירור באופן קבוע — לבדוק סימני דליפה וחום יתר",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Daihatsu Terios 1997–2006 reliability (Warranty Direct)",
+              "url": "https://car-leasing.whatcar.com/daihatsu/terios/4x4/used-review/n313/reliability"
+            }
+          },
+          {
+            "he": "מערכת הפליטה עלולה להירקב כבר אחרי שנה וחצי ברכב שנוסע בעיקר נסיעות קצרות — לבדוק חורים ורעש",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Daihatsu Terios 1997–2006 reliability: exhausts",
+              "url": "https://car-leasing.whatcar.com/daihatsu/terios/4x4/used-review/n313/reliability"
+            }
+          }
         ]
       },
       "J200": {

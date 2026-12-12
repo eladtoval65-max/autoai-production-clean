@@ -1281,6 +1281,41 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/kangoo/full-service?p=1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 95,
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Kangoo (2003) fuel consumption: 1.6 16V 95 HP MT 7.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Renault-Kangoo"
+            }
+          },
+          {
+            "name": "1.6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 95,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Kangoo (2003) fuel consumption: 1.6 16V 95 HP AT 8.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Renault-Kangoo"
+            }
+          },
+          {
+            "name": "1.5 dCi דיזל",
+            "pt": "diesel",
+            "hp": 82,
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Kangoo (2003) fuel consumption: 1.5 dCi 82 HP MT 5.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Renault-Kangoo"
+            }
+          }
         ]
       }
     },
@@ -2118,6 +2153,50 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Laguna full service, model years 2001–2002 (Laguna II; later years not priced) (1.6–3.0): franchise-dealer estimate £211–270; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/laguna/full-service?p=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 9.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Laguna (2001) fuel consumption: 1.8 16V MT 9.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/renault-laguna"
+            }
+          },
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 135,
+            "cons": 9.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Laguna (2001) fuel consumption: 2.0 16V 135 HP AT 9.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/renault-laguna"
+            }
+          },
+          {
+            "name": "1.9 dCi דיזל ידנית",
+            "pt": "diesel",
+            "hp": 120,
+            "cons": 6.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Laguna (2001) fuel consumption: 1.9 dCi 120 HP MT 6.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/renault-laguna"
+            }
+          },
+          {
+            "name": "2.2 dCi דיזל אוטומטית",
+            "pt": "diesel",
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Renault Laguna (2001) fuel consumption: 2.2 dCi AT 7.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/renault-laguna"
             }
           }
         ]

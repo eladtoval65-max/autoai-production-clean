@@ -1220,6 +1220,30 @@
               "url": "https://www.trademe.co.nz/c/motors/review/ford-ranger-2006-2011-used-ute-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.5 TDCi דיזל",
+            "pt": "diesel",
+            "hp": 143,
+            "cons": 9.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Ranger (2006) fuel consumption: 2.5 TDCi 143 HP MT 9.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Ford-Ranger"
+            }
+          },
+          {
+            "name": "3.0 TDCi דיזל 4X4",
+            "pt": "diesel",
+            "hp": 156,
+            "cons": 10.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Ranger (2006) fuel consumption: 3.0 TDCi 4x4 156 HP MT 10.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Ford-Ranger"
+            }
+          }
         ]
       }
     },
@@ -1877,6 +1901,50 @@
               "url": "https://classics.honestjohn.co.uk/reviews/ford/mondeo-mk-3-and-st220/"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 8.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Mondeo (2003) fuel consumption: 1.8 16V 125 hp MT 8.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-mondeo"
+            }
+          },
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Mondeo (2003) fuel consumption: 2.0 16V AT 10.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-mondeo"
+            }
+          },
+          {
+            "name": "2.5 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 10.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Mondeo (2003) fuel consumption: 2.5 V6 24V AT 10.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-mondeo"
+            }
+          },
+          {
+            "name": "2.0 TDCi דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 130,
+            "cons": 7.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Mondeo (2003) fuel consumption: 2.0 TDCi 130 hp AT 7.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-mondeo"
+            }
+          }
         ]
       }
     },
@@ -2444,6 +2512,87 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Ford Galaxy full service, model years 1999–2002 (1.9 TDI/2.0/2.3/2.8): franchise-dealer estimate £212–267; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/table/ford/galaxy/full-service?p=2"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "2.8 V6: שרשראות התזמון נמתחות ודווח על קריעה סביב 145 אלף ק״מ — להקשיב לרעש שרשרת בהתנעה קרה ולבקש תיעוד",
+            "level": "widely_reported",
+            "scope": "2.8 V6",
+            "source": {
+              "title": "Honest John — Ford Galaxy (1995–2006) review: 2.8 V6 timing chains",
+              "url": "https://honestjohn.co.uk/ford/galaxy/1995"
+            }
+          },
+          {
+            "he": "1.9 TDI עם תיבה אוטומטית JATCO: דיווחים על כשל בגוף השסתומים — לבדוק העברות חלקות; החלפת שמן תיבה רק במוסך עם ציוד אבחון",
+            "level": "widely_reported",
+            "scope": "1.9 TDI 115 אוטומטית",
+            "source": {
+              "title": "Honest John — Ford Galaxy (1995–2006) review: JATCO valve body",
+              "url": "https://honestjohn.co.uk/ford/galaxy/1995"
+            }
+          },
+          {
+            "he": "1.9 TDI: אובדן כוח לסירוגין בגלל שסתום EGR תקוע, מד זרימת אוויר או טורבו — בהחלפת טורבו להחליף גם EGR",
+            "level": "widely_reported",
+            "scope": "1.9 TDI",
+            "source": {
+              "title": "Honest John — Ford Galaxy (1995–2006) review: EGR, MAF, turbo",
+              "url": "https://honestjohn.co.uk/ford/galaxy/1995"
+            }
+          },
+          {
+            "he": "מיזוג אוויר מתקלקל לעתים קרובות ויקר לתיקון; מגבים שלא נכבים מעידים על מנוע מגבים אכול — לבדוק את שניהם",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — Ford Galaxy (1995–2006) review: air con, wiper motor",
+              "url": "https://honestjohn.co.uk/ford/galaxy/1995"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.3 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 12.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Galaxy (2000) fuel consumption: 2.3 16V AT 12.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-galaxy"
+            }
+          },
+          {
+            "name": "2.0 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 9.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Galaxy (1995) fuel consumption: 2.0i MT 9.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-galaxy"
+            }
+          },
+          {
+            "name": "2.8 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 174,
+            "cons": 12.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Galaxy (1995) fuel consumption: 2.8i V6 174 HP AT 12.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-galaxy"
+            }
+          },
+          {
+            "name": "1.9 TDI דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 115,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Ford Galaxy (2000) fuel consumption: 1.9 TDI 115 HP AT 7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-galaxy"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "718": {
       "981": {
@@ -102,6 +102,41 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Porsche Boxster full service, model years 1999–2004 (986) (2.5/2.7/3.2): franchise-dealer estimate £253–349; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/porsche/boxster/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מיסב IMS (ציר הביניים) עלול להיכשל ולהרוס את המנוע — לשאול אם הוחלף/שודרג ולבדוק שבבי מתכת בשמן",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Porsche Boxster 986 (1996–2004) buying guide: IMS bearing",
+              "url": "https://classics.honestjohn.co.uk/reviews/porsche/boxster-986/"
+            }
+          },
+          {
+            "he": "דליפת אטם גל ארכובה אחורי (RMS) — לבדוק טפטופי שמן בין המנוע לתיבה; עלולה לחזור גם אחרי תיקון",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Porsche Boxster 986: rear main seal",
+              "url": "https://classics.honestjohn.co.uk/reviews/porsche/boxster-986/"
+            }
+          },
+          {
+            "he": "שרוולי צילינדר סדוקים (בעיקר צילינדר 6) עלולים לגרום להרס מנוע — סימן אזהרה: \"מיונז\" מתחת למכסה השמן או במיכל נוזל הקירור",
+            "level": "widely_reported",
+            "scope": "בעיקר לפני 2001",
+            "source": {
+              "title": "Honest John Classics — Porsche Boxster 986: cracked bore liners (mainly pre-2001)",
+              "url": "https://classics.honestjohn.co.uk/reviews/porsche/boxster-986/"
+            }
+          },
+          {
+            "he": "ניקוזי הגג נסתמים ומים נכנסים לרצפת הנוסע — לבדוק לחות בשטיח",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Porsche Boxster 986: blocked roof drains",
+              "url": "https://classics.honestjohn.co.uk/reviews/porsche/boxster-986/"
             }
           }
         ]

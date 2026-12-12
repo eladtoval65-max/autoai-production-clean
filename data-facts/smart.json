@@ -1,6 +1,6 @@
 {
   "make": "smart",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "1": {
       "HX11": {
@@ -448,6 +448,55 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Smart fortwo full service, model years 1999–2007 (W450) (0.6/0.7/0.8 CDI): franchise-dealer estimate £208–255; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/smart/fortwo/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תיבת ההילוכים הרובוטית: בעלים מדווחים על תקלות שכיחות; ההעברות הגסות מקשות לזהות תקלה בנסיעת מבחן — לבדוק היסטוריית טיפולים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Smart Fortwo 2003–2007 reliability",
+              "url": "https://www.whatcar.com/smart/fortwo-coupe/coupe/used-review/n623/reliability"
+            }
+          },
+          {
+            "he": "מפרקי ההגה דרשו כיוון או תיקון ברכבים רבים — לבדוק חופש בהגה ונקישות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Smart Fortwo 2003–2007 reliability: steering joints",
+              "url": "https://www.whatcar.com/smart/fortwo-coupe/coupe/used-review/n623/reliability"
+            }
+          },
+          {
+            "he": "מקרים בודדים של כשל מנוע, רובם תוקנו באחריות — לבדוק עשן ורעשים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Smart Fortwo 2003–2007 reliability: engine",
+              "url": "https://www.whatcar.com/smart/fortwo-coupe/coupe/used-review/n623/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "0.6 בנזין",
+            "pt": "petrol",
+            "cons": 5.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Smart ForTwo (2004) fuel consumption: 0.6 Coupe AT 5.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/smart-fortwo"
+            }
+          },
+          {
+            "name": "0.7 בנזין",
+            "pt": "petrol",
+            "hp": 61,
+            "cons": 5.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Smart ForTwo (2004) fuel consumption: 0.7 Coupe 61 HP AT 5.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/smart-fortwo"
             }
           }
         ]

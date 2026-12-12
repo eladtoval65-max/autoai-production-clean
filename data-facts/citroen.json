@@ -1626,6 +1626,72 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/citroen/c5/full-service?p=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2001) fuel consumption: 1.8 16V MT 8.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          },
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 138,
+            "cons": 9.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2001) fuel consumption: 2.0 16V 138 HP AT 9.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          },
+          {
+            "name": "3.0 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 10.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2001) fuel consumption: 3.0 V6 AT 10.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          },
+          {
+            "name": "2.0 HDi דיזל ידנית",
+            "pt": "diesel",
+            "hp": 110,
+            "cons": 6.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2001) fuel consumption: 2.0 HDi 110 HP MT 6.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          },
+          {
+            "name": "2.2 HDi דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 136,
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2001) fuel consumption: 2.2 HDi 16V 136 HP AT 7.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          },
+          {
+            "name": "1.6 HDi דיזל ידנית",
+            "pt": "diesel",
+            "hp": 110,
+            "cons": 6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Citroen C5 (2004) fuel consumption: 1.6 HDiF 110 HP MT 6.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
+            }
+          }
         ]
       }
     },

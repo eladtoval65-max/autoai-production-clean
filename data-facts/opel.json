@@ -1960,6 +1960,60 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Zafira (1999) fuel consumption: 1.6i-16V MT 8.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
+            }
+          },
+          {
+            "name": "1.8 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 9.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Zafira (2000) fuel consumption: 1.8i-16V 125 HP AT 9.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
+            }
+          },
+          {
+            "name": "2.2 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Zafira (2000) fuel consumption: 2.2i-16V AT 10.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
+            }
+          },
+          {
+            "name": "2.0 DTI דיזל ידנית",
+            "pt": "diesel",
+            "hp": 101,
+            "cons": 6.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Zafira (2000) fuel consumption: 2.0 DTi-16V 101 HP MT 6.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
+            }
+          },
+          {
+            "name": "2.2 DTI דיזל ידנית",
+            "pt": "diesel",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Opel Zafira (2002) fuel consumption: 2.2 DTi-16V MT 6.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
+            }
+          }
         ]
       }
     },

@@ -520,6 +520,96 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/a-class/full-service?p=2"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות 2001: משאבת הבלמים הראשית עלולה לתפקד חלקית בקור קיצוני — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 09/2000–01/2001",
+            "source": {
+              "title": "Honest John Classics — Mercedes-Benz A-Class (1998–2005): recalls",
+              "url": "https://classics.honestjohn.co.uk/reviews/mercedes-benz/a-class/"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית נוטה להיכשל אחרי כ-4 שנים והחלפתה יקרה מאוד; אובדן כוח בזינוק — לבדוק קודם את מתג אור הבלם",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mercedes-Benz A-Class (1998–2005): automatic transmission",
+              "url": "https://classics.honestjohn.co.uk/reviews/mercedes-benz/a-class/"
+            }
+          },
+          {
+            "he": "צינור מילוי הדלק נסדק בשכיחות — ריח דלק בתא המטען, במיוחד אחרי מילוי מלא",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mercedes-Benz A-Class (1998–2005): fuel filler pipe",
+              "url": "https://classics.honestjohn.co.uk/reviews/mercedes-benz/a-class/"
+            }
+          },
+          {
+            "he": "בדיזל: מצתי להט שנתקעים עלולים להישבר בפירוק ולגרום לתיקון יקר; גם מזרקים נכשלים אחרי 6–7 שנים",
+            "level": "widely_reported",
+            "scope": "A160/A170 CDI",
+            "source": {
+              "title": "Honest John Classics — Mercedes-Benz A-Class (1998–2005): diesel glow plugs",
+              "url": "https://classics.honestjohn.co.uk/reviews/mercedes-benz/a-class/"
+            }
+          },
+          {
+            "he": "חלודה בכנפיים הקדמיות במגע עם עמוד A, ותותבי זרועות אחוריות בדגמים מוקדמים — לבדוק מתחת לרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John Classics — Mercedes-Benz A-Class (1998–2005): rust, rear trailing arm bushes",
+              "url": "https://classics.honestjohn.co.uk/reviews/mercedes-benz/a-class/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "A160 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 102,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2001) fuel consumption: A160 102 HP AT 8.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          },
+          {
+            "name": "A140 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 82,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2001) fuel consumption: A140 82 HP AT 8.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          },
+          {
+            "name": "A190 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2001) fuel consumption: A190 125 HP AT 8.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          },
+          {
+            "name": "A170 CDI דיזל",
+            "pt": "diesel",
+            "hp": 95,
+            "cons": 6.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2001) fuel consumption: A170 CDI 95 HP AT 6.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          }
         ]
       },
       "W169": {
@@ -549,6 +639,48 @@
             "source": {
               "title": "Spritmonitor — Mercedes A-Klasse, petrol, manual, 65–75 kW, built 2004–2008 (178 cars, 7.49 l/100km)",
               "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/260-A-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=65&power_e=75&gearing=1"
+            }
+          },
+          {
+            "name": "A170 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 8.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2004) fuel consumption: A170 AT 8.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          },
+          {
+            "name": "A200 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 136,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2004) fuel consumption: A200 136 HP AT 8.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          },
+          {
+            "name": "A180 CDI דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 109,
+            "cons": 6.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes A-class (2004) fuel consumption: A180 CDI 109 HP AT 6.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/mercedes-a-klase"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "הדור הקודם וגם הדגם הזה סובלים מתקלות מתלים וחשמל ותיקון ממוצע יקר — לבדוק נקישות במתלים ותפקוד כל המערכות החשמליות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mercedes A-Class 2005–2012 reliability",
+              "url": "https://whatcar.com/mercedes-benz/a-class/hatchback/used-review/n476/reliability"
             }
           }
         ]
@@ -1894,6 +2026,33 @@
               "url": "https://fuelly.com/car/mercedes-benz/ml320"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: אובדן אפשרי של נוזל הגה כוח ברכבים שיוצרו מאפריל 1998 — לוודא ביצוע",
+            "level": "recall",
+            "scope": "ייצור 04/1998–2002",
+            "source": {
+              "title": "What Car? — Used Mercedes M-Class 1998–2006 reliability: power steering fluid recall",
+              "url": "https://www.whatcar.com/mercedes-benz/m-class/4x4/used-review/n495/reliability"
+            }
+          },
+          {
+            "he": "מתלים ובלמים הם מוקד התקלות העיקרי לפי בעלים — לבדוק נקישות, רעידות בבלימה ובלאי דיסקים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mercedes M-Class 1998–2006 reliability: suspension and brakes",
+              "url": "https://www.whatcar.com/mercedes-benz/m-class/4x4/used-review/n495/reliability"
+            }
+          },
+          {
+            "he": "מערכת החשמל היא נקודת התורפה — יותר משליש מתביעות האחריות; לבדוק את כל המערכות ואת המושבים החשמליים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mercedes M-Class 1998–2006 reliability: electrics (Warranty Direct)",
+              "url": "https://www.whatcar.com/mercedes-benz/m-class/4x4/used-review/n495/reliability"
+            }
+          }
         ]
       }
     },
@@ -2155,6 +2314,79 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz S-Class full service, model years 2000–2005 (W220) (2.8–5.0; AMG 5.5/5.8 up to £820): franchise-dealer estimate £425–563; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/s-class/full-service?p=2"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מיזוג אוויר תקול — תיקון מערכת המיזוג יקר מאוד; לא לקנות אם המזגן לא עובד",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mercedes S-Class 1999–2006 reliability",
+              "url": "https://www.whatcar.com/mercedes-benz/s-class/saloon/used-review/n496/reliability"
+            }
+          },
+          {
+            "he": "S320 CDI: צלצול מתחת לרכב שעולה עם הסל״ד מעיד על ממיר קטליטי מתפרק — החלפה יקרה",
+            "level": "widely_reported",
+            "scope": "S320 CDI",
+            "source": {
+              "title": "What Car? — Used Mercedes S-Class 1999–2006 reliability: catalytic converter",
+              "url": "https://www.whatcar.com/mercedes-benz/s-class/saloon/used-review/n496/reliability"
+            }
+          },
+          {
+            "he": "תקלות חשמל ואלקטרוניקה — לבדוק את כל המערכות (מושבים, חלונות, מתלים, מסכים) לפני קנייה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mercedes S-Class 1999–2006 reliability: electrics",
+              "url": "https://www.whatcar.com/mercedes-benz/s-class/saloon/used-review/n496/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "S320 בנזין",
+            "pt": "petrol",
+            "hp": 224,
+            "cons": 11.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes S-class (1998) fuel consumption: S320 224 HP AT 11.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-S-klase"
+            }
+          },
+          {
+            "name": "S430 בנזין",
+            "pt": "petrol",
+            "hp": 279,
+            "cons": 13,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes S-class (1998) fuel consumption: S430 279 HP AT 13.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-S-klase"
+            }
+          },
+          {
+            "name": "S500 בנזין",
+            "pt": "petrol",
+            "hp": 306,
+            "cons": 11.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes S-class (2002) fuel consumption: S500 306 HP AT 11.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-S-klase"
+            }
+          },
+          {
+            "name": "S320 CDI דיזל",
+            "pt": "diesel",
+            "hp": 204,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes S-class (2002) fuel consumption: S320 CDI 204 HP AT 8.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-S-klase"
             }
           }
         ]
@@ -3526,6 +3758,58 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz B-Class full service, model years 2005–2011 (W245) franchise-dealer estimate £298–353 (independent garage £134–177); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/b-class/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "B150 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes B-class (2005) fuel consumption: B150 AT 7.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
+            }
+          },
+          {
+            "name": "B170 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes B-class (2005) fuel consumption: B170 AT 8.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
+            }
+          },
+          {
+            "name": "B200 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes B-class (2005) fuel consumption: B200 AT 9.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
+            }
+          },
+          {
+            "name": "B180 CDI דיזל אוטומטית",
+            "pt": "diesel",
+            "cons": 6.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes B-class (2005) fuel consumption: B180 CDI AT 6.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
+            }
+          },
+          {
+            "name": "B200 CDI דיזל אוטומטית",
+            "pt": "diesel",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Mercedes B-class (2005) fuel consumption: B200 CDI AT 6.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
             }
           }
         ]

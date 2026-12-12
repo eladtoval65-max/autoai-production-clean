@@ -2283,6 +2283,25 @@
               "url": "https://www.spritmonitor.de/en/overview/27-Mazda/258-Premacy.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=69&power_e=79&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות: מגן החום של מיכל הדלק עלול להשתחרר ולקשקש — ברכבים שיוצרו לפני יוני 2000 הוחלפו המסמרות; לבדוק רעש מתחת לרכב",
+            "level": "recall",
+            "scope": "ייצור עד 06/2000",
+            "source": {
+              "title": "What Car? — Used Mazda Premacy 1999–2004 reliability: fuel tank heat shield recall",
+              "url": "https://www.whatcar.com/mazda/premacy/estate/used-review/n473/advice"
+            }
+          },
+          {
+            "he": "רעשים וקשקושים מחלקי פלסטיק בתא הנוסעים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Mazda Premacy 1999–2004 reliability: interior rattles",
+              "url": "https://www.whatcar.com/mazda/premacy/estate/used-review/n473/advice"
+            }
+          }
         ]
       }
     },

@@ -303,6 +303,40 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/audi/a3/full-service?p=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A3 (2000) fuel consumption: 1.6 AT 8.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a3"
+            }
+          },
+          {
+            "name": "1.8 טורבו בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A3 (2002) fuel consumption: 1.8 5V Turbo 150 HP AT 10.1 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a3"
+            }
+          },
+          {
+            "name": "1.9 TDI דיזל ידנית",
+            "pt": "diesel",
+            "hp": 110,
+            "cons": 5.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A3 (2000) fuel consumption: 1.9 TDI 110 HP MT 5.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a3"
+            }
+          }
         ]
       }
     },
@@ -518,6 +552,51 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service: franchise-dealer estimate £291–348 (1.6/1.8/1.9/2.0 engines, model years 2001–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A4 sedan (2001) fuel consumption: 1.6 MT 7.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a4"
+            }
+          },
+          {
+            "name": "1.8 טורבו בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 163,
+            "cons": 9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A4 sedan (2002) fuel consumption: 1.8 Turbo 163 HP AT 9.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a4"
+            }
+          },
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 130,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A4 sedan (2001) fuel consumption: 2.0 130 HP AT 8.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a4"
+            }
+          },
+          {
+            "name": "1.9 TDI דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 130,
+            "cons": 6.5,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A4 sedan (2003) fuel consumption: 1.9 TDI 130 HP AT 6.5 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a4"
             }
           }
         ]
@@ -1409,6 +1488,79 @@
               "url": "https://clickmechanic.com/price-estimates/table/audi/a6/full-service?p=2"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "סלילי הצתה במנוע 1.8 טורבו נכשלו בשכיחות — לבדוק רעידות/החטאות בסרק ונורת מנוע",
+            "level": "widely_reported",
+            "scope": "1.8T",
+            "source": {
+              "title": "What Car? — Used Audi A6 1997–2005 reliability",
+              "url": "https://www.whatcar.com/audi/a6/saloon/used-review/n241/reliability"
+            }
+          },
+          {
+            "he": "המתלים הקדמיים הם נקודת התורפה העיקרית — להקשיב לנקישות בכביש משובש, לבדוק רעש מיסבי גלגל ובלאי צמיגים לא אחיד",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Audi A6 1997–2005 reliability: suspension",
+              "url": "https://www.whatcar.com/audi/a6/saloon/used-review/n241/reliability"
+            }
+          },
+          {
+            "he": "רכב מורכב — לדרוש היסטוריית טיפולים מלאה; בגרסאות quattro לא לתת למוסך לא מקצועי לטפל במערכת ההנעה הכפולה",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Audi A6 (1997–2004) used car review: what to look for",
+              "url": "https://rac.co.uk/drive/car-reviews/audi/a6/a6-1997-2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 טורבו בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 10.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A6 (1997) fuel consumption: 1.8 5V Turbo 150 HP AT 10.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a6"
+            }
+          },
+          {
+            "name": "2.4 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 165,
+            "cons": 11.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A6 (1997) fuel consumption: 2.4 5V 165 HP AT 11.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a6"
+            }
+          },
+          {
+            "name": "2.8 V6 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 193,
+            "cons": 11.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A6 (1997) fuel consumption: 2.8 5V 193 HP AT 11.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a6"
+            }
+          },
+          {
+            "name": "2.5 TDI דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 150,
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A6 (1997) fuel consumption: 2.5 TDI 150 HP AT 8.3 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a6"
+            }
+          }
         ]
       }
     },
@@ -2035,6 +2187,75 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A8 full service, model years 2004–2010 (D3) (2.8–4.2; W12 6.0 up to £601): franchise-dealer estimate £324–436; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/audi/a8/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מתלי אוויר: תקלה בבולמים/מדחס יקרה מאוד — לבדוק שהרכב לא \"שוקע\" אחרי חניית לילה ושאין הודעות שגיאה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Audi A8 2003–2010 reliability",
+              "url": "https://production.whatcar.com/audi/a8/saloon/used-review/n242/reliability"
+            }
+          },
+          {
+            "he": "תקלות אלקטרוניות — לשאול אם בוצעו עדכוני תוכנה של יחידות הבקרה, ולבדוק את כל המערכות (MMI, נעילה, מושבים)",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Audi A8 [D3] (2003–2010) used car review: what to look for",
+              "url": "https://www.rac.co.uk/drive/car-reviews/audi/a8/a8-[d3]-2003-2010"
+            }
+          },
+          {
+            "he": "גוף אלומיניום — תיקון פחחות דורש מוסך מומחה ויקר; לבדוק היסטוריית תאונות לפני קנייה",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Audi A8 [D3] (2003–2010): aluminium body repairs",
+              "url": "https://www.rac.co.uk/drive/car-reviews/audi/a8/a8-[d3]-2003-2010"
+            }
+          },
+          {
+            "he": "בקילומטראז׳ גבוה תיבת ההילוכים עלולה לדרוש שיפוץ — לבדוק העברות חלקות ובלי מכות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Audi A8 2003–2010 reliability: gearboxes",
+              "url": "https://production.whatcar.com/audi/a8/saloon/used-review/n242/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.0 TDI quattro דיזל",
+            "pt": "diesel",
+            "hp": 233,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A8 (2004) fuel consumption: 3.0 TDI quattro 233 HP AT 8.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a8"
+            }
+          },
+          {
+            "name": "4.2 quattro בנזין",
+            "pt": "petrol",
+            "hp": 335,
+            "cons": 11.9,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A8 (2002) fuel consumption: 4.2 quattro 335 HP AT 11.9 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a8"
+            }
+          },
+          {
+            "name": "4.2 TDI quattro דיזל",
+            "pt": "diesel",
+            "hp": 326,
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Audi A8 (2005) fuel consumption: 4.2 TDI quattro 326 HP AT 10.0 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a8"
             }
           }
         ]

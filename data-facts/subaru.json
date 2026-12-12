@@ -248,6 +248,40 @@
               "url": "https://www.spritmonitor.de/en/overview/47-Subaru/409-Impreza.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=72&power_e=82&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חלחול שמן ממכסי השסתומים — לבדוק סימני שמן בצדי המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors — Subaru Impreza 2007–2011 used car review",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          },
+          {
+            "he": "רצועת תזמון — החלפה כל 100 אלף ק״מ; לבקש הוכחה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Trade Me Motors — Subaru Impreza 2007–2011 used car review: cambelt",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          },
+          {
+            "he": "חלודה סביב המתלים והדיפרנציאל האחורי — אם יש בועות או שינוי צבע במתכת, לוותר על הרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors — Subaru Impreza 2007–2011 used car review: corrosion",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          },
+          {
+            "he": "\"נעילה\" של ההנעה הכפולה בפניות חדות ורעש מתחת לרכב — לבדוק בסיבוב חד במגרש חניה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Trade Me Motors — Subaru Impreza 2007–2011 used car review: AWD binding",
+              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+            }
+          }
         ]
       },
       "GD/GG": {
@@ -930,6 +964,48 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Subaru Forester ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "גמגום מצמד/תמסורת בזינוק, בעיקר כשהמנוע קר; המצמד וחצאי הסרן עלולים להיכשל אחרי כ-100 אלף ק״מ",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Subaru Forester 1997–2002 reliability",
+              "url": "https://whatcar.com/subaru/forester/4x4/used-review/n627/reliability"
+            }
+          },
+          {
+            "he": "צבע מכסה המנוע נסדק ומתקלף בקלות משבבי אבנים — לבדוק את חזית הרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Subaru Forester 1997–2002 reliability: bonnet chips",
+              "url": "https://whatcar.com/subaru/forester/4x4/used-review/n627/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין אוטומטית",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 10.4,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Subaru Forester (1997) fuel consumption: 2.0 AWD 125 HP AT 10.4 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/subaru-forester"
+            }
+          },
+          {
+            "name": "2.0 בנזין ידנית",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 9.8,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Subaru Forester (1997) fuel consumption: 2.0 AWD 125 HP MT 9.8 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/subaru-forester"
             }
           }
         ]

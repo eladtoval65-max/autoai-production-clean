@@ -906,6 +906,32 @@
               "url": "https://www.clickmechanic.com/price-estimates/mini/mini/full-service"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חלון אחורי מזכוכית עלול להתנפץ — לבדוק את החלון ואת מנגנון הגג",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — MINI Convertible (2004–2008) review",
+              "url": "https://www.honestjohn.co.uk/mini/convertible/2004"
+            }
+          },
+          {
+            "he": "בד הגג דוהה ועלולים להופיע כתמי עובש בצדו הפנימי — לבדוק את הגג מבפנים ומבחוץ",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — MINI Convertible (2004–2008): owner reports on roof fabric",
+              "url": "https://www.honestjohn.co.uk/mini/convertible/2004"
+            }
+          },
+          {
+            "he": "נורית כרית אוויר שנשארת דלוקה אחרי הזזת מושב הנוסע — לבדוק שהנורית כבה בהתנעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Honest John — MINI Convertible (2004–2008): owner reports",
+              "url": "https://www.honestjohn.co.uk/mini/convertible/2004"
+            }
+          }
         ]
       }
     }

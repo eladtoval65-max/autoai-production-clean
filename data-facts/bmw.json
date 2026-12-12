@@ -3069,6 +3069,64 @@
               "url": "https://clickmechanic.com/price-estimates/table/bmw/7-series/full-service?p=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מיזוג האוויר נוטה להתקלקל — לבדוק קירור בשני הצדדים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used BMW 7 Series 2001–2008 reliability",
+              "url": "https://www.whatcar.com/bmw/7-series/saloon/used-review/n17388/reliability"
+            }
+          },
+          {
+            "he": "תקלות חשמל חוזרות ומערכת iDrive בעייתית — לבדוק את כל התפריטים, המסך והחיישנים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used BMW 7 Series 2001–2008 reliability: electrics, iDrive",
+              "url": "https://www.whatcar.com/bmw/7-series/saloon/used-review/n17388/reliability"
+            }
+          },
+          {
+            "he": "פתיחת תא המטען החשמלית עלולה להיתקע — לבדוק פתיחה וסגירה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used BMW 7 Series 2001–2008 reliability: boot release",
+              "url": "https://www.whatcar.com/bmw/7-series/saloon/used-review/n17388/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "730i בנזין",
+            "pt": "petrol",
+            "cons": 15.7,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — BMW 7 Series (2002–2009) 730i: 18.0 mpg (UK) = 15.7 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/bmw/7-series-2002"
+            }
+          },
+          {
+            "name": "750i בנזין",
+            "pt": "petrol",
+            "cons": 14.1,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — BMW 7 Series (2002–2009) 750i: 20.0 mpg (UK) = 14.1 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/bmw/7-series-2002"
+            }
+          },
+          {
+            "name": "730d דיזל",
+            "pt": "diesel",
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — BMW 7 Series (2002–2009) 730d: 34.3 mpg (UK) = 8.2 L/100km",
+              "url": "https://www.honestjohn.co.uk/realmpg/bmw/7-series-2002"
+            }
+          }
         ]
       }
     },

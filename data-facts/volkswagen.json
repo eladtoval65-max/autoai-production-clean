@@ -3376,6 +3376,75 @@
               "url": "https://clickmechanic.com/price-estimates/table/volkswagen/sharan/full-service?p=2"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מיזוג האוויר הוא אחת התקלות השכיחות ותיקונו יקר — לוודא שהמזגן מקרר היטב",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volkswagen Sharan 1995–2011 reliability",
+              "url": "https://www.whatcar.com/volkswagen/sharan/mpv/used-review/n725/reliability"
+            }
+          },
+          {
+            "he": "תקלות חשמל: חלונות חשמליים, אזעקה, אימובילייזר ונעילה מרכזית; בדגמים מוקדמים חדירת מים ממערכת האוורור גרמה לתקלות — לבדוק לחות בשטיחים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volkswagen Sharan 1995–2011 reliability: electrics",
+              "url": "https://www.whatcar.com/volkswagen/sharan/mpv/used-review/n725/reliability"
+            }
+          },
+          {
+            "he": "מתלים שחוקים ונוקשים ובלאי צמיגים לא אחיד — לבדוק כיוון פרונט ומתלים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Volkswagen Sharan 1995–2011 reliability: suspension",
+              "url": "https://www.whatcar.com/volkswagen/sharan/mpv/used-review/n725/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 טורבו בנזין אוטומטית",
+            "pt": "petrol",
+            "cons": 11.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Sharan (2000) fuel consumption: 1.8 5V Turbo AT 11.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-vw-sharan"
+            }
+          },
+          {
+            "name": "2.0 בנזין ידנית",
+            "pt": "petrol",
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Sharan (2000) fuel consumption: 2.0 MT 10.1 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-vw-sharan"
+            }
+          },
+          {
+            "name": "1.9 TDI דיזל אוטומטית",
+            "pt": "diesel",
+            "hp": 115,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Sharan (2000) fuel consumption: 1.9 TDI 115 HP AT 7.7 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-vw-sharan"
+            }
+          },
+          {
+            "name": "2.0 TDI דיזל ידנית",
+            "pt": "diesel",
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real VW Sharan (2005) fuel consumption: 2.0 TDI MT 7.6 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/volkswagen-vw-sharan"
+            }
+          }
         ]
       }
     },

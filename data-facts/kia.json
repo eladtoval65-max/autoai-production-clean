@@ -2314,6 +2314,52 @@
               "url": "https://www.clickmechanic.com/price-estimates/kia/sedona/full-service"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "חלודה חמורה, במיוחד בתפרי המרכב — לבדוק מתחת לרכב ובפתחי הדלתות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Sedona (Carnival) 1999–2006 reliability",
+              "url": "https://car-leasing.whatcar.com/kia/sedona/mpv/used-review/n425/reliability"
+            }
+          },
+          {
+            "he": "כל המנועים עלולים לעשות בעיות — לבדוק מצב השמן ועשן מהמפלט",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Sedona (Carnival) 1999–2006 reliability: engines",
+              "url": "https://car-leasing.whatcar.com/kia/sedona/mpv/used-review/n425/reliability"
+            }
+          },
+          {
+            "he": "דלתות הזזה אחוריות שלא נסגרות כראוי ומזגן תקול — לבדוק את שתיהן",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Sedona (Carnival) 1999–2006 reliability: sliding doors, air-con",
+              "url": "https://car-leasing.whatcar.com/kia/sedona/mpv/used-review/n425/reliability"
+            }
+          },
+          {
+            "he": "רכב כבד ששוחק בלמים מהר בנסיעה עירונית — לבדוק רפידות ודיסקים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Sedona (Carnival) 1999–2006 reliability: brakes",
+              "url": "https://car-leasing.whatcar.com/kia/sedona/mpv/used-review/n425/reliability"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.9 CRDi דיזל אוטומטית",
+            "pt": "diesel",
+            "cons": 9.2,
+            "unit": "L",
+            "source": {
+              "title": "auto-abc.eu — real Kia Carnival (2002) fuel consumption: 2.9 CRDi AT 9.2 L/100km (user reports)",
+              "url": "https://www.auto-abc.eu/info/real-fuel-consumption/kia-carnival"
+            }
+          }
         ]
       }
     },
@@ -3060,6 +3106,24 @@
             "source": {
               "title": "Spritmonitor — Kia Carens, diesel, manual, 78–88 kW, built 2001–2005 (8 cars, 7.69 l/100km)",
               "url": "https://www.spritmonitor.de/fr/apercu/23-Kia/208-Carens.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=78&power_e=88&gearing=1"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "חריקה במתלה האחורי, בעיקר בגרסת 6 מושבים שהעמיסו בה הרבה (שימוש כמונית) — לבדוק בנסיעה על מהמורות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Carens 2000–2006 reliability",
+              "url": "https://www.whatcar.com/kia/carens/mpv/used-review/n416/reliability"
+            }
+          },
+          {
+            "he": "הגה קל מאוד — לבדוק פגיעות מדרכה בחישוקים הקדמיים ובכיוון הפרונט",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Kia Carens 2000–2006 reliability: steering, wheels",
+              "url": "https://www.whatcar.com/kia/carens/mpv/used-review/n416/reliability"
             }
           }
         ]
