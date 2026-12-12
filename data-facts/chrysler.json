@@ -107,6 +107,28 @@
               "url": "https://www.clickmechanic.com/price-estimates/chrysler/300c/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "5.7 HEMI בנזין",
+            "pt": "petrol",
+            "cons": 13.9,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Chrysler 300C (5.7 HEMI), model years 2007–2008: 17 vehicles, 0.48M miles, fuel-weighted avg 16.9 mpg US (small sample; viewed 12.12.2026)",
+              "url": "https://www.fuelly.com/car/chrysler/300c"
+            }
+          },
+          {
+            "name": "3.0 CRD דיזל",
+            "pt": "diesel",
+            "cons": 9.1,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Chrysler 300C (2005–2010) 3.0 V6 CRD: 31.2 mpg UK (89% of official NEDC)",
+              "url": "https://classics.honestjohn.co.uk/realmpg/chrysler/300c-2005/30-v6-crd"
+            }
+          }
         ]
       }
     },

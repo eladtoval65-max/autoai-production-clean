@@ -1907,6 +1907,66 @@
               "url": "https://www.trademe.co.nz/c/motors/review/nissan-pathfinder-2005-2012-used-car-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.5 dCi דיזל ידני",
+            "pt": "diesel",
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Nissan Pathfinder (2005–2014) 2.5 dCi manual: 31.6 mpg UK",
+              "url": "https://vans.honestjohn.co.uk/realmpg/nissan/pathfinder-2005"
+            }
+          },
+          {
+            "name": "2.5 dCi דיזל אוטומטי",
+            "pt": "diesel",
+            "cons": 12.3,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Nissan Pathfinder (2005–2014) 2.5 dCi Automatic: 23.0 mpg UK (73% of official)",
+              "url": "https://vans.honestjohn.co.uk/realmpg/nissan/pathfinder-2005"
+            }
+          },
+          {
+            "name": "4.0 V6 בנזין",
+            "pt": "petrol",
+            "cons": 14.1,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Nissan Pathfinder (US, mostly 4.0 V6), model years 2005–2012: 326 vehicles, 6.8M miles, fuel-weighted avg 16.7 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/nissan/pathfinder"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "נוזל קירור עלול לחדור לתיבה האוטומטית דרך הרדיאטור (מצנן התיבה המשולב) ולגרום לנזק כבד לתיבה — לבדוק שהרדיאטור הוחלף או שמצנן התיבה הופרד",
+            "level": "widely_reported",
+            "scope": "אוטומטית, 2005–2007 (ובזהירות עד 2010)",
+            "source": {
+              "title": "Breakerlink — Nissan Pathfinder common problems: what to know before buying a used model",
+              "url": "https://www.breakerlink.com/blog/buying-selling/nissan-pathfinder-common-problems-what-to-know-before-buying-a-used-model/"
+            }
+          },
+          {
+            "he": "נסיעת שטח קשה גורמת למגני הגחון להשתחרר — לבדוק את מגני הגחון ואת מערכת הפליטה",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Nissan Pathfinder (2005–2015) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/nissan/pathfinder/pathfinder-2005-2015"
+            }
+          },
+          {
+            "he": "בגרסה הידנית — לבדוק את המצמד, במיוחד ברכב שגרר",
+            "level": "widely_reported",
+            "scope": "ידנית",
+            "source": {
+              "title": "RAC — Nissan Pathfinder (2005–2015) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/nissan/pathfinder/pathfinder-2005-2015"
+            }
+          }
         ]
       }
     },

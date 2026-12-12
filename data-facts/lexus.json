@@ -1,6 +1,6 @@
 {
   "make": "lexus",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "nx": {
       "AZ10": {
@@ -334,6 +334,18 @@
               "url": "https://www.clickmechanic.com/price-estimates/lexus/rx/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "3.0 V6 בנזין (RX300)",
+            "pt": "petrol",
+            "cons": 13.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Lexus RX300, model years 1999–2003: 185 vehicles, 3.3M miles, fuel-weighted avg 17.3 mpg US (viewed 12.12.2026)",
+              "url": "https://www.fuelly.com/car/lexus/rx300"
+            }
+          }
         ]
       },
       "XU30": {
@@ -350,6 +362,65 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus RX full service, model years 2004–2008 (RX300/RX350/RX400h) (3.0/3.5; 3.3 hybrid not priced): franchise-dealer estimate £330–406; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/lexus/rx/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.3 V6 בנזין (RX330)",
+            "pt": "petrol",
+            "cons": 12.9,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Lexus RX330, model years 2004–2006: 169 vehicles, 3.4M miles, fuel-weighted avg 18.2 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/lexus/rx330"
+            }
+          },
+          {
+            "name": "400h היברידי",
+            "pt": "hybrid",
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Lexus RX400h, model years 2005–2008: 188 vehicles, 4.6M miles, fuel-weighted avg 23.2 mpg US (viewed 12.12.2026)",
+              "url": "https://www.fuelly.com/car/lexus/rx400h"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "קריאת שירות (2004) לבעיה אפשרית בפנסי הבלימה ב-RX300 — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "RX300",
+            "source": {
+              "title": "What Car? — Used Lexus RX 2003–2009 reliability",
+              "url": "https://www.whatcar.com/lexus/rx/4x4/used-review/n748/advice"
+            }
+          },
+          {
+            "he": "מצבר 12V עלול להתרוקן כשהרכב עומד 2–3 שבועות; לא להתניע בכבלים מרכב אחר אלא בטעינה איטית — כבלים עלולים לפגוע במערכת ההיברידית",
+            "level": "widely_reported",
+            "scope": "400h",
+            "source": {
+              "title": "What Car? — Used Lexus RX 2003–2009 reliability",
+              "url": "https://www.whatcar.com/lexus/rx/4x4/used-review/n748/advice"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים נשחקים ומחלידים מהר (לפעמים כבר אחרי כ-25 אלף ק״מ) כי הבלימה הרגנרטיבית עושה את רוב העבודה — לבדוק את הבלמים האחוריים",
+            "level": "widely_reported",
+            "scope": "400h",
+            "source": {
+              "title": "What Car? — Used Lexus RX 2003–2009 reliability",
+              "url": "https://www.whatcar.com/lexus/rx/4x4/used-review/n748/advice"
+            }
+          },
+          {
+            "he": "תותבי הזרועות התחתונות הקדמיות עלולים לדרוש החלפה ברכבים מעל 8 שנים — לבדוק רעשים בנסיעה על מהמורות",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Lexus RX 2003–2009 reliability",
+              "url": "https://www.whatcar.com/lexus/rx/4x4/used-review/n748/advice"
             }
           }
         ]

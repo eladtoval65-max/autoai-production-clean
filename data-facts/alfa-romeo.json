@@ -90,6 +90,64 @@
               "url": "https://clickmechanic.com/price-estimates/table/alfa-romeo/156/interim-service?p=1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6–2.5 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo 156, gasoline: 324 vehicles, 10.09 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/7-156.html"
+            }
+          },
+          {
+            "name": "1.9 / 2.4 JTD דיזל (ממוצע)",
+            "pt": "diesel",
+            "cons": 6.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo 156, diesel: 322 vehicles, 6.57 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/7-156.html"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "במנועי הבנזין יש להחליף רצועת תזמון ומשאבת מים כל כ-58 אלף ק״מ; מיסב משאבה תפוס עלול לקרוע את הרצועה — לבקש הוכחת החלפה",
+            "level": "widely_reported",
+            "scope": "בנזין",
+            "source": {
+              "title": "Autocar — Used car buying guide: Alfa Romeo 156",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-alfa-romeo-156"
+            }
+          },
+          {
+            "he": "חלודה ברצפה ובמסגרות המשנה (סאבפריים) — הבעיה הגדולה ביותר בדגם; לבדוק מתחת לרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autocar — Used car buying guide: Alfa Romeo 156",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-alfa-romeo-156"
+            }
+          },
+          {
+            "he": "חריקות מתלים מתותבים בלויים (זרועות אחוריות וזרוע רדיוס) ומקצות העצם העליונה — לבדוק רעשים בנסיעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autocar — Used car buying guide: Alfa Romeo 156",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-alfa-romeo-156"
+            }
+          },
+          {
+            "he": "שסתום EGR נוטה להיתקע בדיזל 1.9; לבדוק גם מצמד וגלגל תנופה כפול בלויים",
+            "level": "widely_reported",
+            "scope": "1.9 JTD",
+            "source": {
+              "title": "Autocar — Used car buying guide: Alfa Romeo 156",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-alfa-romeo-156"
+            }
+          }
         ]
       }
     },
@@ -136,6 +194,28 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Alfa Romeo 159 full service: franchise-dealer estimate £262–351 (1.8–3.2 engines, model years 2005–2011); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/159/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8–3.2 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 10.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo 159, gasoline: 127 vehicles, 10.37 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/885-159.html"
+            }
+          },
+          {
+            "name": "1.9 / 2.4 JTDM דיזל (ממוצע)",
+            "pt": "diesel",
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo 159, diesel: 455 vehicles, 7.38 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/885-159.html"
             }
           }
         ]
@@ -664,6 +744,64 @@
             "source": {
               "title": "Alfaworkshop UK (independent Alfa Romeo specialist, undated price list, viewed 08.12.2026) — MiTo 72,000-mile service incl. cam belt £370.35–£539.50 incl. VAT (1.4 petrol variants; TwinAir/1.3 diesel chain-driven); cam belt every 5 years (4 in harsh use); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
               "url": "https://www.alfaworkshop.co.uk/alfa_mito_giulietta_servicing.shtml"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 / 1.4 טורבו בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo MiTo, gasoline: 221 vehicles, 7.58 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/1116-MiTo.html"
+            }
+          },
+          {
+            "name": "1.3 / 1.6 JTDM דיזל (ממוצע)",
+            "pt": "diesel",
+            "cons": 5.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo MiTo, diesel: 75 vehicles, 5.35 l/100km (viewed 12.12.2026)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/1116-MiTo.html"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "הילוך ראשון עלול להיות קשה לשילוב, בעיקר כשהתיבה קרה — לבדוק בנסיעת מבחן מהתנעה קרה",
+            "level": "widely_reported",
+            "scope": "תיבה ידנית",
+            "source": {
+              "title": "Auto Express — Used Alfa Romeo MiTo review",
+              "url": "https://www.autoexpress.co.uk/alfa-romeo/mito/66059/used-alfa-romeo-mito-review"
+            }
+          },
+          {
+            "he": "רצועת תזמון: לפי היצרן כל כ-115 אלף ק״מ / 8 שנים ב-1.4 (6 שנים ב-1.3 JTDM), ובנסיעה עירונית מומלץ מוקדם יותר — לבקש הוכחת החלפה",
+            "level": "manufacturer",
+            "source": {
+              "title": "Auto Express — Used Alfa Romeo MiTo review",
+              "url": "https://www.autoexpress.co.uk/alfa-romeo/mito/66059/used-alfa-romeo-mito-review"
+            }
+          },
+          {
+            "he": "קריאת שירות (12/2012): מחבר צינור מגבר הבלמים עלול להיכשל ולבטל את סיוע הבלימה — לוודא שבוצעה",
+            "level": "recall",
+            "scope": "ייצור 06–09/2012",
+            "source": {
+              "title": "Auto Express — Used Alfa Romeo MiTo review",
+              "url": "https://www.autoexpress.co.uk/alfa-romeo/mito/66059/used-alfa-romeo-mito-review"
+            }
+          },
+          {
+            "he": "הצבע נוטה להישבב ולהישרט בקלות (בעיקר אדום בדגמים מוקדמים) — לבדוק את החזית ומכסה המנוע",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Express — Used Alfa Romeo MiTo review",
+              "url": "https://www.autoexpress.co.uk/alfa-romeo/mito/66059/used-alfa-romeo-mito-review"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "dodge",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "caliber": {
       "PM": {
@@ -48,6 +48,18 @@
               "url": "https://www.clickmechanic.com/price-estimates/dodge/caliber/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.8 / 2.0 / 2.4 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Dodge Caliber (US, all petrol engines), model years 2007–2011: 316 vehicles, 6.1M miles, fuel-weighted avg 24.5 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/dodge/caliber"
+            }
+          }
         ]
       }
     },
@@ -66,6 +78,28 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Dodge Nitro full service, model years 2007–2011 (2.8 CRD/3.7): franchise-dealer estimate £275–373; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/dodge/nitro/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.7 V6 בנזין",
+            "pt": "petrol",
+            "cons": 13.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Dodge Nitro (US, mostly 3.7 V6, some 4.0), model years 2007–2011: 93 vehicles, 1.6M miles, fuel-weighted avg 17.0 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/dodge/nitro"
+            }
+          },
+          {
+            "name": "2.8 CRD דיזל",
+            "pt": "diesel",
+            "cons": 10.8,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Dodge Nitro (2007–2010) 2.8 CRD: 26.1 mpg UK (78% of official NEDC)",
+              "url": "https://good-garage-guide.honestjohn.co.uk/realmpg/dodge/nitro-2007/28-crd"
             }
           }
         ]

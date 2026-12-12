@@ -1873,6 +1873,48 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "cons": 8.1,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Vauxhall Zafira (2005–2014) 1.6i: 34.8 mpg UK",
+              "url": "https://vans.honestjohn.co.uk/realmpg/vauxhall/zafira-2005"
+            }
+          },
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "cons": 8.7,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Vauxhall Zafira (2005–2014) 1.8i: 32.3 mpg UK",
+              "url": "https://vans.honestjohn.co.uk/realmpg/vauxhall/zafira-2005"
+            }
+          },
+          {
+            "name": "1.7 CDTI דיזל",
+            "pt": "diesel",
+            "cons": 6.3,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Vauxhall Zafira (2005–2014) 1.7 CDTi ecoFLEX 110: 45.0 mpg UK",
+              "url": "https://vans.honestjohn.co.uk/realmpg/vauxhall/zafira-2005"
+            }
+          },
+          {
+            "name": "1.9 CDTI דיזל",
+            "pt": "diesel",
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Vauxhall Zafira (2005–2014) 1.9 CDTi 120: 40.9 mpg UK",
+              "url": "https://vans.honestjohn.co.uk/realmpg/vauxhall/zafira-2005"
+            }
+          }
         ]
       },
       "A": {

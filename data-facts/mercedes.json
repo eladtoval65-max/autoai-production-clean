@@ -1842,6 +1842,28 @@
               "url": "https://clickmechanic.com/price-estimates/mercedes-benz/m-class/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "ML350 בנזין",
+            "pt": "petrol",
+            "cons": 12.3,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Mercedes-Benz ML350, model years 2006–2011 (W164): 122 vehicles, 2.5M miles, fuel-weighted avg 19.1 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/mercedes-benz/ml350"
+            }
+          },
+          {
+            "name": "ML320 CDI דיזל",
+            "pt": "diesel",
+            "cons": 10.7,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Mercedes-Benz ML320 (CDI/BlueTEC diesel), model years 2007–2009: 63 vehicles, 1.1M miles, fuel-weighted avg 22.0 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/mercedes-benz/ml320"
+            }
+          }
         ]
       },
       "W163 (ML)": {
@@ -1858,6 +1880,18 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz M-Class full service, model years 1999–2003 (W163) (2.7 CDI–5.0): franchise-dealer estimate £334–567; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/m-class/full-service?p=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "ML320 בנזין",
+            "pt": "petrol",
+            "cons": 14,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Mercedes-Benz ML320, model years 1998–2003 (W163): 80 vehicles, 0.85M miles, fuel-weighted avg 16.9 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/mercedes-benz/ml320"
             }
           }
         ]

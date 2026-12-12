@@ -605,6 +605,18 @@
               "url": "https://www.clickmechanic.com/price-estimates/jeep/grand-cherokee/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "3.7 / 4.7 / 5.7 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 14.5,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Jeep Grand Cherokee (WK, US petrol 3.7/4.7/5.7), model years 2005–2010: 756 vehicles, 15.7M miles, fuel-weighted avg 16.2 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/jeep/grand_cherokee"
+            }
+          }
         ]
       },
       "WJ": {
@@ -621,6 +633,44 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Jeep Grand Cherokee full service, model years 2003 4.7 V8 (WJ; only priced row) (4.7): franchise-dealer estimate £220–249; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/jeep/grand-cherokee/full-service?model=4-7-2003"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "4.0 / 4.7 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 15.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Jeep Grand Cherokee (WJ, US petrol 4.0/4.7), model years 1999–2004: 849 vehicles, 11.4M miles, fuel-weighted avg 14.9 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/jeep/grand_cherokee"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תיבה אוטומטית עלולה לכשול אחרי כ-6 שנים / 100 אלף ק״מ — לבדוק העברות חלקות ושמן תיבה",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Jeep Grand Cherokee 4x4 1999–2005 reliability",
+              "url": "https://www.whatcar.com/jeep/grand-cherokee/4x4/used-review/n414/advice"
+            }
+          },
+          {
+            "he": "מיזוג האוויר ומיסבי הגלגלים הקדמיים הם נקודות תורפה — לבדוק קירור וזמזום מהגלגלים",
+            "level": "widely_reported",
+            "source": {
+              "title": "What Car? — Used Jeep Grand Cherokee 4x4 1999–2005 reliability",
+              "url": "https://www.whatcar.com/jeep/grand-cherokee/4x4/used-review/n414/advice"
+            }
+          },
+          {
+            "he": "ארבע קריאות שירות: מד דלק תקול (ייצור מ-02/1999), בלמים קדמיים (חלק מייצור 1999), סכנת שריפה מפסולת במערכת הפליטה (2001–2002) וכרית אוויר צדדית (2002) — לוודא ביצוע",
+            "level": "recall",
+            "source": {
+              "title": "What Car? — Used Jeep Grand Cherokee 4x4 1999–2005 reliability",
+              "url": "https://www.whatcar.com/jeep/grand-cherokee/4x4/used-review/n414/advice"
             }
           }
         ]

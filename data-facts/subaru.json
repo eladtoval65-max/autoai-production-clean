@@ -1313,6 +1313,18 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.5 בנזין",
+            "pt": "petrol",
+            "cons": 10.7,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Subaru Outback (US, mostly 2.5, some 3.0 H6), model years 2000–2004: 793 vehicles, 15.2M miles, fuel-weighted avg 21.9 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/subaru/outback"
+            }
+          }
         ]
       }
     },

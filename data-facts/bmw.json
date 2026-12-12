@@ -3155,6 +3155,29 @@
               "url": "https://clickmechanic.com/price-estimates/bmw/z4/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.5 / 3.0 בנזין",
+            "pt": "petrol",
+            "cons": 10.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — BMW Z4 (US: 2.5i/3.0i/3.0si), model years 2003–2008: 301 vehicles, 3.8M miles, fuel-weighted avg 22.1 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/bmw/z4"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "גג הבד יקר מאוד להחלפה — לבדוק כתמי עובש, קרעים ונזק מלשלשת ציפורים",
+            "level": "widely_reported",
+            "scope": "רודסטר",
+            "source": {
+              "title": "What Car? — Used BMW Z4 2003–2009 reliability",
+              "url": "https://whatcar.com/bmw/z4/sports/used-review/n272/advice"
+            }
+          }
         ]
       }
     },

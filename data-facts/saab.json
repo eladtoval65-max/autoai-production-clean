@@ -78,6 +78,55 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/saab/9-5/full-service?p=1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.3t / 3.0 V6 בנזין (ממוצע)",
+            "pt": "petrol",
+            "cons": 10.3,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Saab 9-5 (US petrol: 2.3t, 3.0t V6), model years 1999–2009: 337 vehicles, 6.2M miles, fuel-weighted avg 22.8 mpg US (viewed 12.12.2026)",
+              "url": "https://www.fuelly.com/car/saab/9-5"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "הצטברות בוצה (סלאדג') בשמן במנועי 2.0t/2.3t, בעיקר בדגמים מוקדמים עד 2003 — לוודא שהותקנה ערכת העדכון או שיש היסטוריית שמן סינתטי",
+            "level": "widely_reported",
+            "scope": "2.0t / 2.3t, עד 2003",
+            "source": {
+              "title": "PistonHeads — Saab 9-5 Shed buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/saab-9-5--shed-buying-guide/41088"
+            }
+          },
+          {
+            "he": "יחידת ההצתה (DI cassette) נוטה לכשל וגורמת לתקלות הצתה (מיספייר), לרוב אחרי 65–100 אלף ק״מ",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads — Saab 9-5 Shed buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/saab-9-5--shed-buying-guide/41088"
+            }
+          },
+          {
+            "he": "תיבה אוטומטית: גוף השסתומים עלול להיפגע משבבי מתכת — העברות לא חלקות ונזילת שמן; מומלץ להחליף שמן תיבה כל 25–30 אלף ק״מ",
+            "level": "widely_reported",
+            "scope": "אוטומטית",
+            "source": {
+              "title": "PistonHeads — Saab 9-5 Shed buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/saab-9-5--shed-buying-guide/41088"
+            }
+          },
+          {
+            "he": "במנוע 3.0 V6 נטייה לכשל באטם ראש המנוע — לבדוק איבוד נוזל קירור ועשן לבן",
+            "level": "widely_reported",
+            "scope": "3.0 V6",
+            "source": {
+              "title": "PistonHeads — Saab 9-5 Shed buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/saab-9-5--shed-buying-guide/41088"
+            }
+          }
         ]
       }
     }

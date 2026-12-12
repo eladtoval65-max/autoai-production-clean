@@ -2691,6 +2691,45 @@
               "url": "https://www.clickmechanic.com/price-estimates/toyota/land-cruiser-amazon/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "4.7 V8 בנזין",
+            "pt": "petrol",
+            "cons": 17.2,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Toyota Land Cruiser (US, 4.7 V8), model years 1998–2007: 457 vehicles, 7.9M miles, fuel-weighted avg 13.6 mpg US (viewed 12.12.2026)",
+              "url": "https://fuelly.com/car/toyota/land_cruiser"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "חלודה בשלדה מתחילה להופיע, בעיקר בדגמים שלפני מתיחת הפנים — לבדוק את השלדה מלמטה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autocar — Used car buying guide: Toyota Land Cruiser (J100)",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-toyota-land-cruiser-J100"
+            }
+          },
+          {
+            "he": "מתלי הגובה האוטומטיים (AHC) מראים סימני גיל — לבדוק נזילות ושהרכב מתרומם ויורד כראוי",
+            "level": "widely_reported",
+            "scope": "גרסאות עם AHC",
+            "source": {
+              "title": "Autocar — Used car buying guide: Toyota Land Cruiser (J100)",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-toyota-land-cruiser-J100"
+            }
+          },
+          {
+            "he": "תקלות חשמל נפוצות ברכבים מזדקנים — לבדוק את כל המערכות החשמליות בבדיקה",
+            "level": "widely_reported",
+            "source": {
+              "title": "Autocar — Used car buying guide: Toyota Land Cruiser (J100)",
+              "url": "https://www.autocar.co.uk/car-news/used-cars/used-car-buying-guide-toyota-land-cruiser-J100"
+            }
+          }
         ]
       }
     },
