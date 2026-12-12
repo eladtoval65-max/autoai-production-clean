@@ -611,6 +611,20 @@
               "title": "Auto Express (06.12.2021) — Used Peugeot 208 Mk1 (2012–2019): brake fluid changed every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/peugeot/208/99371/used-peugeot-208-mk1-2012-2019-prices-economy-emissions"
             }
+          },
+          {
+            "he": "טיפול 40,000 ק״מ הכולל מצתי אירידיום (3) ונוזל בלמים — ₪937 (בטיפול 120 אלף גם נוזל קירור: ₪1,047) (מחירי 2022, כולל מע״מ)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "costIls": [
+              937,
+              1047
+            ],
+            "scope": "1.2 אוטומטית, 2012–2016",
+            "source": {
+              "title": "queenoftheroad.co.il with Autority price data (15.03.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Peugeot 208 2012–2016 1.2 automatic service guide: 40/80/160k services incl. 3 iridium plugs + brake fluid ₪937; 120k incl. coolant ₪1,047; others ₪500–560",
+              "url": "https://www.queenoftheroad.co.il/?p=77673"
+            }
           }
         ]
       }

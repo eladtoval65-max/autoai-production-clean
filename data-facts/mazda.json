@@ -1568,6 +1568,20 @@
               "title": "Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: fresh coolant every 10 years at £160 or so; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://autoexpress.co.uk/mazda/2/354290/used-mazda-2-review/used-mazda-2-mk2-review"
             }
+          },
+          {
+            "he": "טיפול 120,000 ק״מ הכולל מצתי אירידיום (4) ונוזל בלמים — כ-₪1,268 (מחירי 2022, כולל מע״מ)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1268,
+              1268
+            ],
+            "scope": "1.5 אוטומטית, 2008–2014",
+            "source": {
+              "title": "queenoftheroad.co.il with Autority price data (29.01.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Mazda 2 2008–2014 1.5 automatic service guide: yearly/15,000 km; 120,000 km service incl. 4 iridium plugs + brake fluid ₪1,268 (regular ₪385–605)",
+              "url": "https://www.queenoftheroad.co.il/%d7%9e%d7%90%d7%96%d7%93%d7%94-2-%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c%d7%95%d7%99%d7%95%d7%aa-%d7%95%d7%9b%d7%9c/"
+            }
           }
         ]
       },

@@ -831,6 +831,20 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "טיפול 60,000 ק״מ הכולל מצתים מקוריים (4) ונוזל בלמים — כ-₪807 (מחירי 2022, כולל מע״מ)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              807,
+              807
+            ],
+            "scope": "1.25 / 1.6, 2012–2016",
+            "source": {
+              "title": "queenoftheroad.co.il with Autority price data (05.01.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Ford Fiesta 2012–2016 1.25/1.6 service guide: yearly/15,000 km; 60,000 and 180,000 km services incl. 4 original plugs + brake fluid ₪807 (regular ₪390–610)",
+              "url": "https://www.queenoftheroad.co.il/%d7%a4%d7%95%d7%a8%d7%93-%d7%a4%d7%99%d7%90%d7%a1%d7%98%d7%94-%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c%d7%95%d7%99/"
+            }
           }
         ]
       },

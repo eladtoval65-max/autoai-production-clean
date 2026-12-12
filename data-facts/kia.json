@@ -510,6 +510,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the Kia importer) — 'Kia Picanto' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪178 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/"
             }
+          },
+          {
+            "he": "טיפול 60,000 ק״מ (מצתים, נוזל בלמים) — ₪785 במנוע 1.0 / ₪870 במנוע 1.2 (מחירי 2021, כולל מע״מ)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              785,
+              870
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il (31.05.2021, 2021 prices incl. VAT; the page does not name the price source — not stated as importer prices) — Kia Picanto 2011–2016 1.0/1.2 service guide: spark plugs every 60,000 km; 60k/120k service ₪785 (1.0) / ₪870 (1.2); regular services ₪380–600",
+              "url": "https://www.queenoftheroad.co.il/%d7%a7%d7%99%d7%94-%d7%a4%d7%99%d7%a7%d7%a0%d7%98%d7%95-%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
           }
         ]
       },
