@@ -1803,6 +1803,20 @@
               "title": "auto.co.il (26.08.2026) — used Kia Sorento 2022 (petrol): minor service ≈ ₪900, every year / 15,000 km",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/kia-sorento-2022-used/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה האוטומטית — בערך כל 60 אלף ק\"מ: כ-₪615 במוסך עצמאי עד כ-₪1,170 אצל סוכן (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              615,
+              1168
+            ],
+            "scope": "תיבה אוטומטית 8 הילוכים (בנזין/דיזל)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (viewed 12.12.2026, '2026 guide prices', page undated) — Kia Sorento MQ4 (2020–): automatic gearbox oil change at about 6,000 mil (60,000 km), SEK 2,800–3,800 dealer / 2,000–2,800 independent; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, page copy 22.09.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-kia-sorento"
+            }
           }
         ]
       },

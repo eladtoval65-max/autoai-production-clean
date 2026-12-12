@@ -1693,6 +1693,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Camry ₪599 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 2–3 שנים: כ-₪185–305 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              184,
+              307
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — Toyota Camry (8th gen 2019–, 2.5 hybrid in Sweden): brake fluid every 2–3 years (time-based, DOT 3), SEK 600–1,000; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, page copy 22.09.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/camry/"
+            }
+          },
+          {
+            "he": "החלפת נוזל הקירור של המערכת ההיברידית — בערך כל 10 שנים: כ-₪370–615 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              369,
+              615
+            ],
+            "scope": "2.5 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — Toyota Camry hybrid: hybrid-circuit coolant check/change about every 10 years, SEK 1,200–2,000; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, page copy 22.09.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/camry/"
+            }
           }
         ]
       },
