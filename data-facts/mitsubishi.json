@@ -193,17 +193,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי בסוכנות (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; פעם בשנה או 15,000 ק״מ. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              616,
-              616
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: service every year or 15,000 km, standard service $350 at a Mitsubishi dealer (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Mitsubishi Outlander' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval yearly/15,000 km per Mitsubishi schedule for the 2006–2012 Outlander (Trade Me review, previously cited)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8/"
             }
           },
           {
@@ -292,17 +293,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168–1,254. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1168,
-              1254
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Mitsubishi Outlander Full Service from £271.95–£291.95 (1401–2000cc / 2001–3000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/mitsubishi/outlander"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Mitsubishi Outlander' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval yearly/15,000 km per Mitsubishi schedule for the 2006–2012 Outlander (Trade Me review, previously cited)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8/"
             }
           }
         ]
@@ -893,16 +895,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול במוסך (מחיר סוכנות בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪686 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
             "intervalKm": 10000,
             "costIls": [
-              686,
-              686
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Lancer 2002–2009 used review: service every six months or 10,000 km, one dealer quoted NZ$390; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Mitsubishi Lancer' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval every 10,000 km / 6 months per the Trade Me Lancer 2002–2009 review (previously cited)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9C%D7%A0%D7%A1%D7%A8/"
             }
           },
           {
@@ -1491,6 +1494,59 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Mitsubishi Grandis ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים (כל 100 אלף ק״מ או 6 שנים): כ-₪864–1,322 במוסך עצמאי (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 6,
+            "costIls": [
+              864,
+              1322
+            ],
+            "scope": "2.4 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Mitsubishi Grandis 2.4 timing belt + water pump + coolant, independent garage ≈ £208–318 (franchise £333–464); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026); interval 100,000 km / 6 yrs per auto.co.il Grandis guide (14.07.2016)",
+              "url": "https://www.clickmechanic.com/price-estimates/mitsubishi/grandis/timing-belt-and-water-pump-replacement"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "בולמי זעזועים: ברכבים עם קילומטראז׳ גבוה נוטים להתבלות, והחלפתם יקרה — לבדוק נקישות וקפיציות בנסיעת מבחן.",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto.co.il (14.07.2016) — used Mitsubishi Grandis (Israel 2005–2011) buying guide",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/127366/"
+            }
+          },
+          {
+            "he": "אין קורת רוחב מאחורי הפגוש האחורי — גם פגיעה קלה עלולה לפגוע בפח או בשלדה. לבדוק סימני תיקון מאחור.",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto.co.il (14.07.2016) — used Mitsubishi Grandis (Israel 2005–2011) buying guide",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/127366/"
+            }
+          },
+          {
+            "he": "תריסי פתחי המיזוג האחוריים ותפס תא הכפפות בצד הנהג נוטים להישבר.",
+            "level": "widely_reported",
+            "source": {
+              "title": "auto.co.il (14.07.2016) — used Mitsubishi Grandis (Israel 2005–2011) buying guide",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/127366/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "cons": 10.66,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Mitsubishi Grandis (2004–2010) 2.4: 26.5 mpg real-world average (88% of official 30.1 mpg) ⇒ 10.66 L/100 km",
+              "url": "https://honestjohn.co.uk/realmpg/mitsubishi/grandis-2004/24"
             }
           }
         ]

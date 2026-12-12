@@ -156,16 +156,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪810–₪1,490 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              806,
-              1492
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              449,
+              449
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), group \"108, 208, 2008\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Peugeot 108' page (viewed 12.12.2026): ₪449 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%96-%D7%95108"
             }
           },
           {
@@ -243,17 +244,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪537–653 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 32000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              537,
-              653
+              499,
+              499
             ],
             "scope": "1.4 / 1.6",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Peugeot 206 full service, 1.4/1.6 model years 2000–2009: independent garage £125–152 (franchise £215–252); interval 20,000 miles per Honest John 206 1998–2006 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/peugeot/206/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Peugeot 206' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%96-%D7%95206"
             }
           }
         ]

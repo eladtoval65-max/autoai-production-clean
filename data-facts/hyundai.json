@@ -360,17 +360,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪576–730 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              576,
-              730
+              650,
+              650
             ],
-            "scope": "2.0 / 2.7 V6",
+            "scope": "2.0 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Hyundai Tucson full service, 2.0/2.7 model years 2004–2010: independent garage £134–170 (franchise £217–260); interval 10,000 miles taken from Honest John review of the twin Kia Sportage 2004–2010 (Tucson page gives none); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/hyundai/tucson/full-service"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Hyundai Tucson' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval: the page sets cabin filter/brake fluid every 2 yrs/30,000 km, routine service taken as yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/"
             }
           }
         ]
@@ -2011,17 +2012,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪563–670 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי לפי מחירון היבואן (כלמוביל, 2013): ₪666–1,146 לפני מע״מ — כ-₪779–1,341 כולל מע״מ 17%; כל 20,000 ק״מ או שנה. מחירי 2013.",
             "kind": "service",
             "intervalKm": 20000,
+            "intervalYears": 1,
             "costIls": [
-              563,
-              670
+              779,
+              1341
             ],
-            "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Hyundai i30 full service, 1.6 model years 2007–2012: independent garage £131–156 (franchise £213–243); interval 12,500–20,000 miles per Honest John i30 2007–2012 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/hyundai/i30/full-service"
+              "title": "Walla Cars (28.02.2013, 2013 prices) — used Hyundai i30 1st gen: importer (Kalmobil) service prices excl. VAT 20k ₪666, 40k ₪1,146, 60k ₪789, 80k ₪1,146, 100k ₪919; service every 20,000 km or yearly; 17% VAT (2013 rate) added by us",
+              "url": "https://cars.walla.co.il/item/2620609"
             }
           }
         ]

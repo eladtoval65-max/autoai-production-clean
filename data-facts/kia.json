@@ -332,17 +332,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪558–790 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר (בטורבו-דיזל ₪599). טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              558,
-              790
+              499,
+              599
             ],
             "scope": "2.0 / 2.7 V6",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Sportage full service, 2.0/2.7 model years 2004–2010: independent garage £130–184 (franchise £207–275); interval every 10,000 miles per Honest John Sportage 2004–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/sportage/full-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Kia Sportage' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; incl. VAT; petrol; turbo-diesel ₪100 more; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96"
             }
           }
         ]
@@ -577,17 +578,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪520–593 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              520,
-              593
+              650,
+              650
             ],
             "scope": "1.0 / 1.1",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Picanto full service, 1.0/1.1 model years 2004–2011: independent garage £121–138 (franchise £196–230); interval every 10,000 miles per Honest John Picanto 2004–2011 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/picanto/full-service"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Kia Picanto' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; ₪600 applies only to 2021+ models; interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/"
             }
           },
           {
@@ -1087,17 +1089,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪546–666 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              546,
-              666
+              499,
+              499
             ],
             "scope": "1.4 / 1.6",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Rio full service, 1.4/1.6 model years 2005–2011: independent garage £127–155 (franchise £206–240); interval 10,000–12,500 miles per Honest John Rio 2005–2011 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/kia/rio/full-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Kia Rio' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; incl. VAT; synthetic oil + original Kia oil filter + air filter; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A8%D7%99%D7%95"
             }
           }
         ]
@@ -1463,17 +1466,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪541–662 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              541,
-              662
+              650,
+              650
             ],
             "scope": "1.4 / 1.6",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia cee'd full service, 1.4/1.6 model years 2007–2012: independent garage £126–154 (franchise £205–239); interval 10,000–12,500 miles per Honest John Kia Cee'd 2007–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/kia/ceed/full-service"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Kia Ceed' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; ₪600 applies only to 2021+ models; interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%99%D7%93/"
             }
           }
         ]
@@ -1893,17 +1897,18 @@
       "BL": {
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪610–902 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪650 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              610,
-              902
+              650,
+              650
             ],
-            "scope": "2.5 CRDi / 3.3 / 3.5 V6",
+            "scope": "3.3 / 3.5 V6 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Sorento full service, 2.5/3.3/3.5 model years 2002–2009: independent garage £142–210 (franchise £224–316); interval 10,000 miles per Honest John Sorento 2003–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/kia/sorento/full-service"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Kia category page listing 'Kia Sorento' periodic service ₪650 incl. labour and VAT (viewed 12.12.2026; no model years; petrol cars only); interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/category/kia/"
             }
           }
         ],

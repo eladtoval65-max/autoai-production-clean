@@ -94,6 +94,20 @@
               "title": "Bizportal (23.05.2026) — routine service for Nissan Qashqai ₪740 (2023) → ₪900 (2025), from an industry price-comparison site (garages, generation not stated; 2025 price used); interval 20,000 km / 1 yr for the 1.2 DIG-T per Nissan schedule (completecar.ie Qashqai Mk2 2014–2021 guide)",
               "url": "https://www.bizportal.co.il/car/news/article/20032482"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ, בשמן מקורי בלבד (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.2 DIG-T CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km with original NS-2/NS-3 fluid (generic Nissan CVT, not model-specific; Nissan’s own schedule may only require inspection)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
+            }
           }
         ]
       },
@@ -729,18 +743,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪511–610 לטיפול. בגלל שרשרת התזמון כדאי להחליף שמן לפחות פעם בשנה. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              511,
-              610
+              499,
+              499
             ],
             "scope": "1.2 / 1.4",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Nissan Micra full service, 1.2/1.4 model years 2003–2010: independent garage £119–142 (franchise £203–236); interval 12,500 miles and oil at least every 12 months per Honest John Micra 2003–2010 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/nissan/micra/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Nissan Micra' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; incl. VAT; synthetic oil + original Nissan oil filter + air filter; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%9E%D7%99%D7%A7%D7%A8%D7%94"
             }
           },
           {
@@ -857,6 +871,20 @@
             "source": {
               "title": "CarExpert Australia (23.03.2020; no newer per-visit list found for this generation) — 2020 Nissan X-Trail (T32) capped-price servicing AUD 226–520 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2020-nissan-x-trail-pricing-and-specs"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ, בשמן מקורי בלבד (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.6 dCi CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km with original NS-2/NS-3 fluid (generic Nissan CVT, not model-specific; Nissan’s own schedule may only require inspection)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
             }
           }
         ]
@@ -1542,6 +1570,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Sentra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A1%D7%A0%D7%98%D7%A8%D7%94"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ, בשמן מקורי בלבד (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.8 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km with original NS-2/NS-3 fluid (generic Nissan CVT, not model-specific; Nissan’s own schedule may only require inspection)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
             }
           }
         ]

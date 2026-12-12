@@ -669,17 +669,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪533–687 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              533,
-              687
+              499,
+              499
             ],
             "scope": "1.3 / 1.33",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Yaris full service, 1.3/1.33 model years 2007–2011: independent garage £124–160 (franchise £217–273); interval every 10,000 miles per Honest John Yaris 2006–2011 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/table/toyota/yaris/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Yaris' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; cars under importer warranty not accepted; usually every 15,000 km or a year per the page",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%99%D7%90%D7%A8%D7%99%D7%A1"
             }
           }
         ]
@@ -745,18 +746,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪511–618 לטיפול. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              511,
-              618
+              499,
+              499
             ],
             "scope": "1.0 / 1.3",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Yaris full service, 1.0/1.3 model years 1999–2005: independent garage £119–144 (franchise £210–244); interval annually / 10,000 miles per Toyota UK Magazine (14.02.2022) first-generation Yaris service intervals; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/toyota/yaris/full-service?p=2"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Yaris' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; cars under importer warranty not accepted; usually every 15,000 km or a year per the page",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%99%D7%90%D7%A8%D7%99%D7%A1"
             }
           }
         ]
@@ -1323,17 +1324,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪634 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              634,
-              634
+              599,
+              599
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, stored copy 30.11.2026) — Toyota RAV4 2000–2005 used review: Toyota recommends servicing every 12 months or 15,000 km, services cost around $360 each (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/toyota-rav4-2000-2005-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota RAV4' page (viewed 12.12.2026): ₪599 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; cars under importer warranty not accepted; usually every 15,000 km or a year per the page",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94rav4"
             }
           }
         ]
@@ -3185,17 +3186,17 @@
       "T250": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              493,
-              493
+              499,
+              499
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Toyota Avensis 2003–2009 used review: Toyota recommends servicing every year or 15,000 km; a dealer quoted $280 for this service (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/toyota-avensis-2003-2009-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Avensis' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; cars under importer warranty not accepted; usually every 15,000 km or a year per the page",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%90%D7%95%D7%95%D7%A0%D7%A1%D7%99%D7%A1"
             }
           }
         ],

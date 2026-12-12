@@ -393,17 +393,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪563–722 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              563,
-              722
+              500,
+              500
             ],
             "scope": "1.6 / 2.0",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mazda3 full service, 1.6/2.0 model years 2004–2009: independent garage £131–168 (franchise £229–277); interval every 12,500 miles per Honest John Mazda 3 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/mazda/mazda3/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 3' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; price for model years 2004–2013 (2014+ ₪100 more); interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%943"
             }
           }
         ]
@@ -1074,17 +1075,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168–1,254. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1168,
-              1254
+              500,
+              500
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Mazda 6 Full Service from £271.95–£291.95 (1401–2000cc / 2001–3000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/mazda/6"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 6' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; price for model years 2003–2012 (2013+ ₪100 more); interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%946"
             }
           }
         ]
@@ -1173,17 +1174,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪352 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 10000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              352,
-              352
+              500,
+              500
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mazda6 2002–2008 used review: Mazda recommends servicing every 12 months or 10,000 km; a local Mazda dealer says the service starts from $200 (NZD); engine uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mazda6-2002-2008-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 6' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; price for model years 2003–2012 (2013+ ₪100 more); matches Walla Cars (29.09.2009) used Mazda6 2002–2008 small service ≈ ₪500 every 15,000 km or yearly",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%946"
             }
           }
         ]
@@ -1642,16 +1643,16 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪493 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 10000,
             "costIls": [
-              493,
-              493
+              500,
+              500
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, stored copy 25.11.2026) — Mazda Demio (Mazda2) 2002–2007 used review: service required every six months or at 10,000 km, $280 at a Mazda dealer (NZD); cam chain, conventional automatic; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mazda-demio-2002-2007-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 2' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval kept at 10,000 km / 1 yr per Mazda schedule for the 2002–2007 Demio (Trade Me review, previously cited)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%942"
             }
           }
         ]
@@ -1831,18 +1832,18 @@
       "CR": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪651 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 10000,
             "intervalYears": 1,
             "costIls": [
-              651,
-              651
+              500,
+              500
             ],
             "scope": "2.0",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mazda Premacy (Mazda5) 2004–2010 used review: Mazda suggests servicing every 12 months or 10,000 km; a local Mazda dealer says the service should cost from $370 (NZD); 2.0 engine uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mazda-premacy-2004-2010-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 5' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval kept at 10,000 km per Trade Me Mazda5 review (previously cited)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%945"
             }
           }
         ],

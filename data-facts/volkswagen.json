@@ -506,17 +506,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1060,
-              1168
+              649,
+              649
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Volkswagen Golf Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/volkswagen/golf"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Golf' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%92%D7%95%D7%9C%D7%A3"
             }
           },
           {
@@ -639,17 +639,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1060,
-              1168
+              649,
+              649
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Volkswagen Golf Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/volkswagen/golf"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Golf' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%92%D7%95%D7%9C%D7%A3"
             }
           }
         ]
@@ -919,18 +919,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; כל 12 חודשים או 15,000 ק״מ. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              616,
-              616
+              499,
+              499
             ],
             "scope": "1.4",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Volkswagen Polo 2002–2009 used review: VW recommends servicing the 1.4 every 12 months or 15,000 km, services cost $350 each (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Polo' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%95%D7%9C%D7%95"
             }
           },
           {
@@ -1779,18 +1779,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪567–765 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — שמן מנוע, מסנן שמן ומסנן אוויר (בדיזל ₪749). טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              567,
-              765
+              649,
+              749
             ],
             "scope": "1.4 / 1.6 / 1.8 / 2.0",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Volkswagen Passat full service, 1.4–2.0 model years 2007–2010: independent garage £132–178 (franchise £254–309); interval 12 months or 15,000 km per Trade Me Motors Passat 2005–2010 used review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/volkswagen/passat/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Passat' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; petrol; diesel ₪100 more; Passat up to model year 2021; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%90%D7%A1%D7%90%D7%98"
             }
           }
         ]

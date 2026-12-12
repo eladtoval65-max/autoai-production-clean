@@ -445,17 +445,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪700 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1168,
-              1168
+              700,
+              700
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Skoda Octavia Full Service from £271.95 (1401–2000cc engine band); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/skoda/octavia"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Skoda category page listing 'Skoda Octavia' periodic service ₪700 incl. labour and VAT (₪600 only for 2021+ models; viewed 12.12.2026; no model years); interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/category/%D7%A1%D7%A7%D7%95%D7%93%D7%94/"
             }
           },
           {
@@ -1293,17 +1293,17 @@
       "5J": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירון סוכנויות סקודה בבריטניה 2013, מומר לשקלים, לייחוס בלבד): קטן כ-₪558 / גדול כ-₪1,074, לסירוגין; כל 16,000 ק״מ או שנה",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪700 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              558,
-              1074
+              700,
+              700
             ],
             "source": {
-              "title": "Auto Express (20.11.2013, 2013 prices — no newer itemised price found) — Skoda Fabia Mk2 (2007–2014) used buyer's guide: service every 10,000 miles or 12 months, minor £130 / major £250 (Skoda fixed-price scheme); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Skoda category page listing 'Skoda Fabia' periodic service ₪700 incl. labour and VAT (₪600 only for 2021+ models; viewed 12.12.2026; no model years); interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/category/%D7%A1%D7%A7%D7%95%D7%93%D7%94/"
             }
           },
           {
@@ -1460,17 +1460,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪537–696 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במוסך מורשה ברעננה (לא מוסך היבואן של המותג): ₪700 כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום.",
             "kind": "service",
-            "intervalKm": 16000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              537,
-              696
+              700,
+              700
             ],
-            "scope": "1.2 / 1.4 / 2.0",
+            "scope": "1.2 / 1.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Skoda Fabia full service, 1.2/1.4/2.0 model years 1999–2002: independent garage £125–162 (franchise £214–260); interval 10,000 miles per Honest John Fabia 2000–2007 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/skoda/fabia/full-service?p=2"
+              "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Skoda category page listing 'Skoda Fabia' periodic service ₪700 incl. labour and VAT (₪600 only for 2021+ models; viewed 12.12.2026; no model years); interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/category/%D7%A1%D7%A7%D7%95%D7%93%D7%94/"
             }
           }
         ]
@@ -1828,17 +1829,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,168–1,254. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1168,
-              1254
+              649,
+              649
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Skoda Superb Full Service from £271.95–£291.95 (1401–2000cc / 2001–3000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/skoda/superb"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Skoda Superb' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%95%D7%93%D7%94%D7%A1%D7%95%D7%A4%D7%A8%D7%91"
             }
           }
         ]
