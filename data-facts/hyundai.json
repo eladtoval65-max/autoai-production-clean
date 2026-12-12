@@ -2648,6 +2648,19 @@
               "url": "https://www.whatcar.com/hyundai/santa-fe/4x4/used-review/n394/reliability"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.7 V6 בנזין",
+            "pt": "petrol",
+            "hp": 189,
+            "cons": 12.7,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2008 Hyundai Santa Fe, all engines (2.7 and 3.3 V6, US spec): 18.58 mpg US average, 93 vehicles, 8,763 fuel-ups (converted)",
+              "url": "https://fuelly.com/car/hyundai/santa_fe/2008"
+            }
+          }
         ]
       }
     },

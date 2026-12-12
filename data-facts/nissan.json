@@ -1741,6 +1741,19 @@
               "url": "https://www.autotrader.ca/editorial/expert-reviews/nissan/sentra/used-vehicle-review-nissan-sentra-2007-2012/"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 140,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2008 Nissan Sentra (mostly 2.0 L4, US spec): 26.87 mpg US average, 86 vehicles, 6,611 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/nissan/sentra/2008"
+            }
+          }
         ]
       }
     },
@@ -2163,6 +2176,19 @@
             "source": {
               "title": "Honest John — Nissan Primera (2002–2006) review",
               "url": "https://honestjohn.co.uk/nissan/primera"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 116,
+            "cons": 8,
+            "unit": "L",
+            "source": {
+              "title": "Honest John Real MPG — Nissan Primera (2002–2006) 1.8 16V: 35.5 mpg UK average (converted)",
+              "url": "https://honestjohn.co.uk/realmpg/nissan/primera-2002"
             }
           }
         ]

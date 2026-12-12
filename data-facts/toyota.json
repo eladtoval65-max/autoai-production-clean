@@ -1970,6 +1970,19 @@
               "url": "https://www.samarins.com/reviews/camry.html"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "hp": 152,
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2004 Toyota Camry, all engines (mostly 2.4 L4, US spec): 24.46 mpg US average, 287 vehicles, 22,016 fuel-ups (converted)",
+              "url": "https://fuelly.com/car/toyota/camry/2004?page=15"
+            }
+          }
         ]
       }
     },
@@ -3961,6 +3974,35 @@
             "source": {
               "title": "Spritmonitor — Toyota Celica, petrol, manual, 100–110 kW, built 1998–2002 (96 cars, 7.86 l/100km)",
               "url": "https://www.spritmonitor.de/en/overview/49-Toyota/434-Celica.html?fueltype=2&vehicletype=1&constyear_s=1998&constyear_e=2002&power_s=100&power_e=110&gearing=1"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מנועי 1.8 (140 כ״ס) מהשנים הראשונות נוטים לשרוף הרבה שמן; גם דליפות שמן נפוצות — לבדוק מפלס שמן, עשן כחול וסימני דליפה",
+            "level": "widely_reported",
+            "scope": "1.8, שנים ראשונות",
+            "source": {
+              "title": "Auto Express — Used Toyota Celica Mk7 (1999–2006) buyer's guide",
+              "url": "https://www.autoexpress.co.uk/toyota/367125/used-toyota-celica-mk7-1999-2006-buyers-guide-great-modern-classic"
+            }
+          },
+          {
+            "he": "קריאת שירות: משאבת בלמים ראשית פגומה עלולה לדלוף נוזל בלמים — לוודא שבוצע תיקון",
+            "level": "recall",
+            "scope": "יוצרו 9/1999–9/2000",
+            "source": {
+              "title": "Auto Express — Used Toyota Celica Mk7 buyer's guide (April 2005 brake master cylinder recall)",
+              "url": "https://www.autoexpress.co.uk/toyota/367125/used-toyota-celica-mk7-1999-2006-buyers-guide-great-modern-classic"
+            }
+          },
+          {
+            "he": "קריאת שירות: שסתום במיכל הדלק עלול לגרום לדליפת דלק — לוודא שבוצע תיקון",
+            "level": "recall",
+            "scope": "יוצרו 3–11/2002",
+            "source": {
+              "title": "Auto Express — Used Toyota Celica Mk7 buyer's guide (March 2003 fuel tank valve recall)",
+              "url": "https://www.autoexpress.co.uk/toyota/367125/used-toyota-celica-mk7-1999-2006-buyers-guide-great-modern-classic"
             }
           }
         ]

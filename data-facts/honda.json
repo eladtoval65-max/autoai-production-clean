@@ -1058,6 +1058,19 @@
               "url": "https://www.clickmechanic.com/price-estimates/honda/cr-v/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "hp": 160,
+            "cons": 10.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2004 Honda CR-V 2.4 L4 (US spec): 21.74 mpg US average, 270 vehicles, 19,742 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/honda/cr-v/2004"
+            }
+          }
         ]
       }
     },

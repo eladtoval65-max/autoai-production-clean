@@ -1329,6 +1329,19 @@
               "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "3.0i בנזין",
+            "pt": "petrol",
+            "hp": 231,
+            "cons": 13,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2006 BMW X3 (mostly 3.0 L6 petrol, US spec): 18.13 mpg US average, 45 vehicles, 3,400 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/bmw/x3/2006"
+            }
+          }
         ]
       }
     },
@@ -1658,6 +1671,19 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/bmw/5-series/full-service?p=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "528i בנזין",
+            "pt": "petrol",
+            "hp": 193,
+            "cons": 11,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2000 BMW 528i (2.8 L6, US spec): 21.30 mpg US average, 57 vehicles, 4,252 fuel-ups (converted)",
+              "url": "https://fuelly.com/car/bmw/528i/2000"
+            }
+          }
         ]
       }
     },
@@ -1863,6 +1889,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW X5 full service: franchise-dealer estimate £352–448 (3.0–4.8 engines, model years 2000–2006); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/bmw/x5/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.0i בנזין",
+            "pt": "petrol",
+            "hp": 231,
+            "cons": 14.6,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2003 BMW X5 (mostly 3.0i, some 4.4i, US spec): 16.10 mpg US average, 40 vehicles, 1,835 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/bmw/x5/2003"
             }
           }
         ]

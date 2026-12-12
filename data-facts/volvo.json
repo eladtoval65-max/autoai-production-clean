@@ -1334,6 +1334,19 @@
               "url": "https://www.clickmechanic.com/price-estimates/table/volvo/s40/full-service?p=1"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.4i / T5 בנזין",
+            "pt": "petrol",
+            "hp": 170,
+            "cons": 9.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2007 Volvo S40, all engines (mostly 2.4i and T5, US spec): 24.05 mpg US average, 47 vehicles, 3,202 fuel-ups (converted)",
+              "url": "https://fuelly.com/car/volvo/s40/2007"
+            }
+          }
         ]
       }
     }

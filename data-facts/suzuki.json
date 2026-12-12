@@ -1067,6 +1067,41 @@
               "url": "https://www.spritmonitor.de/en/overview/48-Suzuki/423-Jimny.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=58&power_e=68&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מצמד ותיבת הילוכים נשחקים מהר יחסית, ומסב המשחרר עלול להרעיש — לבדוק החלקת מצמד ורעשים בנסיעת מבחן",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads — Suzuki Jimny used buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/suzuki-jimny--ph-used-buying-guide/41286"
+            }
+          },
+          {
+            "he": "בתיבת ההילוכים R72 (מ-2005) כשל מסבים נפוץ — לשמוע יללה מהתיבה",
+            "level": "widely_reported",
+            "scope": "2005–2018",
+            "source": {
+              "title": "PistonHeads — Suzuki Jimny used buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/suzuki-jimny--ph-used-buying-guide/41286"
+            }
+          },
+          {
+            "he": "צינורות הוואקום של נעילת הרכזות הקדמיות מתבלים, ואז ההנעה הכפולה לא נכנסת — לבדוק שילוב 4X4",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads — Suzuki Jimny used buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/suzuki-jimny--ph-used-buying-guide/41286"
+            }
+          },
+          {
+            "he": "חלודה בספים, ברצפת תא המטען ובקשתות הגלגלים — לבדוק מתחת לרכב",
+            "level": "widely_reported",
+            "source": {
+              "title": "PistonHeads — Suzuki Jimny used buying guide",
+              "url": "https://www.pistonheads.com/news/ph-buying-guides/suzuki-jimny--ph-used-buying-guide/41286"
+            }
+          }
         ]
       }
     },

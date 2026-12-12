@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "a3": {
       "8V": {
@@ -582,6 +582,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service, model years 2006–2008 (B7) franchise-dealer estimate £293–411 (independent garage £137–227); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=1"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0T FSI בנזין",
+            "pt": "petrol",
+            "hp": 200,
+            "cons": 10.2,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2007 Audi A4 quattro (mostly 2.0T, US spec): 23.17 mpg US average, 132 vehicles, 9,689 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/audi/a4_quattro/2007"
             }
           }
         ]
@@ -1363,6 +1376,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A6 full service: franchise-dealer estimate £300–435 (1.9–3.2 engines, model years 2005–2011, excl. 4.2); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/audi/a6/full-service?p=1"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "3.2 FSI בנזין",
+            "pt": "petrol",
+            "hp": 255,
+            "cons": 11.3,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2006 Audi A6 quattro, all engines (3.2 V6, 4.2 V8, US spec): 20.78 mpg US average, 52 vehicles, 2,716 fuel-ups (converted)",
+              "url": "https://www.fuelly.com/car/audi/a6_quattro/2006"
             }
           }
         ]

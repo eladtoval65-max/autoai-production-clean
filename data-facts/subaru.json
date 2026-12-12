@@ -1295,6 +1295,25 @@
               "url": "https://www.spritmonitor.de/de/uebersicht/47-Subaru/411-Outback.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=122&power_e=132&gearing=1"
             }
           }
+        ],
+        "issues": [
+          {
+            "he": "מגני הגומי של צירי ההנעה נשחקים — רעשי נקישה בפנייה בהגה מלא",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Subaru Legacy/Outback (2003–2009) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/subaru/legacy/legacy-2003-2009/"
+            }
+          },
+          {
+            "he": "בגרסת 3.0 שחיקה מהירה של צמיגים קדמיים ומתלים — לבדוק שחיקת צמיגים ורעשי מתלים",
+            "level": "widely_reported",
+            "scope": "3.0",
+            "source": {
+              "title": "RAC — Subaru Legacy/Outback (2003–2009) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/subaru/legacy/legacy-2003-2009/"
+            }
+          }
         ]
       },
       "BH": {
@@ -1590,6 +1609,16 @@
             "source": {
               "title": "Spritmonitor — Subaru Legacy, petrol, manual, 116–126 kW (2.0R), built 2003–2007 (42 cars, 9.29 l/100km)",
               "url": "https://www.spritmonitor.de/en/overview/47-Subaru/410-Legacy.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=116&power_e=126&gearing=1"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "מגני הגומי של צירי ההנעה נשחקים בגרסאות החזקות — רעשי נקישה בפנייה בהגה מלא",
+            "level": "widely_reported",
+            "source": {
+              "title": "RAC — Subaru Legacy (2003–2009) used car review",
+              "url": "https://www.rac.co.uk/drive/car-reviews/subaru/legacy/legacy-2003-2009/"
             }
           }
         ]

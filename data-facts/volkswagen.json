@@ -2508,6 +2508,19 @@
               "url": "https://clickmechanic.com/price-estimates/volkswagen/touareg/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "3.2 V6 / 4.2 V8 בנזין",
+            "pt": "petrol",
+            "hp": 220,
+            "cons": 16.2,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2005 Volkswagen Touareg, all engines (mostly 3.2 V6 and 4.2 V8 petrol, US spec): 14.51 mpg US average, 38 vehicles, 2,105 fuel-ups (converted)",
+              "url": "https://fuelly.com/car/volkswagen/touareg/2005"
+            }
+          }
         ]
       }
     },
