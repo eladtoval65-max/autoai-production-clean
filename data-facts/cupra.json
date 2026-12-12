@@ -1,6 +1,6 @@
 {
   "make": "cupra",
-  "updated": "2026-11-29",
+  "updated": "2026-12-12",
   "models": {
     "formentor": {
       "KM7": {
@@ -101,6 +101,48 @@
             "source": {
               "title": "CarExpert Australia (22.08.2026) — Cupra Formentor care plan AUD 1,090 (3 years) / 2,190 (5 years), all engines except VZ5 = AUD 363–438 per yearly visit, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2026-cupra-formentor-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              287,
+              287
+            ],
+            "source": {
+              "title": "Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: brake fluid replaced after three years, then every two years, at £69; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/cupra/formentor/363691/used-cupra-formentor-mk1-2020-date-buyers-guide-stylish-and-family-friendly"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע 1.5 TSI — כל 15 שנה או כ-300 אלף ק\"מ: כ-₪4,572 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 300000,
+            "intervalYears": 15,
+            "costIls": [
+              4572,
+              4572
+            ],
+            "scope": "1.5 TSI",
+            "source": {
+              "title": "Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: cambelt on the 1.5 TSI every 15 years or 186,000 miles at £1,100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/cupra/formentor/363691/used-cupra-formentor-mk1-2020-date-buyers-guide-stylish-and-family-friendly"
+            }
+          },
+          {
+            "he": "החלפת שמן במערכת ההנעה הכפולה (Haldex) — כל 3 שנים: כ-₪540 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              540,
+              540
+            ],
+            "scope": "הנעה כפולה (4Drive)",
+            "source": {
+              "title": "Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: four-wheel-drive Formentors need a transmission oil change every three years, priced at £130; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/cupra/formentor/363691/used-cupra-formentor-mk1-2020-date-buyers-guide-stylish-and-family-friendly"
             }
           }
         ]

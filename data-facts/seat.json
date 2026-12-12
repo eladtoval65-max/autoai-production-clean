@@ -984,6 +984,34 @@
               "title": "Auto Express (15.02.2023) — Used SEAT Tarraco Mk1 review: four-wheel-drive models need a Haldex oil change every three years, £109 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-mk1-2018-date-review"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              287,
+              287
+            ],
+            "source": {
+              "title": "Auto Express (15.02.2023) — Used SEAT Tarraco review: brake fluid £69 after three years, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנועי הבנזין — כל 15 שנה או כ-300 אלף ק\"מ: כ-₪2,286 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 300000,
+            "intervalYears": 15,
+            "costIls": [
+              2286,
+              2286
+            ],
+            "scope": "1.5 / 2.0 TSI",
+            "source": {
+              "title": "Auto Express (15.02.2023) — Used SEAT Tarraco review: cambelt on TSI engines every 186,500 miles or 15 years, whichever first (2.0 TDI every 130,500 miles); budget £550; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-review"
+            }
           }
         ]
       }

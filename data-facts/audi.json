@@ -106,6 +106,19 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              245,
+              245
+            ],
+            "source": {
+              "title": "Auto Express (22.10.2021) — Used Audi A3 Mk3 (2012–2020) review: fresh brake fluid after three years then every two years (£59); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/a3/36947/used-audi-a3-mk3-2012-2020-review"
+            }
           }
         ]
       },
@@ -488,6 +501,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A4 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              291,
+              291
+            ],
+            "source": {
+              "title": "Auto Express (25.08.2021) — Used Audi A4 (Mk5, 2015–) review: brake fluid every two years, £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/a4/355831/used-audi-a4-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 5 שנים לפי המלצת אאודי בבריטניה: כ-₪2,473 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבקש הוכחת החלפה; לבדוק בספר הרכב אם במנוע שלכם יש רצועה",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2473,
+              2473
+            ],
+            "scope": "1.4 TFSI",
+            "source": {
+              "title": "Auto Express (25.08.2021) — Used Audi A4 (Mk5, 2015–) review: cambelt replacement every 140,000 miles, Audi UK recommends every five years at £595; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/a4/355831/used-audi-a4-review"
+            }
           }
         ]
       },
@@ -822,6 +862,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪241 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              241,
+              241
+            ],
+            "source": {
+              "title": "Auto Express (26.12.2021) — Used Audi Q3 Mk2 (2018–) review: brake fluid every other year at £58; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q3/356938/used-audi-q3-mk2-2018-date-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 5 שנים (בלי מגבלת ק\"מ): כ-₪2,473 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבקש הוכחת החלפה; לבדוק בספר הרכב אם במנוע שלכם יש רצועה",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2473,
+              2473
+            ],
+            "scope": "1.5 TFSI",
+            "source": {
+              "title": "Auto Express (26.12.2021) — Used Audi Q3 Mk2 (2018–) review: 'All Q3 engines are fitted with a cambelt' — no mileage interval, Audi recommends replacement every five years at £595; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q3/356938/used-audi-q3-mk2-2018-date-review"
+            }
           }
         ]
       },
@@ -1117,6 +1184,19 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q2 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              291,
+              291
+            ],
+            "source": {
+              "title": "Auto Express (03.06.2020) — Used Audi Q2 review: brake fluid every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/audi/q2/352431/used-audi-q2-review"
             }
           }
         ]
@@ -2677,6 +2757,33 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A1 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (כולל מותחנים ומשאבת מים) — כל 5 שנים, בלי מגבלת ק\"מ: כ-₪2,473 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבקש הוכחת החלפה",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              2473,
+              2473
+            ],
+            "scope": "1.0 / 1.5 TFSI",
+            "source": {
+              "title": "Auto Express (29.05.2023) — Used Audi A1 Mk2 (2018–) review: all A1 engines have a cambelt with no mileage interval; Audi recommends replacing it every five years at £595 incl. tensioners and a new water pump; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/used-car-tests/358008/used-audi-a1-mk2-2018-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪374 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              374,
+              374
+            ],
+            "source": {
+              "title": "Auto Express (29.05.2023) — Used Audi A1 Mk2 (2018–) review: fresh brake fluid every other year at £90; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
+              "url": "https://www.autoexpress.co.uk/used-car-tests/358008/used-audi-a1-mk2-2018-date-review"
             }
           }
         ]
