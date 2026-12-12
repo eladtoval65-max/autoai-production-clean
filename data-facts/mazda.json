@@ -2161,7 +2161,20 @@
           "stars": 4,
           "year": 2002,
           "url": "https://cdn.euroncap.com/media/9897/euroncap_mazda-mx5_2002_4stars.pdf"
-        }
+        },
+        "engines": [
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 142,
+            "cons": 9.2,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — Mazda MX-5 Miata (US, 1.8 only) model years 1999–2003: 860 cars, ~39,000 fuel-ups, fuel-up-weighted average 25.7 mpg = 9.2 l/100km",
+              "url": "https://www.fuelly.com/car/mazda/mx-5_miata"
+            }
+          }
+        ]
       }
     },
     "cx-6e": {
