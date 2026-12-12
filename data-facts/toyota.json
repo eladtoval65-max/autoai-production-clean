@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "corolla": {
       "E150": {
@@ -2522,6 +2522,54 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Hi-Lux full service, model years 1999–2005 (2.4/2.5 diesel): franchise-dealer estimate £237–303; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/toyota/hi-lux/full-service"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "הגנת חלודה חלשה מהמפעל — לבדוק שלדה, תחתית ופינות פנימיות",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Bild — Toyota HiLux 4x4 (1998–2005) used check: weak points & consumption",
+              "url": "https://www.autobild.de/artikel/toyota-hilux-4x4-1998-2005--51076.html"
+            }
+          },
+          {
+            "he": "מדי פעם: קפיץ עלים אחורי שבור, מיסב גלגל רועש או מפרק קרדן תקול — להקשיב לרעשים ולבדוק את המתלה האחורי",
+            "level": "widely_reported",
+            "source": {
+              "title": "Auto Bild — Toyota HiLux 4x4 (1998–2005) used check: weak points & consumption",
+              "url": "https://www.autobild.de/artikel/toyota-hilux-4x4-1998-2005--51076.html"
+            }
+          },
+          {
+            "he": "עומס יתר או הגבהה מוגזמת גורמים לעיוות בית הסרן, דליפות באטמי חצאי סרן ובלאי מפרקים — לבדוק דליפות ומשחקים במערכת ההנעה",
+            "level": "widely_reported",
+            "source": {
+              "title": "carsales — Buying used: Toyota HiLux (pre-2005)",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-toyota-hilux-pre-2005-25127"
+            }
+          },
+          {
+            "he": "כניסת מים לתיבת ההעברה או לכניסת האוויר של מנועי הדיזל (אחרי שטח/חציית מים) עלולה להזיק קשות — לשאול על שימוש בשטח ולבדוק שמן בתיבת ההעברה",
+            "level": "widely_reported",
+            "scope": "דיזל",
+            "source": {
+              "title": "carsales — Buying used: Toyota HiLux (pre-2005)",
+              "url": "https://www.carsales.com.au/editorial/details/buying-used-toyota-hilux-pre-2005-25127"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.5 D-4D טורבו דיזל (ידני)",
+            "pt": "diesel",
+            "hp": 102,
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Toyota Hilux, diesel, manual, 70–80 kW, built 2000–2004 (7 vehicles, 9.58 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/49-Toyota/445-Hilux.html?fueltype=1&vehicletype=1&constyear_s=2000&constyear_e=2004&power_s=70&power_e=80&gearing=1"
             }
           }
         ]

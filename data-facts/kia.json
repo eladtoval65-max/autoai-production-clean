@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "sportage": {
       "NQ5": {
@@ -2678,6 +2678,44 @@
             "source": {
               "title": "Spritmonitor — Kia Magentis (Optima), petrol, manual, 101–111 kW, built 2006–2010 (7 cars, 8.88 l/100km)",
               "url": "https://www.spritmonitor.de/en/overview/23-Kia/211-Magentis.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=101&power_e=111&gearing=1"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "ריקול — כבל ההילוכים עלול להיות מורכב לא נכון ולהשתחרר, כך שהידית מראה P בזמן שהתיבה בהילוך; לוודא ביצוע",
+            "level": "recall",
+            "scope": "2006–2008",
+            "source": {
+              "title": "Consumer Guide — Used 2007–10 Kia Optima: trouble spots & recall history",
+              "url": "https://consumerguide.com/used/2007-10-kia-optima/"
+            }
+          },
+          {
+            "he": "ריקול — ה'קלוק ספרינג' בהגה עלול להינזק עם הזמן ולמנוע פתיחת כרית האוויר של הנהג; לבדוק שנורית כרית האוויר כבויה ושהריקול בוצע",
+            "level": "recall",
+            "scope": "2006–2008",
+            "source": {
+              "title": "Consumer Guide — Used 2007–10 Kia Optima: trouble spots & recall history",
+              "url": "https://consumerguide.com/used/2007-10-kia-optima/"
+            }
+          },
+          {
+            "he": "התנעה קשה או אי-התנעה בגלל משקעים שתוקעים את מצערת המנוע — לבדוק התנעה קרה וסרק יציב",
+            "level": "widely_reported",
+            "scope": "2.0 / 2.4, 2006–2009",
+            "source": {
+              "title": "Consumer Guide — Used 2007–10 Kia Optima: trouble spots & recall history",
+              "url": "https://consumerguide.com/used/2007-10-kia-optima/"
+            }
+          },
+          {
+            "he": "גמגום בהאצה עקב חלודה במיכל הדלק שסותמת מזרקים — לבדוק האצה חלקה ונורת מנוע",
+            "level": "widely_reported",
+            "scope": "2006–2009",
+            "source": {
+              "title": "Consumer Guide — Used 2007–10 Kia Optima: trouble spots & recall history",
+              "url": "https://consumerguide.com/used/2007-10-kia-optima/"
             }
           }
         ]

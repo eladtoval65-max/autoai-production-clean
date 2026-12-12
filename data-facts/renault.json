@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "clio": {
       "Clio IV": {
@@ -2294,6 +2294,32 @@
             "source": {
               "title": "auto-abc.eu — real Renault Laguna (2001) fuel consumption: 2.2 dCi AT 7.8 L/100km (user reports)",
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/renault-laguna"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "תקלות בצירי ההנעה (פי 2.8 מהממוצע בבדיקות הרישוי בבריטניה, סביב 140 אלף ק\"מ) — להקשיב לנקישות בפנייה חדה",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarGarages.co.uk — Renault Laguna Mk2 (2001–2007) problems from UK MOT data vs UK average",
+              "url": "https://www.cargarages.co.uk/car-problems/renault/laguna/mk2-2001-2007"
+            }
+          },
+          {
+            "he": "מוטות הגה (track rod ends), תותבים ומפרקים כדוריים שחוקים מעל לממוצע — לבדוק משחקים בהגה ורעשי מתלים",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarGarages.co.uk — Renault Laguna Mk2 (2001–2007) problems from UK MOT data vs UK average",
+              "url": "https://www.cargarages.co.uk/car-problems/renault/laguna/mk2-2001-2007"
+            }
+          },
+          {
+            "he": "תקלות במתגים חשמליים (פי 4.5 מהממוצע בבדיקות הרישוי בבריטניה) — לבדוק שכל המתגים, האורות והחלונות פועלים",
+            "level": "widely_reported",
+            "source": {
+              "title": "CarGarages.co.uk — Renault Laguna Mk2 (2001–2007) problems from UK MOT data vs UK average",
+              "url": "https://www.cargarages.co.uk/car-problems/renault/laguna/mk2-2001-2007"
             }
           }
         ]

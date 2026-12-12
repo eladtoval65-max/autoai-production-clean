@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "718": {
       "981": {
@@ -137,6 +137,19 @@
             "source": {
               "title": "Honest John Classics — Porsche Boxster 986: blocked roof drains",
               "url": "https://classics.honestjohn.co.uk/reviews/porsche/boxster-986/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.7 בנזין (ידני)",
+            "pt": "petrol",
+            "hp": 220,
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Porsche Boxster (986), petrol, manual, 157–167 kW, built 1999–2003 (26 vehicles, 10.13 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/39-Porsche/360-Boxster.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=157&power_e=167&gearing=1"
             }
           }
         ]

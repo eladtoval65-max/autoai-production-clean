@@ -1,6 +1,6 @@
 {
   "make": "dodge",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "caliber": {
       "PM": {
@@ -100,6 +100,44 @@
             "source": {
               "title": "Honest John Real MPG — Dodge Nitro (2007–2010) 2.8 CRD: 26.1 mpg UK (78% of official NEDC)",
               "url": "https://good-garage-guide.honestjohn.co.uk/realmpg/dodge/nitro-2007/28-crd"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "ריקול — סמל המותג על כרית האוויר של הנהג ואומי החיזוק שלו עלולים להפוך לקליעים בפתיחת הכרית; לוודא החלפה",
+            "level": "recall",
+            "scope": "2007–2011 (NHTSA 20V-396)",
+            "source": {
+              "title": "NHTSA recall 20V-396 — driver airbag emblem, Dodge Nitro 2007–2011 (part list)",
+              "url": "https://static.nhtsa.gov/odi/rcl/2020/RMISC-20V396-6031.pdf"
+            }
+          },
+          {
+            "he": "ריקול — ציר הנעה (גל קרדן) שבור עלול להכות ברצפה, להפעיל כריות אוויר ולגרום לאובדן הנעה; לוודא ביצוע",
+            "level": "recall",
+            "scope": "2007 (NHTSA 13V-121)",
+            "source": {
+              "title": "CarComplaints — 2007 Dodge Nitro recall list (NHTSA 20V-396, 13V-121, 08V-525, 07V-291)",
+              "url": "https://www.carcomplaints.com/Dodge/Nitro/2007/recalls/"
+            }
+          },
+          {
+            "he": "ריקול — מצמד ידית בלם החניה פגום והרכב עלול לזוז; לבדוק שבלם היד מחזיק בשיפוע",
+            "level": "recall",
+            "scope": "2007 (NHTSA 08V-525)",
+            "source": {
+              "title": "CarComplaints — 2007 Dodge Nitro recall list (NHTSA 20V-396, 13V-121, 08V-525, 07V-291)",
+              "url": "https://www.carcomplaints.com/Dodge/Nitro/2007/recalls/"
+            }
+          },
+          {
+            "he": "ריקול — תקלה ביחידת החשמל המרכזית (TIPM) עלולה לכבות את המנוע בנסיעה; לוודא ביצוע",
+            "level": "recall",
+            "scope": "2007 (NHTSA 07V-291)",
+            "source": {
+              "title": "CarComplaints — 2007 Dodge Nitro recall list (NHTSA 20V-396, 13V-121, 08V-525, 07V-291)",
+              "url": "https://www.carcomplaints.com/Dodge/Nitro/2007/recalls/"
             }
           }
         ]

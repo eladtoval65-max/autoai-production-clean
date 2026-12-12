@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -1418,6 +1418,26 @@
             "source": {
               "title": "Fuelly — Subaru Outback (US, mostly 2.5, some 3.0 H6), model years 2000–2004: 793 vehicles, 15.2M miles, fuel-weighted avg 21.9 mpg US (viewed 12.12.2026)",
               "url": "https://fuelly.com/car/subaru/outback"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "אטם ראש במנוע 2.5 (EJ25) נוטה לכשל — לבדוק התחממות, איבוד נוזל קירור, שמן בנוזל הקירור ותיעוד החלפת אטמים",
+            "level": "widely_reported",
+            "scope": "2.5 (EJ25)",
+            "source": {
+              "title": "australiancar.reviews — Subaru BH Outback (1998–2003): problems & faults, recalls",
+              "url": "https://www.australiancar.reviews/?p=47808"
+            }
+          },
+          {
+            "he": "ריקול — בתיבה האוטומטית נעילת החניה (P) עלולה לא להחזיק את הרכב אם בלם היד לא הופעל כראוי; לוודא ביצוע אצל היבואן",
+            "level": "recall",
+            "scope": "תיבה אוטומטית, ייצור 06/2001–07/2002",
+            "source": {
+              "title": "australiancar.reviews — Subaru BH Outback (1998–2003): problems & faults, recalls",
+              "url": "https://www.australiancar.reviews/?p=47808"
             }
           }
         ]
