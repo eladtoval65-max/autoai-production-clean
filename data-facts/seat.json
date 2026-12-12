@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -284,6 +284,19 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — SEAT Ibiza full service, 1.2/1.4/1.6 model years 2002–2003 (later years not priced): independent garage £127–151 (franchise £217–259); interval 10,000 miles per Honest John Ibiza 2002–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/seat/ibiza/full-service?p=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.9 TDI דיזל",
+            "pt": "diesel",
+            "hp": 130,
+            "cons": 5.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Seat Ibiza, diesel, manual, 91–101 kW, built 2003–2007 (154 cars, 5.92 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/44-Seat/391-Ibiza.html?fueltype=1&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=91&power_e=101&gearing=1"
             }
           }
         ]

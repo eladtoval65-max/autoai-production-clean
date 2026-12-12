@@ -56,6 +56,19 @@
               "url": "https://clickmechanic.com/price-estimates/alfa-romeo/147/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 105,
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Alfa Romeo 147, petrol, manual, 72–82 kW, built 2004–2008 (53 cars, 8.29 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/6-147.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=72&power_e=82&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -657,5 +670,5 @@
       }
     }
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-12"
 }

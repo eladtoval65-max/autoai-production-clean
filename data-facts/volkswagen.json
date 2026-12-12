@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "golf": {
       "Mk7": {
@@ -947,6 +947,19 @@
               "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "hp": 80,
+            "cons": 6.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — VW Polo, petrol, manual, 54–64 kW, built 2004–2008 (561 cars, 6.86 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/50-Volkswagen/451-Polo.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=54&power_e=64&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -1843,6 +1856,19 @@
               "url": "https://www.honestjohn.co.uk/volkswagen/passat/2001"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.8T בנזין",
+            "pt": "petrol",
+            "hp": 150,
+            "cons": 9.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — VW Passat, petrol, manual, 105–115 kW, built 1999–2003 (140 cars, 9.05 l/100km; 1999–2000 cars are the pre-facelift B5 with the same engine)",
+              "url": "https://www.spritmonitor.de/fr/apercu/50-Volkswagen/456-Passat.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=105&power_e=115&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -1985,6 +2011,19 @@
             "source": {
               "title": "What Car? — Used Volkswagen Jetta 2006–2011: some cars needed steering rack repairs",
               "url": "https://www.whatcar.com/volkswagen/jetta/saloon/used-review/n713/advice"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 102,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — VW Jetta, petrol, manual, 70–80 kW, built 2005–2009 (38 cars, 7.74 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/50-Volkswagen/540-Jetta.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=70&power_e=80&gearing=1"
             }
           }
         ]
@@ -3915,6 +3954,19 @@
               "url": "https://www.autocar.co.uk/car-news/used-car-buying-guides/volkswagen-golf-gti"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 TFSI בנזין (DSG)",
+            "pt": "petrol",
+            "hp": 200,
+            "cons": 9.2,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — VW Golf, petrol, DSG, 142–152 kW, built 2004–2008 (141 cars, 9.18 l/100km)",
+              "url": "https://www.spritmonitor.de/de/uebersicht/50-Volkswagen/452-Golf.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=142&power_e=152&gearing=4"
+            }
+          }
         ]
       }
     },
@@ -4094,6 +4146,19 @@
             "source": {
               "title": "Honest John Classics — VW New Beetle buying guide: 1.8 20V timing belt drives water pump, labour-intensive",
               "url": "https://classics.honestjohn.co.uk/reviews/volkswagen/new-beetle/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 116,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — VW New Beetle, petrol, manual, 80–90 kW, built 1997–2001 (66 cars, 8.84 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/50-Volkswagen/453-New_Beetle.html?fueltype=2&vehicletype=1&constyear_s=1997&constyear_e=2001&power_s=80&power_e=90&gearing=1"
             }
           }
         ]

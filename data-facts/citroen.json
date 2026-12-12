@@ -302,6 +302,19 @@
               "url": "https://www.kwik-fit.com/servicing/information/vehicles/citroen/c3"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "hp": 75,
+            "cons": 7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Citroen C3, petrol, manual, 50–60 kW, built 2003–2007 (84 cars, 7.02 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/12-Citroen/87-C3.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=50&power_e=60&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -527,6 +540,19 @@
             "source": {
               "title": "Honest John — Citroen C4 (2004–2010) review: owner logs, XYD airbag ECU recall and XYT immobiliser recall (2006)",
               "url": "https://honestjohn.co.uk/citroen/c4/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 109,
+            "cons": 9.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Citroen C4, petrol, automatic, 75–85 kW, built 2002–2006 (6 cars, 9.39 l/100km)",
+              "url": "https://www.spritmonitor.de/es/vista_previa/12-Citroen/594-C4.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=75&power_e=85&gearing=2"
             }
           }
         ]
@@ -1079,6 +1105,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Citroen Berlingo First (first-generation Berlingo) full service: franchise-dealer estimate £204–254 (1.4–2.0 engines, model years 1999–2008); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/citroen/berlingo-first/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 109,
+            "cons": 8.5,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Citroen Berlingo, petrol, manual, 75–85 kW, built 2004–2008 (59 cars, 8.47 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/12-Citroen/89-Berlingo.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=75&power_e=85&gearing=1"
             }
           }
         ]

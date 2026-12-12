@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "clio": {
       "Clio IV": {
@@ -322,6 +322,19 @@
             "source": {
               "title": "Honest John — Renault Clio (2001–2007) review: ignition coil failures",
               "url": "https://www.honestjohn.co.uk/renault/clio/2001/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "hp": 98,
+            "cons": 7.2,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Renault Clio, petrol, manual, 67–77 kW, built 1999–2003 (68 cars, 7.22 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/41-Renault/368-Clio.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=67&power_e=77&gearing=1"
             }
           }
         ]
@@ -741,6 +754,19 @@
             "source": {
               "title": "Honest John — Renault Megane (2002–2008) review: timing belt failure on a never-changed 2002 car",
               "url": "https://www.honestjohn.co.uk/renault/megane/2002/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 111,
+            "cons": 7.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Renault Megane, petrol, manual, 77–87 kW, built 2004–2008 (194 cars, 7.44 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/41-Renault/372-Megane.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=77&power_e=87&gearing=1"
             }
           }
         ]
@@ -2002,6 +2028,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Grand Scenic (long-wheelbase Scenic II) full service: franchise-dealer estimate £206–266 (1.4–2.0 engines, model years 2005–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/renault/grand-scenic/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 111,
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Renault Scenic, petrol, manual, 77–87 kW, built 2005–2009 (82 cars, 7.89 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/41-Renault/373-Scenic.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=77&power_e=87&gearing=1"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "chrysler",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "pt-cruiser": {
       "PT": {
@@ -45,6 +45,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chrysler PT Cruiser full service: franchise-dealer estimate £249–315 (2.0/2.2/2.4 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/chrysler/pt-cruiser/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 141,
+            "cons": 9.5,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Chrysler PT Cruiser, petrol, manual, 99–109 kW, built 1999–2003 (50 cars, 9.49 l/100km)",
+              "url": "https://www.spritmonitor.de/fr/apercu/11-Chrysler/79-PT.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=99&power_e=109&gearing=1"
             }
           }
         ]

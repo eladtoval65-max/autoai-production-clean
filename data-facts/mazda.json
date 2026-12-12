@@ -1865,6 +1865,19 @@
               "url": "https://www.samarins.com/reviews/mazda5.html"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 145,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mazda 5, petrol, manual, 102–112 kW, built 2006–2010 (107 cars, 8.90 l/100km)",
+              "url": "https://www.spritmonitor.de/de/uebersicht/27-Mazda/833-5.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=102&power_e=112&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -2227,6 +2240,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mazda Premacy full service: franchise-dealer estimate £230–279 (1.8/2.0 engines, model years 1999–2005); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/mazda/premacy/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 101,
+            "cons": 8.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mazda Premacy, petrol, manual, 69–79 kW, built 1999–2003 (34 cars, 8.72 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/27-Mazda/258-Premacy.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=69&power_e=79&gearing=1"
             }
           }
         ]

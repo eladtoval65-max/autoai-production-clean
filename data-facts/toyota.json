@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "corolla": {
       "E150": {
@@ -3195,6 +3195,19 @@
               "url": "https://www.honestjohn.co.uk/toyota/avensis/2003/"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 147,
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Toyota Avensis, petrol, manual, 103–113 kW, built 2002–2006 (112 cars, 8.34 l/100km; 2002 may include a few late T22)",
+              "url": "https://www.spritmonitor.de/en/overview/49-Toyota/432-Avensis.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=103&power_e=113&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -3895,6 +3908,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Celica full service, model years 1999–2006 (T230) (1.8): franchise-dealer estimate £217–258; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/toyota/celica/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 VVT-i בנזין",
+            "pt": "petrol",
+            "hp": 143,
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Toyota Celica, petrol, manual, 100–110 kW, built 1998–2002 (96 cars, 7.86 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/49-Toyota/434-Celica.html?fueltype=2&vehicletype=1&constyear_s=1998&constyear_e=2002&power_s=100&power_e=110&gearing=1"
             }
           }
         ]

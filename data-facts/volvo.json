@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "xc60": {
       "Gen1": {
@@ -759,6 +759,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volvo S60 full service: franchise-dealer estimate £264–320 (2.0–2.5 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/volvo/s60/full-service?p=1"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "hp": 170,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Volvo S60, petrol, manual, 120–130 kW, built 1999–2003 (16 cars, 8.91 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/51-Volvo/467-S60.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=120&power_e=130&gearing=1"
             }
           }
         ]

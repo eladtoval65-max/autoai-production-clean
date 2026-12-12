@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "3-series": {
       "E90": {
@@ -349,6 +349,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 3 Series full service, model years 1999–2002 (E46) franchise-dealer estimate £310–430 (independent garage £125–223); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/table/bmw/3-series/full-service?p=2"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "320d דיזל",
+            "pt": "diesel",
+            "hp": 150,
+            "cons": 6.4,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — BMW 3er, diesel, manual, 105–115 kW, built 2001–2005 (1,040 cars, 6.44 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/6-BMW/37-3er.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=105&power_e=115&gearing=1"
             }
           }
         ]
@@ -1574,6 +1587,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW 5 Series full service, model years 2004–2010 (E60) franchise-dealer estimate £331–462 (independent garage £141–250); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://clickmechanic.com/price-estimates/bmw/5-series/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "525i בנזין",
+            "pt": "petrol",
+            "hp": 192,
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — BMW 5er, petrol, manual, 136–146 kW, built 2003–2007 (46 cars, 9.56 l/100km; 2003 may include a few late E39)",
+              "url": "https://www.spritmonitor.de/en/overview/6-BMW/38-5er.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=136&power_e=146&gearing=1"
             }
           }
         ]

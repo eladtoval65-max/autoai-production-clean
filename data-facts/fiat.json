@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "500": {
       "312": {
@@ -966,6 +966,19 @@
             "source": {
               "title": "Honest John — Fiat Punto (1999–2006) review: oil sump pans rust through; door hinges fail at ~4 years",
               "url": "https://honestjohn.co.uk/fiat/punto/1999"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.2 בנזין",
+            "pt": "petrol",
+            "hp": 60,
+            "cons": 6.5,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Fiat Punto, petrol, manual, 39–49 kW, built 2003–2007 (180 cars, 6.48 l/100km; list may include a few Grande Punto 1.2)",
+              "url": "https://www.spritmonitor.de/en/overview/16-Fiat/137-Punto.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=39&power_e=49&gearing=1"
             }
           }
         ]

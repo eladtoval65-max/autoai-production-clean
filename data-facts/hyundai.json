@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -1328,7 +1328,20 @@
           "stars": 3,
           "year": 2001,
           "url": "https://cdn.euroncap.com/media/9838/euroncap_hyundai_elantra_2001_3stars.pdf"
-        }
+        },
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 138,
+            "cons": 8.8,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2005 Hyundai Elantra 2.0L (US, 102 cars, 26.81 US mpg ≈ 8.8 l/100km)",
+              "url": "https://fuelly.com/car/hyundai/elantra/2005"
+            }
+          }
+        ]
       },
       "HD": {
         "maintenance": [
@@ -1382,6 +1395,19 @@
             "source": {
               "title": "The Weekly Driver — Hyundai Elantra 2007–2010 reliability (NHTSA recall 20V061)",
               "url": "https://theweeklydriver.com/reliability/hyundai/elantra/2007-2010/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 138,
+            "cons": 8.4,
+            "unit": "L",
+            "source": {
+              "title": "Fuelly — 2008 Hyundai Elantra 2.0L (US, 134 cars, 27.85 US mpg ≈ 8.4 l/100km)",
+              "url": "https://fuelly.com/car/hyundai/elantra/2008"
             }
           }
         ]
@@ -2570,6 +2596,19 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%A0%D7%98%D7%94%D7%A4%D7%94"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 CRDi דיזל",
+            "pt": "diesel",
+            "hp": 110,
+            "cons": 8.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Hyundai Santa Fe, diesel, manual, 76–86 kW, built 2001–2005 (17 cars, 8.64 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/19-Hyundai/185-Santa_Fe.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=76&power_e=86&gearing=1"
+            }
+          }
         ]
       },
       "CM": {
@@ -2936,6 +2975,19 @@
             "source": {
               "title": "The Weekly Driver — Hyundai Sonata 2006–2010 reliability (NHTSA owner complaints)",
               "url": "https://theweeklydriver.com/reliability/hyundai/sonata/2006-2010/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין",
+            "pt": "petrol",
+            "hp": 162,
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Hyundai Sonata, petrol, manual, 114–124 kW, built 2006–2010 (12 cars, 10.02 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/19-Hyundai/186-Sonata.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=114&power_e=124&gearing=1"
             }
           }
         ]

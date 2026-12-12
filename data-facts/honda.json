@@ -1,6 +1,6 @@
 {
   "make": "honda",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "jazz": {
       "GK": {
@@ -272,6 +272,19 @@
             "source": {
               "title": "Honest John — Honda Jazz (2002–2008) review: CVT fluid change every 25,000 miles in severe conditions per Honda, flush with new fluid about £150; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
               "url": "https://www.honestjohn.co.uk/honda/jazz/2002/"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין (אוטומטית CVT)",
+            "pt": "petrol",
+            "hp": 83,
+            "cons": 6.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Honda Jazz, petrol, automatic, 56–66 kW, built 2001–2005 (17 cars, 6.55 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/18-Honda/169-Jazz.html?fueltype=2&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=56&power_e=66&gearing=2"
             }
           }
         ]
@@ -578,6 +591,19 @@
             "source": {
               "title": "Samarins — 2001–2005 Honda Civic: problems",
               "url": "https://www.samarins.com/reviews/civic.html"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 110,
+            "cons": 7.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Honda Civic, petrol, manual, 76–86 kW, built 2002–2006 (139 cars, 7.08 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/18-Honda/168-Civic.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=76&power_e=86&gearing=1"
             }
           }
         ]
@@ -1245,6 +1271,19 @@
               "url": "https://www.samarins.com/reviews/accord_03.html"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 155,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Honda Accord, petrol, automatic, 109–119 kW, built 2003–2007 (33 cars, 8.93 l/100km)",
+              "url": "https://www.spritmonitor.de/de/uebersicht/18-Honda/167-Accord.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=109&power_e=119&gearing=2"
+            }
+          }
         ]
       }
     },
@@ -1345,6 +1384,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Honda Stream full service, model years 2001–2006 (1.7/2.0): franchise-dealer estimate £228–274; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/honda/stream/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.7 בנזין",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 7.5,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Honda Stream, petrol, manual, 87–97 kW, built 2002–2006 (6 cars, 7.48 l/100km)",
+              "url": "https://www.spritmonitor.de/es/vista_previa/18-Honda/171-Stream.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=87&power_e=97&gearing=1"
             }
           }
         ]

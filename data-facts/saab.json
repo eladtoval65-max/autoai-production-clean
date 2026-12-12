@@ -1,6 +1,6 @@
 {
   "make": "saab",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "9-3": {
       "YS3D": {
@@ -43,6 +43,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Saab 9-3 full service: franchise-dealer estimate £235–314 (1.8–2.8 engines, model years 2003–2012); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/saab/9-3/full-service?p=1"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0t בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 175,
+            "cons": 10.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Saab 9-3, petrol, automatic, 124–134 kW, built 2001–2005 (12 cars, 10.13 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/43-Saab/384-9-3.html?fueltype=2&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=124&power_e=134&gearing=2"
             }
           }
         ]

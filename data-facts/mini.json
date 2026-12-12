@@ -1,6 +1,6 @@
 {
   "make": "mini",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "hatch": {
       "R56": {
@@ -370,6 +370,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — MINI hatch 1.6 full service, model years 2001–2006 (R50/R53) franchise-dealer estimate £302–365 (independent garage £128–181); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/mini/mini/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין (Cooper)",
+            "pt": "petrol",
+            "hp": 116,
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mini Cooper, petrol, manual, 80–90 kW, built 2002–2006 (244 cars, 7.77 l/100km; 2006 may include a few early R56)",
+              "url": "https://www.spritmonitor.de/en/overview/30-Mini/534-Mini_Cooper.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=80&power_e=90&gearing=1"
             }
           }
         ]

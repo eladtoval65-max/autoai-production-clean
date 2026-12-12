@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "107": {
       "Gen1": {
@@ -1167,6 +1167,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Peugeot 407 full service: franchise-dealer estimate £226–322 (1.6–3.0 engines, model years 2004–2011); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/peugeot/407/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "2.0 HDi דיזל",
+            "pt": "diesel",
+            "hp": 136,
+            "cons": 6.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Peugeot 407, diesel, manual, 96–106 kW, built 2004–2008 (143 cars, 6.64 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/36-Peugeot/351-407.html?fueltype=1&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=96&power_e=106&gearing=1"
             }
           }
         ]

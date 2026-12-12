@@ -233,6 +233,19 @@
               "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.4 בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 170,
+            "cons": 11,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mitsubishi Outlander, petrol, automatic, 120–130 kW, built 2005–2009 (8 cars, 11.00 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/31-Mitsubishi/280-Outlander.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=120&power_e=130&gearing=2"
+            }
+          }
         ]
       },
       "CU": {

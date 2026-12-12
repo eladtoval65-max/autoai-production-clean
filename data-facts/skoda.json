@@ -1,6 +1,6 @@
 {
   "make": "skoda",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "octavia": {
       "Mk2 (1Z)": {
@@ -1358,7 +1358,20 @@
           "stars": 4,
           "year": 2007,
           "url": "https://cdn.euroncap.com/media/8803/euroncap_skoda_fabia_2007_4stars.pdf"
-        }
+        },
+        "engines": [
+          {
+            "name": "1.2 בנזין",
+            "pt": "petrol",
+            "hp": 60,
+            "cons": 6.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Skoda Fabia, petrol, manual, 39–49 kW, built 2007–2011 (401 cars, 6.66 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/45-Skoda/398-Fabia.html?fueltype=2&vehicletype=1&constyear_s=2007&constyear_e=2011&power_s=39&power_e=49&gearing=1"
+            }
+          }
+        ]
       },
       "6Y": {
         "issues": [

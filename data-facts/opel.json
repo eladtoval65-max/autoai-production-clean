@@ -1403,6 +1403,19 @@
               "url": "https://honestjohn.co.uk/vauxhall/meriva/2003"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 105,
+            "cons": 7.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Opel Meriva, petrol, manual, 72–82 kW, built 2004–2008 (246 cars, 7.57 l/100km)",
+              "url": "https://www.spritmonitor.de/fr/apercu/35-Opel/326-Meriva.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=72&power_e=82&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -1949,6 +1962,19 @@
             "source": {
               "title": "AutoGuru Australia (viewed 12.12.2026) — Holden Vectra (ZC = Opel Vectra C) 90,000 km / 72 months logbook service, quotes for 2004 (AUD 278.93, 289.54) and 2006 (AUD 316.02) cars incl. GST; logbook every 15,000 km / 12 months per AutoGuru Holden Vectra service list; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
               "url": "https://www.autoguru.com.au/car-service/holden/vectra/90000-kms-72-months"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 122,
+            "cons": 7.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Opel Vectra, petrol, manual, 85–95 kW, built 2002–2006 (114 cars, 7.90 l/100km; 2002 may include a few late Vectra B)",
+              "url": "https://www.spritmonitor.de/en/overview/35-Opel/329-Vectra.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=85&power_e=95&gearing=1"
             }
           }
         ]

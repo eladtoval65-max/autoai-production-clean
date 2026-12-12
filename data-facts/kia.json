@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "sportage": {
       "NQ5": {
@@ -1131,6 +1131,19 @@
               "url": "https://www.carsguide.com.au/car-reviews/used-car-review-kia-rio-2000-2004-13282"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.5 בנזין",
+            "pt": "petrol",
+            "hp": 98,
+            "cons": 7.8,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Kia Rio, petrol, manual, 67–77 kW, built 2000–2004 (27 cars, 7.82 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/23-Kia/214-Rio.html?fueltype=2&vehicletype=1&constyear_s=2000&constyear_e=2004&power_s=67&power_e=77&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -1915,6 +1928,19 @@
               "url": "https://www.auto123.com/en/news/2003-2009-kia-sorento-pre-owned/50262/?page=2"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.5 CRDi דיזל",
+            "pt": "diesel",
+            "hp": 170,
+            "cons": 9.6,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Kia Sorento, diesel, manual, 124–134 kW, built 2004–2008 (37 cars, 9.55 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/23-Kia/216-Sorento.html?fueltype=1&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=124&power_e=134&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -2549,6 +2575,19 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 144,
+            "cons": 8.9,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Kia Magentis (Optima), petrol, manual, 101–111 kW, built 2006–2010 (7 cars, 8.88 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/23-Kia/211-Magentis.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=101&power_e=111&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -2978,6 +3017,19 @@
               "url": "https://clickmechanic.com/price-estimates/kia/carens/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 CRDi דיזל",
+            "pt": "diesel",
+            "hp": 113,
+            "cons": 7.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Kia Carens, diesel, manual, 78–88 kW, built 2001–2005 (8 cars, 7.69 l/100km)",
+              "url": "https://www.spritmonitor.de/fr/apercu/23-Kia/208-Carens.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=78&power_e=88&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -3333,7 +3385,20 @@
           "stars": 3,
           "year": 2006,
           "url": "https://cdn.euroncap.com/media/8726/euroncap_kia-cerato_2006_3stars.pdf"
-        }
+        },
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 105,
+            "cons": 8.3,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Kia Cerato, petrol, manual, 72–82 kW, built 2003–2007 (15 cars, 8.34 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/23-Kia/210-Cerato.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=72&power_e=82&gearing=1"
+            }
+          }
+        ]
       }
     }
   }

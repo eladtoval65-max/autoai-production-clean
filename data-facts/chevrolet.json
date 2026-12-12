@@ -152,6 +152,19 @@
               "url": "https://www.whatcar.com/chevrolet/matiz/hatchback/used-review/n278/reliability"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "0.8 בנזין",
+            "pt": "petrol",
+            "hp": 50,
+            "cons": 6.1,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Chevrolet Matiz, petrol, manual, 32–42 kW, built 2004–2008 (29 cars, 6.12 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/10-Chevrolet/681-Matiz.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=32&power_e=42&gearing=1"
+            }
+          }
         ]
       }
     },
@@ -2021,6 +2034,19 @@
             "source": {
               "title": "ClickMechanic UK (viewed 12.12.2026) — Daewoo Lacetti (same car as Chevrolet Lacetti J200) interim service (engine oil + oil filter), 1.4/1.6/1.8 2003–2005: independent garage £74–95, franchise dealer £131–157; logbook cadence every 15,000 km / 12 months per AutoGuru Australia Lacetti service list (75,000 km/60 months, 90,000/72 …); FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/daewoo/lacetti/interim-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 בנזין",
+            "pt": "petrol",
+            "hp": 109,
+            "cons": 8,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Chevrolet Lacetti, petrol, manual, 75–85 kW, built 2006–2010 (20 cars, 8.04 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/10-Chevrolet/1070-Lacetti.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=75&power_e=85&gearing=1"
             }
           }
         ]

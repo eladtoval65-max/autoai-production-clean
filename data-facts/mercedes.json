@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "c-class": {
       "W204": {
@@ -310,6 +310,19 @@
               "url": "https://europremiumparts.com/en-gb/blogs/mercedes-buying-guides/mercedes-benz-c-class-w203-reliability-guide-everything-you-need-to-know-before-buying"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "C200 קומפרסור בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 163,
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mercedes C-Klasse, petrol, automatic, 115–125 kW, built 2002–2006 (146 cars, 9.96 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/270-C-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=115&power_e=125&gearing=2"
+            }
+          }
         ]
       }
     },
@@ -523,6 +536,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mercedes-Benz A-Class full service, model years 2005–2012 (W169) (1.5/1.7/2.0): franchise-dealer estimate £297–352; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/a-class/full-service?p=1"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "A150 בנזין",
+            "pt": "petrol",
+            "hp": 95,
+            "cons": 7.5,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mercedes A-Klasse, petrol, manual, 65–75 kW, built 2004–2008 (178 cars, 7.49 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/260-A-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=65&power_e=75&gearing=1"
             }
           }
         ]
@@ -828,6 +854,19 @@
             "source": {
               "title": "Honest John — Mercedes-Benz E-Class (2002–2009): Airmatic damper failures",
               "url": "https://www.honestjohn.co.uk/mercedes-benz/e-class/2002"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "E200 קומפרסור בנזין (אוטומטית)",
+            "pt": "petrol",
+            "hp": 163,
+            "cons": 10,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mercedes E-Klasse, petrol, automatic, 115–125 kW, built 2002–2006 (70 cars, 9.95 l/100km; 2002 may include a few late W210)",
+              "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/262-E-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=115&power_e=125&gearing=2"
             }
           }
         ]

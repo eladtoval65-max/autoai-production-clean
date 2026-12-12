@@ -1046,6 +1046,19 @@
               "url": "https://www.trademe.co.nz/c/motors/review/nissan-x-trail-2000-2007-used-car-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 בנזין",
+            "pt": "petrol",
+            "hp": 140,
+            "cons": 9.7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Nissan X-Trail, petrol, manual, 98–108 kW, built 2000–2004 (6 cars, 9.72 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/33-Nissan/306-X-Trail.html?fueltype=2&vehicletype=1&constyear_s=2000&constyear_e=2004&power_s=98&power_e=108&gearing=1"
+            }
+          }
         ]
       }
     },

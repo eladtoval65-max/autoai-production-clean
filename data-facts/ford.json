@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -967,6 +967,19 @@
             "source": {
               "title": "Honest John — Ford Fiesta (2002–2008) review: incorrectly fitted pollen filter seals flood passenger footwell",
               "url": "https://www.honestjohn.co.uk/ford/fiesta/2002"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.4 בנזין",
+            "pt": "petrol",
+            "hp": 80,
+            "cons": 7,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Ford Fiesta, petrol, manual, 54–64 kW, built 2001–2005 (304 cars, 7.03 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/17-Ford/147-Fiesta.html?fueltype=2&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=54&power_e=64&gearing=1"
             }
           }
         ]
@@ -1968,6 +1981,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Ford Focus C-MAX full service: franchise-dealer estimate £212–256 (1.6/1.8/2.0 engines, model years 2003–2007); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/ford/focus-c-max/full-service"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.8 בנזין",
+            "pt": "petrol",
+            "hp": 125,
+            "cons": 8.2,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Ford C-MAX, petrol, manual, 87–97 kW, built 2002–2006 (76 cars, 8.20 l/100km)",
+              "url": "https://www.spritmonitor.de/en/overview/17-Ford/883-C-MAX.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=87&power_e=97&gearing=1"
             }
           }
         ]
