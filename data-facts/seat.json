@@ -286,6 +286,20 @@
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'SEAT Ibiza' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪700 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; ₪600 only for 2021+ models; interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%D7%A1%D7%99%D7%90%D7%98-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון, מותחנים וגלגלות במנועי 1.4/1.6 16V — כל 4 שנים (גלגלות הפלסטיק עלולות להישבר): כ-₪1,100–1,335 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד).",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              1101,
+              1334
+            ],
+            "scope": "1.4 / 1.6 16V",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — SEAT Ibiza timing belt and water pump replacement, 1.4 model years 2003–2008: independent garage £265–321 (franchise £399–482); interval per Honest John SEAT Ibiza (2002–2009) review: belt, tensioners and pulleys every 4 years on the 1.4 and 1.6 16v; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/seat/ibiza/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [

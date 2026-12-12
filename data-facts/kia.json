@@ -345,6 +345,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Kia Sportage' page (viewed 12.12.2026): ₪499 — engine oil to maker spec + oil filter + air filter; VAT not stated; incl. VAT; petrol; turbo-diesel ₪100 more; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים במנוע 2.0 בנזין — לפי לוח הזמנים האירופי כל 60 אלף ק\"מ: כ-₪1,070–1,560 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1068,
+              1559
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Kia Sportage timing belt and water pump replacement, 2.0 model years 2005–2010: independent garage £257–375 (franchise £370–539); timing-belt interval 60,000 km for the Sportage 2.0 petrol (142 hp) per auto-abc.eu service data (viewed 12.12.2026); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/sportage/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }

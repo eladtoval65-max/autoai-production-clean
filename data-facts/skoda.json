@@ -1473,6 +1473,21 @@
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Skoda category page listing 'Skoda Fabia' periodic service ₪700 incl. labour and VAT (₪600 only for 2021+ models; viewed 12.12.2026; no model years); interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/category/%D7%A1%D7%A7%D7%95%D7%93%D7%94/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון, מותחנים ומשאבת מים — כל 4 שנים או כ-96 אלף ק\"מ (בכל המנועים מלבד 1.2 עם שרשרת): כ-₪1,130–1,435 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד).",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              1130,
+              1434
+            ],
+            "scope": "1.4 / 1.9 TDI",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Skoda Fabia timing belt and water pump replacement, model years 1999–2007: 1.4 independent £283–323, 1.9 TDI £272–345 (franchise £409–505); interval per Honest John Fabia (2000–2007) review: new timing belts and tensioners every 4 years or 60,000 miles, all engines except the chain-cam 1.2; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/skoda/fabia/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }

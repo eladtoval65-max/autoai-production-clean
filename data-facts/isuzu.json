@@ -1,6 +1,6 @@
 {
   "make": "isuzu",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "models": {
     "d-max": {
       "Gen2": {
@@ -208,7 +208,23 @@
             }
           }
         ],
-        "launchPrice": null
+        "launchPrice": null,
+        "maintenance": [
+          {
+            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,015–1,165 לטיפול. במוסך פרטי זול בכ-40%; מחירון היבואן בישראל עשוי להיות שונה.",
+            "kind": "service",
+            "intervalKm": 19000,
+            "intervalYears": 1,
+            "costIls": [
+              1014,
+              1164
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 12.12.2026) — Isuzu TF pickup (UK name of the 2002–2012 D-Max/Rodeo) full service, 2.5 diesel model years 2002–2003: franchise-dealer estimate £244–280 (independent £144–167); full service every 12 months/12,000 miles (RAC, as for D-Max Gen2); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/isuzu/tf-pickup/full-service"
+            }
+          }
+        ]
       }
     }
   }

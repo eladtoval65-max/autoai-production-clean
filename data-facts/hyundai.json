@@ -373,6 +373,21 @@
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Hyundai Tucson' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval: the page sets cabin filter/brake fluid every 2 yrs/30,000 km, routine service taken as yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים במנוע 2.0 בנזין — כל 90 אלף ק\"מ או 6 שנים: כ-₪1,085–1,540 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              1085,
+              1542
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Hyundai Tucson timing belt and water pump replacement, 2.0 model years 2004–2010: independent garage £261–371 (franchise £379–534); interval 90,000 km or six years for the 2.0 petrol (120,000 km / 8 years for the 2.0 CRDi) per Complete Car Ireland 'Ask us anything' #13098 (04.2013); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/tucson/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }
@@ -1295,6 +1310,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Elantra ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון ומשאבת מים במנוע 1.6 — כל 90 אלף ק\"מ: כ-₪980–1,140 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              981,
+              1139
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 12.12.2026) — Hyundai Elantra timing belt and water pump replacement, 1.6 model years 2001–2006: independent garage £236–274 (franchise £342–399); timing-belt interval 90,000 km for the Elantra 1.6 petrol (107 hp) per auto-abc.eu service data (viewed 12.12.2026); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/elantra/timing-belt-and-water-pump-replacement"
             }
           }
         ],
