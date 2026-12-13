@@ -622,6 +622,15 @@
               "title": "CarExpert (19.09.2023) — Alfa Romeo Tonale recalled, 48V battery water ingress (REC-005766)",
               "url": "https://carexpert.com.au/car-news/alfa-romeo-tonale-recalled"
             }
+          },
+          {
+            "he": "קריאת שירות: חגורות הבטיחות בצדדים של המושב האחורי עלולות להסתובב ולא להימתח כראוי — פחות ריסון בתאונה. לבדוק שהחגורות האחוריות נגללות חלק ושבוצעה הקריאה",
+            "level": "recall",
+            "scope": "קריאה בארה״ב (NHTSA 26V510), רכבים שיוצרו 9.2.2023–26.11.2025 — לבדוק תחולה על הרכב הישראלי",
+            "source": {
+              "title": "NHTSA recall 26V510 (01.10.2026) — 2023–2026 Alfa Romeo Tonale built 09.02.2023–26.11.2025: rear outboard seat belts may twist; retractors replaced",
+              "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V510-6191.pdf"
+            }
           }
         ],
         "engines": [
@@ -808,5 +817,5 @@
       }
     }
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }

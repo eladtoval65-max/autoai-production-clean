@@ -161,6 +161,18 @@
               "url": "https://clickmechanic.com/price-estimates/daewoo/nubira/full-service"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "1.6 / 2.0 בנזין (ממוצע כל הגרסאות)",
+            "pt": "petrol",
+            "cons": 8.44,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Daewoo Nubira, petrol, all versions (46 vehicles, viewed 13.12.2026; includes some Nubira III 2003–2005 cars — Spritmonitor does not separate generations on this page)",
+              "url": "https://www.spritmonitor.de/en/overview/13-Daewoo/104-Nubira.html"
+            }
+          }
         ]
       }
     }

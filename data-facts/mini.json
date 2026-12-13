@@ -1,6 +1,6 @@
 {
   "make": "mini",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "hatch": {
       "R56": {
@@ -888,6 +888,19 @@
               "url": "https://www.carexpert.com.au/car-reviews/2025-mini-cooper-review"
             }
           }
+        ],
+        "engines": [
+          {
+            "name": "2.0 טורבו בנזין (Cooper S) 204 כ״ס אוטומט",
+            "pt": "petrol",
+            "hp": 204,
+            "cons": 6.7,
+            "unit": "L",
+            "source": {
+              "title": "ADAC — Mini Cooper im Test (2025): Cooper Cabrio S 204 PS, measured ADAC Ecotest consumption 6.7 l/100 km",
+              "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mini/mini-cooper-test/"
+            }
+          }
         ]
       },
       "R52": {
@@ -930,6 +943,19 @@
             "source": {
               "title": "Honest John — MINI Convertible (2004–2008): owner reports",
               "url": "https://www.honestjohn.co.uk/mini/convertible/2004"
+            }
+          }
+        ],
+        "engines": [
+          {
+            "name": "1.6 סופרצ'ארג'ר בנזין (Cooper S) 170 כ״ס ידני",
+            "pt": "petrol",
+            "hp": 170,
+            "cons": 8.86,
+            "unit": "L",
+            "source": {
+              "title": "Spritmonitor — Mini Cooper S petrol 120–130 kW manual, built 2004–2008 (322 vehicles; Spritmonitor does not separate the Cabrio R52 from the hatch R53 with the same engine)",
+              "url": "https://www.spritmonitor.de/en/overview/30-Mini/615-Mini_Cooper_S.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=120&power_e=130&gearing=1"
             }
           }
         ]
