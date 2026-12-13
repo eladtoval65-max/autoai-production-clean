@@ -1958,7 +1958,7 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת תשלום",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנן מזגן, נוזל בלמים וחלקים נוספים בתוספת תשלום",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
@@ -1968,7 +1968,7 @@
             ],
             "scope": "בנזין",
             "source": {
-              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Kia Sorento' periodic-service deal page, no model years stated, petrol cars only (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs extra. Interval: Kia Israel schedule once a year or every 15,000 km (as in the Walla Cars 12/2024 and ynet 08.04.2020 importer service-cost comparisons used for other Kia entries)",
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Kia Sorento' periodic-service deal page, no model years stated, petrol cars only (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; cabin filter and brake fluid charged separately, other parts (e.g. air filter) extra with approval; offer valid for petrol and hybrid cars (re-checked 13.12.2026). Interval: Kia Israel schedule once a year or every 15,000 km (as in the Walla Cars 12/2024 and ynet 08.04.2020 importer service-cost comparisons used for other Kia entries)",
               "url": "https://ad-raanana.co.il/%d7%a7%d7%99%d7%94-%d7%a1%d7%95%d7%a8%d7%a0%d7%98%d7%95/"
             }
           }
@@ -3177,8 +3177,8 @@
             ],
             "scope": "2.0 בנזין",
             "source": {
-              "title": "CarAdvice Australia — 2017 Kia Rondo (Carens) range review: 2.0 petrol, AUD 1,035 to maintain to schedule over the first three years (≈ AUD 345 per year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.caradvice.com.au/reviews/2017-kia-rondo-range-review/"
+              "title": "CarAdvice/Drive Australia (re-checked 13.12.2026; old caradvice.com.au URL redirects here) — 2017 Kia Rondo (Carens) range review: 2.0 petrol, AUD 1,035 to maintain to schedule over the first three years (≈ AUD 345 per year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.drive.com.au/reviews/2017-kia-rondo-range-review/"
             }
           }
         ]
