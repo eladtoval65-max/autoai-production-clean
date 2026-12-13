@@ -1107,7 +1107,13 @@
               "url": "https://www.spritmonitor.de/en/overview/33-Nissan/306-X-Trail.html?fueltype=2&vehicletype=1&constyear_s=2000&constyear_e=2004&power_s=98&power_e=108&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9919/euroncap_nissan_x-trail_2002_4stars.pdf",
+          "note": "Euro NCAP 2002 (נבדק X-Trail 2.0, אחרי שדרוג ובדיקה חוזרת): 4 כוכבים למבוגרים; כרית הראש לא הגנה במבחן העמוד"
+        }
       }
     },
     "note": {

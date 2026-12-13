@@ -402,7 +402,12 @@
               "url": "https://www.clickmechanic.com/price-estimates/hyundai/tucson/timing-belt-and-water-pump-replacement"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "url": "https://parkers.co.uk/hyundai/tucson/estate-2004/used-review/practicality",
+          "note": "Euro NCAP: 4 כוכבים למבוגרים, 3 לילדים, 1 להולכי רגל — לפי Parkers (Tucson 2004–2008); שנת המבחן לא צוינה במקור"
+        }
       }
     },
     "i20": {

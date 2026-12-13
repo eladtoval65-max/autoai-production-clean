@@ -549,7 +549,13 @@
               "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://www.autocentrum.pl/euroncap/volkswagen/golf-1.6-trendline-2004/",
+          "note": "Euro NCAP (נבדק Golf 1.6 Trendline, 2004): 5 כוכבים למבוגרים אחרי מבחן עמוד צד חוזר — לפי autocentrum.pl"
+        }
       },
       "Mk4": {
         "issues": [

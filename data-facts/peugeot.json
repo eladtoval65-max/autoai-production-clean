@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "107": {
       "Gen1": {
@@ -1198,7 +1198,13 @@
               "url": "https://www.spritmonitor.de/en/overview/36-Peugeot/351-407.html?fueltype=1&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=96&power_e=106&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10056/euroncap_peugeot_407_2004_5stars.pdf",
+          "note": "Euro NCAP 2004 (נבדק 407 2.0 Comfort): 5 כוכבים למבוגרים, 33.66 נק׳ (אומת מול australiancar.reviews)"
+        }
       }
     },
     "408": {

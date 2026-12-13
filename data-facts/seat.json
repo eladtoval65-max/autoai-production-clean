@@ -327,7 +327,13 @@
               "url": "https://www.spritmonitor.de/en/overview/44-Seat/391-Ibiza.html?fueltype=1&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=91&power_e=101&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9945/euroncap_seat_ibiza_2002_4stars.pdf",
+          "note": "Euro NCAP 2002 (נבדק Ibiza Stella 1.2, 5 דלתות): 4 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     },
     "arona": {

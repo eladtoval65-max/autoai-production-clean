@@ -2439,7 +2439,13 @@
               "url": "https://www.honestjohn.co.uk/toyota/prius/2004"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://www.autozine.nl/toyota/prius-2003-2009/nieuws/euroncap-beloont-prius-met-5-sterren",
+          "note": "Euro NCAP 2004: 5 כוכבים למבוגרים (34 נק׳) — לפי autozine.nl, 25.06.2004"
+        }
       }
     },
     "hilux": {
@@ -3456,7 +3462,13 @@
               "url": "https://www.spritmonitor.de/en/overview/49-Toyota/432-Avensis.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=103&power_e=113&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/10015/euroncap_toyota_avensis_2003_5stars.pdf",
+          "note": "Euro NCAP 2003 (נבדק Avensis 1.8): 5 כוכבים למבוגרים, 34 נק׳ (אומת מול autozine.nl, 04.05.2003); הגנת הולכי רגל חלשה"
+        }
       }
     },
     "verso": {

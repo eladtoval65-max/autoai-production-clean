@@ -1175,7 +1175,12 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A8%D7%99%D7%95"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "url": "https://parkers.co.uk/kia/rio/hatchback-2005/used-review/practicality",
+          "note": "Euro NCAP: 4 כוכבים למבוגרים, 3 לילדים, 2 להולכי רגל — לפי Parkers (Rio 2005–2011); שנת המבחן לא צוינה במקור"
+        }
       },
       "DC": {
         "maintenance": [
@@ -2045,7 +2050,13 @@
               "url": "https://www.spritmonitor.de/en/overview/23-Kia/216-Sorento.html?fueltype=1&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=124&power_e=134&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/9977/euroncap_kia_sorento_2003_4stars.pdf",
+          "note": "Euro NCAP 2003 (נבדק Sorento GLS 2.5 דיזל): 4 כוכבים למבוגרים; הגנת הולכי רגל חלשה מאוד"
+        }
       }
     },
     "ev6": {
