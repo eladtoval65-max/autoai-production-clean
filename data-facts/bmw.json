@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "3-series": {
       "E90": {
@@ -196,7 +196,16 @@
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135433/"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 255000,
+          "year": 2012,
+          "note": "320i, גרסת הבסיס",
+          "source": {
+            "title": "cartube.co.il — ב.מ.וו סדרה 3 החדשה מושקת בישראל, 320i החל מ-255,000 שקל (07.12.2012)",
+            "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-סדרה-3-החדשה-בישראל-מחיר-החל-מ-255000-שקל"
+          }
+        }
       },
       "G20": {
         "engines": [
@@ -288,7 +297,16 @@
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 290000,
+          "year": 2019,
+          "note": "330e (פלאג-אין), רמת גימור Sport — גרסת ההשקה בישראל",
+          "source": {
+            "title": "auto.co.il — ב.מ.וו סדרה 3 החדשה בישראל – החל מ-290,000 שקל (18.06.2019)",
+            "url": "https://www.auto.co.il/article/132332-local-news"
+          }
+        }
       },
       "E46": {
         "issues": [
@@ -950,7 +968,16 @@
               "url": "https://www.caradvice.com.au/reviews/2018-bmw-x1-sweet-spot/"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 242000,
+          "year": 2015,
+          "note": "sDrive18i, 1.5 טורבו 136 כ״ס",
+          "source": {
+            "title": "icar — ב.מ.וו X1 החדש בישראל: החל מ-242,000 שקל (12.11.2015)",
+            "url": "https://www.icar.co.il/חדשות_רכב/ב.מ.וו_X1_החדש_בישראל:_החל_מ-242,000_שקל/"
+          }
+        }
       },
       "E84": {
         "issues": [
@@ -1225,7 +1252,16 @@
               "url": "https://www.carsguide.com.au/car-reviews/bmw-x3-xdrive20d-59998"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 335000,
+          "year": 2018,
+          "note": "xDrive20i Executive, 184 כ״ס",
+          "source": {
+            "title": "cartube.co.il — ב.מ.וו X3 החדש 2018 בישראל: מחיר החל מ-335,000 שקל (22.01.2018)",
+            "url": "https://www.cartube.co.il/חדשות-רכב/ב-מ-וו-x3-החדש-2018-בישראל-מחיר-335000-שקל"
+          }
+        }
       },
       "G45": {
         "issues": [
@@ -1621,7 +1657,13 @@
               "url": "https://www.spritmonitor.de/en/overview/6-BMW/38-5er.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=136&power_e=146&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10030/euroncap_bmw_5_series_2004_4stars.pdf",
+          "note": "Euro NCAP 2004: 4 כוכבים (BMW 520i) אחרי מבחני חזרה; הגנת הולכי רגל חלשה מאוד — לפי גיליון התוצאות של Euro NCAP"
+        }
       },
       "E39": {
         "issues": [
@@ -1690,7 +1732,13 @@
               "url": "https://fuelly.com/car/bmw/528i/2000"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 1998,
+          "url": "https://cdn.euroncap.com/media/9706/euroncap_bmw_5_series_1998_4stars.pdf",
+          "note": "Euro NCAP 1998: 4 כוכבים (BMW 520i) — לפי גיליון התוצאות של Euro NCAP; שיטת מבחן ישנה, לא ניתן להשוות לדירוגים עדכניים"
+        }
       }
     },
     "x5": {
@@ -3200,7 +3248,13 @@
               "url": "https://carbuyer.co.uk/tips-and-advice/161950/used-bmw-z4-buying-guide-2009-2016-mk2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2015,
+          "url": "https://www.euroncap.com/en/results/bmw/z4/22022",
+          "note": "Euro NCAP 2015: 3 כוכבים (Z4 sDrive18i) — בין היתר בגלל היעדר בלימה אוטונומית; מספר הכוכבים לפי BMWBlog (02.12.2015), דף התוצאה ב-Euro NCAP"
+        }
       },
       "G29": {
         "issues": [
@@ -3287,7 +3341,13 @@
               "url": "https://whatcar.com/bmw/z4/sports/used-review/n272/advice"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10032/euroncap_bmw_z4_2004_4stars.pdf",
+          "note": "Euro NCAP 2004: 4 כוכבים (Z4 2.5) — לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     },
     "x7": {

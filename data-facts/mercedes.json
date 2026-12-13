@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "c-class": {
       "W204": {
@@ -168,7 +168,16 @@
               "url": "https://www.carsguide.com.au/car-reviews/mercedes-benz-c-class-2019-71224"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 295900,
+          "year": 2014,
+          "note": "C180 1.6 טורבו 156 כ״ס, רמת גימור Avantgarde",
+          "source": {
+            "title": "cartube.co.il — מרצדס C קלאס החדשה בישראל – מחיר החל מ-295,900 שקל (31.03.2014)",
+            "url": "https://www.cartube.co.il/חדשות-רכב/מרצדס-c-קלאס-החדשה-בישראל-–-מחיר-החל-מ-295,900-שקל"
+          }
+        }
       },
       "W206": {
         "issues": [
@@ -508,7 +517,16 @@
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 229900,
+          "year": 2018,
+          "note": "A180, רמת גימור Advanced",
+          "source": {
+            "title": "icar — מרצדס A קלאס החדשה בישראל: מ-230,000 שקל (08.10.2018)",
+            "url": "https://www.icar.co.il/חדשות_רכב/מרצדס_A_קלאס_החדשה_בישראל:_מ-230,000_שקל/"
+          }
+        }
       },
       "W168": {
         "maintenance": [
@@ -1087,7 +1105,16 @@
               "url": "https://www.carsguide.com.au/luxury/mercedes-benz-gla-class-69316"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 249900,
+          "year": 2014,
+          "note": "GLA200 1.6 טורבו 156 כ״ס, רמת גימור Style/Urban",
+          "source": {
+            "title": "cartube.co.il — מרצדס GLA בישראל – מחיר החל מ-249,900 שקל (08.06.2014)",
+            "url": "https://www.cartube.co.il/חדשות-רכב/מרצדס-gla-בישראל-–-מחיר-החל-מ-249,900-שקל"
+          }
+        }
       },
       "H247": {
         "issues": [
