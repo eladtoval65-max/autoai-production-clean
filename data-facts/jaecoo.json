@@ -1,6 +1,6 @@
 {
   "make": "jaecoo",
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "models": {
     "jaecoo-7": {
       "J7": {
@@ -255,7 +255,13 @@
               "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/omoda/7/1278/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 9.12.2026): הדירוג חל על גרסאות הפלאג-אין 1.5 טורבו"
+        }
       }
     },
     "jaecoo-8": {
@@ -370,7 +376,13 @@
               794
             ]
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/jaecoo/5/1279/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 9.12.2026): הדירוג חל על הגרסה החשמלית (58.9 קוט\"ש) ועל גרסת הבנזין 1.6 טורבו — לא על ההיברידית"
+        }
       }
     },
     "omoda-9": {

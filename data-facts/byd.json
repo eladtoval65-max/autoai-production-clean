@@ -1,6 +1,6 @@
 {
   "make": "byd",
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "models": {
     "atto-3": {
       "Gen1": {
@@ -643,8 +643,10 @@
           }
         ],
         "ncap": {
-          "stars": null,
-          "note": "לא נמצא מבחן Euro NCAP (נבחן ב-Green NCAP בלבד)"
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/byd/atto+2+dm-i/1266/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 9.12.2026) לגרסאות הפלאג-אין DM-i בלבד; לגרסה החשמלית לא נמצא מבחן Euro NCAP (נבחנה ב-Green NCAP בלבד)"
         },
         "launchPrice": {
           "ils": 149000,

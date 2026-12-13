@@ -1,6 +1,6 @@
 {
   "make": "lexus",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "models": {
     "nx": {
       "AZ10": {
@@ -649,7 +649,13 @@
               "url": "https://www.lexus.com.sa/en/offers/prime"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/lexus/es/1259/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 9.12.2026): חל על ES 300h היברידי ועל החשמליות 350e / 500e"
+        }
       }
     },
     "ux": {

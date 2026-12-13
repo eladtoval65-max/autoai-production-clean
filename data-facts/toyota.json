@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "corolla": {
       "E150": {
@@ -1326,9 +1326,10 @@
           }
         },
         "ncap": {
-          "stars": null,
-          "note": "טרם נבדק ב-Euro NCAP (נכון לאוקטובר 2026, לפי The Car Expert)",
-          "url": "https://www.thecarexpert.co.uk/toyota-rav4-2026/"
+          "stars": 5,
+          "year": 2026,
+          "url": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+          "note": "5 כוכבים (Euro NCAP, פורסם 9.12.2026): חל על ההיברידית ועל הפלאג-אין, בהנעה קדמית ו-4x4"
         },
         "maintenance": [
           {
