@@ -1,6 +1,6 @@
 {
   "make": "smart",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "1": {
       "HX11": {
@@ -499,7 +499,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/smart-fortwo"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2000,
+          "url": "https://cdn.euroncap.com/media/9808/euroncap_smart_city-coupe_2000_3stars.pdf",
+          "note": "3 כוכבים (Euro NCAP, 2000, MCC Smart City-Coupé) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       }
     }
   }

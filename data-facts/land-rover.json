@@ -1,6 +1,6 @@
 {
   "make": "land-rover",
-  "updated": "2026-11-29",
+  "updated": "2026-12-13",
   "models": {
     "evoque": {
       "L538": {
@@ -843,7 +843,13 @@
               "url": "https://www.whatcar.com/advice/owning/used-car-running-costs-land-rover-fixed-price-servicing-maintenance-and-service-intervals/n19191"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9895/euroncap_land-rover_range_rover_2002_4stars.pdf",
+          "note": "4 כוכבים (Euro NCAP, 2002) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       },
       "L405": {
         "issues": [

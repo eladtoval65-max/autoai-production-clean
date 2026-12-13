@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "500": {
       "312": {
@@ -283,7 +283,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Fiat-Doblo"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10038/euroncap_fiat_doblo_2004_3stars.pdf",
+          "note": "3 כוכבים (Euro NCAP, 2004) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       },
       "263": {
         "issues": [
@@ -1097,7 +1103,13 @@
               "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10040/euroncap_fiat_panda_2004_3stars.pdf",
+          "note": "3 כוכבים (Euro NCAP, 2004) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       },
       "319": {
         "issues": [

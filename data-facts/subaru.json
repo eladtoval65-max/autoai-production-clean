@@ -282,7 +282,13 @@
               "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2009,
+          "url": "https://cdn.euroncap.com/media/7574/euroncap_subaru_impreza_2009_5stars.pdf",
+          "note": "5 כוכבים (Euro NCAP, 2009, Impreza 2.0R) — מבוגרים 84%, ילדים 73%, הולכי רגל 72%, מערכות בטיחות 57%"
+        }
       },
       "GD/GG": {
         "issues": [

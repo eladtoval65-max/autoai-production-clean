@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -2026,7 +2026,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Opel-Zafira"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9854/euroncap_opel_zafira_2001_3stars.pdf",
+          "note": "3 כוכבים (Euro NCAP, 2001, Zafira 1.8) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       }
     },
     "vectra": {

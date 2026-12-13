@@ -2157,6 +2157,15 @@
               "title": "Honest John Vans — Used pick-up buying guide: Nissan Navara 2005–2016",
               "url": "https://vans.honestjohn.co.uk/used-van-buying-guides/nissan/nissan-navara-2005-2016"
             }
+          },
+          {
+            "he": "כריות האוויר ומותחני החגורות הקדמיים נפתחו באיחור במבחן ריסוק — ניסאן עדכנה את התוכנה והזמינה רכבים קיימים לעדכון במוסך. לבקש אישור שהעדכון בוצע (רלוונטי בעיקר לשנתוני 2005–2008)",
+            "level": "manufacturer",
+            "scope": "שנתונים עד תחילת 2008",
+            "source": {
+              "title": "Euro NCAP — Nissan Navara 2008 datasheet (1 star, struck through: late frontal airbag and pretensioner deployment; Nissan changed production and invites owners for an upgrade)",
+              "url": "https://cdn.euroncap.com/media/8860/euroncap_nissan_navara_2008_1star_strikethrough.pdf"
+            }
           }
         ],
         "engines": [
@@ -2182,7 +2191,13 @@
               "url": "https://honestjohn.co.uk/realmpg/nissan/navara-2005"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2008,
+          "url": "https://www.whatcar.com/news/nissan-navara-safety-score-raised/",
+          "note": "3 כוכבים (Euro NCAP, בדיקה חוזרת 03/2008, אחרי עדכון תוכנה לכריות האוויר ולמותחני החגורות). בבדיקה המקורית (02/2008) קיבל כוכב אחד מחוק — כריות אוויר שנפתחו באיחור; רכבים ישנים הוזמנו לעדכון במוסך — לוודא שבוצע. שיטת הדירוג הישנה (לפני 2009)"
+        }
       }
     },
     "primera": {

@@ -1144,7 +1144,13 @@
               "url": "https://www.fuelly.com/car/honda/cr-v/2004"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9883/euroncap_honda_cr-v_2002_4stars.pdf",
+          "note": "4 כוכבים (Euro NCAP, 2002, CR-V 2.0) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים; הגנת הולכי רגל 3 כוכבים"
+        }
       }
     },
     "zr-v": {

@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "a3": {
       "8V": {
@@ -350,7 +350,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a3"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 1998,
+          "url": "https://cdn.euroncap.com/media/9702/euroncap_audi_a3_1998_4stars.pdf",
+          "note": "4 כוכבים (Euro NCAP, 1998, A3 1.6) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים; הגנת הולכי רגל 2 כוכבים"
+        }
       }
     },
     "a4": {
@@ -639,7 +645,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a4"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9822/euroncap_audi_a4_2001_4stars.pdf",
+          "note": "4 כוכבים (Euro NCAP, 2001, A4 2.0 סדאן) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       },
       "B7 (8E/8H)": {
         "issues": [
@@ -1647,7 +1659,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/audi-a6"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 1998,
+          "url": "https://cdn.euroncap.com/media/9704/euroncap_audi_a6_1998_3stars.pdf",
+          "note": "3 כוכבים (Euro NCAP, 1998, A6 2.4 סדאן) — שיטת הדירוג הישנה (לפני 2009) — כוכבים להגנת נוסעים מבוגרים"
+        }
       }
     },
     "q4-etron": {
