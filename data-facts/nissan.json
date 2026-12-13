@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "qashqai": {
       "J11": {
@@ -741,6 +741,12 @@
             }
           }
         ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/9987/euroncap_nissan_micra_2003_4stars.pdf",
+          "note": "Euro NCAP 2003 (נבדק Micra 1.2 S): 4 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        },
         "maintenance": [
           {
             "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
