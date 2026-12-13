@@ -1,9 +1,38 @@
 {
   "make": "daewoo",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "matiz": {
       "M100": {
+        "issues": [
+          {
+            "he": "קריאת שירות: כבל המצמד עלול להיקרע ואז אי אפשר לנתק את המצמד. בבדיקה: לוודא שהכבל הוחלף בכבל המשופר ושהמצמד מתנתק כרגיל.",
+            "level": "recall",
+            "scope": "קריאה בריטית R/2004/105 (2004), דגמי 2003–2004 לפי מספר שלדה",
+            "source": {
+              "title": "DVSA recall R/2004/105 (28.07.2004) via Regit — Daewoo Matiz: possible clutch cable failure",
+              "url": "https://www.regit.cars/recalls/daewoo-matiz"
+            }
+          },
+          {
+            "he": "קריאת שירות: בורג פגום במפעיל מצערת הסרק (MTIA) עלול לגרום לסל״ד סרק גבוה. בבדיקה: לשים לב שהסרק יציב ולוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "קריאה בריטית R/2003/165 (10/2003)",
+            "source": {
+              "title": "DVSA recall R/2003/165 (31.10.2003) via Regit — Daewoo Matiz: high engine idle speed, faulty MTIA screw",
+              "url": "https://www.regit.cars/recalls/daewoo-matiz"
+            }
+          },
+          {
+            "he": "קריאת שירות: מסנן הדלק עלול להיחלד ולהתנקב — דליפת דלק וסכנת שריפה. בבדיקה: לחפש ריח או סימני דלק מתחת לרכב ולוודא שהמסנן הוחלף לדגם המתוקן.",
+            "level": "recall",
+            "scope": "קריאה בריטית R/2000/068 (07/2000), דגמים מוקדמים",
+            "source": {
+              "title": "DVSA recall R/2000/068 (18.07.2000) via Regit — Daewoo Matiz: fuel filter may perforate due to corrosion, fuel leak and fire risk",
+              "url": "https://www.regit.cars/recalls/daewoo-matiz"
+            }
+          }
+        ],
         "engines": [
           {
             "name": "0.8 בנזין",

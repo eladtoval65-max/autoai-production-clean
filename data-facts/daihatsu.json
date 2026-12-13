@@ -4,6 +4,17 @@
   "models": {
     "sirion": {
       "M100": {
+        "issues": [
+          {
+            "he": "קריאת שירות: חיבור חיווט הפנסים והצופר עלול להתחמם — הפנסים עלולים לכבות פתאום והצופר להפסיק לעבוד. בבדיקה: לבדוק שהפנסים והצופר עובדים ולוודא שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "קריאה בריטית R/2001/078 (10/2001); קריאה מקבילה באוסטרליה",
+            "source": {
+              "title": "DVSA recall R/2001/078 (10.10.2001) via vehicle-recall.co.uk — Daihatsu Sirion: headlights may fail unexpectedly, headlight and horn circuit wiring connection modified",
+              "url": "https://www.vehicle-recall.co.uk/make/DAIHATSU/SIRION"
+            }
+          }
+        ],
         "maintenance": [
           {
             "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",

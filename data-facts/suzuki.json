@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "swift": {
       "AZ": {
@@ -756,6 +756,17 @@
         ]
       },
       "HT": {
+        "issues": [
+          {
+            "he": "קריאת שירות: כרית האוויר של הנוסע הקדמי קופלה לא נכון ועלולה לא להיפתח כראוי בתאונה. בבדיקה: לוודא אצל היבואן שהקריאה בוצעה.",
+            "level": "recall",
+            "scope": "יוצרו 03/2003–10/2004 (קריאה אוסטרלית REC-002939)",
+            "source": {
+              "title": "Australian recall REC-002939 — Suzuki RG413 Ignis / RG415 Ignis Sport: improper folding of front passenger airbag; GoAuto 08.12.2006: Ignis built March 2003–October 2004",
+              "url": "https://www.vehiclerecalls.gov.au/recalls/rec-002939"
+            }
+          }
+        ],
         "maintenance": [
           {
             "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
