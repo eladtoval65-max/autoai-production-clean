@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -100,6 +100,19 @@
             "source": {
               "title": "Auto Express (23.10.2013, 2013 prices — no newer itemised price found) — Used buyer's guide Hyundai ix35: coolant after six years or 60,000 miles, then every three years or 30,000 miles, around £55; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/hyundai/ix35/66529/used-buyers-guide-hyundai-ix35"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,120 במוסך פרטי — כ-₪553 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              553,
+              553
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Hyundai Tucson small service ₪567, large service ₪1120; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪553, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

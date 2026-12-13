@@ -193,6 +193,19 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Sportage petrol (turbo-diesel +₪100); synthetic oil, original Kia oil filter, air filter; price incl. VAT ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96"
             }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,097 במוסך פרטי — כ-₪534 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              534,
+              534
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Sportage small service ₪563, large service ₪1097; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪534, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
           }
         ]
       },
@@ -286,6 +299,19 @@
               "title": "Auto Express (01.11.2025) — Used Kia Sportage Mk3 (2010–2016) buyer's guide: air-con should be maintained every two or three years, at £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
               "url": "https://www.autoexpress.co.uk/kia/sportage/64636/used-kia-sportage-mk3-2010-2016-buyers-guide-join-suv-crowd-less-youd-think"
             }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,097 במוסך פרטי — כ-₪534 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              534,
+              534
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Sportage small service ₪563, large service ₪1097; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪534, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
           }
         ]
       },
@@ -358,6 +384,19 @@
             "source": {
               "title": "ClickMechanic UK (viewed 12.12.2026) — Kia Sportage timing belt and water pump replacement, 2.0 model years 2005–2010: independent garage £257–375 (franchise £370–539); timing-belt interval 60,000 km for the Sportage 2.0 petrol (142 hp) per auto-abc.eu service data (viewed 12.12.2026); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/kia/sportage/timing-belt-and-water-pump-replacement"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,097 במוסך פרטי — כ-₪534 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              534,
+              534
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Sportage small service ₪563, large service ₪1097; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪534, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -619,6 +658,19 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Picanto timing belt and water pump replacement, 1.0/1.1 2004–2011: independent £180–207 (franchise £265–304); interval 72 months / 60,000 miles as quoted by a Kia dealer in Honest John Ask HJ #70153; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/kia/picanto/timing-belt-and-water-pump-replacement"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,050 במוסך פרטי — כ-₪505 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              505,
+              505
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Picanto small service ₪545, large service ₪1050; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪505, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -91,6 +91,19 @@
               "title": "Walla Cars long-term test (15.09.2013) — new Outlander 20,000 km service at the importer ₪1,047.74 incl. VAT (parts ₪437 + labour ₪450) (2013 price)",
               "url": "https://cars.walla.co.il/item/2678456"
             }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪568 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              568,
+              568
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Mitsubishi Outlander small service ₪565, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪568, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
           }
         ]
       },
@@ -160,6 +173,19 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Mitsubishi importer) — 'Mitsubishi Outlander' periodic-service deal page, no years stated (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; cabin filter and brake fluid charged extra. Interval: every 12 months or 15,000 km per the 2022 (ZM) Outlander service schedule (CarAdvice, Australia)",
               "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9e%d7%99%d7%a6%d7%95%d7%91%d7%99%d7%a9%d7%99-%d7%90%d7%90%d7%95%d7%98%d7%9c%d7%a0%d7%93%d7%a8/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪568 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              568,
+              568
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Mitsubishi Outlander small service ₪565, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪568, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -305,6 +331,19 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Mitsubishi Outlander' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; interval yearly/15,000 km per Mitsubishi schedule for the 2006–2012 Outlander (Trade Me review, previously cited)",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪568 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              568,
+              568
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Mitsubishi Outlander small service ₪565, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪568, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
