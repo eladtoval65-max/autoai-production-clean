@@ -58,7 +58,13 @@
               "url": "https://www.spritmonitor.de/en/overview/43-Saab/384-9-3.html?fueltype=2&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=124&power_e=134&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 5 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "9-5": {
@@ -127,7 +133,13 @@
               "url": "https://www.pistonheads.com/news/ph-buying-guides/saab-9-5--shed-buying-guide/41088"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/10008/euroncap_saab_9-5_2003_5stars.pdf",
+          "note": "Euro NCAP 2003 (נבדק 9-5 2.0): 5 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     }
   }

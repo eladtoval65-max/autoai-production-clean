@@ -774,7 +774,13 @@
               "url": "https://www.spritmonitor.de/en/overview/51-Volvo/467-S60.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=120&power_e=130&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://goauto.com.au/amp/bmw/3-series/sedan/ncap-laguna-leader-in-safety/2001-11-28/22465.html",
+          "note": "Euro NCAP 2001: 4 כוכבים להגנת נוסעים — לפי טבלת התוצאות ב-GoAuto (28.11.2001)"
+        }
       }
     },
     "v60": {
@@ -1347,7 +1353,13 @@
               "url": "https://fuelly.com/car/volvo/s40/2007"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://www.fleetnews.co.uk/news/2004/6/29/euro-ncap-tests-carmakers-try-hard-but-pedestrians-still-suffer/17031",
+          "note": "Euro NCAP 2004: 5 כוכבים להגנת נוסעים — לפי Fleet News (29.06.2004)"
+        }
       }
     }
   }

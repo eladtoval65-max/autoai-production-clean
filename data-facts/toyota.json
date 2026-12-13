@@ -431,7 +431,13 @@
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 4 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "yaris": {
@@ -819,7 +825,13 @@
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2000,
+          "url": "https://fleetnews.co.uk/news/2000/9/28/crash-tests-testify-to-car-makers-progress-in-small-car-safety/8109",
+          "note": "Euro NCAP 2000: 4 כוכבים להגנת נוסעים — לפי Fleet News (28.09.2000)"
+        }
       }
     },
     "yaris-cross": {

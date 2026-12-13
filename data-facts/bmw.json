@@ -364,7 +364,13 @@
               "url": "https://www.spritmonitor.de/en/overview/6-BMW/37-3er.html?fueltype=1&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=105&power_e=115&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://goauto.com.au/amp/bmw/3-series/sedan/ncap-laguna-leader-in-safety/2001-11-28/22465.html",
+          "note": "Euro NCAP 2001: 4 כוכבים להגנת נוסעים — לפי טבלת התוצאות ב-GoAuto (28.11.2001)"
+        }
       }
     },
     "1-series": {
@@ -1904,7 +1910,13 @@
               "url": "https://www.fuelly.com/car/bmw/x5/2003"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/7/1/new-espace-crowned-as-europe-s-safest-car/14323/",
+          "note": "Euro NCAP 2003: 5 כוכבים להגנת נוסעים — לפי Fleet News (01.07.2003)"
+        }
       }
     },
     "x2": {

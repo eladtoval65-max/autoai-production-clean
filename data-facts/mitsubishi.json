@@ -273,7 +273,13 @@
               "url": "https://www.spritmonitor.de/en/overview/31-Mitsubishi/280-Outlander.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=120&power_e=130&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2007,
+          "url": "https://www.fleetnews.co.uk/news/2007/3/1/latest-euro-ncap-ratings/24168/",
+          "note": "Euro NCAP 2007: 4 כוכבים להגנת נוסעים — לפי Fleet News (01.03.2007)"
+        }
       },
       "CU": {
         "issues": [

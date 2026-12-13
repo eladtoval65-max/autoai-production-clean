@@ -1440,7 +1440,13 @@
               "url": "https://www.australiancar.reviews/?p=47808"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002 (נבדק Subaru Legacy Outback): 4 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "brz": {

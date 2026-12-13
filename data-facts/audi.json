@@ -1327,7 +1327,13 @@
               "url": "https://www.clickmechanic.com/price-estimates/audi/q7/full-service"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2006,
+          "url": "https://www.fleetnews.co.uk/news/2006/10/5/five-star-awards-in-ncap-tests/23025",
+          "note": "Euro NCAP 2006: 4 כוכבים להגנת נוסעים — לפי Fleet News (05.10.2006)"
+        }
       }
     },
     "a6": {

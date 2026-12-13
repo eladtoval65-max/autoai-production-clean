@@ -69,7 +69,13 @@
               "url": "https://www.spritmonitor.de/en/overview/1-Alfa_Romeo/6-147.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=72&power_e=82&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2001,
+          "url": "https://goauto.com.au/amp/bmw/3-series/sedan/ncap-laguna-leader-in-safety/2001-11-28/22465.html",
+          "note": "Euro NCAP 2001: 3 כוכבים להגנת נוסעים — לפי טבלת התוצאות ב-GoAuto (28.11.2001)"
+        }
       }
     },
     "156": {

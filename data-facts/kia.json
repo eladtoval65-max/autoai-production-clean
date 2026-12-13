@@ -2443,7 +2443,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/kia-carnival"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 2,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/7/1/new-espace-crowned-as-europe-s-safest-car/14323/",
+          "note": "Euro NCAP 2003 (נבדק בשם Kia Sedona): 2 כוכבים בלבד להגנת נוסעים — לפי Fleet News (01.07.2003)"
+        }
       }
     },
     "ev9": {

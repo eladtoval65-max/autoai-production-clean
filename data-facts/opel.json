@@ -708,7 +708,13 @@
               "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10052/euroncap_opel_astra_2004_5stars.pdf",
+          "note": "Euro NCAP 2004 (נבדק Astra 1.6 Enjoy): 5 כוכבים למבוגרים לפי גיליון Euro NCAP; גם Fleet News (29.06.2004)"
+        }
       },
       "Astra G": {
         "issues": [
@@ -1307,7 +1313,7 @@
             }
           },
           {
-            "he": "אורות היום הקדמיים כושלים (תיקון: החלפת פנס), ונקישות מלפנים מגומי מוט המייצב. בבדיקה: אורות היום ורעשים על מהמורות.",
+            "he": "אורות היום הקדמיים כושלים (תיקון: החלפת פנס), ונקישות מלפנים מאומים משוחררים של מוט המייצב. בבדיקה: אורות היום ורעשים על מהמורות.",
             "level": "widely_reported",
             "source": {
               "title": "Haynes — Vauxhall Meriva common problems (2010-2017)",
@@ -1826,8 +1832,8 @@
             "level": "recall",
             "scope": "2005–2010 (בריטניה)",
             "source": {
-              "title": "Honest John — Vauxhall Zafira (2005–2014) review: heater fan resistor fire recall, 2015–2016",
-              "url": "https://www.honestjohn.co.uk/vauxhall/zafira/"
+              "title": "GOV.UK / DVSA — Vauxhall Zafira (B) owners affected by heating and ventilation issue: fires traced to improper repair of heater blower motor resistors; Vauxhall replaces the resistor pack free",
+              "url": "https://www.gov.uk/government/news/vauxhall-zafira-owners-affected-by-heating-and-ventilation-issue-what-to-do"
             }
           },
           {
@@ -1915,7 +1921,13 @@
               "url": "https://vans.honestjohn.co.uk/realmpg/vauxhall/zafira-2005"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2005,
+          "url": "https://cdn.euroncap.com/media/8678/euroncap_opel_zafira_2005_5stars.pdf",
+          "note": "Euro NCAP 2005 (נבדק Zafira 1.6 Enjoy): 5 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       },
       "A": {
         "issues": [

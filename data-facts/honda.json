@@ -301,7 +301,13 @@
               "url": "https://www.spritmonitor.de/en/overview/18-Honda/169-Jazz.html?fueltype=2&vehicletype=1&constyear_s=2001&constyear_e=2005&power_s=56&power_e=66&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2004,
+          "url": "https://global.honda/en/newsroom/worldnews/2004/4040624.html?from=rich_r",
+          "note": "Euro NCAP 2004: 4 כוכבים להגנת נוסעים, 3 להולכי רגל — לפי הודעת Honda (24.06.2004)"
+        }
       }
     },
     "civic": {
@@ -1364,7 +1370,13 @@
               "url": "https://www.spritmonitor.de/de/uebersicht/18-Honda/167-Accord.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=109&power_e=119&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/7/1/new-espace-crowned-as-europe-s-safest-car/14323/",
+          "note": "Euro NCAP 2003: 4 כוכבים להגנת נוסעים — לפי Fleet News (01.07.2003)"
+        }
       }
     },
     "insight": {
@@ -1506,7 +1518,13 @@
               "url": "https://www.whatcar.com/honda/stream/estate/used-review/n383/reliability"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9836/euroncap_honda_stream_2001_4stars.pdf",
+          "note": "Euro NCAP 2001 (נבדק Stream 1.7 SE): 4 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     }
   }

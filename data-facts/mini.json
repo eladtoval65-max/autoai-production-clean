@@ -385,7 +385,13 @@
               "url": "https://www.spritmonitor.de/en/overview/30-Mini/534-Mini_Cooper.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=80&power_e=90&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://cdn.euroncap.com/media/9911/euroncap_mini_one_2002_4stars.pdf",
+          "note": "Euro NCAP 2002 (נבדק MINI One 1.6): 4 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     },
     "countryman": {

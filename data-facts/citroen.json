@@ -315,7 +315,13 @@
               "url": "https://www.spritmonitor.de/en/overview/12-Citroen/87-C3.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=50&power_e=60&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 4 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "c4": {
@@ -555,7 +561,13 @@
               "url": "https://www.spritmonitor.de/es/vista_previa/12-Citroen/594-C4.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=75&power_e=85&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10034/euroncap_citroen_c4_2004_5stars.pdf",
+          "note": "Euro NCAP 2004 (נבדק C4 1.6 SX): 5 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     },
     "c5-aircross": {
@@ -1692,7 +1704,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/citroen-c5"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://cdn.euroncap.com/media/10036/euroncap_citroen_c5_2004_5stars.pdf",
+          "note": "Euro NCAP 2004 (דגם מחודש, נבדק C5 2.0 HDi): 5 כוכבים למבוגרים לפי גיליון Euro NCAP; לפני מתיחת הפנים (2001) — 4 כוכבים (GoAuto 28.11.2001)"
+        }
       }
     },
     "c-elysee": {

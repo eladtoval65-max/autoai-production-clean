@@ -323,7 +323,13 @@
               "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/270-C-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=115&power_e=125&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2001,
+          "url": "https://cdn.euroncap.com/media/9842/euroncap_mercedes-benz_c_class_2001_5stars.pdf",
+          "note": "Euro NCAP 2001 (נבדק C180): 5 כוכבים למבוגרים לפי גיליון Euro NCAP; גם Fleet News (26.11.2002)"
+        }
       }
     },
     "a-class": {
@@ -683,7 +689,13 @@
               "url": "https://whatcar.com/mercedes-benz/a-class/hatchback/used-review/n476/reliability"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2005,
+          "url": "https://www.fleetnews.co.uk/news/2005/7/5/safe-seven-join-five-star-group/19768",
+          "note": "Euro NCAP 2005: 5 כוכבים להגנת נוסעים — לפי Fleet News (05.07.2005)"
+        }
       }
     },
     "e-class": {
@@ -1001,7 +1013,13 @@
               "url": "https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/262-E-Klasse.html?fueltype=2&vehicletype=1&constyear_s=2002&constyear_e=2006&power_s=115&power_e=125&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 5 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "gla": {
@@ -2053,7 +2071,13 @@
               "url": "https://www.whatcar.com/mercedes-benz/m-class/4x4/used-review/n495/reliability"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002 (Mercedes ML): 4 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "s-class": {
@@ -3812,7 +3836,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Mercedes-B-klase"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2006,
+          "url": "https://www.fleetnews.co.uk/news/2006/10/5/five-star-awards-in-ncap-tests/23025",
+          "note": "Euro NCAP 2006: 5 כוכבים להגנת נוסעים — לפי Fleet News (05.10.2006)"
+        }
       }
     },
     "glk": {

@@ -274,7 +274,13 @@
               "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2004,
+          "url": "https://www.autocentrum.pl/euroncap/ford/focus-2004/",
+          "note": "Euro NCAP 2004 (נבדק Focus 1.6 Trend): 5 כוכבים למבוגרים (גיליון Euro NCAP euroncap_ford_focus_2004_5stars) — לפי autocentrum.pl"
+        }
       },
       "Mk1": {
         "issues": [
@@ -1945,7 +1951,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/ford-mondeo"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2001,
+          "url": "https://goauto.com.au/amp/bmw/3-series/sedan/ncap-laguna-leader-in-safety/2001-11-28/22465.html",
+          "note": "Euro NCAP 2001: 4 כוכבים להגנת נוסעים — לפי טבלת התוצאות ב-GoAuto (28.11.2001)"
+        }
       }
     },
     "c-max": {

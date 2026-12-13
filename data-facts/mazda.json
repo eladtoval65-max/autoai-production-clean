@@ -1218,7 +1218,13 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%946"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/12/2/latest-crash-tests-single-out-seatbelt-alarm-lapses/15441/",
+          "note": "Euro NCAP 2003: 4 כוכבים להגנת נוסעים — לפי Fleet News (02.12.2003)"
+        }
       }
     },
     "cx-3": {
@@ -1924,7 +1930,13 @@
               "url": "https://www.spritmonitor.de/de/uebersicht/27-Mazda/833-5.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=102&power_e=112&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2005,
+          "url": "https://am-online.com/news/2005/9/21/latest-crash-test-results/9915",
+          "note": "Euro NCAP 2005: 5 כוכבים להגנת נוסעים — לפי AM Online (21.09.2005)"
+        }
       }
     },
     "cx-7": {

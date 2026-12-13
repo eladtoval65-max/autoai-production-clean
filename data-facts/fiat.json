@@ -1025,7 +1025,13 @@
               "url": "https://www.spritmonitor.de/en/overview/16-Fiat/137-Punto.html?fueltype=2&vehicletype=1&constyear_s=2003&constyear_e=2007&power_s=39&power_e=49&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2000,
+          "url": "https://fleetnews.co.uk/news/2000/9/28/crash-tests-testify-to-car-makers-progress-in-small-car-safety/8109",
+          "note": "Euro NCAP 2000: 4 כוכבים להגנת נוסעים — לפי Fleet News (28.09.2000)"
+        }
       }
     },
     "panda": {

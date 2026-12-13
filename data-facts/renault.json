@@ -337,7 +337,13 @@
               "url": "https://www.spritmonitor.de/en/overview/41-Renault/368-Clio.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=67&power_e=77&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2000,
+          "url": "https://fleetnews.co.uk/news/2000/9/28/crash-tests-testify-to-car-makers-progress-in-small-car-safety/8109",
+          "note": "Euro NCAP 2000: 4 כוכבים להגנת נוסעים — לפי Fleet News (28.09.2000)"
+        }
       }
     },
     "captur": {
@@ -797,7 +803,13 @@
               "url": "https://www.spritmonitor.de/en/overview/41-Renault/372-Megane.html?fueltype=2&vehicletype=1&constyear_s=2004&constyear_e=2008&power_s=77&power_e=87&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 5 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "arkana": {
@@ -1344,7 +1356,13 @@
               "url": "https://www.auto-abc.eu/info/real-fuel-consumption/Renault-Kangoo"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2003,
+          "url": "https://www.fleetnews.co.uk/news/2003/12/2/latest-crash-tests-single-out-seatbelt-alarm-lapses/15441/",
+          "note": "Euro NCAP 2003 (דגם מחודש): 4 כוכבים להגנת נוסעים — לפי Fleet News (02.12.2003)"
+        }
       }
     },
     "fluence": {
@@ -2175,7 +2193,13 @@
               "url": "https://www.spritmonitor.de/en/overview/41-Renault/373-Scenic.html?fueltype=2&vehicletype=1&constyear_s=2005&constyear_e=2009&power_s=77&power_e=87&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2003,
+          "url": "https://cdn.euroncap.com/media/10002/euroncap_renault_scenic_2003_5stars.pdf",
+          "note": "Euro NCAP 2003 (נבדק Scenic 1.5 dCi): 5 כוכבים למבוגרים לפי גיליון התוצאות של Euro NCAP"
+        }
       }
     },
     "laguna": {
@@ -2322,7 +2346,13 @@
               "url": "https://www.cargarages.co.uk/car-problems/renault/laguna/mk2-2001-2007"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2001,
+          "url": "https://fleetnews.co.uk/news/2001/3/29/new-laguna-takes-crash-safety-lead/8970",
+          "note": "Euro NCAP 2001: 5 כוכבים — הרכב הראשון שקיבל 5 כוכבים (לפי Fleet News, 29.03.2001)"
+        }
       }
     },
     "megane-e-tech": {

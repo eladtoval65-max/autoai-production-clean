@@ -60,7 +60,13 @@
               "url": "https://www.spritmonitor.de/fr/apercu/11-Chrysler/79-PT.html?fueltype=2&vehicletype=1&constyear_s=1999&constyear_e=2003&power_s=99&power_e=109&gearing=1"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 3,
+          "year": 2002,
+          "url": "https://www.fleetnews.co.uk/news/2002/11/26/latest-ncap-tests-four-star-rating-is-now-the-minimum-/12862/",
+          "note": "Euro NCAP 2002: 3 כוכבים להגנת נוסעים — לפי Fleet News (26.11.2002)"
+        }
       }
     },
     "300c": {

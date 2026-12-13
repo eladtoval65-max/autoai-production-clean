@@ -60,7 +60,13 @@
               "url": "https://fuelly.com/car/dodge/caliber"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2007,
+          "url": "https://am-online.com/news/2007/6/27/new-dodge-shows-its-calibre-in-crash-tests/15195",
+          "note": "Euro NCAP 2007: 4 כוכבים להגנת נוסעים — לפי AM Online (27.06.2007)"
+        }
       }
     },
     "nitro": {
