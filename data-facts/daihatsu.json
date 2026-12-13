@@ -74,7 +74,13 @@
               "url": "https://www.spritmonitor.de/fr/apercu/14-Daihatsu/125-Sirion.html?fueltype=2&vehicletype=1&constyear_s=2006&constyear_e=2010&power_s=62&power_e=72&gearing=2"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2005,
+          "url": "https://cdn.euroncap.com/media/8652/euroncap_daihatsu_sirion_2005_4stars.pdf",
+          "note": "Euro NCAP 2005: 4 כוכבים למבוגרים, 3 לילדים, 2 להולכי רגל (אומת מול autozine.nl, 31.10.2005)"
+        }
       }
     },
     "terios": {

@@ -2067,7 +2067,13 @@
               "url": "https://cars.walla.co.il/item/2620609"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 5,
+          "year": 2008,
+          "url": "https://cdn.euroncap.com/media/8848/euroncap_hyundai_i30_reassessment_2008_5stars.pdf",
+          "note": "מבחן חוזר של Euro NCAP ב-2008 (5 כוכבים למבוגרים, 4 לילדים) — חל על רכבים מסדרת שלדות מסוימת ב-2008 ואילך; ייצור מוקדם יותר לא כלול בדירוג הזה"
+        }
       }
     },
     "venue": {
@@ -2714,7 +2720,13 @@
               "url": "https://fuelly.com/car/hyundai/santa_fe/2008"
             }
           }
-        ]
+        ],
+        "ncap": {
+          "stars": 4,
+          "year": 2006,
+          "url": "https://cdn.euroncap.com/media/8718/euroncap_hyundai_santa-fe_2006_4stars.pdf",
+          "note": "Euro NCAP 2006 (Santa Fe 2.2 CRDi): 4 כוכבים למבוגרים; 0 כוכבים להגנה על הולכי רגל"
+        }
       }
     },
     "sonata": {

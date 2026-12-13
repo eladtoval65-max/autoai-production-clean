@@ -16,7 +16,20 @@
             "title": "Carzone — אקסלנטיקס ES 2025, מחירון לפי גרסה (נצפה 05.12.2026)",
             "url": "https://www.carzone.co.il/Exlantix/ES/2025/"
           }
-        }
+        },
+        "engines": [
+          {
+            "name": "חשמלי 100 קוט״ש 4X4 ‏480 כ״ס (Performance)",
+            "pt": "ev",
+            "hp": 480,
+            "cons": 18.6,
+            "unit": "kWh",
+            "source": {
+              "title": "elektromobilni.pl (04.06.2026, sponsored) — Bartłomiej Derski drove an Exlantix ES (98 kWh net, 480 hp) 1,280 km Pitztal→Warsaw, mostly motorway: 238 kWh used in total ≈ 18.6 kWh/100 km (19.5 Alpine, 22.4 at 120–140 km/h)",
+              "url": "https://elektromobilni.pl/?p=121187"
+            }
+          }
+        ]
       }
     },
     "et": {
@@ -38,5 +51,5 @@
       }
     }
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-13"
 }
