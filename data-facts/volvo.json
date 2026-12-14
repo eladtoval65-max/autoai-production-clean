@@ -1090,6 +1090,15 @@
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/volvo-ex90---euro-ncap-2025-results---5-stars/s/c8851bc2-f8e8-4caa-8a24-0aef8dca39f3"
         },
+        "launchPrice": {
+          "ils": 740000,
+          "year": 2025,
+          "note": "Twin Motor 408 כ\"ס, Ultra; Performance 517 כ\"ס 755,000",
+          "source": {
+            "title": "auto.co.il (22.07.2025) — וולוו EX90 בישראל – המחיר החל ב-740,000 שקלים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/139357/"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי (תוכנית טיפולים לרכב חשמלי ל-3 הטיפולים הראשונים, ממוצע לביקור): כ-₪1,090 לטיפול, פעם בשנתיים או כ-32 אלף ק״מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",

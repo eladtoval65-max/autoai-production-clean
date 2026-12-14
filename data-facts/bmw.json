@@ -1302,6 +1302,15 @@
           "year": 2025,
           "url": "https://news.euroncap.com/safercars/bmw-x3---euro-ncap-2025-results---5-stars/s/1cf373d6-0d92-4e4a-a465-b7f375ee4361"
         },
+        "launchPrice": {
+          "ils": 425000,
+          "year": 2025,
+          "note": "20 xDrive M Sport מיילד-היברידי; 30e 580,000; M50 650,000",
+          "source": {
+            "title": "auto.co.il (20.01.2025) — ב.מ.וו X3 החדש בישראל – המחיר החל מ-425,000 שקלים",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/137832/"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",

@@ -749,6 +749,15 @@
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/lexus-lbx---euro-ncap-2024-results---5-stars/s/0fb2ebf4-d86f-45c9-8512-ed2aac38f1a6"
         },
+        "launchPrice": {
+          "ils": 200000,
+          "year": 2023,
+          "note": "Elegant 1.5 היברידי 136 כ\"ס (Cool העליונה 226,000)",
+          "source": {
+            "title": "auto.co.il (19.12.2023) — לקסוס LBX – מחיר החל מ-200,000 שקלים: Elegant ₪200,000 … Cool ₪226,000",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/136778/"
+          }
+        },
         "maintenance": [
           {
             "kind": "service",

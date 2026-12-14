@@ -35,6 +35,15 @@
             }
           }
         ],
+        "launchPrice": {
+          "ils": 199990,
+          "year": 2026,
+          "note": "Long Range Pro, 313 כ\"ס, סוללה 74.9 קוט\"ש (גרסה יחידה)",
+          "source": {
+            "title": "auto.co.il (24.06.2026) — אקספנג P7+ בישראל: המחיר - 199,990 שקל",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/xpeng-p7-plus/"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי לרכב חשמלי במוסך רשת עצמאי בבריטניה (מחיר אחיד לכל דגמי XPeng, מומר לשקלים, לייחוס בלבד): כ-₪950 לטיפול כל שנתיים. מחירון היבואן בישראל עשוי להיות שונה.",
@@ -92,6 +101,15 @@
           "year": 2024,
           "url": "https://news.euroncap.com/safercars/xpeng-g6---euro-ncap-2024-results---5-stars/s/5900bc79-e81d-4299-b6ed-3a2fd7523889"
         },
+        "launchPrice": {
+          "ils": 199990,
+          "year": 2024,
+          "note": "RWD Standard Range 258 כ\"ס; Long Range 224,990; AWD Performance 254,990",
+          "source": {
+            "title": "queenoftheroad.co.il (08.07.2024) — אקספנג G6 בישראל: price table RWD Standard range ₪199,990 / Long range ₪224,990 / AWD performance ₪254,990",
+            "url": "https://www.queenoftheroad.co.il/?p=76493"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי: כ-₪530 לטיפול קטן, עד כ-₪1,590 בטיפול ה-80,000 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
@@ -140,6 +158,15 @@
           "year": 2023,
           "url": "https://news.euroncap.com/safercars/safety-must-come-first-as-big-and-bold-suvs-continue-to-hit-the-market/s/406f5446-2a99-45ff-adc8-b4b6d2cb7403"
         },
+        "launchPrice": {
+          "ils": 269990,
+          "year": 2023,
+          "note": "RWD Standard Range 313 כ\"ס, LFP 78.2 קוט\"ש; Long Range 309,990; AWD Performance 364,990",
+          "source": {
+            "title": "cartube (27.11.2023) — אקספנג G9 החשמלי בישראל - מחיר 270,000 שקל: launch list RWD short range ₪269,990",
+            "url": "https://www.cartube.co.il/חדשות-רכב/אקספנג-g9-החשמלי-בישראל-מחיר-270000-שקל"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי לפי מחירון היצרן במקסיקו: ₪464–827 לטיפול, טיפול 120 אלף ק\"מ כ-₪1,375 (מחיר מקסיקני מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
@@ -184,6 +211,15 @@
             }
           }
         ],
+        "launchPrice": {
+          "ils": 399990,
+          "year": 2026,
+          "note": "גרסה אחת, סוללה 110 קוט\"ש",
+          "source": {
+            "title": "auto.co.il (08.07.2026) — אקספנג X9 בישראל: 'משווק בישראל במחיר של 399,990 שקל'",
+            "url": "https://www.auto.co.il/articles/car-news/local-news/xpeng-x9/"
+          }
+        },
         "maintenance": [
           {
             "he": "טיפול תקופתי כל שנה או 20,000 ק\"מ (הערכת עלות שנתית ממוצעת באוסטרליה, מומרת לשקלים, לייחוס בלבד): כ-₪540–650 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
