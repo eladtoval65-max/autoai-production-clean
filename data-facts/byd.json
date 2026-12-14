@@ -101,6 +101,19 @@
               "title": "Walla Cars (updated 09.08.2025) — 10 used-EV deals: BYD Atto 3 new battery ≈ ₪50,000, refurbished or salvaged ≈ ₪10,000–15,000",
               "url": "https://cars.walla.co.il/item/3768429"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: כ-₪251–439 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              251,
+              439
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — BYD Atto 3: brake-fluid change every second year regardless of mileage, SEK 800–1,400; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/byd/atto-3/"
+            }
           }
         ]
       },

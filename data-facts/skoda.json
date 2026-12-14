@@ -1,6 +1,6 @@
 {
   "make": "skoda",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "models": {
     "octavia": {
       "Mk2 (1Z)": {
@@ -607,6 +607,21 @@
               "title": "Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: fresh brake fluid every two years costs £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/skoda/kodiaq/353680/used-skoda-kodiaq-mk1-2017-date-review"
             }
+          },
+          {
+            "he": "החלפת שמן במצמד ההנעה הכפולה (Haldex) — כל 30 אלף ק\"מ או 3 שנים: כ-₪564–878 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 3,
+            "costIls": [
+              564,
+              878
+            ],
+            "scope": "4x4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Kodiaq 4x4: Haldex oil every 3,000 mil (30,000 km) or 3 years, SEK 1,800–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/skoda/kodiaq/"
+            }
           }
         ]
       },
@@ -684,6 +699,36 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת DSG רטובה (7 הילוכים, DQ381) — כל 60 אלף ק\"מ או 6 שנים: כ-₪940–1,410 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 6,
+            "costIls": [
+              940,
+              1410
+            ],
+            "scope": "2.0 TSI 4x4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Kodiaq: DSG oil change (DQ381 7-speed, 4x4 versions with 2.0 TSI / 2.0 TDI) every 6,000 mil (60,000 km) or 6 years, SEK 3,000–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/skoda/kodiaq/"
+            }
+          },
+          {
+            "he": "החלפת שמן במצמד ההנעה הכפולה (Haldex) — כל 30 אלף ק\"מ או 3 שנים: כ-₪564–878 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 3,
+            "costIls": [
+              564,
+              878
+            ],
+            "scope": "4x4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Kodiaq 4x4: Haldex oil every 3,000 mil (30,000 km) or 3 years, SEK 1,800–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/skoda/kodiaq/"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -526,6 +526,47 @@
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              188,
+              376
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4): brake fluid every 2 years, SEK 600–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): כ-₪1,410–2,664 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              1410,
+              2664
+            ],
+            "scope": "1.0/1.2/1.4/1.5 TSI (EA211)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine — see service book), SEK 4,500–8,500; older EA111 1.4 TSI and EA888 2.0 TSI have chains; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת DSG רטובה (6 הילוכים, DQ250) — כל 60 אלף ק\"מ: כ-₪940–1,724 (מחיר שוודי מומר לשקלים, לייחוס בלבד). לא נדרש בתיבה היבשה DQ200 (רוב הגרסאות)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              940,
+              1724
+            ],
+            "scope": "DSG רטובה (DQ250)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon: DSG oil (wet-clutch DQ250) every 6,000 mil (60,000 km), SEK 3,000–5,500; dry DQ200 nominally service-free; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+            }
           }
         ]
       },
@@ -635,6 +676,20 @@
             "source": {
               "title": "Auto Express (19.08.2022) — Used SEAT Leon Mk4 (2020–) review: brake fluid replaced after three years, then every other year, at £69 each time; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/seat/leon/358641/used-seat-leon-mk4-2020-date-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): כ-₪1,410–2,664 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              1410,
+              2664
+            ],
+            "scope": "1.0/1.2/1.4/1.5 TSI (EA211)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine — see service book), SEK 4,500–8,500; older EA111 1.4 TSI and EA888 2.0 TSI have chains; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
             }
           }
         ]

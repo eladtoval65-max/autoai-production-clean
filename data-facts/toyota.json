@@ -919,6 +919,34 @@
               "title": "Auto Express (11.08.2025) — Used Toyota Yaris Cross (Mk1, 2021–) buyer's guide: £96 every other year for fresh brake fluid; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://autoexpress.co.uk/toyota/yaris/367543/used-toyota-yaris-cross-mk1-2021-date-buyers-guide-small-suv-smash-hit"
             }
+          },
+          {
+            "he": "החלפת נוזל קירור של הממיר (אינוורטר) ההיברידי — בערך כל 80–100 אלף ק\"מ: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              188,
+              376
+            ],
+            "scope": "1.5 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota Yaris Cross hybrid: inverter coolant changed at an independent garage for SEK 600–1,200 at 8,000–10,000 mil (80,000–100,000 km); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/yaris-cross/"
+            }
+          },
+          {
+            "he": "החלפת מצתים במנוע 1.5 (M15A) — כל 100 אלף ק\"מ: כ-₪282–689 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              282,
+              689
+            ],
+            "scope": "1.5 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota Yaris Cross: spark plugs on the 3-cylinder M15A-FXE at 10,000 mil (100,000 km), SEK 900–1,500 independent, SEK 1,400–2,200 at Toyota; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/yaris-cross/"
+            }
           }
         ]
       }
@@ -1557,6 +1585,34 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the Toyota importer) — 'Toyota CH-R (all years)' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-ch-r-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/"
             }
+          },
+          {
+            "he": "החלפת מצתים במנוע 1.8 ההיברידי — כל 100 אלף ק\"מ: כ-₪376–878 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              376,
+              878
+            ],
+            "scope": "1.8 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota C-HR Hybrid (Gen1 1.8 THS 2016–2023): spark plugs every 10,000 mil (100,000 km); SEK 1,200–2,000 independent, SEK 1,800–2,800 at Toyota; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/c-hr-hybrid/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור של הממיר (אינוורטר) ההיברידי — בערך כל 80–100 אלף ק\"מ: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              188,
+              376
+            ],
+            "scope": "1.8 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota C-HR Hybrid: inverter coolant every 8,000–10,000 mil (80,000–100,000 km), SEK 600–1,200 at an independent garage; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/c-hr-hybrid/"
+            }
           }
         ]
       },
@@ -1634,6 +1690,33 @@
             "source": {
               "title": "Abira service centre, Jerusalem (not a Toyota importer garage) — 'Toyota CH-R (all years)': brake-fluid change ₪179 incl. labour and VAT, every two years (page undated, checked 11/2026)",
               "url": "https://abira.co.il/deals/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-ch-r-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 80 אלף ק\"מ (2.0) או 100 אלף ק\"מ (1.8): כ-₪376–878 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              376,
+              878
+            ],
+            "scope": "1.8/2.0 היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota C-HR Hybrid: spark plugs every 10,000 mil (100,000 km) on 1.8 THS, 8,000 mil (80,000 km) on 2.0 THS; SEK 1,200–2,000 independent, SEK 1,800–2,800 at Toyota; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/c-hr-hybrid/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור של הממיר (אינוורטר) ההיברידי — בערך כל 80–100 אלף ק\"מ: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              188,
+              376
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota C-HR Hybrid: inverter coolant every 8,000–10,000 mil (80,000–100,000 km), SEK 600–1,200 at an independent garage; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/c-hr-hybrid/"
             }
           }
         ]
@@ -1719,6 +1802,47 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Toyota importer) — 'Toyota (Corolla) Cross petrol/hybrid' periodic-service deal page (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and plugs extra. Interval: toyota.co.il service-and-maintenance page — cars under 10 years old every 15,000 km or yearly.",
               "url": "https://ad-raanana.co.il/%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%a8%d7%95%d7%a1-%d7%91%d7%a0%d7%96%d7%99%d7%9f-%d7%94%d7%99%d7%91%d7%a8%d7%99%d7%93%d7%99/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 60 אלף ק\"מ: כ-₪235–533 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 2,
+            "costIls": [
+              235,
+              533
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota Corolla Cross HSD 2022+: brake-fluid change every 2 years / 6,000 mil, SEK 1,100–1,700 at Toyota, SEK 750–1,200 independent; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/corolla-cross/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (Toyota SLLC) — כל 15 שנים או 150 אלף ק\"מ: כ-₪376–878 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 15,
+            "costIls": [
+              376,
+              878
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota Corolla Cross HSD 2022+ (Swedish 2.0 hybrid): coolant (Toyota SLLC) every 15 years / 15,000 mil, SEK 1,800–2,800 at Toyota, SEK 1,200–1,900 independent; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/corolla-cross/"
+            }
+          },
+          {
+            "he": "החלפת מצבר 12V — כל 4–6 שנים: כ-₪439–1,191 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              439,
+              1191
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (no update date shown, 2026 page, Swedish workshop prices) — Toyota Corolla Cross HSD 2022+: 12V AGM starter battery every 4–6 years, SEK 2,200–3,800 at Toyota, SEK 1,400–2,400 independent; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/corolla-cross/"
             }
           }
         ]

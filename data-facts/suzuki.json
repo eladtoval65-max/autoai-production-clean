@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "swift": {
       "AZ": {
@@ -507,6 +507,34 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Suzuki importer) — 'Suzuki Vitara' periodic-service deal page (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and plugs extra; page states no model years. Interval: Suzuki Vitara owner's manual (EU schedule, manualslib) — maintenance steps every 20,000 km / 12 months.",
               "url": "https://ad-raanana.co.il/%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%95%d7%99%d7%98%d7%a8%d7%94/"
+            }
+          },
+          {
+            "he": "החלפת מצתים במנוע 1.4 טורבו (BoosterJet) — בערך כל 60 אלף ק\"מ: כ-₪376–689 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              376,
+              689
+            ],
+            "scope": "1.4 טורבו / מיילד-היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Suzuki Vitara (4th gen, 2015–): spark plugs on 1.4 BoosterJet / SHVS petrol about every 6,000 mil (60,000 km), SEK 1,200–2,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/suzuki/vitara/"
+            }
+          },
+          {
+            "he": "החלפת שמן במצמד ההנעה האחורית (AllGrip) — כל 4–5 שנים: כ-₪282–501 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              282,
+              501
+            ],
+            "scope": "AllGrip 4x4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Suzuki Vitara AllGrip (4WD only): rear-axle coupling oil change every 4–5 years, SEK 900–1,600; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/suzuki/vitara/"
             }
           }
         ]
