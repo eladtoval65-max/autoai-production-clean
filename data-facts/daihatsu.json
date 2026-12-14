@@ -1,6 +1,6 @@
 {
   "make": "daihatsu",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "sirion": {
       "M100": {
@@ -80,7 +80,18 @@
           "year": 2005,
           "url": "https://cdn.euroncap.com/media/8652/euroncap_daihatsu_sirion_2005_4stars.pdf",
           "note": "Euro NCAP 2005: 4 כוכבים למבוגרים, 3 לילדים, 2 להולכי רגל (אומת מול autozine.nl, 31.10.2005)"
-        }
+        },
+        "issues": [
+          {
+            "he": "בבדיקות הרישוי השנתיות בבריטניה (MOT) של סיריון 2007, מתלים הם הסיבה הנפוצה ביותר לכישלון, ואחריהם תאורה וחשמל ובלמים. בבדיקה: לבדוק בולמים, זרועות ותותבים, את כל הפנסים ואת הבלמים.",
+            "level": "widely_reported",
+            "scope": "נתוני MOT בריטיים, שנת ייצור 2007 (כ-29 אלף בדיקות 2009–2024)",
+            "source": {
+              "title": "passyourmot.co.uk — Daihatsu Sirion 2007 MOT data (UK DVSA results 2009–2024, 29,059 tests): top failure categories suspension 26.7%, lamps/electrical 25.0%, brakes 22.5% (viewed 14.12.2026)",
+              "url": "https://passyourmot.co.uk/make/daihatsu/sirion/vintage/2007/"
+            }
+          }
+        ]
       }
     },
     "terios": {
@@ -160,6 +171,17 @@
             "source": {
               "title": "Spritmonitor — Daihatsu Terios, petrol, manual, 72–82 kW, built 2007–2011 (11 cars, 8.29 l/100km)",
               "url": "https://www.spritmonitor.de/fr/apercu/14-Daihatsu/128-Terios.html?fueltype=2&vehicletype=1&constyear_s=2007&constyear_e=2011&power_s=72&power_e=82&gearing=1"
+            }
+          }
+        ],
+        "issues": [
+          {
+            "he": "בבדיקות הרישוי השנתיות בבריטניה (MOT) של טריוס 2007, מתלים הם הסיבה הנפוצה ביותר לכישלון, ואחריהם בלמים. בבדיקה: לבדוק בולמים, זרועות ותותבים ואת הבלמים, ואם הרכב נסע בשטח — גם את גחון הרכב ואת מערכת הפליטה.",
+            "level": "widely_reported",
+            "scope": "נתוני MOT בריטיים, שנת ייצור 2007 (כ-20 אלף בדיקות 2009–2024)",
+            "source": {
+              "title": "passyourmot.co.uk — Daihatsu Terios 2007 MOT data (UK DVSA results 2009–2024, 20,594 tests): top failure categories suspension 36.9%, brakes 27.4%, lamps/electrical 19.4% (viewed 14.12.2026)",
+              "url": "https://passyourmot.co.uk/make/daihatsu/terios/vintage/2007/"
             }
           }
         ]

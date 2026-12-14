@@ -3419,10 +3419,10 @@
           {
             "he": "ריקול (אוסטרליה): צינור קירור שמן של התיבה האוטומטית עלול לדלוף, ואז נדלקת נורית אזהרה, ההעברות משתבשות ובסוף הרכב מאבד הנעה. בדקו שאין דליפת שמן ליד התיבה ושההעברות תקינות.",
             "level": "recall",
-            "scope": "סדרת ייצור אחת מסוף 2010 (ריקול באוסטרליה)",
+            "scope": "Cerato שנת 2010 עם תיבה אוטומטית, 409 רכבים (ריקול באוסטרליה PRA 2016/15289) — לבדוק תחולה על הרכב הישראלי",
             "source": {
-              "title": "CarAdvice — 2009-2013 Kia Cerato used car review",
-              "url": "https://www.caradvice.com.au/news/used-car-review-2009-13-kia-cerato-gow8uf/"
+              "title": "Australian Government vehicle recalls — REC-000780 / PRA 2016/15289: Kia Cerato 2010, automatic transmission fluid cooler hose may leak (MIL on, abnormal shifting, reduced mobility); 409 units",
+              "url": "https://www.vehiclerecalls.gov.au/recalls/rec-000780"
             }
           }
         ],
