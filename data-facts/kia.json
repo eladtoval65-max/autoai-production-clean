@@ -97,6 +97,33 @@
               "title": "Auto Express (04.11.2025) — Used Kia Sportage Mk5 (2022–) buyer's guide: big service every four years or 48,000 miles, £464 for petrol and hybrid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
               "url": "https://www.autoexpress.co.uk/kia/sportage/368219/used-kia-sportage-mk5-2022-date-buyers-guide-now-less-ps14k-owners-dont-rate-it"
             }
+          },
+          {
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              940,
+              1567
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+            }
+          },
+          {
+            "he": "החלפת שמן בצמד/סרן אחורי בגרסאות 4X4 — כל 40–60 אלף ק\"מ: כ-₪251–470 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "scope": "הנעה כפולה (AWD) בלבד",
+            "intervalKm": 50000,
+            "costIls": [
+              251,
+              470
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage QL/NQ5 AWD: rear axle/coupling oil change every 40,000–60,000 km or per Kia schedule, SEK 800–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+            }
           }
         ]
       },
@@ -206,6 +233,33 @@
               "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Sportage small service ₪563, large service ₪1097; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪534, computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
+          },
+          {
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              940,
+              1567
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+            }
+          },
+          {
+            "he": "החלפת שמן בצמד/סרן אחורי בגרסאות 4X4 — כל 40–60 אלף ק\"מ: כ-₪251–470 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "scope": "הנעה כפולה (AWD) בלבד",
+            "intervalKm": 50000,
+            "costIls": [
+              251,
+              470
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage QL/NQ5 AWD: rear axle/coupling oil change every 40,000–60,000 km or per Kia schedule, SEK 800–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+            }
           }
         ]
       },
@@ -311,6 +365,19 @@
             "source": {
               "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Sportage small service ₪563, large service ₪1097; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪534, computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
+          },
+          {
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              940,
+              1567
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
             }
           }
         ]
@@ -486,6 +553,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the Kia importer) — 'Kia Picanto' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪178 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/"
             }
+          },
+          {
+            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: כ-₪627–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              627,
+              1097
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/picanto/"
+            }
           }
         ]
       },
@@ -576,6 +656,19 @@
             "source": {
               "title": "queenoftheroad.co.il (31.05.2021, 2021 prices incl. VAT; the page does not name the price source — not stated as importer prices) — Kia Picanto 2011–2016 1.0/1.2 service guide: spark plugs every 60,000 km; 60k/120k service ₪785 (1.0) / ₪870 (1.2); regular services ₪380–600",
               "url": "https://www.queenoftheroad.co.il/%d7%a7%d7%99%d7%94-%d7%a4%d7%99%d7%a7%d7%a0%d7%98%d7%95-%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: כ-₪627–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              627,
+              1097
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/picanto/"
             }
           }
         ]
@@ -824,6 +917,19 @@
               "title": "ynet (08.04.2020) — service-cost comparison: Kia Niro hybrid front brake pads ₪730 per replacement at the importer, ~81,000 km average life (2020 prices)",
               "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html"
             }
+          },
+          {
+            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: כ-₪470–940 כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              470,
+              940
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years, SEK 1,500–3,000 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/niro/"
+            }
           }
         ]
       },
@@ -924,6 +1030,19 @@
             "source": {
               "title": "Auto Express (10.09.2026) — Used Kia Niro Mk2 (2022–) buyer's guide: hybrids serviced every 12 months/10,000 miles on a four-year cycle (£204, £379, £204, £729); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/kia/niro/370401/used-kia-niro-mk2-2022-date-buyers-guide-something-everyone"
+            }
+          },
+          {
+            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: כ-₪470–940 כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              470,
+              940
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years, SEK 1,500–3,000 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/niro/"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "golf": {
       "Mk7": {
@@ -768,6 +768,34 @@
             "source": {
               "title": "Auto Express (28.12.2021) — Used VW Polo Mk6 (2018–) review: all Polo engines have a cambelt, renew every five years (no mileage limit), budget £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/volkswagen/polo/356857/used-volkswagen-polo-mk6-2018-date-review"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת DSG7 (DQ200) — כל 60 אלף ק\"מ או 6 שנים: כ-₪627–1316 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "scope": "1.0 TSI אוטומטית DSG",
+            "intervalKm": 60000,
+            "intervalYears": 6,
+            "costIls": [
+              627,
+              1316
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / VW-dealer prices) — VW Polo Mk6 (AW, 2017–): DSG7 (DQ200) fluid and filter change every 60,000 km / 6 years, SEK 2,000–3,200 independent / 2,800–4,200 VW; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/volkswagen/polo-5-dorrar/"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 60–90 אלף ק\"מ: כ-₪878–1724 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 75000,
+            "costIls": [
+              878,
+              1724
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / VW-dealer prices) — VW Polo Mk6 (AW, 2017–): front brake pads and discs every 60,000–90,000 km, SEK 2,800–4,200 independent / 3,800–5,500 VW; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/volkswagen/polo-5-dorrar/"
             }
           }
         ]

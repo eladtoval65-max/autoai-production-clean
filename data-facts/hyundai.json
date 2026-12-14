@@ -840,6 +840,19 @@
               "title": "auto.co.il + Engie (16.09.2016) — Hyundai i10 (2nd gen, 2013+): importer service price per service 15,000–95,000 km (2016 prices)",
               "url": "https://www.auto.co.il/articles/car-news/127812/"
             }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בערך כל 40–60 אלף ק\"מ: כ-₪784–1410 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              784,
+              1410
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i10 (1.0/1.2 Kappa): front brake discs + pads at wear, often around 40,000–60,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i10/"
+            }
           }
         ]
       },
@@ -912,6 +925,19 @@
             "source": {
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Hyundai i10 (cheapest group i10/Mazda 2/i20/Picanto ₪1,038–1,050; upper bound used) big service ₪1,050",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בערך כל 40–60 אלף ק\"מ: כ-₪784–1410 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              784,
+              1410
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i10 (1.0/1.2 Kappa): front brake discs + pads at wear, often around 40,000–60,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i10/"
             }
           }
         ]
@@ -1595,6 +1621,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 06.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת רפידות בלמים — בערך כל 40–60 אלף ק\"מ (בחשמלי לרוב 80 אלף+): כ-₪784–1724 לציר (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              784,
+              1724
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai Kona (1st gen 2017–2023 and 2nd gen 2023–): brake pads about every 40,000–60,000 km (Kona Electric often 80,000+), pads front/rear SEK 2,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/kona/"
+            }
           }
         ]
       },
@@ -1709,6 +1748,19 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 06.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים — בערך כל 40–60 אלף ק\"מ (בחשמלי לרוב 80 אלף+): כ-₪784–1724 לציר (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              784,
+              1724
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai Kona (1st gen 2017–2023 and 2nd gen 2023–): brake pads about every 40,000–60,000 km (Kona Electric often 80,000+), pads front/rear SEK 2,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/kona/"
             }
           }
         ]
@@ -1917,6 +1969,32 @@
               "title": "iCar long-term test (11/2018) — Hyundai i30 (3rd gen, 2018), 15,000 km service at Hyundai's central service centre, Petah Tikva: ₪734",
               "url": "https://www.icar.co.il/%D7%9E%D7%91%D7%97%D7%A0%D7%99_%D7%A8%D7%9B%D7%91/Live_Blog:_%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i30_%D7%91%D7%9E%D7%91%D7%97%D7%9F_%D7%90%D7%A8%D7%95%D7%9A_%D7%98%D7%95%D7%95%D7%97/"
             }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בדרך כלל כל 60–80 אלף ק\"מ: כ-₪1097–1880 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              1097,
+              1880
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i30 (FD/GD/PD, items not split by generation): brake service (discs and pads) typically every 60,000–80,000 km, front SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i30/"
+            }
+          },
+          {
+            "he": "מסנן חלקיקים (DPF) בדיזל: בנסיעה עירונית מרובה עלול להיסתם בערך ב-120–180 אלף ק\"מ — ניקוי כימי ₪784–1254, מסנן מקורי חדש עד כ-₪4388 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "risk",
+            "scope": "1.6 CRDi דיזל",
+            "costIls": [
+              784,
+              4388
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i30 1.6 CRDi PD (2017–): DPF typically at 120,000–180,000 km in heavy city driving, chemical cleaning SEK 2,500–4,000, new OEM filter SEK 8,000–14,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i30/"
+            }
           }
         ]
       },
@@ -2014,6 +2092,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בדרך כלל כל 60–80 אלף ק\"מ: כ-₪1097–1880 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              1097,
+              1880
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i30 (FD/GD/PD, items not split by generation): brake service (discs and pads) typically every 60,000–80,000 km, front SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i30/"
+            }
           }
         ]
       },
@@ -2070,6 +2161,19 @@
             "source": {
               "title": "Walla Cars (28.02.2013, 2013 prices) — used Hyundai i30 1st gen: importer (Kalmobil) service prices excl. VAT 20k ₪666, 40k ₪1,146, 60k ₪789, 80k ₪1,146, 100k ₪919; service every 20,000 km or yearly; 17% VAT (2013 rate) added by us",
               "url": "https://cars.walla.co.il/item/2620609"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בדרך כלל כל 60–80 אלף ק\"מ: כ-₪1097–1880 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              1097,
+              1880
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i30 (FD/GD/PD, items not split by generation): brake service (discs and pads) typically every 60,000–80,000 km, front SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/i30/"
             }
           }
         ],

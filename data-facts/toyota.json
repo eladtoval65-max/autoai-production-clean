@@ -549,6 +549,32 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Toyota Yaris 1.3, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%99%d7%90%d7%a8%d7%99%d7%a1-%d7%a0%d7%a4%d7%97-1-3-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת רפידות/דיסקים — בבנזין בערך כל 40–60 אלף ק\"מ (בהיברידי הרבה יותר): כ-₪784–1567 לציר (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              784,
+              1567
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Toyota Yaris 3rd/4th gen 2011– (1.0/1.5 VVT-i, 1.5 Hybrid): brake pads/discs per axle about every 40,000–60,000 km on petrol (considerably longer on hybrid), SEK 2,500–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/yaris/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — בערך כל 100 אלף ק\"מ: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              251,
+              564
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Toyota Yaris 3rd/4th gen 2011– (1.0/1.5 VVT-i, 1.5 Hybrid): spark plugs about every 100,000 km (petrol and hybrid engine), SEK 800–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/yaris/"
+            }
           }
         ]
       },

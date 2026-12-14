@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "mazda3": {
       "BL": {
@@ -352,6 +352,32 @@
               "title": "Auto Express (10.02.2023) — Used Mazda 3 Mk4 (2019–) review: services every 12 months/12,500 miles; the sixth service costs the most (£364 petrol) because of extra parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/mazda/3/359637/used-mazda-3-mk4-2019-date-review"
             }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 50–70 אלף ק\"מ: כ-₪1097–1724 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              1097,
+              1724
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda3 BP (2019–, Skyactiv-G/X 2.0): front brake discs and pads about every 50,000–70,000 km, SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mazda/3/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים בלי קשר לקילומטראז׳: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              188,
+              376
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda3 BP (2019–): brake fluid (DOT 4) every two years regardless of mileage, SEK 600–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mazda/3/"
+            }
           }
         ]
       },
@@ -538,6 +564,19 @@
             "source": {
               "title": "Auto Express (30.07.2021) — Used Mazda CX-5 Mk2 (2017–) review: service every 12 months/12,500 miles; the sixth service is the big one, around £450; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review/used-mazda-cx-5-mk2-2017-date-review"
+            }
+          },
+          {
+            "he": "החלפת בלמים קדמיים — בערך כל 40–60 אלף ק\"מ: כ-₪1097–1880 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1097,
+              1880
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda CX-5 (KF generation, 2017–): brake service front every 40,000–60,000 km, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mazda/cx-5/"
             }
           }
         ]

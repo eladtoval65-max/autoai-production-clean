@@ -852,6 +852,34 @@
               "title": "Auto Express (03.12.2020) — Used Skoda Karoq review: all Karoq engines have a cambelt, replace every five years at £479 for petrols (no mileage limit on petrol); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/skoda/karoq/353788/used-skoda-karoq-review"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת DSG (DQ200) — בפועל כל 60 אלף ק\"מ או 6 שנים: כ-₪940–1410 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "scope": "1.0/1.5 TSI אוטומטית DSG",
+            "intervalKm": 60000,
+            "intervalYears": 6,
+            "costIls": [
+              940,
+              1410
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Karoq (2017–): 7-speed DSG (DQ200) oil in practice every 60,000 km or 6 years, 1.0/1.5 TSI automatic, SEK 3,000–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/skoda/karoq/"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות קדמיים — בדרך כלל כל 50–80 אלף ק\"מ: כ-₪940–1880 לציר כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              940,
+              1880
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Karoq (2017–): brake discs and pads typically 50,000–80,000 km at the front, SEK 3,000–6,000 per axle incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/skoda/karoq/"
+            }
           }
         ]
       }
