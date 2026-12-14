@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -706,6 +706,21 @@
             "source": {
               "title": "Honest John — Vauxhall Astra (2004–2009) review: coolant into transmission via radiator heat-exchanger joints, £4,000 replacement; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
               "url": "https://www.honestjohn.co.uk/vauxhall/astra/2004/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160 אלף ק\"מ או 10 שנים: כ-₪769–1,450 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              769,
+              1450
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 14.12.2026) — Vauxhall Astra 1.6 (2006–2010) timing belt + water pump: independent £185–£255, franchise dealer £262–£349; interval: Haynes Astra H maintenance plans — Z16XEP/Z16XER 'renew the timing belt every 100,000 miles/120 months' (2006–2010 ECOService); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
+              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/astra/timing-belt-and-water-pump-replacement"
             }
           }
         ],

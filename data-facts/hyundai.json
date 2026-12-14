@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -4273,6 +4273,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Hyundai Getz ₪449 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90 אלף ק\"מ: כ-₪1,106–1,899 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעת רצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              1106,
+              1899
+            ],
+            "scope": "1.4 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 14.12.2026) — Hyundai Getz 1.4 (2005–2011) timing belt + water pump: independent £266–£304, franchise dealer £392–£457; interval 90,000 km = maker-recommended per auto-abc.eu (Getz 1.4 petrol 97 hp); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
+              "url": "https://clickmechanic.com/price-estimates/hyundai/getz/timing-belt-and-water-pump-replacement"
             }
           }
         ]

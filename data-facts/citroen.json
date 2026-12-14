@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "models": {
     "c3": {
       "Gen3": {
@@ -510,6 +510,21 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Citroen C4 full service, 1.4/1.6/2.0 model years 2004–2010: independent garage £128–165 (franchise £209–258); interval 12,500–20,000 miles per Honest John C4 2004–2010 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/citroen/c4/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150 אלף ק\"מ או 10 שנים: כ-₪1,338–2,356 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              1338,
+              2356
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (viewed 14.12.2026) — Citroen C4 1.6 (2004–2010) timing belt + water pump: independent £322–£376, franchise dealer £492–£567 (table does not state fuel type); interval: Haynes Citroen C4 I maintenance plans — 1.6 petrol TU5JP4 (NFU) 'renew the timing belt every 150,000 km/120 months'; FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
+              "url": "https://clickmechanic.com/price-estimates/citroen/c4/timing-belt-and-water-pump-replacement"
             }
           }
         ],

@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "clio": {
       "Clio IV": {
@@ -753,6 +753,21 @@
             "source": {
               "title": "ClickMechanic UK (viewed 08.12.2026) — Renault Megane full service, 1.4/1.6/2.0 model years 2002–2006: independent garage £128–165 (franchise £207–255); interval 9,000–18,000 miles per Honest John Megane 2002–2008 review (lower bound used); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/megane/full-service?p=2"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120 אלף ק\"מ או 5 שנים: כ-₪1,463–2,552 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעת רצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1463,
+              2552
+            ],
+            "scope": "1.6 בנזין 16V",
+            "source": {
+              "title": "ClickMechanic UK (viewed 14.12.2026) — Renault Megane 1.6 (2005–2008) timing belt + water pump: independent £352–£402, franchise dealer £542–£614; interval: Haynes Megane II maintenance plans — 1.6 16V K4M 'renew the timing belt every 120,000 km/60 months' (2002–2007; 72 months from late 2007); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/megane/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],
