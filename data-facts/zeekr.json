@@ -265,6 +265,22 @@
               "url": "https://autorai.nl/zeekr-7gt-review-test/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי פעם בשנה או 20 אלף ק\"מ. מחיר לטיפול לפי דגם האח 7X (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון ה-7GT טרם פורסם ומחירון היבואן בישראל עשוי להיות שונה): כ-₪730 לטיפול קל, ממוצע כ-₪1,055",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              730,
+              1055
+            ],
+            "source": {
+              "title": "CarExpert Australia (07.01.2026) — 2026 Zeekr 7X review (SISTER MODEL; 7GT capped prices still TBC per CarExpert 7GT price article 01.12.2026, which gives the same 12-month/20,000 km interval): 5-year capped total AUD 2,385, average AUD 477 per year, optional 3rd/5th services AUD 330; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (same rate as the 7X entry)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-zeekr-7x-review"
+            }
+          }
         ]
       }
     }
