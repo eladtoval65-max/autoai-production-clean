@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "3-series": {
       "E90": {
@@ -3587,7 +3587,22 @@
             "title": "carzone.co.il (10.11.2026) — 2026 BMW iX4 Israeli launch prices: M-Sport ₪469,900, M Expressive ₪489,900, Ultra Range ₪539,900, M Sport Pro ₪554,900 (importer Delek Motors)",
             "url": "https://www.carzone.co.il/news/2026-במוו-iX4-החדשה-מחיר-החל-מ-469900-שח"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מצב (מחשב הרכב קובע מתי) — עלות ממוצעת לשנה; מחיר ה-iX3 התאום (אותה פלטפורמה), כי ל-iX4 עדיין לא פורסם מחיר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              863,
+              863
+            ],
+            "source": {
+              "title": "CarExpert Australia (08.10.2026) — 2027 BMW iX4 price and specs: EVs use condition-based servicing; iX4 service pricing not yet announced, related iX3 4-year Service Inclusive AUD 1,614 (= AUD 403.5/yr; 6-year AUD 2,420); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026) — sister-model price, for reference only",
+              "url": "https://www.carexpert.com.au/car-news/2027-bmw-ix4-price-and-specs"
+            }
+          }
+        ]
       }
     },
     "ix5": {
