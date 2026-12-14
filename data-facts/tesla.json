@@ -1,6 +1,6 @@
 {
   "make": "tesla",
-  "updated": "2026-11-29",
+  "updated": "2026-12-15",
   "models": {
     "model-3": {
       "Gen1": {
@@ -221,6 +221,19 @@
               "title": "auto.co.il (10.02.2026) — Tesla maintenance in Israel: standard annual upkeep estimated at under ₪700 a year (industry sources)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/tesla-maintenance/"
             }
+          },
+          {
+            "he": "בדיקת נוזל בלמים כל 4 שנים (החלפה רק אם נדרש): כ-₪250–470 לבדיקה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              251,
+              470
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Tesla Model 3: brake fluid check every 4 years, replace only if needed, SEK 800–1,500 for the check (4-year interval confirmed for the 2024+ Model 3 in Tesla owner's manual model_3_2024, viewed 15.12.2026); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market rate used in the other BilKoll entries, 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/tesla/model-3/"
+            }
           }
         ]
       }
@@ -434,6 +447,19 @@
             "source": {
               "title": "auto.co.il (10.02.2026) — Tesla maintenance in Israel: standard annual upkeep estimated at under ₪700 a year (industry sources)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/tesla-maintenance/"
+            }
+          },
+          {
+            "he": "החלפת מסנני HEPA ופחם — כל 3 שנים לפי טסלה: כ-₪1,040 (מחיר בריטי לדור הקודם, מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              1039,
+              1039
+            ],
+            "source": {
+              "title": "Auto Express (28.12.2025) — Used Tesla Model Y Mk1 buyer's guide: HEPA filter every three years for about £250 (price for the pre-2025 car; the 3-year HEPA + carbon filter interval is confirmed for the 2025 Model Y in Tesla owner's manual model_y_2025, viewed 15.12.2026); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (same rate as the Gen1 entry, Wise mid-market 05.12.2026)",
+              "url": "https://www.autoexpress.co.uk/tesla/model-y/368616/used-tesla-model-y-mk1-2022-date-buyers-guide-simply-one-best-evs"
             }
           }
         ]
