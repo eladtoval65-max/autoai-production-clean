@@ -959,10 +959,10 @@
           {
             "he": "קריאת שירות (M4B): ידיות הדלתות הפנימיות עלולות להיות מנוטרלות כשהמנוע פועל, ולמנוע יציאה אחרי תאונה — לבדוק שהידיות הפנימיות פותחות ושהקריאה בוצעה",
             "level": "recall",
-            "scope": "ייצור 3.11.2023–9.2.2026",
+            "scope": "ייצור 10/2023–02/2026 (308/3008/408/5008)",
             "source": {
-              "title": "car-recalls.eu — Peugeot 408/308/3008/5008 (2023–2026) door handles, recall M4B",
-              "url": "https://car-recalls.eu/recall/peugeot-408-2023-2026-door-handles/"
+              "title": "autohaus.de (KBA recall list, June 2026) — Peugeot 5008/308/3008/408, built 09.10.2023–12.02.2026: VSM software fault can deactivate interior door handles; action code M4B, software update",
+              "url": "https://www.autohaus.de/automarken/rueckrufe/eintrag/rueckruf-juni-2026-peugeot-5008-308-3008-408-3816786"
             }
           },
           {
