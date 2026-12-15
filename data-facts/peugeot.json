@@ -384,6 +384,32 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Peugeot 207 (page body text also says 206) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%96-%D7%95207"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              208,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/207/66026/used-buyers-guide-peugeot-207/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — אחרי 4 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              277,
+              277
+            ],
+            "source": {
+              "title": "Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: coolant after four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/207/66026/used-buyers-guide-peugeot-207/page/0/1"
+            }
           }
         ]
       }
@@ -2263,6 +2289,19 @@
             "source": {
               "title": "GoAuto Australia (17.09.2013) — Peugeot 5008 1.6 turbo Active review: capped-price servicing no more than AUD 990 over three years (≈ AUD 330 per year; 2013 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://goauto.com.au/car-reviews/peugeot/5008/1-6-active/2013-09-17/32466.html"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              208,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (20.01.2022) — Used Peugeot 5008 Mk1 (2008–2017): brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/peugeot/5008/357141/used-peugeot-5008-mk1-2008-2017-review-prices-economy-emissions"
             }
           }
         ]

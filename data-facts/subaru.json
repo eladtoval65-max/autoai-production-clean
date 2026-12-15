@@ -1,6 +1,6 @@
 {
   "make": "subaru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "models": {
     "impreza": {
       "GJ/GP": {
@@ -734,6 +734,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Forester ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ה-CVT — המלצת מוסכים, כל 50–60 אלף ק\"מ: כ-₪951–1,586 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 55000,
+            "costIls": [
+              951,
+              1586
+            ],
+            "scope": "תיבת CVT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — Subaru Forester SJ/SK: CVT fluid SEK 3,000–5,000 every 50,000–60,000 km (workshop recommendation; midpoint used); FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/subaru/forester/"
+            }
           }
         ]
       },
@@ -798,6 +812,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Forester ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ה-CVT — המלצת מוסכים, כל 50–60 אלף ק\"מ: כ-₪951–1,586 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 55000,
+            "costIls": [
+              951,
+              1586
+            ],
+            "scope": "תיבת CVT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — Subaru Forester SJ/SK: CVT fluid SEK 3,000–5,000 every 50,000–60,000 km (workshop recommendation; midpoint used); FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/subaru/forester/"
             }
           }
         ]
@@ -971,6 +999,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Subaru Forester ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — בערך כל 100–125 אלף ק\"מ או 10 שנים: כ-₪3,191 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 112500,
+            "intervalYears": 10,
+            "costIls": [
+              3191,
+              3191
+            ],
+            "source": {
+              "title": "Auto Express (20.11.2025) — Used Subaru Forester Mk5 guide: cambelt replacement is \"a £750 job on older Foresters\"; interval 100,000–125,000 km/10 years as given for the belt-driven EJ25 by minbilkoll.se (22.06.2026), midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/subaru/forester/366912/used-subaru-forester-mk5-2019-2024-buyers-guide-great-road-less-good-it"
+            }
           }
         ],
         "issues": [
@@ -1030,6 +1072,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Subaru Forester ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — בערך כל 100–125 אלף ק\"מ או 10 שנים: כ-₪3,191 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 112500,
+            "intervalYears": 10,
+            "costIls": [
+              3191,
+              3191
+            ],
+            "source": {
+              "title": "Auto Express (20.11.2025) — Used Subaru Forester Mk5 guide: cambelt replacement is \"a £750 job on older Foresters\"; interval 100,000–125,000 km/10 years as given for the belt-driven EJ25 by minbilkoll.se (22.06.2026), midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/subaru/forester/366912/used-subaru-forester-mk5-2019-2024-buyers-guide-great-road-less-good-it"
             }
           }
         ],

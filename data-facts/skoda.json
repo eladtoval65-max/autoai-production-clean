@@ -1,6 +1,6 @@
 {
   "make": "skoda",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "octavia": {
       "Mk2 (1Z)": {
@@ -2346,6 +2346,19 @@
             "source": {
               "title": "iCar long-term test (01/2016) — Skoda Yeti 1.2 TSI (2015), 15,000 km service at Skoda's authorised central garage, private customer: ₪643 incl. VAT",
               "url": "https://www.icar.co.il/%D7%9E%D7%91%D7%97%D7%A0%D7%99_%D7%A8%D7%9B%D7%91/Live_Blog:_%D7%A1%D7%A7%D7%95%D7%93%D7%94_%D7%99%D7%98%D7%99_%D7%91%D7%9E%D7%91%D7%97%D7%9F_%D7%90%D7%A8%D7%95%D7%9A_%D7%98%D7%95%D7%95%D7%97/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              208,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (15.06.2016; no newer price found) — Used Skoda Yeti: brake fluid after three years, then every two, £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/skoda/yeti/62226/used-skoda-yeti-review"
             }
           }
         ]

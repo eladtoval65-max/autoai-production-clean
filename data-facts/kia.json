@@ -1,6 +1,6 @@
 {
   "make": "kia",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "sportage": {
       "NQ5": {
@@ -2856,6 +2856,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Optima ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): brake fluid every two years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/optima/352970/used-kia-optima-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או כ-160 אלף ק\"מ: כ-₪336 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              336,
+              336
+            ],
+            "source": {
+              "title": "Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): coolant after 10 years/100,000 miles, about £79 (then every two years/20,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/optima/352970/used-kia-optima-review"
+            }
           }
         ]
       },
@@ -3141,6 +3168,19 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Soul (combustion versions only) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (01.08.2019; no newer price found) — Used Kia Soul Mk2 (2014–2019): brake fluid every two years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/soul/84698/kia-soul-used-buyers-guide"
+            }
           }
         ]
       },
@@ -3271,6 +3311,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Kia Carens full service: franchise-dealer estimate £197–276 (1.6/1.8/2.0 engines, model years 2006–2013; independent garage £120–185); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/kia/carens/full-service"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪285 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              285,
+              285
+            ],
+            "source": {
+              "title": "Auto Express (24.09.2013; no newer price found) — Used buyer's guide: Kia Carens (2006–2013): fresh brake fluid every other year, around £67; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/kia/carens/66105/used-buyers-guide-kia-carens/page/0/1"
             }
           }
         ]

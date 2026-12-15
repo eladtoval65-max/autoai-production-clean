@@ -87,16 +87,16 @@
             }
           },
           {
-            "he": "מצמדי תיבת PowerShift הכפולה: החלפה מחוץ לאחריות. בדקו שהוחלפו במסגרת האחריות המורחבת של פורד.",
+            "he": "מצמדי תיבת PowerShift הכפולה: החלפה מחוץ לאחריות כ-₪10,000; שיפוץ מלא של התיבה (מצמדים, מזלגות ומנועים חשמליים) כ-₪12,000 כולל מע״מ ועבודה. בדקו שהוחלפו במסגרת האחריות המורחבת של פורד.",
             "kind": "risk",
             "costIls": [
               10000,
-              10000
+              12000
             ],
             "scope": "תיבה כפולה 2011–2014",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+              "title": "auto.co.il (25.08.2024) — used Ford Focus Mk3 dual-clutch gearbox overhaul about ₪12,000 incl. VAT and labour; lower figure ₪10,000: auto.co.il used-car guide of 31.10.2022 (article 135535)",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/137429/"
             }
           },
           {
@@ -1807,6 +1807,34 @@
               "title": "Reim Afula — authorised Ford/Mazda service centre, 'Ford Mondeo' service page (modified 04/2022; brand listing: 2.0 turbo; page heading mistakenly reads 'Ford Edge', URL/title say Mondeo; no years): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices). Interval: every 15,000 km / 1 year as in the auto.co.il (2018) Ford Focus 3rd-gen used guide",
               "url": "https://reimafula.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91/%d7%a4%d7%95%d7%a8%d7%93/%d7%a4%d7%95%d7%a8%d7%93-%d7%9e%d7%95%d7%a0%d7%93%d7%90%d7%95/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (20.03.2017; no newer price found) — Used Ford Mondeo Mk3 (2007–2014): brake fluid every two years/25,000 miles £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/mondeo/63098/used-buyers-guide-ford-mondeo"
+            }
+          },
+          {
+            "he": "שטיפה והחלפה של נוזל הקירור — כל 10 שנים או כ-200 אלף ק\"מ: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (20.03.2017; no newer price found) — Used Ford Mondeo Mk3 (2007–2014): cooling system flush every 10 years/125,000 miles £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/mondeo/63098/used-buyers-guide-ford-mondeo"
+            }
           }
         ]
       },
@@ -1889,6 +1917,46 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Mondeo ₪549 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180 אלף ק\"מ ומעלה, לפי המנוע: כ-₪2,846–4,148 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              2846,
+              4148
+            ],
+            "source": {
+              "title": "Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): all engines have a cambelt, every 10 years/112,500–150,000 miles, quotes £669–£975; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/mondeo/360908/used-ford-mondeo-mk4-2014-2022-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              255,
+              255
+            ],
+            "source": {
+              "title": "Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): brake fluid every two years, around £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/mondeo/360908/used-ford-mondeo-mk4-2014-2022-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              255,
+              255
+            ],
+            "source": {
+              "title": "Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): coolant every 10 years, around £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/mondeo/360908/used-ford-mondeo-mk4-2014-2022-review"
             }
           }
         ]
@@ -2070,6 +2138,46 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Ford C-MAX full service: franchise-dealer estimate £247–360 (1.0–2.0 engines, model years 2010–2015; independent garage £160–254); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/ford/c-max/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-200 אלף ק\"מ (ב-1.6 אקובוסט: 8 שנים או כ-160 אלף): כ-₪1,915 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              1915,
+              1915
+            ],
+            "source": {
+              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): all engines have a cambelt, every 125,000 miles/10 years (1.6 EcoBoost 100,000 miles/8 years), about £450; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪128 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              128,
+              128
+            ],
+            "source": {
+              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): brake fluid every two years, about £30; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              255,
+              255
+            ],
+            "source": {
+              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): coolant every 10 years, about £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+            }
           }
         ]
       },
@@ -2223,6 +2331,21 @@
             "source": {
               "title": "CarExpert Australia (23.03.2020) — 2020 Ford EcoSport pricing and specs: servicing every 12 months/15,000 km, average service cost over five years AUD 290; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://carexpert.com.au/car-news/2020-ford-ecosport-pricing-and-specs"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע 1.0 אקובוסט — כל 10 שנים או כ-240 אלף ק\"מ; יקרה כי צריך להוציא את המנוע: כ-₪4,255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 240000,
+            "intervalYears": 10,
+            "costIls": [
+              4255,
+              4255
+            ],
+            "scope": "1.0 EcoBoost",
+            "source": {
+              "title": "Auto Express (29.12.2018; no newer price found) — Used Ford EcoSport: cambelt every 10 years/150,000 miles, nearer £1,000 on EcoBoost engines (engine must be lifted out; £400–£500 on other engines); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/ecosport/105570/used-ford-ecosport-review"
             }
           }
         ]
@@ -2539,6 +2662,32 @@
             "source": {
               "title": "Reim Afula — authorised Ford/Mazda service centre, 'Ford Galaxy' service page (modified 04/2022; brand listing: 2.3 L petrol; page names no years): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices). Interval: every 15,000 km / 1 year as in the auto.co.il (2018) Ford Focus 3rd-gen used guide",
               "url": "https://reimafula.co.il/treatments/ford/%d7%a4%d7%95%d7%a8%d7%93-%d7%92%d7%9c%d7%90%d7%a7%d7%a1%d7%99/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): brake fluid every two years £39 (cars over four years old); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 10,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): coolant every 10 years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review/page/0/1"
             }
           }
         ],

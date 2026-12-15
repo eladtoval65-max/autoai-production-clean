@@ -1,6 +1,6 @@
 {
   "make": "citroen",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "c3": {
       "Gen3": {
@@ -1031,6 +1031,61 @@
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪251 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              251,
+              251
+            ],
+            "source": {
+              "title": "Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): brake fluid every two years £59; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/berlingo/20441/used-citroen-berlingo-multispace-mk2-2008-2018-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 10 שנים או כ-180 אלף ק\"מ (ב-1.6 בנזין אין רצועה): כ-₪1,698–2,123 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1698,
+              2123
+            ],
+            "scope": "1.6 HDi / BlueHDi דיזל",
+            "source": {
+              "title": "Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): all engines except the 1.6 petrol need a new cambelt every 10 years/112,000 miles, £399–£499; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/berlingo/20441/used-citroen-berlingo-multispace-mk2-2008-2018-review"
+            }
+          },
+          {
+            "he": "מילוי תוסף הדיזל (FAP) למסנן החלקיקים — מומלץ כל 120 אלף ק\"מ: כ-₪700",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              700,
+              700
+            ],
+            "scope": "1.6 דיזל",
+            "source": {
+              "title": "auto.co.il (07.06.2023) — used small vans: Citroën Berlingo 2018 1.6 diesel: FAP diesel additive recommended every 120,000 km, about ₪700; labour/VAT not stated",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/136261/"
+            }
+          },
+          {
+            "he": "מיכל האוריאה (AdBlue) בדיזל: חומר חודר לחיישן שבתוך המיכל ונדלקות נורות אזהרה. מחיר המיכל כ-₪3,500. בקנייה: לוודא שאין נורת תקלה ולברר אם המיכל הוחלף.",
+            "kind": "risk",
+            "costIls": [
+              3500,
+              3500
+            ],
+            "scope": "1.6 BlueHDi דיזל",
+            "source": {
+              "title": "auto.co.il (07.06.2023) — used small vans: Citroën Berlingo 2018 1.6 diesel: failing urea tank, price of the tank about ₪3,500 (labour not stated)",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/136261/"
+            }
           }
         ]
       },
@@ -1088,6 +1143,19 @@
             "source": {
               "title": "Walla Cars (27.09.2023) — importer-supplied service costs: Berlingo 1.5 diesel ₪8,934 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits)",
               "url": "https://cars.walla.co.il/item/3612126"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              277,
+              277
+            ],
+            "source": {
+              "title": "Auto Express (02.08.2022) — Used Citroen Berlingo Mk3 (2018–): brake fluid every two years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/berlingo/358552/used-citroen-berlingo-mk3-2018-date-review"
             }
           }
         ]
@@ -2080,6 +2148,32 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              208,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/c3-picasso/61747/used-citroen-c3-picasso-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 4 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              277,
+              277
+            ],
+            "source": {
+              "title": "Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: fresh coolant every four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/c3-picasso/61747/used-citroen-c3-picasso-review"
             }
           }
         ]

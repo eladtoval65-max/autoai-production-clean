@@ -1,6 +1,6 @@
 {
   "make": "byd",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "atto-3": {
       "Gen1": {
@@ -350,6 +350,19 @@
             "source": {
               "title": "CarExpert Australia (20.12.2023) — BYD Seal capped-price servicing AUD 189–447 per visit, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2024-byd-seal-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪254–476 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              254,
+              476
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — BYD Seal: brake fluid SEK 800–1,500 every two years regardless of mileage; FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/byd/seal/"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "honda",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "models": {
     "jazz": {
       "GK": {
@@ -943,6 +943,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Honda CR-V' page (viewed 28.11.2026; no model years stated): ₪499 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94crv"
             }
+          },
+          {
+            "he": "החלפת מצתים — בערך כל 60 אלף ק\"מ: כ-₪444–1,205 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              444,
+              1205
+            ],
+            "scope": "1.5 טורבו בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se ('2026' guide, page undated) — Honda CR-V gen 5/6: spark plugs SEK 1,400–2,600 independent / 2,200–3,800 dealer, about every 60,000 km (hybrid less often); FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-cr-v"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪190–507 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              190,
+              507
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se ('2026' guide, page undated) — Honda CR-V gen 5/6: brake fluid SEK 600–1,100 independent / 900–1,600 dealer, every two years; FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-cr-v"
+            }
           }
         ]
       },
@@ -1076,6 +1103,19 @@
             "source": {
               "title": "CarExpert Australia (01.09.2023) — 2024 Honda CR-V (6th gen) capped-price servicing AUD 199 per visit for the first five services, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2024-honda-cr-v-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪190–507 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              190,
+              507
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se ('2026' guide, page undated) — Honda CR-V gen 5/6: brake fluid SEK 600–1,100 independent / 900–1,600 dealer, every two years; FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-cr-v"
             }
           }
         ]

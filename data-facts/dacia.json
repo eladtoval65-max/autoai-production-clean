@@ -1,6 +1,6 @@
 {
   "make": "dacia",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "models": {
     "duster": {
       "Gen2": {
@@ -556,6 +556,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Sandero ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 4 שנים או כ-115 אלף ק\"מ: כ-₪166–208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 115000,
+            "intervalYears": 4,
+            "costIls": [
+              166,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (04.11.2025) — Used Dacia Sandero Mk2 (2013–2020): brake fluid every four years/72,000 miles £39–£49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/dacia/sandero/96586/used-dacia-sandero-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 5 שנים: כ-₪294–379 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              294,
+              379
+            ],
+            "source": {
+              "title": "Auto Express (04.11.2025) — Used Dacia Sandero Mk2 (2013–2020): coolant every five years £69–£89; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/dacia/sandero/96586/used-dacia-sandero-review"
+            }
           }
         ]
       }
@@ -788,6 +815,33 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Logan ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 4 שנים או כ-115 אלף ק\"מ: כ-₪166–208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 115000,
+            "intervalYears": 4,
+            "costIls": [
+              166,
+              208
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2016; the 04.11.2025 Sandero Mk2 guide gives the same figures) — Used Dacia Logan MCV Mk2 (2013–): brake fluid every four years/72,000 miles £39–£49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/dacia/logan/97150/used-dacia-logan-mcv-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 5 שנים: כ-₪294–379 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 5,
+            "costIls": [
+              294,
+              379
+            ],
+            "source": {
+              "title": "Auto Express (28.09.2016; the 04.11.2025 Sandero Mk2 guide gives the same figures) — Used Dacia Logan MCV Mk2 (2013–): coolant every five years £69–£89; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/dacia/logan/97150/used-dacia-logan-mcv-review"
             }
           }
         ]

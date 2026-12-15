@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "clio": {
       "Clio IV": {
@@ -1972,6 +1972,34 @@
               "title": "CarExpert Australia (09.03.2022) — 2022 Renault Koleos capped-price servicing AUD 429 per service, AUD 999 at 120,000 km, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2022-renault-koleos-price-and-specs-black-edition-joins-range"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-115 אלף ק\"מ: כ-₪294–459 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 115000,
+            "intervalYears": 3,
+            "costIls": [
+              294,
+              459
+            ],
+            "source": {
+              "title": "Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): brake fluid every three years/72,000 miles £108 (£69 under the Essential programme); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/koleos/358106/used-renault-koleos-mk2-2017-date-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 5 שנים או כ-145 אלף ק\"מ: כ-₪974 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 145000,
+            "intervalYears": 5,
+            "costIls": [
+              974,
+              974
+            ],
+            "source": {
+              "title": "Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): coolant every five years/90,000 miles £229; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/koleos/358106/used-renault-koleos-mk2-2017-date-review"
+            }
           }
         ]
       }
@@ -2064,6 +2092,32 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Renault Grand Scenic (long-wheelbase Scenic III) full service: franchise-dealer estimate £206–283 (1.4–2.0 engines, model years 2009–2014); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/grand-scenic/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 4 שנים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              166,
+              166
+            ],
+            "source": {
+              "title": "Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): brake fluid every four years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/scenic/64110/used-buyers-guide-renault-scenic/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור — כל 4 שנים: כ-₪294 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 4,
+            "costIls": [
+              294,
+              294
+            ],
+            "source": {
+              "title": "Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): coolant every four years £69; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/renault/scenic/64110/used-buyers-guide-renault-scenic/page/0/1"
             }
           }
         ]

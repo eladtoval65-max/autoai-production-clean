@@ -1928,6 +1928,20 @@
               "title": "Reim Afula — authorized Mazda service centre, 'Mazda 5 (up to 2014)' service page (modified 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices; page title says ₪550, body ₪600 — higher used). Interval 15,000 km / 12 months per Mazda owner's manual, as for the other Mazda entries",
               "url": "https://reimafula.co.il/treatments/mazda/%D7%9E%D7%90%D7%96%D7%93%D7%94-5-%D7%A2%D7%93-%D7%A9%D7%A0%D7%AA-2014/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: כ-₪298 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "intervalYears": 2,
+            "costIls": [
+              298,
+              298
+            ],
+            "source": {
+              "title": "Auto Express (page undated, read 15.12.2026) — Used Mazda 5 Mk2 (2010–2015): brake fluid every two years/25,000 miles £70; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/mazda/5/96849/used-mazda-5-review"
+            }
           }
         ]
       },
