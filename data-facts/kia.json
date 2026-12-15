@@ -1125,6 +1125,20 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the Kia importer) — 'Kia Rio (all years)' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪178 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/7600/"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל כ-45,000 ק\"מ: כ-₪254–636 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "costIls": [
+              254,
+              636
+            ],
+            "scope": "בנזין (ב-1.0 טורבו: כל כ-30,000 ק״מ)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Kia Rio ('2026' guide prices): spark plugs about every 45,000 km (1.0 T-GDI about every 30,000 km), SEK 800 (independent, lowest) to SEK 2,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-kia-rio"
+            }
           }
         ]
       },
@@ -1329,6 +1343,21 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Kia Rio ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,010–1,675 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              1010,
+              1675
+            ],
+            "scope": "1.5 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Kia Rio 1.5, 2000–2005, timing belt + water pump: £243 (independent, lowest) to £403 (franchise dealer, highest); interval: Haynes maintenance plans — Kia Rio 2000–2005, 1.5 (A5D): every 90,000 km/72 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/rio/timing-belt-and-water-pump-replacement"
             }
           }
         ],
@@ -2174,6 +2203,20 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — Kia category page listing 'Kia Sorento' periodic service ₪650 incl. labour and VAT (viewed 12.12.2026; no model years; petrol cars only); interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/category/kia/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: כ-₪1,733–2,888 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              1733,
+              2888
+            ],
+            "scope": "3.5 V6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Kia Sorento 3.5, 2002–2006, timing belt + water pump: £417 (independent, lowest) to £695 (franchise dealer, highest); interval: Gates timing-belt replacement guide, Sorento V6 3.5, 2003–2005: 60,000 miles (≈96,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/sorento/timing-belt-and-water-pump-replacement"
             }
           }
         ],

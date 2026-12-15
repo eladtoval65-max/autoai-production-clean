@@ -715,6 +715,19 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Suzuki importer) — 'Suzuki Baleno' periodic-service deal page (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs charged extra; page states no model years. Interval: 20,000 km / 1 year as for the Swift (auto.co.il 09.10.2023: gearbox-oil check every second service = every 2 years / 40,000 km)",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99-%D7%91%D7%9C%D7%A0%D7%95/"
             }
+          },
+          {
+            "he": "תוספת לטיפול הגדול, פעם בשנתיים (כולל נוזל בלמים): כ-₪540 יותר מטיפול קטן (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              540,
+              540
+            ],
+            "source": {
+              "title": "Auto Express (01.12.2021) — Used Suzuki Baleno review: fixed-price yearly services after year three, chain-driven engines, brake fluid every two years included: minor £129 / major £259, alternating. Cost here = major − minor (£130, computed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/superminis/352921/used-suzuki-baleno-review"
+            }
           }
         ]
       }

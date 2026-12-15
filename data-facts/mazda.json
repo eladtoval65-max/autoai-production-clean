@@ -2266,6 +2266,19 @@
               "title": "Trade Me Motors (NZ, undated) — Mazda MX-5 (Roadster) 1998–2005 used review: Mazda recommends servicing every 12 months or 10,000 km (details table: 10,000 km or six months); services cost around $280 a time (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/mazda-mx-5-roadster-1998-2005-used-car-review"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: כ-₪1,101–2,169 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              1101,
+              2169
+            ],
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Mazda MX-5 1.6 / 1.8, 1999–2005, timing belt + water pump: £265 (independent, lowest) to £522 (franchise dealer, highest); interval: Gates timing-belt replacement guide, MX-5 Miata 1.8, 1999–2002: 60,000 miles (≈96,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/mazda/mx-5/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "issues": [

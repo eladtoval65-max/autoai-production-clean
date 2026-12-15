@@ -2831,6 +2831,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Santa Fe (petrol) ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%A0%D7%98%D7%94%D7%A4%D7%94"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: כ-₪1,184–2,128 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              1184,
+              2128
+            ],
+            "scope": "2.4 / 2.7 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Hyundai Santa Fe 2.4 / 2.7, 2001–2006, timing belt + water pump: £285 (independent, lowest) to £512 (franchise dealer, highest); interval: Gates timing-belt replacement guide, Santa Fe V6 2.7 (2001–2006) and 2.4 (2002–2006): 60,000 miles (≈96,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/santa-fe/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [
@@ -2879,6 +2893,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Santa Fe (petrol) ₪599 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%A0%D7%98%D7%94%D7%A4%D7%94"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: כ-₪1,272–2,111 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              1272,
+              2111
+            ],
+            "scope": "2.7 V6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Hyundai Santa Fe 2.7, 2006 (latest 2.7 listed), timing belt + water pump: £306 (independent, lowest) to £508 (franchise dealer, highest); interval: Gates timing-belt replacement guide, Santa Fe V6 2.7, 2007–2009: 60,000 miles (≈96,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/santa-fe/timing-belt-and-water-pump-replacement"
             }
           }
         ],

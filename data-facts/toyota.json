@@ -3122,6 +3122,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Land Cruiser Amazon (100 Series) full service, model years 1999–2007 (4.2 TD/4.7 V8): franchise-dealer estimate £257–340; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/toyota/land-cruiser-amazon/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,201–1,933 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              1201,
+              1933
+            ],
+            "scope": "4.2 דיזל",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Toyota Land Cruiser 4.2, 1999, timing belt + water pump: £289 (independent, lowest) to £465 (franchise dealer, highest); interval: Toyota New Zealand diesel service schedule: timing belt at 150,000 km/10 years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/toyota/land-cruiser/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [
@@ -3237,6 +3252,33 @@
             "source": {
               "title": "Toyota UK — service pricing (viewed 29.11.2026), group \"Small Car (Aygo X, Yaris, Yaris Cross, iQ)\": Intermediate £310 / Full £425 incl. VAT; interval every 12 months or 10,000 miles (≈16,000 km) per toyota.co.uk servicing page; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://toyota.co.uk/owners/servicing-and-aftercare/service-pricing"
+            }
+          },
+          {
+            "he": "החלפת מצתים (3) — כל כ-110,000 ק\"מ: כ-₪191–508 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 110000,
+            "costIls": [
+              191,
+              508
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Toyota Aygo 2014–2022 and Aygo X ('2026' guide prices): 3 spark plugs every ≈100,000–120,000 km (midpoint used), SEK 600 (independent, lowest) to SEK 1,600 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-toyota-aygo"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל כ-45,000 ק\"מ או 3 שנים: כ-₪191–477 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "intervalYears": 3,
+            "costIls": [
+              191,
+              477
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Toyota Aygo 2014–2022 and Aygo X ('2026' guide prices): brake fluid every 36 months (≈45,000 km), SEK 600 (independent, lowest) to SEK 1,500 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-toyota-aygo"
             }
           }
         ]
@@ -3967,6 +4009,33 @@
             "source": {
               "title": "Auto Express (10.8.2021) — Used Toyota Aygo Mk2 review: no cambelt; coolant after 100,000 miles then every 50,000 miles at £75; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
               "url": "https://www.autoexpress.co.uk/toyota/aygo/60466/used-toyota-aygo-review"
+            }
+          },
+          {
+            "he": "החלפת מצתים (3) — כל כ-110,000 ק\"מ: כ-₪191–508 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 110000,
+            "costIls": [
+              191,
+              508
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Toyota Aygo 2014–2022 and Aygo X ('2026' guide prices): 3 spark plugs every ≈100,000–120,000 km (midpoint used), SEK 600 (independent, lowest) to SEK 1,600 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-toyota-aygo"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל כ-45,000 ק\"מ או 3 שנים: כ-₪191–477 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "intervalYears": 3,
+            "costIls": [
+              191,
+              477
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Toyota Aygo 2014–2022 and Aygo X ('2026' guide prices): brake fluid every 36 months (≈45,000 km), SEK 600 (independent, lowest) to SEK 1,500 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-toyota-aygo"
             }
           }
         ]

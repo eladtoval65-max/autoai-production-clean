@@ -194,6 +194,21 @@
               "title": "Walla Cars (30.05.2018) — Dacia Duster 2014–2018 used guide: Bosch Car Service network prices, small service from ₪500, large from ₪850 (2018 prices)",
               "url": "https://cars.walla.co.il/item/3161878"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 112,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,297–2,610 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 112000,
+            "intervalYears": 5,
+            "costIls": [
+              1297,
+              2610
+            ],
+            "scope": "1.6 בנזין / 1.5 dCi",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Dacia Duster 1.5 / 1.6, 2012–2013, timing belt + water pump: £312 (independent, lowest) to £628 (franchise dealer, highest); interval: Dacia UK timing-belt page: more than 5 years or 70,000 miles (≈112,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/dacia/duster/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },

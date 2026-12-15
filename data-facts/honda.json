@@ -600,6 +600,20 @@
               "title": "Wheel long-term test summary (08.05.2011, prices 2009–2011) — Honda Civic 2008 1.8: authorized-dealer services ₪418 (15,629 km), ₪660, ₪786 (excl. a ₪1,152 visit that included rear brake pads)",
               "url": "https://wheel.co.il/%D7%94%D7%95%D7%A0%D7%93%D7%94-%D7%A1%D7%99%D7%95%D7%95%D7%99%D7%A7-%D7%9E%D7%91%D7%97%D7%9F-%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%A1%D7%99%D7%9B%D7%95/"
             }
+          },
+          {
+            "he": "טיפול גדול עם מצתים — כל 90,000 ק\"מ: כ-₪1,117, כלומר כ-₪693 יותר מטיפול רגיל (₪424) במוסך פרטי, מחירי 2023, העבודה בתוספת",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              693,
+              693
+            ],
+            "scope": "1.8 בנזין",
+            "source": {
+              "title": "queenoftheroad.co.il with Autority price data (19.10.2023; independent garages, not the importer list; prices incl. VAT, the article says labour is extra) — Honda Civic 2008–2023 1.8 automatic: 90,000 km service incl. 4 iridium plugs, filters and brake fluid ₪1,117, basic service ₪424. Cost here = large − basic (₪693, computed), since it replaces a regular service",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%95%D7%A0%D7%93%D7%94-%D7%A1%D7%99%D7%95%D7%95%D7%99%D7%A7-%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D-%D7%A2%D7%9C%D7%95/"
+            }
           }
         ]
       },

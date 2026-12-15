@@ -1223,6 +1223,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — SEAT Altea full service: franchise-dealer estimate £224–280 (1.2–2.0 engines, model years 2004–2013; independent garage £133–178); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/seat/altea/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: כ-₪923–1,658 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              923,
+              1658
+            ],
+            "scope": "1.6 בנזין 102 כ״ס",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Altea 1.6, 2004–2013, timing belt + water pump: £222 (independent, lowest) to £399 (franchise dealer, highest); interval: auto-abc.eu, SEAT Altea 2006 1.6 petrol 102 hp: every 120,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/seat/altea/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }

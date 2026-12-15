@@ -510,6 +510,21 @@
               "title": "auto.co.il (02.01.2023) — Ford Kuga 2013–2020 used guide: 1.6 coolant hoses to heater, replacement ~₪3,000 incl. labour",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135732/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,409–2,365 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              1409,
+              2365
+            ],
+            "scope": "1.5 / 1.6 EcoBoost",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Kuga 1.6, 2013, timing belt + water pump: £339 (independent, lowest) to £569 (franchise dealer, highest); interval: Haynes maintenance plans — Ford Kuga 2013–2020, 1.5 EcoBoost, and S-Max 2006–2015, 1.6 EcoBoost (SCTi): every 200,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/kuga/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -682,6 +697,21 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Ford Kuga ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%A8%D7%93"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,338–2,344 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 200000,
+            "intervalYears": 10,
+            "costIls": [
+              1338,
+              2344
+            ],
+            "scope": "2.0 TDCi דיזל",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Kuga 2.0, 2008–2010, timing belt + water pump: £322 (independent, lowest) to £564 (franchise dealer, highest); interval: Haynes maintenance plans — Ford S-Max 2006–2015, 2.0 TDCi Duratorq (same engine family; no Kuga Mk1 plan read): every 200,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/kuga/timing-belt-and-water-pump-replacement"
             }
           }
         ]
@@ -2282,6 +2312,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Ford Focus C-MAX full service: franchise-dealer estimate £212–256 (1.6/1.8/2.0 engines, model years 2003–2007); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/ford/focus-c-max/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,338–2,361 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 8,
+            "costIls": [
+              1338,
+              2361
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford C-MAX 1.6, 2007–2010, timing belt + water pump: £322 (independent, lowest) to £568 (franchise dealer, highest); interval: Haynes maintenance plans — Ford C-Max 2003–2011, 1.6 Duratec/Ti-VCT: every 160,000 km/96 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/c-max/timing-belt-and-water-pump-replacement"
             }
           }
         ],

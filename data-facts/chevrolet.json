@@ -1202,6 +1202,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Chevrolet Orlando full service: franchise-dealer estimate £236–303 (1.8/2.0 engines, model years 2011–2013; independent garage £134–190); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/chevrolet/orlando/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪860–1,359 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              860,
+              1359
+            ],
+            "scope": "1.8 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Orlando 1.8, 2011–2013, timing belt + water pump: £207 (independent, lowest) to £327 (franchise dealer, highest); interval: repareo.de, Chevrolet Orlando: 150,000 km or ten years; the 1.8 (2H0) is belt-driven per cochesconcadena.com; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/orlando/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }

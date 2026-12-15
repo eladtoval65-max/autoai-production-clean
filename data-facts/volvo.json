@@ -627,6 +627,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — S60 full service: franchise-dealer estimate £274–354 (1.6–2.4 engines, model years 2010–2015); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/volvo/s60/full-service?p=1"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,347–2,535 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1347,
+              2535
+            ],
+            "scope": "1.6 טורבו (T3 / T4)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volvo S60 1.6, 2011–2013, timing belt + water pump: £324 (independent, lowest) to £610 (franchise dealer, highest); interval: Haynes maintenance plans — Volvo S60/V60 2011–2018, T3/T4 1.6 (B4164T/T3): every 180,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/volvo/s60/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -869,6 +884,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — V60 full service: franchise-dealer estimate £269–366 (1.6–3.0 engines, model years 2010–2014); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/volvo/v60/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,347–2,535 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1347,
+              2535
+            ],
+            "scope": "1.6 טורבו (T3 / T4)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volvo S60 1.6, 2011–2013 (same engine and platform as the V60; no V60 estimate listed), timing belt + water pump: £324 (independent, lowest) to £610 (franchise dealer, highest); interval: Haynes maintenance plans — Volvo S60/V60 2011–2018, T3/T4 1.6 (B4164T/T3): every 180,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/volvo/s60/timing-belt-and-water-pump-replacement"
             }
           }
         ]

@@ -95,6 +95,21 @@
               "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪769–1,770 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              769,
+              1770
+            ],
+            "scope": "1.2 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Panda 1.2, 2007–2012 (same 1.2 8V engine; no Fiat 500 estimate found), timing belt + water pump: £185 (independent, lowest) to £426 (franchise dealer, highest); interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/fiat/panda/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -1116,6 +1131,21 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪769–1,770 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              769,
+              1770
+            ],
+            "scope": "1.2 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Panda 1.2, 2003–2012, timing belt + water pump: £185 (independent, lowest) to £426 (franchise dealer, highest); interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months (the 1.2 8V of the late Panda 169); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/fiat/panda/timing-belt-and-water-pump-replacement"
             }
           }
         ],

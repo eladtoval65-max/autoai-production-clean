@@ -474,6 +474,34 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Mitsubishi ASX' periodic-service deal page, no model years stated (viewed 11/2026): ₪650 incl. labour and VAT; oil + oil filter + inspections; filters, brake fluid and plugs extra. Interval: 15,000 km / 1 year as in the Hilukh Shishi price list for the contemporary Lancer (Walla Cars 19.12.2013)",
               "url": "https://ad-raanana.co.il/%d7%9e%d7%99%d7%a6%d7%95%d7%91%d7%99%d7%a9%d7%99-asx/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ה-CVT — כל כ-52,500 ק\"מ: כ-₪953–1,907 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 52500,
+            "costIls": [
+              953,
+              1907
+            ],
+            "scope": "תיבת CVT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Mitsubishi ASX 2010–2022 ('2026' guide prices): CVT oil every 45,000–60,000 km (midpoint used), SEK 3,000 (independent, lowest) to SEK 6,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-mitsubishi-asx"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל כ-52,500 ק\"מ: כ-₪286–953 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 52500,
+            "costIls": [
+              286,
+              953
+            ],
+            "scope": "1.6 / 2.0 בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Mitsubishi ASX 2010–2022 ('2026' guide prices): spark plugs every 45,000–60,000 km (midpoint used), SEK 900 (independent, lowest) to SEK 3,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-mitsubishi-asx"
+            }
           }
         ]
       },
