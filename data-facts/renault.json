@@ -547,13 +547,13 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.3 טורבו: כ-₪880 לטיפול, טיפול 4 שנים כ-₪1,740 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי לגרסת 1.3 טורבו: כ-₪880 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
               880,
-              1741
+              880
             ],
             "scope": "1.3 טורבו",
             "source": {
@@ -573,6 +573,21 @@
             "source": {
               "title": "Auto Express (15.03.2024) — Used Renault Captur Mk2 (2020–) review: brake fluid renewed every three years or 72,000 miles at £85–£102 (engines have no cambelt); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/renault/captur/357035/used-renault-captur-mk2-2020-date-review-popular-ford-puma-and-nissan-juke"
+            }
+          },
+          {
+            "he": "טיפול השנה הרביעית (הגדול): כ-₪1,740 — כ-₪860 יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 4,
+            "costIls": [
+              860,
+              860
+            ],
+            "scope": "1.3 טורבו",
+            "source": {
+              "title": "CarExpert Australia (09.02.2023) — 2023 Renault Captur 1.3T capped-price servicing AUD 399 (years 1–3 and 5), AUD 789 (year 4), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
+              "url": "https://www.carexpert.com.au/car-news/2023-renault-captur-price-and-specs"
             }
           }
         ]
@@ -922,17 +937,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.3 טורבו: כ-₪880 לטיפול, אחד מחמשת הטיפולים הראשונים כ-₪1,740 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי לגרסת 1.3 טורבו: כ-₪880 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
               880,
-              1741
+              880
             ],
             "scope": "1.3 טורבו",
             "source": {
               "title": "CarExpert Australia (30.05.2023) — 2023 Renault Arkana capped-price servicing: four of the first five services AUD 399, one AUD 789, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2023-renault-arkana-price-and-specs"
+            }
+          },
+          {
+            "he": "טיפול גדול אחד מתוך חמישה: כ-₪1,740 — כ-₪860 יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 5,
+            "costIls": [
+              860,
+              860
+            ],
+            "scope": "1.3 טורבו",
+            "source": {
+              "title": "CarExpert Australia (30.05.2023) — 2023 Renault Arkana capped-price servicing: four of the first five services AUD 399, one AUD 789, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.carexpert.com.au/car-news/2023-renault-arkana-price-and-specs"
             }
           }
@@ -2032,13 +2062,13 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי: כ-₪950 לטיפול; טיפול 120,000 ק\"מ כ-₪2,200 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי: כ-₪950 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
               946,
-              2204
+              946
             ],
             "scope": "2.5 בנזין",
             "source": {
@@ -2072,6 +2102,21 @@
             "source": {
               "title": "Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): coolant every five years/90,000 miles £229; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
               "url": "https://www.autoexpress.co.uk/renault/koleos/358106/used-renault-koleos-mk2-2017-date-review"
+            }
+          },
+          {
+            "he": "טיפול 120,000 ק״מ (הגדול): כ-₪2,200 — כ-₪1,260 יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 4,
+            "costIls": [
+              1257,
+              1257
+            ],
+            "scope": "2.5 בנזין",
+            "source": {
+              "title": "CarExpert Australia (09.03.2022) — 2022 Renault Koleos capped-price servicing AUD 429 per service, AUD 999 at 120,000 km, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
+              "url": "https://www.carexpert.com.au/car-news/2022-renault-koleos-price-and-specs-black-edition-joins-range"
             }
           }
         ]

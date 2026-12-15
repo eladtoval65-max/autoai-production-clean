@@ -208,17 +208,17 @@
       "GE/GH": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪648 לטיפול; כל 10,000 ק״מ או חצי שנה. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 10000,
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              648,
-              648
+              499,
+              499
             ],
-            "scope": "2.0",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Subaru Impreza 2007–2011 used review: the 2-litre requires a service every six months or at 10,000 km; a Subaru dealer quoted $368 for a standard service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Subaru B3 (Israeli name of the Impreza of these years) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           },
           {
@@ -1449,31 +1449,30 @@
       "BP": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪648 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 10000,
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              648,
-              648
+              499,
+              499
             ],
-            "scope": "3.0R",
             "source": {
-              "title": "Trade Me Motors (NZ, stored copy 20.11.2026) — Subaru Outback 3.0R 2003–2009 used review: regular services every year or 10,000 km at a cost of $368 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/subaru-outback-3-0r-2003-2009-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Subaru Outback ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
           },
           {
-            "he": "טיפול גדול כל 50,000 ק״מ: מכ-₪1,760 ומעלה (מחיר ניו זילנדי מומר, לייחוס)",
+            "he": "טיפול גדול כל 50,000 ק״מ: מכ-₪1,760 ומעלה (מחיר ניו זילנדי מומר, לייחוס). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,261",
             "kind": "scheduled",
             "intervalKm": 50000,
             "costIls": [
-              1760,
-              1760
+              1261,
+              1261
             ],
             "scope": "3.0R",
             "source": {
-              "title": "Trade Me Motors (NZ, stored copy 20.11.2026) — Subaru Outback 3.0R 2003–2009 used review: major services needed every 50,000 km, costing upwards of $1,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
+              "title": "Trade Me Motors (NZ, stored copy 20.11.2026) — Subaru Outback 3.0R 2003–2009 used review: major services needed every 50,000 km, costing upwards of $1,000 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026). Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.trademe.co.nz/c/motors/review/subaru-outback-3-0r-2003-2009-used-car-review"
             }
           },

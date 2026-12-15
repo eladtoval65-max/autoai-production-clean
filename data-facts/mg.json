@@ -318,16 +318,16 @@
             "intervalYears": 1
           },
           {
-            "he": "טיפול גדול (מעל ₪2,000 לפי מחירון היבואן)",
+            "he": "טיפול גדול (מעל ₪2,000 לפי מחירון היבואן). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,500–1,600",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 4,
             "costIls": [
-              2000,
-              2000
+              1500,
+              1600
             ],
             "source": {
-              "title": "iCar (11/2023) — EV service prices from the importers' price lists",
+              "title": "iCar (11/2023) — EV service prices from the importers' price lists. Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           },

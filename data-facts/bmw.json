@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "3-series": {
       "E90": {
@@ -170,16 +170,16 @@
             }
           },
           {
-            "he": "טיפול גדול כל 60 אלף ק\"מ — מצתים, מסנן אוויר ומסנן מזגן",
+            "he": "טיפול גדול כל 60 אלף ק\"מ — מצתים, מסנן אוויר ומסנן מזגן. העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,700–2,000",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              2900,
-              2900
+              1700,
+              2000
             ],
             "scope": "330e",
             "source": {
-              "title": "auto.co.il (19.09.2022) — BMW 330e (F30, Israel late 2016–mid 2019) used buying guide: BMW central service centre prices incl. labour and VAT — small ≈ ₪900, medium (cabin filter) ≈ ₪1,200, large every 60,000 km (spark plugs, cabin + air filters) ≈ ₪2,900; interval 15,000 km / 1 year (2022 prices)",
+              "title": "auto.co.il (19.09.2022) — BMW 330e (F30, Israel late 2016–mid 2019) used buying guide: BMW central service centre prices incl. labour and VAT — small ≈ ₪900, medium (cabin filter) ≈ ₪1,200, large every 60,000 km (spark plugs, cabin + air filters) ≈ ₪2,900; interval 15,000 km / 1 year (2022 prices). Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135433/"
             }
           },

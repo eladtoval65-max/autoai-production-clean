@@ -555,17 +555,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.3 טורבו (ASX החדש הוא תאום של רנו קפצ'ור; מחיר יבואן רנו אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪850 לטיפול, טיפול 4 שנים כ-₪1,690",
+            "he": "טיפול תקופתי לגרסת 1.3 טורבו (ASX החדש הוא תאום של רנו קפצ'ור; מחיר יבואן רנו אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪850 לטיפול",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
               853,
-              1687
+              853
             ],
             "scope": "1.3 טורבו",
             "source": {
               "title": "CarExpert Australia (09.02.2023) — 2023 Renault Captur (twin of the Mitsubishi ASX Gen2) 1.3T capped-price servicing AUD 399 (years 1–3, 5) / AUD 789 (year 4), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2023-renault-captur-price-and-specs"
+            }
+          },
+          {
+            "he": "טיפול השנה הרביעית (הגדול): כ-₪1,690 — כ-₪830 יותר מטיפול רגיל (מחיר יבואן רנו אוסטרלי לקפצ'ור התאום, מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 4,
+            "costIls": [
+              834,
+              834
+            ],
+            "scope": "1.3 טורבו",
+            "source": {
+              "title": "CarExpert Australia (09.02.2023) — 2023 Renault Captur (twin of the Mitsubishi ASX Gen2) 1.3T capped-price servicing AUD 399 (years 1–3, 5) / AUD 789 (year 4), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.carexpert.com.au/car-news/2023-renault-captur-price-and-specs"
             }
           }
@@ -833,30 +848,30 @@
             }
           },
           {
-            "he": "הטיפול הרביעי (שנה 4) כולל נוזל קירור ושמן גיר: כ-₪2,992 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "הטיפול הרביעי (שנה 4) כולל נוזל קירור ושמן גיר: כ-₪2,992 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,982",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              2992,
-              2992
+              1982,
+              1982
             ],
             "scope": "1.5 טורבו",
             "source": {
-              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: annual servicing; the fourth service adds coolant and gearbox oil, £720; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: annual servicing; the fourth service adds coolant and gearbox oil, £720; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
             }
           },
           {
-            "he": "הטיפול החמישי (שנה 5) כולל מסננים ומצתים: כ-₪2,003 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "הטיפול החמישי (שנה 5) כולל מסננים ומצתים: כ-₪2,003 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪993",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              2003,
-              2003
+              993,
+              993
             ],
             "scope": "1.5 טורבו",
             "source": {
-              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: fifth service £482 with new filters and spark plugs; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: fifth service £482 with new filters and spark plugs; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
             }
           }
@@ -1577,17 +1592,18 @@
         "launchPrice": null,
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול, אחיד בארבעת הטיפולים הראשונים.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              419,
-              419
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "Mitsubishi Motors Australia — Capped Price Servicing summary for vehicles sold before 31.12.2016 (MMA0117, 2011MY table): Colt AUD 195 per service (services 1–4, every 15,000 km/12 months); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.mitsubishi-motors.com.au/content/dam/mmal/pdfs/cps-updates/CPS-Pricing-Summary-prior-311216-June-2019.pdf"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Mitsubishi Colt not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           }
         ]

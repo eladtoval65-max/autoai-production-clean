@@ -45,16 +45,16 @@
         },
         "maintenance": [
           {
-            "he": "טיפול גדול כל טיפול שני (30,000 ק״מ) — כולל החלפת שמן גיר CVT (כ-5.7 ליטר), ולכן יקר בערך פי שניים מטיפול רגיל; טיפול 90,000 ק״מ כ-₪1,750. בקנייה: לבקש היסטוריה שמראה החלפות שמן גיר.",
+            "he": "טיפול גדול כל טיפול שני (30,000 ק״מ) — כולל החלפת שמן גיר CVT (כ-5.7 ליטר), ולכן יקר בערך פי שניים מטיפול רגיל; טיפול 90,000 ק״מ כ-₪1,750. בקנייה: לבקש היסטוריה שמראה החלפות שמן גיר. העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,001–1,251",
             "kind": "scheduled",
             "intervalKm": 30000,
             "costIls": [
-              1500,
-              1750
+              1001,
+              1251
             ],
             "scope": "1.3 אוטומטית CVT",
             "source": {
-              "title": "auto.co.il (16.11.2020) — Honda Jazz 3rd gen (Israel 2015+) used guide: service every year/15,000 km; CVT oil every 30,000 km; the larger services (every second service) ≈ ₪1,500, the 90,000 km service ≈ ₪1,750 (2020 prices)",
+              "title": "auto.co.il (16.11.2020) — Honda Jazz 3rd gen (Israel 2015+) used guide: service every year/15,000 km; CVT oil every 30,000 km; the larger services (every second service) ≈ ₪1,500, the 90,000 km service ≈ ₪1,750 (2020 prices). Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://auto.co.il/article/roadcartest/134087-pre-owned-auto-honda-jazz"
             }
           },
@@ -620,17 +620,17 @@
       "EU/ES (דור 7)": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪509 לטיפול; כל 10,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 10000,
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              509,
-              509
+              499,
+              499
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Honda Civic hatch 2000–2005 used review: Honda recommends servicing every 12 months or 10,000 km; a Honda dealer quoted $289 for that service (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/honda-civic-hatch-2000-2005-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Honda Civic ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94%D7%A1%D7%99%D7%95%D7%99%D7%A7"
             }
           },
           {
@@ -1240,17 +1240,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪567–709 לטיפול. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 20000,
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              567,
-              709
+              499,
+              499
             ],
-            "scope": "2.0",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Honda CR-V full service, 2.0 model years 2001–2006: independent garage £132–165 (franchise £227–268); interval 12,500 miles per Honest John CR-V 2002–2006 review (chain-cam engines); FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/honda/cr-v/full-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Honda CR-V ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94crv"
             }
           }
         ],

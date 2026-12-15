@@ -713,17 +713,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר קבוע לטיפול, הולדן מאליבו 2.4, מחירון 2013): כ-₪398 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              398,
-              398
+              499,
+              499
             ],
-            "scope": "2.4 בנזין",
             "source": {
-              "title": "GoAuto Australia (09.10.2013) — Holden Malibu CD 2.4 petrol review: capped-price servicing AUD 185 per service, up to four visits in the first 3 years/60,000 km (2013 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.goauto.com.au/car-reviews/2013-10-09/26930.html"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Chevrolet Malibu ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98-%D7%9E%D7%90%D7%9C%D7%99%D7%91%D7%95"
             }
           }
         ]

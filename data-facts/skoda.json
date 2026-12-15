@@ -66,17 +66,17 @@
             "scope": "1.2 TSI / 1.8 TSI, 2010–2012"
           },
           {
-            "he": "טיפול תקופתי — ממוצע הצעות מחיר ממוסכים 2025–26 (קטן ₪534–588, גדול ₪1,574); במוסך היבואן לרוב יקר יותר",
             "kind": "service",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪534–588; במוסך היבואן לרוב יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               534,
-              1574
+              588
             ],
             "source": {
-              "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Skoda Octavia (figure covers all model years) big service ₪1,574",
-              "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia small service (every 15,000 km or yearly) ₪534–588 (range of the other 19 models; the page’s Octavia figure, ₪77, is an obvious typo)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -90,6 +90,19 @@
             "source": {
               "title": "Auto Express (13.06.2018, 2018 prices — no newer itemised price found) — Used Skoda Octavia Mk2 (2004–2013): brake fluid £45 every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/skoda/octavia/351616/used-skoda-octavia-mk2-2004-2013-review"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,574 במוסך פרטי — כ-₪986–1,040 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              986,
+              1040
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia large service ₪1,574 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -218,17 +231,30 @@
             }
           },
           {
-            "he": "טיפול תקופתי — ממוצע הצעות מחיר ממוסכים 2025–26 (קטן ₪534–588, גדול ₪1,574); במוסך היבואן לרוב יקר יותר",
             "kind": "service",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪534–588; במוסך היבואן לרוב יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               534,
-              1574
+              588
             ],
             "source": {
-              "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Skoda Octavia big service ₪1,574",
-              "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia small service (every 15,000 km or yearly) ₪534–588 (range of the other 19 models; the page’s Octavia figure, ₪77, is an obvious typo)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,574 במוסך פרטי — כ-₪986–1,040 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              986,
+              1040
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia large service ₪1,574 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -334,17 +360,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי — ממוצע הצעות מחיר ממוסכים 2025–26 (קטן ₪534–588, גדול ₪1,574); במוסך היבואן לרוב יקר יותר",
             "kind": "service",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪534–588; במוסך היבואן לרוב יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               534,
-              1574
+              588
             ],
             "source": {
-              "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Skoda Octavia big service ₪1,574",
-              "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia small service (every 15,000 km or yearly) ₪534–588 (range of the other 19 models; the page’s Octavia figure, ₪77, is an obvious typo)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -373,6 +399,19 @@
             "source": {
               "title": "Auto Express (18.10.2024) — Used Skoda Octavia Mk4 (2020–) review: all engines have a cambelt, replace every 15 years or 186,000 miles (petrol) at £750; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/skoda/octavia/358530/used-skoda-octavia-mk4-2020-date-review"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,574 במוסך פרטי — כ-₪986–1,040 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              986,
+              1040
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia large service ₪1,574 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

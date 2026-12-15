@@ -646,15 +646,15 @@
             }
           },
           {
-            "he": "טיפול 60,000 ק״מ (מצתים, נוזל בלמים) — ₪785 במנוע 1.0 / ₪870 במנוע 1.2 (מחירי 2021, כולל מע״מ)",
+            "he": "טיפול 60,000 ק״מ (מצתים, נוזל בלמים) — ₪785 במנוע 1.0 / ₪870 במנוע 1.2 (מחירי 2021, כולל מע״מ). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪185–490",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              785,
-              870
+              185,
+              490
             ],
             "source": {
-              "title": "queenoftheroad.co.il (31.05.2021, 2021 prices incl. VAT; the page does not name the price source — not stated as importer prices) — Kia Picanto 2011–2016 1.0/1.2 service guide: spark plugs every 60,000 km; 60k/120k service ₪785 (1.0) / ₪870 (1.2); regular services ₪380–600",
+              "title": "queenoftheroad.co.il (31.05.2021, 2021 prices incl. VAT; the page does not name the price source — not stated as importer prices) — Kia Picanto 2011–2016 1.0/1.2 service guide: spark plugs every 60,000 km; 60k/120k service ₪785 (1.0) / ₪870 (1.2); regular services ₪380–600. Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.queenoftheroad.co.il/%d7%a7%d7%99%d7%94-%d7%a4%d7%99%d7%a7%d7%a0%d7%98%d7%95-%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
             }
           },
@@ -878,17 +878,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי — ממוצע הצעות מחיר ממוסכים 2025–26 (קטן ₪534–588, גדול ₪1,105); במוסך היבואן לרוב יקר יותר",
             "kind": "service",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪550; במוסך היבואן לרוב יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              534,
-              1105
+              550,
+              550
             ],
             "source": {
-              "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; Kia Niro hybrid big service ₪1,105",
-              "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Niro small service (every 15,000 km or yearly) ₪550",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -942,6 +942,19 @@
             "source": {
               "title": "auto.co.il — used Kia Niro guide: parking-brake actuator wiring loom (2019–2021 cars) ≈ ₪1,500 out of warranty",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135280/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,105 במוסך פרטי — כ-₪555 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              555,
+              555
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Kia Niro large service ₪1,105 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -1031,17 +1044,17 @@
             }
           },
           {
-            "he": "טיפול גדול בשנה הרביעית במחזור הטיפולים של ההיברידי: כ-₪3,030 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול גדול בשנה הרביעית במחזור הטיפולים של ההיברידי: כ-₪3,030 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪2,182",
             "kind": "scheduled",
             "intervalKm": 64000,
             "intervalYears": 4,
             "costIls": [
-              3030,
-              3030
+              2182,
+              2182
             ],
             "scope": "היברידי",
             "source": {
-              "title": "Auto Express (10.09.2026) — Used Kia Niro Mk2 (2022–) buyer's guide: hybrids serviced every 12 months/10,000 miles on a four-year cycle (£204, £379, £204, £729); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
+              "title": "Auto Express (10.09.2026) — Used Kia Niro Mk2 (2022–) buyer's guide: hybrids serviced every 12 months/10,000 miles on a four-year cycle (£204, £379, £204, £729); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026). Cost here = this service − a regular service (£204, same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/kia/niro/370401/used-kia-niro-mk2-2022-date-buyers-guide-something-everyone"
             }
           },
@@ -1245,16 +1258,16 @@
             }
           },
           {
-            "he": "טיפול 60,000 ק״מ (מצתים ומסנן אוויר) — הטיפול הגדול",
+            "he": "טיפול 60,000 ק״מ (מצתים ומסנן אוויר) — הטיפול הגדול. העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪526–915",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              1500,
-              1500
+              526,
+              915
             ],
             "scope": "בנזין",
             "source": {
-              "title": "auto.co.il (27.10.2020) — Kia Rio 3rd gen (Israel 2012–mid 2017) used guide: service every year/15,000 km; 60,000 km service (spark plugs, air filter) ≈ ₪1,500 on petrol; timing chain, no periodic replacement",
+              "title": "auto.co.il (27.10.2020) — Kia Rio 3rd gen (Israel 2012–mid 2017) used guide: service every year/15,000 km; 60,000 km service (spark plugs, air filter) ≈ ₪1,500 on petrol; timing chain, no periodic replacement. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/134038/"
             }
           },
@@ -2383,15 +2396,15 @@
             }
           },
           {
-            "he": "הטיפול החמישי (כל טיפול כל שנתיים, כלומר בערך שנה 10) כולל החלפת נוזל קירור: כ-₪2,203 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "הטיפול החמישי (כל טיפול כל שנתיים, כלומר בערך שנה 10) כולל החלפת נוזל קירור: כ-₪2,203 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,555–1,668",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              2203,
-              2203
+              1555,
+              1668
             ],
             "source": {
-              "title": "Auto Express (16.11.2024) — Used Kia EV6 Mk1 buyer's guide: services every two years/20,000 miles; the fifth service costs £530 because the coolant is changed (year 10 is our derivation); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
+              "title": "Auto Express (16.11.2024) — Used Kia EV6 Mk1 buyer's guide: services every two years/20,000 miles; the fifth service costs £530 because the coolant is changed (year 10 is our derivation); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/kia/ev6/365051/used-kia-ev6-mk1-2021-date-buyers-guide-classy-ev-superb-family-car"
             }
           }
@@ -3103,17 +3116,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪852–1,022 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 19000,
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              852,
-              1022
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Kia Venga full service: franchise-dealer estimate £205–246 (1.4/1.6 engines, model years 2009–2014; independent garage £126–160); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/venga/full-service"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Kia Venga not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           }
         ]
@@ -3397,17 +3411,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪819–1,147 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 19000,
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              819,
-              1147
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Kia Carens full service: franchise-dealer estimate £197–276 (1.6/1.8/2.0 engines, model years 2006–2013; independent garage £120–185); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/carens/full-service"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Kia Carens not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           },
           {
@@ -3474,17 +3489,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (כ-₪742 לשנה בממוצע — AUD 1,035 ל-3 השנים הראשונות, קיה רונדו 2.0) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              742,
-              742
+              650,
+              650
             ],
-            "scope": "2.0 בנזין",
+            "scope": "בנזין",
             "source": {
-              "title": "CarAdvice/Drive Australia (re-checked 13.12.2026; old caradvice.com.au URL redirects here) — 2017 Kia Rondo (Carens) range review: 2.0 petrol, AUD 1,035 to maintain to schedule over the first three years (≈ AUD 345 per year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.drive.com.au/reviews/2017-kia-rondo-range-review/"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Kia Carens not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           }
         ]
@@ -3492,17 +3508,18 @@
       "FJ": {
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪856–1,143 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 19000,
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              856,
-              1143
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Kia Carens full service, model years 2000–2005 (FJ) (1.8/2.0 CRDi): franchise-dealer estimate £206–275; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
-              "url": "https://clickmechanic.com/price-estimates/kia/carens/full-service"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Kia Carens not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           }
         ],

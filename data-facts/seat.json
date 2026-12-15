@@ -85,17 +85,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי — ממוצע הצעות מחיר ממוסכים 2025–26 (קטן ₪534–588, גדול ₪1,497); במוסך היבואן לרוב יקר יותר",
             "kind": "service",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪565; במוסך היבואן לרוב יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              534,
-              1497
+              565,
+              565
             ],
             "source": {
-              "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; SEAT Ibiza big service ₪1,497",
-              "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): SEAT Ibiza small service (every 15,000 km or yearly) ₪565",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -111,6 +111,19 @@
             "source": {
               "title": "BilKoll / minbilkoll.se (2026 guide prices, Sweden) — Seat Ibiza petrol engines: spark plugs every 4 years or about 6,000 mil (60,000 km), SEK 800–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
               "url": "https://minbilkoll.se/guide/service-kostnader-seat-ibiza"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,497 במוסך פרטי — כ-₪932 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              932,
+              932
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): SEAT Ibiza large service ₪1,497 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

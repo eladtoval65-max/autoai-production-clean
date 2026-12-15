@@ -92,9 +92,24 @@
               "url": "https://www.autofacil.es/la-opinion-de-alvaro-sauras-el-dongfeng-mage-por-32-000-euros/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי כל 10,000 ק״מ (מחירון יבואן באקוודור לגרסת 1.5 טורבו היברידית, מומר לשקלים בתוספת מע״מ, לייחוס בלבד): כ-₪699–1,463 לטיפול. מחירון היבואן ומרווח הטיפולים בישראל עשויים להיות שונים.",
+            "intervalKm": 10000,
+            "costIls": [
+              699,
+              1463
+            ],
+            "source": {
+              "title": "Dongfeng Ecuador (MARESA) — Mage 1.5T HEV maintenance price table, valid from 07/2025 (viewed 15.12.2026): $192 (10/70k km) to $402 (100k km), average ≈ $287, every 10,000 km, before VAT; hybrid version, applied to the plug-in; FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026) + 18% VAT added",
+              "url": "https://dongfeng.ec/wp-content/uploads/2026/05/MARESA-DONGFENG-MAGE-31072025.pdf"
+            }
+          }
         ]
       }
     }
   },
-  "updated": "2026-11-06"
+  "updated": "2026-12-15"
 }

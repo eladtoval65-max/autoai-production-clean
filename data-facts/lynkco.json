@@ -1,6 +1,6 @@
 {
   "make": "lynkco",
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "models": {
     "01": {
       "CX11": {
@@ -60,33 +60,59 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (טיפול גדול: שמן, מסנן ומצתים) פעם בשנה או 15 אלף ק\"מ: כ-₪1,100–1,720 לפי מחירי מוסכים בשוודיה, מומר לשקלים, לייחוס בלבד. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 15000,
-            "intervalYears": 1,
+            "he": "טיפול תקופתי כל שנתיים או 30,000 ק״מ, כולל נוזל בלמים, מסנן אוויר ומסנן מזגן: כ-₪1,800–2,131 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 30000,
+            "intervalYears": 2,
             "costIls": [
-              1097,
-              1724
+              1800,
+              2131
             ],
-            "scope": "1.5 טורבו פלאג-אין",
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Lynk & Co 01 PHEV service costs: major service (oil, filter, spark plugs) SEK 3,500–5,500 every 15,000 km or yearly, based on Swedish workshop price lists and BilKoll market data (not an official Lynk & Co list); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/lynk-and-co/01/"
+              "title": "Vakgarage Zwiers (NL) Lynk & Co price list and S. van der Veen (NL, svanderveen.nl/service-lynkco) Lynk & Co 01 prices incl. VAT (both viewed 15.12.2026) — every 30,000 km or 2 years: service + brake fluid + cabin filter + air filter = €502.5–594.95 (sum computed); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
             }
           },
           {
-            "he": "החלפת נוזל קירור של המערכת ההיברידית כל 5 שנים או 100 אלף ק\"מ: כ-₪630–1,250 (מחירי מוסכים בשוודיה מומרים לשקלים, לייחוס בלבד)",
+            "he": "החלפת נוזל קירור למנוע ולסוללה ושמן תיבה — כל 4 שנים או 60,000 ק״מ: כ-₪1,039–1,128 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "scheduled",
-            "intervalKm": 100000,
-            "intervalYears": 5,
+            "intervalKm": 60000,
+            "intervalYears": 4,
             "costIls": [
-              627,
-              1254
+              1039,
+              1128
             ],
-            "scope": "1.5 טורבו פלאג-אין",
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, 2026 prices) — Lynk & Co 01 PHEV: hybrid system coolant SEK 2,000–4,000 every 5 years or 100,000 km (Swedish workshop price lists); FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/lynk-and-co/01/"
+              "title": "Vakgarage Zwiers (NL) Lynk & Co price list and S. van der Veen (NL, svanderveen.nl/service-lynkco) Lynk & Co 01 prices incl. VAT (both viewed 15.12.2026) — coolant + transmission oil every 60,000 km or 4 years €290–315; FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 8 שנים או 120,000 ק״מ: כ-₪394–663 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 8,
+            "costIls": [
+              394,
+              663
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL) Lynk & Co price list and S. van der Veen (NL, svanderveen.nl/service-lynkco) Lynk & Co 01 prices incl. VAT (both viewed 15.12.2026) — spark plugs every 120,000 km or 8 years €110–185; FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או 150,000 ק״מ: כ-₪2,597–2,723 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              2597,
+              2723
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL) Lynk & Co price list and S. van der Veen (NL, svanderveen.nl/service-lynkco) Lynk & Co 01 prices incl. VAT (both viewed 15.12.2026) — timing belt every 150,000 km or 10 years €725–760; FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
             }
           }
         ]
@@ -132,7 +158,65 @@
             "title": "carzone.co.il (12.08.2025) — 2025 Lynk & Co 08 Israeli launch prices: Pro ₪229,900, Halo ₪249,900",
             "url": "https://www.carzone.co.il/news/2025-לינק-אנד-קו-08-החדש-מחיר-החל-מ-229900-שח/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי כל שנתיים או 30,000 ק״מ, כולל נוזל בלמים, מסנן אוויר ומסנן מזגן: כ-₪1,800 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              1800,
+              1800
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL), Lynk & Co price list (viewed 15.12.2026; VAT status not stated) — every 30,000 km or 2 years: service + brake fluid + cabin filter + air filter = €502.5 (sum computed) (list does not name the model; its model-year-2025+ rule is for the plug-in cars, 30,000 km total or 20,000 km on the petrol engine); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור למנוע ולסוללה ושמן תיבה — כל 4 שנים או 60,000 ק״מ: כ-₪1,039 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              1039,
+              1039
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL), Lynk & Co price list (viewed 15.12.2026; VAT status not stated) — coolant + transmission oil every 60,000 km or 4 years €290 (list does not name the model; its model-year-2025+ rule is for the plug-in cars, 30,000 km total or 20,000 km on the petrol engine); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 8 שנים או 120,000 ק״מ: כ-₪394 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 8,
+            "costIls": [
+              394,
+              394
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL), Lynk & Co price list (viewed 15.12.2026; VAT status not stated) — spark plugs every 120,000 km or 8 years €110 (list does not name the model; its model-year-2025+ rule is for the plug-in cars, 30,000 km total or 20,000 km on the petrol engine); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 10 שנים או 150,000 ק״מ: כ-₪2,597 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              2597,
+              2597
+            ],
+            "source": {
+              "title": "Vakgarage Zwiers (NL), Lynk & Co price list (viewed 15.12.2026; VAT status not stated) — timing belt every 150,000 km or 10 years €725 (list does not name the model; its model-year-2025+ rule is for the plug-in cars, 30,000 km total or 20,000 km on the petrol engine); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.vakgaragezwiers.nl/diensten/vakgarage-zwiers-lynk-en-co-prijzenlijst"
+            }
+          }
+        ]
       }
     },
     "02": {
@@ -179,6 +263,36 @@
             "source": {
               "title": "AutoRAI — Review Lynk & Co 02 (2026): hippe nieuwkomer met een paar rafelrandjes (22.9.2026)",
               "url": "https://autorai.nl/review-lynk-co-02-2026-hippe-nieuwkomer-met-een-paar-rafelrandjes/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול תקופתי כל שנתיים או 40,000 ק״מ, כולל נוזל בלמים ומסנן מזגן: כ-₪1,519 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 40000,
+            "intervalYears": 2,
+            "costIls": [
+              1519,
+              1519
+            ],
+            "source": {
+              "title": "Automobielbedrijf S. van der Veen (NL, Lynk & Co service page, viewed 15.12.2026) — Lynk & Co 02, every 40,000 km or 2 years: service €250 + brake fluid €99 + cabin filter €75, incl. parts, labour and VAT (sum computed); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.svanderveen.nl/service-lynkco/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור ושמן תמסורת — כל 4 שנים או 80,000 ק״מ: כ-₪1,021 (מחיר מוסך בהולנד מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "intervalYears": 4,
+            "costIls": [
+              1021,
+              1021
+            ],
+            "source": {
+              "title": "Automobielbedrijf S. van der Veen (NL, viewed 15.12.2026) — Lynk & Co 02, every 80,000 km or 4 years: coolant €85 + transmission oil €200, incl. VAT; FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.svanderveen.nl/service-lynkco/"
             }
           }
         ]

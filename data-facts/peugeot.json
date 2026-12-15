@@ -661,16 +661,29 @@
             }
           },
           {
-            "he": "טיפול 40,000 ק״מ הכולל מצתי אירידיום (3) ונוזל בלמים — ₪937 (בטיפול 120 אלף גם נוזל קירור: ₪1,047) (מחירי 2022, כולל מע״מ)",
+            "he": "טיפול 40,000 ק״מ הכולל מצתי אירידיום (3) ונוזל בלמים — ₪937 (בטיפול 120 אלף גם נוזל קירור: ₪1,047) (מחירי 2022, כולל מע״מ). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪377–487",
             "kind": "scheduled",
             "intervalKm": 40000,
             "costIls": [
-              937,
-              1047
+              377,
+              487
             ],
             "scope": "1.2 אוטומטית, 2012–2016",
             "source": {
-              "title": "queenoftheroad.co.il with Autority price data (15.03.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Peugeot 208 2012–2016 1.2 automatic service guide: 40/80/160k services incl. 3 iridium plugs + brake fluid ₪937; 120k incl. coolant ₪1,047; others ₪500–560",
+              "title": "queenoftheroad.co.il with Autority price data (15.03.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Peugeot 208 2012–2016 1.2 automatic service guide: 40/80/160k services incl. 3 iridium plugs + brake fluid ₪937; 120k incl. coolant ₪1,047; others ₪500–560. Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
+              "url": "https://www.queenoftheroad.co.il/?p=77673"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪375–425; יחד עם דיסקים כ-₪686–786 (הערכה ממוסכים פרטיים, מחירי 2022; היום ייתכן יותר)",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              375,
+              786
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il (15.03.2022, viewed 15.12.2026) — Peugeot 208 2012–2016 service guide, estimated prices: front pads ₪375–425, front pads + discs ₪686–786; interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/?p=77673"
             }
           }

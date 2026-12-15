@@ -1,6 +1,6 @@
 {
   "make": "jaecoo",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "jaecoo-7": {
       "J7": {
@@ -183,17 +183,31 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי: כ-₪280–620 לטיפול, טיפול השנה השישית כ-₪1,130 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
+            "he": "טיפול תקופתי: כ-₪330 ו-₪770 לסירוגין (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "intervalKm": 20000,
             "intervalYears": 1,
             "costIls": [
-              276,
-              1127
+              330,
+              772
             ],
             "source": {
-              "title": "CarExpert Australia (09.09.2024) — Chery Omoda E5 capped-price servicing AUD 130 / 280 / 130 / 280 / 130 / 511 / 125 over seven years, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/chery-omoda-e5-price-and-specs"
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Omoda E5 (MY25/MY26) AUD 149 / 349 / 149 / 349 / 149 for services 1–5, every 20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
+            }
+          },
+          {
+            "he": "הטיפול השישי (120 אלף ק״מ), הגדול: כ-₪1,290 — כ-₪515 יותר מטיפול גדול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              516,
+              516
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Omoda E5 6th service AUD 582.10 vs 349 for services 2 and 4; cost here = the difference (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
@@ -242,16 +256,30 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של ג'יקו J7 SHS עם אותה מערכת פלאג-אין SHS של צ'רי, מומר לשקלים, לייחוס בלבד): כ-₪660 לטיפול רגיל ועד כ-₪1,720 לטיפול הגדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של ג'יקו J7 SHS עם אותה מערכת פלאג-אין, מומר לשקלים, לייחוס בלבד): כ-₪660–1,100 לטיפול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               662,
-              1723
+              1104
             ],
             "source": {
               "title": "Omoda Jaecoo Australia — capped price service (viewed 30.11.2026): Jaecoo J7 SHS 2WD MY25 AUD 299 / 299 / 299 / 499 / 499 / 399 / 299 / 779 for services A–H, every 15,000 km/12 months; applied to the Omoda 7 SHS (same Chery SHS 1.5 turbo + 204 hp motor plug-in system; no Omoda 7 SHS price list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
+            }
+          },
+          {
+            "he": "הטיפול השמיני (120 אלף ק\"מ), הגדול: כ-₪1,720 — כ-₪1,060 יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 8,
+            "costIls": [
+              1062,
+              1062
+            ],
+            "source": {
+              "title": "Omoda Jaecoo Australia — capped price service (viewed 30.11.2026): Jaecoo J7 SHS 2WD MY25 AUD 299 / 299 / 299 / 499 / 499 / 399 / 299 / 779 for services A–H, every 15,000 km/12 months; applied to the Omoda 7 SHS (same Chery SHS 1.5 turbo + 204 hp motor plug-in system; no Omoda 7 SHS price list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
             }
           }

@@ -2256,18 +2256,17 @@
       "XV30": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪458 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              458,
-              458
+              599,
+              599
             ],
-            "scope": "2.4",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Toyota Camry 2001–2006 used review: Toyota recommends servicing every 12 months or 15,000 km, services cost around $260 each (NZD); 2.4 four-cylinder uses a timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/toyota-camry-2001-2006-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 15.12.2026; no model years stated): Toyota Camry ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ],

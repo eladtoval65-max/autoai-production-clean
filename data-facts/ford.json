@@ -925,16 +925,16 @@
             }
           },
           {
-            "he": "טיפול 60,000 ק״מ הכולל מצתים מקוריים (4) ונוזל בלמים — כ-₪807 (מחירי 2022, כולל מע״מ)",
+            "he": "טיפול 60,000 ק״מ הכולל מצתים מקוריים (4) ונוזל בלמים — כ-₪807 (מחירי 2022, כולל מע״מ). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪197–417",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              807,
-              807
+              197,
+              417
             ],
             "scope": "1.25 / 1.6, 2012–2016",
             "source": {
-              "title": "queenoftheroad.co.il with Autority price data (05.01.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Ford Fiesta 2012–2016 1.25/1.6 service guide: yearly/15,000 km; 60,000 and 180,000 km services incl. 4 original plugs + brake fluid ₪807 (regular ₪390–610)",
+              "title": "queenoftheroad.co.il with Autority price data (05.01.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Ford Fiesta 2012–2016 1.25/1.6 service guide: yearly/15,000 km; 60,000 and 180,000 km services incl. 4 original plugs + brake fluid ₪807 (regular ₪390–610). Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.queenoftheroad.co.il/%d7%a4%d7%95%d7%a8%d7%93-%d7%a4%d7%99%d7%90%d7%a1%d7%98%d7%94-%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c%d7%95%d7%99/"
             }
           },

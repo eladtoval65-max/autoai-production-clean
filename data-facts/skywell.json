@@ -1,6 +1,6 @@
 {
   "make": "skywell",
-  "updated": "2026-11-01",
+  "updated": "2026-12-15",
   "models": {
     "et5": {
       "Gen1": {
@@ -38,6 +38,22 @@
             "source": {
               "title": "auto.mail.ru — Тест-драйв Skywell ET5 (12/2022): ~20 kWh/100km measured on a single test drive (mountain roads, winter tyres)",
               "url": "https://auto.mail.ru/article/86043-test-drajv-skywell-et5-chem-interesen-kitajskij-el/"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "kind": "service",
+            "he": "טיפול לרכב חשמלי כל שנתיים או 32,000 ק״מ — בדיקה מלאה, מסנן מזגן, נוזל בלמים ואיזון גלגלים: כ-₪970 (מחיר רשת מוסכים בבריטניה מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 32000,
+            "intervalYears": 2,
+            "costIls": [
+              970,
+              970
+            ],
+            "source": {
+              "title": "Kwik Fit UK (viewed 15.12.2026) — Skywell BE11 (UK name of the ET5) electric-vehicle service £227.95 incl. parts and VAT, every 24 months or 20,000 miles (chain price, same for all EVs; not the importer); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.kwik-fit.com/servicing/information/vehicles/skywell/be11"
             }
           }
         ]

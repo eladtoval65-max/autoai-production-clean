@@ -800,16 +800,16 @@
             }
           },
           {
-            "he": "טיפול 100,000 ק״מ הכולל מצתים (3) ונוזל קירור — כ-₪1,065 (מחירי 2021, כולל מע״מ)",
+            "he": "טיפול 100,000 ק״מ הכולל מצתים (3) ונוזל קירור — כ-₪1,065 (מחירי 2021, כולל מע״מ). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪450–680",
             "kind": "scheduled",
             "intervalKm": 100000,
             "costIls": [
-              1065,
-              1065
+              450,
+              680
             ],
             "scope": "1.2 אוטומטית",
             "source": {
-              "title": "queenoftheroad.co.il with Autority price data (09.09.2021, 2021 prices; Autority network garage prices incl. VAT, not the importer list) — Nissan Micra 2011–2019 1.2 automatic service guide: 100,000 km service incl. 3 NGK platinum plugs + coolant ₪1,065 (regular ₪385–615)",
+              "title": "queenoftheroad.co.il with Autority price data (09.09.2021, 2021 prices; Autority network garage prices incl. VAT, not the importer list) — Nissan Micra 2011–2019 1.2 automatic service guide: 100,000 km service incl. 3 NGK platinum plugs + coolant ₪1,065 (regular ₪385–615). Cost here = this service − a regular service (regular price from the same source; computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.queenoftheroad.co.il/?p=77878"
             }
           },
@@ -1001,17 +1001,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי: כ-₪500–1,150 לטיפול (מחירון 2020) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "service",
-            "intervalKm": 10000,
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              499,
-              1147
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "CarExpert Australia (23.03.2020; no newer per-visit list found for this generation) — 2020 Nissan X-Trail (T32) capped-price servicing AUD 226–520 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2020-nissan-x-trail-pricing-and-specs"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Nissan X-Trail not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           },
           {
@@ -1176,17 +1177,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪940–1,170 לטיפול. במוסך פרטי זול בכ-35%; מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
-            "intervalKm": 19000,
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              939,
-              1168
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, re-checked 06.12.2026) — Nissan X-Trail full service (oil, oil filter, air filter): franchise-dealer estimate £226–281 (2.0/2.5 engines, model years 2010–2014; independent garage £137–183); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/nissan/x-trail/full-service"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Nissan X-Trail not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           },
           {
@@ -1245,17 +1247,18 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪616 לטיפול; כל 15,000 ק״מ או 12 חודשים. מחירון בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪650 לרכב יפני או קוריאני, כולל עבודה ומע״מ. טיפול גדול או טיפול במוסך היבואן יעלה יותר.",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              616,
-              616
+              650,
+              650
             ],
+            "scope": "בנזין",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Nissan X-Trail 2000–2007 used review: Nissan recommends servicing every 12 months or 15,000 km, each time around $350 (NZD); timing chain; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/nissan-x-trail-2000-2007-used-car-review"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Nissan X-Trail not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
             }
           },
           {
@@ -1554,13 +1557,13 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול תקופתי במרכז השירות של היבואן: ₪678–872 (מחירי 2019)",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
               678,
-              1567
+              872
             ],
             "source": {
               "title": "Walla Cars (18.08.2019) — Nissan Leaf 2nd gen in Israel: service every 30,000 km or yearly; 1st/3rd/5th service ₪678, 2nd ₪872, 4th ₪1,567 incl. VAT (2019 importer prices)",
@@ -1577,6 +1580,20 @@
             "source": {
               "title": "BilKoll / minbilkoll.se — Nissan Leaf (updated 22.06.2026): used/refurbished battery SEK 25,000–45,000, new OEM 40 kWh battery ~SEK 60,000–90,000; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
               "url": "https://minbilkoll.se/service-kostnader/nissan/leaf/"
+            }
+          },
+          {
+            "he": "הטיפול הרביעי (הגדול) במרכז השירות של היבואן: ₪1,567 — כ-₪695–889 יותר מטיפול רגיל (מחירי 2019)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 4,
+            "costIls": [
+              695,
+              889
+            ],
+            "source": {
+              "title": "Walla Cars (18.08.2019) — Nissan Leaf 2nd gen in Israel: service every 30,000 km or yearly; 1st/3rd/5th service ₪678, 2nd ₪872, 4th ₪1,567 incl. VAT (2019 importer prices). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
+              "url": "https://cars.walla.co.il/item/3253733"
             }
           }
         ]

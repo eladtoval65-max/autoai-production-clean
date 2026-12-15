@@ -685,17 +685,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת הפלאג-אין (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪600 לטיפול קטן ועד כ-₪2,050 לטיפול הגדול (80 אלף ק\"מ), פעם בשנה או 20 אלף ק\"מ. בגרסה החשמלית הטיפולים צפויים להיות זולים יותר; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי לגרסת הפלאג-אין: כ-₪600–1,080 לסירוגין, פעם בשנה או 20 אלף ק\"מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה). בגרסה החשמלית הטיפולים צפויים להיות זולים יותר.",
             "kind": "service",
             "intervalKm": 20000,
             "intervalYears": 1,
             "costIls": [
               596,
-              2052
+              1081
             ],
             "scope": "1.5 פלאג-אין (DM-i)",
             "source": {
               "title": "CarExpert Australia (01.10.2026) — 2027 BYD Atto 2 DM-i quick drive: service every 12 months/20,000 km, capped prices AUD 270 / 490 / 270 / 930 / 270 for the first five services (2026 prices; EV version not priced); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11/2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2027-byd-atto-2-dm-i-review-quick-drive"
+            }
+          },
+          {
+            "he": "הטיפול הרביעי (80 אלף ק\"מ), הגדול: כ-₪2,050 — כ-₪970 יותר מטיפול גדול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "intervalYears": 4,
+            "costIls": [
+              971,
+              971
+            ],
+            "scope": "1.5 פלאג-אין (DM-i)",
+            "source": {
+              "title": "CarExpert Australia (01.10.2026) — 2027 BYD Atto 2 DM-i quick drive: service every 12 months/20,000 km, capped prices AUD 270 / 490 / 270 / 930 / 270 for the first five services (2026 prices; EV version not priced); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 11/2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.carexpert.com.au/car-reviews/2027-byd-atto-2-dm-i-review-quick-drive"
             }
           }

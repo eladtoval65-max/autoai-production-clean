@@ -1,6 +1,6 @@
 {
   "make": "chery",
-  "updated": "2026-11-30",
+  "updated": "2026-12-15",
   "models": {
     "tiggo-7": {
       "T1E": {
@@ -53,18 +53,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.5 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול, עד כ-₪810 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת תשלום",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              618,
-              812
+              750,
+              750
             ],
-            "scope": "1.5 טורבו (אוסטרליה)",
+            "scope": "בנזין / היברידי",
             "source": {
-              "title": "CarExpert Australia (03.02.2025) — Chery Tiggo 7 Pro (MY24 1.5T) capped-price servicing AUD 280 (services 1–5), 367.94 (6th), 287.84 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2025-chery-tiggo-7-pro-price-and-specs-suv-slides-under-30000"
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Chery petrol/hybrid' periodic-service page, no model or years named (© 2026, viewed 15.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval 15,000 km / 12 months per Chery Australia capped-price schedule (cherymotor.com.au)",
+              "url": "https://ad-raanana.co.il/%D7%A6%D7%B3%D7%A8%D7%99-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
+          },
+          {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪215–545 (בנזין) עד ₪2,195 (פלאג-אין) יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              215,
+              2195
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 7 1.6 DCT AUD 289 regular / 386.09 (2WD) or 534.75 (AWD) 6th; Tiggo 7 Super Hybrid AUD 299 / 1,291.31; cost here = 6th service − regular service (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
@@ -113,18 +127,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 2.0 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול, עד כ-₪1,030–1,350 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת תשלום",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              618,
-              1355
+              750,
+              750
             ],
-            "scope": "2.0 טורבו (אוסטרליה)",
+            "scope": "בנזין / היברידי",
             "source": {
-              "title": "CarExpert Australia (16.05.2024) — Chery Tiggo 8 Pro Max 2.0T capped-price servicing AUD 280 (services 1–5), 465.60 FWD / 614.07 AWD (6th), 295.09 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2024-chery-tiggo-8-pro-max-price-and-specs"
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Chery petrol/hybrid' periodic-service page, no model or years named (© 2026, viewed 15.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval 15,000 km / 12 months per Chery Australia capped-price schedule (cherymotor.com.au)",
+              "url": "https://ad-raanana.co.il/%D7%A6%D7%B3%D7%A8%D7%99-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
+          },
+          {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪195 (בנזין) עד ₪2,195 (פלאג-אין) יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              193,
+              2195
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 8 Pro 2.0T AUD 299 regular / 386.09 6th; Tiggo 8 Super Hybrid AUD 299 / 1,291.31; cost here = 6th service − regular service (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
@@ -181,18 +209,32 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסה ההיברידית, מומר לשקלים, לייחוס בלבד): כ-₪640 לטיפול, עד כ-₪1,580 בטיפול ה-90,000. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת תשלום",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              643,
-              1584
+              750,
+              750
             ],
-            "scope": "1.5 היברידי (אוסטרליה)",
+            "scope": "בנזין / היברידי",
             "source": {
-              "title": "CarExpert Australia (07.08.2025) — 2025 Chery Tiggo 4 Hybrid capped-price servicing AUD 299 (services 1–5), 736.62 (72 months/90,000 km), 287.84 (7th), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2025-chery-tiggo-4-hybrid-price-and-specs"
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Chery petrol/hybrid' periodic-service page, no model or years named (© 2026, viewed 15.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval 15,000 km / 12 months per Chery Australia capped-price schedule (cherymotor.com.au)",
+              "url": "https://ad-raanana.co.il/%D7%A6%D7%B3%D7%A8%D7%99-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
+          },
+          {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪230 (בנזין) עד ₪970 (היברידי) יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              232,
+              968
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 4 1.5T CVT AUD 289 regular / 393.79 6th; Tiggo 4 Hybrid AUD 299 / 736.62; cost here = 6th service − regular service (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
@@ -242,33 +284,32 @@
         "maintenance": [
           {
             "kind": "service",
-            "he": "טיפול תקופתי (פלאג-אין, מחיר מרבי ל-5 הטיפולים הראשונים): ₪660–770 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת תשלום",
             "intervalKm": 15000,
             "intervalYears": 1,
-            "scope": "Super Hybrid (PHEV)",
-            "source": {
-              "title": "Chery Australia — capped price service (viewed 29.11.2026): Tiggo 9 Super Hybrid AUD 299 / 349 / 299 / 349 / 299 for services 1–5, every 15,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://cherymotor.com.au/owners/capped-price-service"
-            },
             "costIls": [
-              662,
-              772
-            ]
+              750,
+              750
+            ],
+            "scope": "בנזין / היברידי",
+            "source": {
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Chery petrol/hybrid' periodic-service page, no model or years named (© 2026, viewed 15.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval 15,000 km / 12 months per Chery Australia capped-price schedule (cherymotor.com.au)",
+              "url": "https://ad-raanana.co.il/%D7%A6%D7%B3%D7%A8%D7%99-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
           },
           {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪2,195 (פלאג-אין) יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "kind": "scheduled",
-            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪2,860 (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "intervalKm": 90000,
             "intervalYears": 6,
-            "scope": "Super Hybrid (PHEV)",
-            "source": {
-              "title": "Chery Australia — capped price service (viewed 29.11.2026): Tiggo 9 Super Hybrid 6th service (90,000 km/72 months) AUD 1,291.31; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://cherymotor.com.au/owners/capped-price-service"
-            },
             "costIls": [
-              2857,
-              2857
-            ]
+              2195,
+              2195
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 9 Super Hybrid AUD 299 regular / 1,291.31 6th; cost here = 6th service − regular service (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
+            }
           }
         ]
       }
@@ -317,18 +358,32 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של ג'יקו J7 SHS עם אותה מערכת פלאג-אין SHS של צ'רי, מומר לשקלים, לייחוס בלבד): כ-₪660 לטיפול רגיל ועד כ-₪1,720 לטיפול הגדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת תשלום",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              662,
-              1723
+              750,
+              750
             ],
-            "scope": "פלאג-אין",
+            "scope": "בנזין / היברידי",
             "source": {
-              "title": "Omoda Jaecoo Australia — capped price service (viewed 30.11.2026): Jaecoo J7 SHS 2WD MY25 AUD 299 / 299 / 299 / 499 / 499 / 399 / 299 / 779 for services A–H, every 15,000 km/12 months; applied to the Arrizo 8 PHEV (same Chery SHS 1.5 turbo + 204 hp motor plug-in system; no Arrizo 8 PHEV price list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
+              "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Chery petrol/hybrid' periodic-service page, no model or years named (© 2026, viewed 15.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval 15,000 km / 12 months per Chery Australia capped-price schedule (cherymotor.com.au)",
+              "url": "https://ad-raanana.co.il/%D7%A6%D7%B3%D7%A8%D7%99-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
+          },
+          {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪2,195 (לפי טיגו 7/8 פלאג-אין עם אותה מערכת הנעה) יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              2195,
+              2195
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 7/8 Super Hybrid AUD 299 regular / 1,291.31 6th, applied to the Arrizo 8 PHEV (same Chery Super Hybrid system; no Arrizo 8 list found); cost here = 6th service − regular service (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
@@ -456,17 +511,31 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי של ג'יקו J7 SHS עם אותה מערכת פלאג-אין SHS של צ'רי, מומר לשקלים, לייחוס בלבד): כ-₪660 לטיפול רגיל ועד כ-₪1,720 לטיפול הגדול, פעם בשנה או 15 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
+            "he": "טיפול תקופתי (לפי צ'רי טיגו 8 פלאג-אין עם אותה מערכת הנעה): כ-₪660–770 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               662,
-              1723
+              772
             ],
             "source": {
-              "title": "Omoda Jaecoo Australia — capped price service (viewed 30.11.2026): Jaecoo J7 SHS 2WD MY25 AUD 299 / 299 / 299 / 499 / 499 / 399 / 299 / 779 for services A–H, every 15,000 km/12 months; applied to the Lepas L8 PHEV (same Chery SHS 1.5 turbo + 204 hp motor plug-in system; no Lepas L8 PHEV price list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 8 Super Hybrid AUD 299 / 349 / 299 / 349 / 299 for services 1–5, every 15,000 km/12 months; applied to the Lepas L8 PHEV (same Chery Super Hybrid system; no Lepas list found); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
+            }
+          },
+          {
+            "he": "טיפול גדול ב-90 אלף ק״מ / 6 שנים: כ-₪2,195 יותר מטיפול רגיל (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              2195,
+              2195
+            ],
+            "source": {
+              "title": "Chery Australia — capped price service (viewed 15.12.2026): Tiggo 8 Super Hybrid AUD 299 regular / 1,291.31 6th service, applied to the Lepas L8 PHEV (same Chery Super Hybrid system); cost here = 6th − regular (computed); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
+              "url": "https://cherymotor.com.au/owners/capped-price-service"
             }
           }
         ]
