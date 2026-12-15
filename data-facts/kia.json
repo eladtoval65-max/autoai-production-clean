@@ -3761,6 +3761,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Kia Forte ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ: כ-₪954–1,578 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              954,
+              1578
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Kia Cerato 1.6, 2004–2007, timing belt + water pump incl. labour: from £232 (independent) to £384 (franchise dealer); interval: 90,000 km = maker-recommended per auto-abc.eu (Cerato 2004 1.6 petrol 105 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/kia/cerato/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "issues": [

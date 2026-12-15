@@ -3749,6 +3749,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Accent ₪449 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%A7%D7%A1%D7%A0%D7%98"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ: כ-₪785–1,459 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              785,
+              1459
+            ],
+            "scope": "1.3",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Hyundai Accent 1.3, 2000–2003, timing belt + water pump incl. labour: from £191 (independent) to £355 (franchise dealer); interval: 60,000 km = maker-recommended per auto-abc.eu (Accent 2003 1.3 petrol 84 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/hyundai/accent/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "issues": [

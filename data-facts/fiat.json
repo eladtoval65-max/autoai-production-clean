@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "models": {
     "500": {
       "312": {
@@ -809,6 +809,21 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — Fiat category page, 'annual service for Fiat Punto' ₪499 (viewed 29.11.2026; no model years or engines stated; engine oil + filters)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%99%D7%90%D7%98"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪785–1,291 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              785,
+              1291
+            ],
+            "scope": "1.2",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Grande Punto 1.2, 2005–2012, timing belt + water pump incl. labour: from £191 (independent) to £314 (franchise dealer); interval: Haynes Grande Punto maintenance plans, 1.2 8V: every 120,000 km/60 months (48 months in severe use); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/fiat/grande-punto/timing-belt-and-water-pump-replacement"
             }
           }
         ],

@@ -869,6 +869,21 @@
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'SEAT Leon' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪700 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; ₪600 only for 2021+ models; interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%d7%a1%d7%99%d7%90%d7%98-%d7%9c%d7%99%d7%90%d7%95%d7%9f/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ או 4 שנים (המוקדם): כ-₪1,064–1,911 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              1064,
+              1911
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Leon 1.6, 1999–2003, timing belt + water pump incl. labour: from £259 (independent) to £465 (franchise dealer); interval: Honest John Classics guide to the SEAT Toledo 1999–2004 (sister car with the same engines): all engines, new belts and tensioners every 4 years or 60,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/seat/leon/timing-belt-and-water-pump-replacement?p=2"
+            }
           }
         ]
       }

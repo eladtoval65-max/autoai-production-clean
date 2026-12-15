@@ -111,6 +111,21 @@
               "title": "queenoftheroad.co.il service guide (18.01.2022; independent garages via the Autority price service, not the importer) — Ford Focus 1.6, 2006–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,488–2,470 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 8,
+            "costIls": [
+              1488,
+              2470
+            ],
+            "scope": "1.6 בנזין (לא EcoBoost)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Focus 1.6, 2012–2013, timing belt + water pump incl. labour: from £362 (independent) to £601 (franchise dealer); interval: CompleteCar.ie Focus Mk3 buying guide, 1.6 Ti-VCT: 160,000 km or 8 years; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/focus/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -397,6 +412,21 @@
             "source": {
               "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Ford (incl. Focus) Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.kwik-fit.com/servicing/information/vehicles/ford"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,060–1,804 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              1060,
+              1804
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Focus 1.6, 1999–2003, timing belt + water pump incl. labour: from £258 (independent) to £439 (franchise dealer); interval: Haynes Focus Mk I maintenance plans, 1.6 Zetec-SE (FYDA–FYDD): every 160,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/focus/timing-belt-and-water-pump-replacement"
             }
           }
         ]
@@ -890,6 +920,21 @@
               "title": "queenoftheroad.co.il service guide (05.01.2022; independent garages via the Autority price service, not the importer) — Ford Fiesta 1.25/1.6, 2012–2016: front brake-pad replacement ₪389–439 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%99%D7%90%D7%A1%D7%98%D7%94-%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D-%D7%A2%D7%9C%D7%95%D7%99/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,036–2,195 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 8,
+            "costIls": [
+              1036,
+              2195
+            ],
+            "scope": "1.25 / 1.4 / 1.6 בנזין (לא EcoBoost)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Fiesta 1.25/1.4/1.6, 2009–2012, timing belt + water pump incl. labour: from £252 (independent) to £534 (franchise dealer); interval: Haynes Fiesta Mk VI maintenance plans, 1.25/1.4/1.6 Duratec: every 160,000 km/96 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/fiesta/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -990,6 +1035,21 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated) — Ford Fiesta 2004–2008 used review: Ford recommends servicing every year; the standard service is $225 (NZD); cambelt every 150,000 km or ten years; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
               "url": "https://www.trademe.co.nz/c/motors/review/ford-fiesta-2004-2008-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,003–2,047 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 8,
+            "costIls": [
+              1003,
+              2047
+            ],
+            "scope": "1.25 / 1.4 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Fiesta 1.25/1.4, 2003–2008, timing belt + water pump incl. labour: from £244 (independent) to £498 (franchise dealer); interval: Haynes Fiesta Mk V maintenance plans, 1.25/1.4 Duratec: every 160,000 km/96 months (from 08/2005; 120 months on earlier cars); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/ford/fiesta/timing-belt-and-water-pump-replacement"
             }
           }
         ],

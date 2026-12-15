@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "models": {
     "spark": {
       "M300": {
@@ -301,6 +301,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chevrolet Aveo full service: franchise-dealer estimate £221–253 (1.2/1.4 engines, model years 2008–2011 (T250), petrol); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/chevrolet/aveo/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: כ-₪1,085–1,907 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              1085,
+              1907
+            ],
+            "scope": "1.4",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Aveo 1.4, 2008–2011, timing belt + water pump incl. labour: from £264 (independent) to £464 (franchise dealer); interval: 150,000 km = maker-recommended per auto-abc.eu (Aveo 2008 1.4 petrol 101 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/aveo/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       }
@@ -407,6 +421,20 @@
             "source": {
               "title": "Walla Cars long-term test (02.10.2012) — Chevrolet Cruze Turbo 15,000 km service bill (2012 prices): oil ₪157.6 + filter ₪83.8 + plug seal ₪10.8 + washer fluid ₪24 + service labour ₪176, +16% VAT ≈ ₪525 (brake parts on the same bill excluded)",
               "url": "https://cars.walla.co.il/item/2570470"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: כ-₪801–2,010 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              801,
+              2010
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Cruze 1.6, 2009–2012, timing belt + water pump incl. labour: from £195 (independent) to £489 (franchise dealer); interval: 150,000 km = maker-recommended per auto-abc.eu (Cruze 1.6 petrol 113/124 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/cruze/timing-belt-and-water-pump-replacement"
             }
           }
         ]
@@ -2034,6 +2062,20 @@
             "source": {
               "title": "ClickMechanic UK (viewed 12.12.2026) — Daewoo Lacetti (same car as Chevrolet Lacetti J200) interim service (engine oil + oil filter), 1.4/1.6/1.8 2003–2005: independent garage £74–95, franchise dealer £131–157; logbook cadence every 15,000 km / 12 months per AutoGuru Australia Lacetti service list (75,000 km/60 months, 90,000/72 …); FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/daewoo/lacetti/interim-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ: כ-₪1,060–1,833 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1060,
+              1833
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Lacetti 1.6, 2004–2010, timing belt + water pump incl. labour: from £258 (independent) to £446 (franchise dealer); interval: 60,000 km = maker-recommended per auto-abc.eu (Lacetti 2005 1.6 petrol 109 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/lacetti/timing-belt-and-water-pump-replacement"
             }
           }
         ],

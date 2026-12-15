@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -1386,6 +1386,21 @@
               "title": "ClickMechanic UK (viewed 08.12.2026) — Vauxhall (Opel) Meriva full service, 1.4/1.6/1.8 model years 2006–2010: independent garage £125–151 (franchise £203–246); interval 20,000 miles per Honest John Meriva 2003–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/vauxhall/meriva/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪764–1,623 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              764,
+              1623
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Meriva 1.6, 2006–2010, timing belt + water pump incl. labour: from £186 (independent) to £395 (franchise dealer); interval: Haynes Opel Meriva A maintenance plans, Z16XEP: every 150,000 km/120 months (older Z16XE: 90,000 km/72 months); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/meriva/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "issues": [
@@ -1892,6 +1907,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Vauxhall (Opel) Zafira full service: franchise-dealer estimate £201–255 (1.6–2.2 engines, model years 2006–2013); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪830–1,303 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              830,
+              1303
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Zafira 1.6, 2006–2010, timing belt + water pump incl. labour: from £202 (independent) to £317 (franchise dealer); interval: Haynes Opel Zafira B maintenance plans, Z16XE1: every 150,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/vauxhall/zafira/timing-belt-and-water-pump-replacement"
             }
           }
         ],
