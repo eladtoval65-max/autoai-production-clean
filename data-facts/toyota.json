@@ -117,6 +117,19 @@
               "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה, טבלת 2008–2012 מנוע 1.6: טיפול 165,000 ק״מ (שמן, מסנן, נוזל קירור) ₪555 מול טיפול שמן רגיל ₪405 — ההפרש ₪150 מחושב (מחירי 2021, כולל מע״מ)",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2021; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (06.01.2021; independent garages via the Autority price service, not the importer) — Toyota Corolla 1.6, 2003–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
           }
         ]
       },
@@ -442,6 +455,19 @@
             "scope": "1.6",
             "source": {
               "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה: טבלת טיפולים 2003–2007 מנוע 1.6, ₪385–850 כולל מע״מ (מחירי 2021), פעם בשנה או 15,000 ק״מ; לא צוין אם מוסך יבואן",
+              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2021; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (06.01.2021; independent garages via the Autority price service, not the importer) — Toyota Corolla 1.6, 2003–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
             }
           }

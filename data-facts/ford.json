@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -97,6 +97,19 @@
             "source": {
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2022; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (18.01.2022; independent garages via the Autority price service, not the importer) — Ford Focus 1.6, 2006–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
           }
         ]
@@ -271,6 +284,19 @@
             "scope": "1.6",
             "source": {
               "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 18.01.2022 — פורד פוקוס 1.6 2006–2011: טיפול 120,000 ק״מ כולל ערכת רצועת תזמון ₪1,750; טיפול 180,000 עם אותם פריטים בלי רצועה ₪765 (ההפרש ≈ ₪985 מחושב); מחירי 2022 כולל מע״מ",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2022; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (18.01.2022; independent garages via the Autority price service, not the importer) — Ford Focus 1.6, 2006–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
           }
@@ -850,6 +876,19 @@
             "source": {
               "title": "queenoftheroad.co.il with Autority price data (05.01.2022, 2022 prices; Autority network garage prices incl. VAT, not the importer list) — Ford Fiesta 2012–2016 1.25/1.6 service guide: yearly/15,000 km; 60,000 and 180,000 km services incl. 4 original plugs + brake fluid ₪807 (regular ₪390–610)",
               "url": "https://www.queenoftheroad.co.il/%d7%a4%d7%95%d7%a8%d7%93-%d7%a4%d7%99%d7%90%d7%a1%d7%98%d7%94-%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c%d7%95%d7%99/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪389–439 במוסך פרטי (מחירי 2022; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              389,
+              439
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (05.01.2022; independent garages via the Autority price service, not the importer) — Ford Fiesta 1.25/1.6, 2012–2016: front brake-pad replacement ₪389–439 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%99%D7%90%D7%A1%D7%98%D7%94-%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D-%D7%A2%D7%9C%D7%95%D7%99/"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "swift": {
       "AZ": {
@@ -229,6 +229,19 @@
               "title": "queenoftheroad.co.il with Autority price data (27.05.2020, 2020 prices; Autority network garage prices incl. VAT, not the importer list) — Suzuki Swift service guide, 2011–2016: 105,000 km service with iridium spark plugs ₪795 (regular services ₪380–510)",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%9c%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95/"
             }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2020; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (27.05.2020; independent garages via the Autority price service, not the importer) — Suzuki Swift 2006–2016: front brake-pad replacement ₪350–400 (incl. labour, parts and VAT); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99-%D7%A1%D7%95%D7%95%D7%99%D7%A4%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95/"
+            }
           }
         ]
       },
@@ -405,6 +418,19 @@
             "source": {
               "title": "queenoftheroad.co.il with Autority price data (27.05.2020, 2020 prices; Autority network garage prices incl. VAT, not the importer list) — Suzuki Swift service guide: green coolant every 45,000 km (blue every 150,000 km), add-on labour+fluid ≈ ₪120–150 incl. VAT",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%9c%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪350–400 במוסך פרטי (מחירי 2020; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              350,
+              400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (27.05.2020; independent garages via the Autority price service, not the importer) — Suzuki Swift 2006–2016: front brake-pad replacement ₪350–400 (incl. labour, parts and VAT); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99-%D7%A1%D7%95%D7%95%D7%99%D7%A4%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95/"
             }
           }
         ],
@@ -1330,6 +1356,19 @@
             "source": {
               "title": "queenoftheroad.co.il with Autority price data (06.08.2020, 2020 prices; Autority network garage prices incl. VAT, not the importer list) — Suzuki SX4 2008–2014 1.6: 150,000 km service incl. coolant and DOT4 brake fluid ₪610",
               "url": "https://www.queenoftheroad.co.il/%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-sx4-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c%d7%95%d7%99%d7%95%d7%aa-%d7%95%d7%9b%d7%9c%d7%9c%d7%99-%d7%96/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪365–415 במוסך פרטי (מחירי 2020; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              365,
+              415
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (06.08.2020; independent garages via the Autority price service, not the importer) — Suzuki SX4 1.6, 2008–2014: front brake-pad replacement ₪365–415 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/?p=78288"
             }
           }
         ]

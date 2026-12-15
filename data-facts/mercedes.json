@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "models": {
     "c-class": {
       "W204": {
@@ -3264,7 +3264,23 @@
           "note": "טרם נבדק ב-Euro NCAP (נכון לאוגוסט 2026, לפי The Car Expert)",
           "url": "https://www.thecarexpert.co.uk/mercedes-benz-glc-eq-2026/"
         },
-        "issues": []
+        "issues": [],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית השירות של מרצדס אוסטרליה ל-3 או 5 שנים): כ-₪1,811–1,911, מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1811,
+              1911
+            ],
+            "source": {
+              "title": "Mercedes-Benz Australia — Service Plans price table (effective 05.03.2026): GLC (540) 3 years AUD 2,525 / 5 years AUD 4,440 (≈ AUD 842–888 per yearly service), every 1 year/25,000 km; the table lists model codes only (GLC Electric = X540 per Wikipedia); FOREIGN price converted to ₪ at 1 AUD = 2.152 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://www.mercedes-benz.com.au/passengercars/buy/service-plans-overview.html"
+            }
+          }
+        ]
       }
     },
     "c-class-eq": {
@@ -3295,7 +3311,23 @@
             "title": "Cartube new-car price list — 2026 Mercedes C-Class EQ 400 4Matic EQ Icon ₪469,900, 94 kWh, 489 hp (Israel launch 25.10.2026; Gadgety 25.10.2026 gives C 400 4Matic ₪469,900–619,900)",
             "url": "https://www.cartube.co.il/מחירון-רכב-חדש/49-מרצדס/490-מרצדס-c-קלאס-eq/5825-400-4matic-eq-icon"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית השירות של מרצדס אוסטרליה ל-3 או 5 שנים): כ-₪1,811–1,911, מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 25000,
+            "intervalYears": 1,
+            "costIls": [
+              1811,
+              1911
+            ],
+            "source": {
+              "title": "Mercedes-Benz Australia — Service Plans price table (effective 05.03.2026): C-Class (520) 3 years AUD 2,525 / 5 years AUD 4,440 (≈ AUD 842–888 per yearly service), every 1 year/25,000 km; the table lists model codes only (C-Class Electric = W520 per Wikipedia); FOREIGN price converted to ₪ at 1 AUD = 2.152 ILS (Wise mid-market, viewed 15.12.2026)",
+              "url": "https://www.mercedes-benz.com.au/passengercars/buy/service-plans-overview.html"
+            }
+          }
+        ]
       }
     },
     "glc-coupe": {

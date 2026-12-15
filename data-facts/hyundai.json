@@ -231,6 +231,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Hyundai 1.6, all years' service page (viewed 05.12.2026, last updated 18.08.2020): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
             }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–60 אלף ק״מ לפי סגנון הנהיגה: כ-₪383–433 במוסך פרטי (מחירי 2022; היום ייתכן יותר). דיסקים מוחלפים בערך בכל החלפה שנייה ומייקרים אותה",
+            "kind": "wear",
+            "intervalKm": 45000,
+            "costIls": [
+              383,
+              433
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide (12.01.2022; independent garages via the Autority price service, not the importer) — Hyundai Tucson 1.6, 2015–2019: front brake-pad replacement ₪383–433 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
+              "url": "https://www.queenoftheroad.co.il/?p=77744"
+            }
           }
         ]
       },

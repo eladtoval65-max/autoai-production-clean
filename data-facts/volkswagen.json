@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "golf": {
       "Mk7": {
@@ -1171,7 +1171,24 @@
             "title": "Capital Motors (VW dealer) — new VW T-Roc: Style 1.5L list price ₪180,900, Style Plus ₪189,900, 'according to the importer's price list' (viewed 30.11.2026)",
             "url": "https://www.cmotors.co.il/cars/volkswagen/t-roc/"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפולים שוטפים (ממוצע לשנה/15,000 ק״מ בתוכנית התחזוקה של פולקסווגן איטליה ל-4 או 6 שנים): כ-₪967–976, מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              967,
+              976
+            ],
+            "scope": "1.5 eTSI",
+            "source": {
+              "title": "Volkswagen Italia — Nuovo T-Roc price list (valid from 02.09.2025): ordinary-maintenance plan We Care Essential for 1.5 TSI, 4 years/60,000 km €1,090, 6 years/90,000 km €1,620 incl. VAT (= €270–272.5 per year/15,000 km; new-car purchase price); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://asset.moto.it/download/25f70717870a56526708ddd39692af7b/listino-prezzi-volkswagen-nuovo-t-roc.pdf"
+            }
+          }
+        ]
       }
     },
     "tiguan": {

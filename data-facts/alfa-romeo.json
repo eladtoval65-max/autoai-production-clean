@@ -595,6 +595,19 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Alfa Romeo Giulietta full service: franchise-dealer estimate £270–336 (1.4/1.6/2.0 engines, model years 2010–2016; independent garage £144–195); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/giulietta/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק״מ: כ-₪1,400 במוסך פרטי לאלפא (מחיר 2020; היום ייתכן יותר). לבקש אסמכתא להחלפה",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              1400,
+              1400
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Alfa Romeo guide (19.04.2020, 2020 prices; visit to the independent 'Itzik Alfa' garage, Rehovot) — Mito/Giulietta: timing belt every 90,000 km, ₪1,400, within the ₪2,550 90,000 km service; labour/VAT not stated",
+              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%90%d7%9c%d7%a4%d7%90-%d7%a8%d7%95%d7%9e%d7%99%d7%90%d7%95-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d-%d7%a2%d7%9c/"
+            }
           }
         ]
       }
@@ -823,5 +836,5 @@
       }
     }
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-15"
 }

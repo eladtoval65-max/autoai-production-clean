@@ -49,6 +49,22 @@
               "url": "https://www.autoblog.it/post/leapmotor-t03-lesperienza-dopo-80-000-km-e-5-anni-sulle-strade-italiane"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול שנתי (בדיקות ומסנן מזגן): כ-₪767–1,472 — מחירים ששילמו בעלי T03 בגרמניה על הטיפול הראשון, מומרים לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              767,
+              1472
+            ],
+            "source": {
+              "title": "LPMFF Leapmotor owners' forum, Germany (06–07/2026) — first annual inspection in the T03 section: owners report €214 (incl. cabin filter) to €411 (incl. filters), others €270–349; OWNER-REPORTED prices, not an official list; interval 12 months/20,000 km per carchecker.pro T03 report; FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.lpmff.de/thread/2266-kosten-1-inspektion/"
+            }
+          }
         ]
       }
     },
@@ -226,5 +242,5 @@
       }
     }
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-15"
 }
