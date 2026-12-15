@@ -104,6 +104,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Renault Clio ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A8%D7%A0%D7%95"
             }
+          },
+          {
+            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: כ-₪254–477 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              254,
+              477
+            ],
+            "scope": "מנועי TCe",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km, SEK 800–1,500 incl. labour at an independent garage; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-renault-clio"
+            }
           }
         ]
       },
@@ -178,6 +192,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Renault Clio ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A8%D7%A0%D7%95"
+            }
+          },
+          {
+            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: כ-₪254–477 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              254,
+              477
+            ],
+            "scope": "מנועי TCe",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km, SEK 800–1,500 incl. labour at an independent garage; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-renault-clio"
             }
           }
         ]

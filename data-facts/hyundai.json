@@ -2545,6 +2545,21 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Hyundai importer) — 'Hyundai Santa Fe (from 2021)' and 'Hyundai Santa Fe' (earlier years) periodic-service deal pages (viewed 11/2026): both ₪650 incl. labour and VAT; oil + original oil filter + inspections; cabin filter and brake fluid extra; petrol cars, hybrids included. Interval: Hyundai Israel schedule every year / 15,000 km (as in the Walla Cars 12/2024 importer service-cost figures used for other Hyundai entries)",
               "url": "https://ad-raanana.co.il/%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-%d7%a1%d7%a0%d7%98%d7%94-%d7%a4%d7%94-%d7%9e%d7%a9%d7%a0%d7%aa-2021/"
             }
+          },
+          {
+            "he": "החלפת שמן במצמד/סרן אחורי בגרסאות 4X4 — כל 60 אלף ק\"מ או 4 שנים: כ-₪477–891 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              477,
+              891
+            ],
+            "scope": "גרסאות 4X4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Hyundai Santa Fe (page does not split by generation): rear AWD coupling/axle oil every 60,000 km or 4 years, SEK 1,500–2,800; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/"
+            }
           }
         ]
       },
@@ -2620,6 +2635,21 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the Hyundai importer) — 'Hyundai Santa Fe' periodic-service deal page (a separate page covers Santa Fe from 2021; no years stated; petrol cars only) (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; cabin filter and brake fluid extra. Interval: Hyundai Israel schedule every year / 15,000 km (as in the Walla Cars 12/2024 importer service-cost figures and the queenoftheroad Tucson guide used for other Hyundai entries)",
               "url": "https://ad-raanana.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94/"
+            }
+          },
+          {
+            "he": "החלפת שמן במצמד/סרן אחורי בגרסאות 4X4 — כל 60 אלף ק\"מ או 4 שנים: כ-₪477–891 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              477,
+              891
+            ],
+            "scope": "גרסאות 4X4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Hyundai Santa Fe (page does not split by generation): rear AWD coupling/axle oil every 60,000 km or 4 years, SEK 1,500–2,800; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/hyundai/"
             }
           }
         ]
@@ -2774,7 +2804,16 @@
               "url": "https://ad-raanana.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94/"
             }
           }
-        ]
+        ],
+        "launchPrice": {
+          "ils": 220000,
+          "year": 2009,
+          "note": "גרסת בנזין 5 מושבים בסיסית (הטווח עד כ-260,000 ₪)",
+          "source": {
+            "title": "אוטו — יונדאי סנטה פה המחודש הגיע לישראל עם מנועי דיזל ובנזין (09.11.2009): 220,000–260,000 ₪",
+            "url": "https://www.auto.co.il/articles/car-news/119356/"
+          }
+        }
       },
       "SM": {
         "maintenance": [

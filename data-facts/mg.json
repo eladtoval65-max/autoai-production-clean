@@ -1,6 +1,6 @@
 {
   "make": "mg",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "zs": {
       "ZS (Gen1)": {
@@ -1007,6 +1007,22 @@
             "source": {
               "title": "Auto Express — MGS9 PHEV review (19.3.2026): unsettled ride, body roll, intrusive lane keep, exposed cables under seats",
               "url": "https://www.autoexpress.co.uk/mg/369194/new-mgs9-2026-review-largest-mg-ever-great-value-money"
+            }
+          }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי: כ-₪650–1,530 לטיפול (מחירון יבואן אוסטרלי לרכב התאום MG QS בגרסת בנזין, מומר לשקלים; עדיין אין מחירון לגרסת הפלאג-אין)",
+            "kind": "service",
+            "intervalKm": 15000,
+            "intervalYears": 1,
+            "costIls": [
+              653,
+              1527
+            ],
+            "source": {
+              "title": "CarExpert Australia (11.09.2025) — MG QS Excite (petrol sister car of the MGS9 PHEV) capped-price servicing AUD 299 / 399 / 299 / 699 / 299 / 399 / 299 every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.185 ILS (Wise mid-market, 25.10.2026)",
+              "url": "https://www.carexpert.com.au/car-news/mg-qs-service-costs-slashed-by-thousands"
             }
           }
         ]

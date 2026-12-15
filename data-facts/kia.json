@@ -1775,6 +1775,19 @@
               "title": "Wheel (13.04.2023) — long-term test, Kia Stonic 1.0T EX: first annual service at the Zeni service centre, Rehovot ₪635 incl. VAT and labour after a 10% discount; interval 1 year or 15,000 km (2023 price)",
               "url": "https://wheel.co.il/%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%A9%D7%A0%D7%94-%D7%A2%D7%9D-%D7%A7%D7%99%D7%94-%D7%A1%D7%98%D7%95%D7%A0%D7%99%D7%A7-%D7%98%D7%95%D7%A8%D7%91%D7%95-1-0-%D7%9C%D7%99%D7%98%D7%A8/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: כ-₪191–382 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              191,
+              382
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Kia Stonic (updated 22.06.2026): brake fluid every 24 months, SEK 600–1,200; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/stonic/"
+            }
           }
         ]
       }
@@ -1914,6 +1927,34 @@
             "source": {
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Kia Sorento' periodic-service deal page, no model years stated, petrol cars only (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs extra. Interval: Kia Israel schedule once a year or every 15,000 km (as in the Walla Cars 12/2024 and ynet 08.04.2020 importer service-cost comparisons used for other Kia entries)",
               "url": "https://ad-raanana.co.il/%d7%a7%d7%99%d7%94-%d7%a1%d7%95%d7%a8%d7%a0%d7%98%d7%95/"
+            }
+          },
+          {
+            "he": "החלפת שמן במצמד ההנעה הכפולה (4X4) — כל 45 אלף ק\"מ או 3 שנים: כ-₪573–1,018 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "intervalYears": 3,
+            "costIls": [
+              573,
+              1018
+            ],
+            "scope": "גרסאות 4X4",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Kia Sorento UM/MQ4: AWD coupling service every 45,000 km or 3 years, SEK 1,800–3,200; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה האוטומטית — המלצת מוסכים, בערך כל 60 אלף ק\"מ: כ-₪795–1,431 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              795,
+              1431
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Kia Sorento UM/MQ4: automatic gearbox oil about every 60,000 km (workshop recommendation), SEK 2,500–4,500; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/kia/"
             }
           }
         ]

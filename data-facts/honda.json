@@ -732,6 +732,47 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Honda HR-V' page (viewed 28.11.2026; no model years stated): ₪499 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94hrv"
             }
+          },
+          {
+            "he": "החלפת מצתים (1.5 בנזין) — בערך כל 60 אלף ק\"מ: כ-₪382–1,018 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              382,
+              1018
+            ],
+            "scope": "1.5 בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Honda HR-V ('2026' guide prices, undated): spark plugs about every 60,000 km (1.5 petrol), SEK 1,200–2,400 independent / 1,800–3,200 dealer; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-hr-v"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ה-CVT — בערך כל 40 אלף ק\"מ: כ-₪445–1,209 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "costIls": [
+              445,
+              1209
+            ],
+            "scope": "תיבת CVT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Honda HR-V ('2026' guide prices, undated): CVT/hybrid fluid about every 40,000 km, SEK 1,400–2,900 independent / 2,000–3,800 dealer; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-hr-v"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים: כ-₪191–509 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              191,
+              509
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Honda HR-V ('2026' guide prices, undated): brake fluid every third year, SEK 600–1,100 independent / 900–1,600 dealer; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-hr-v"
+            }
           }
         ]
       },
@@ -801,6 +842,19 @@
             "source": {
               "title": "Auto Express (21.04.2025) — Used Honda HR-V Mk3 (2021–) buyer's guide: coolant after 10 years or 125,000 miles, then every five years or 62,500 miles, £130 each time (engine chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/honda/hr-v/366592/used-honda-hr-v-mk3-2021-date-buyers-guide-small-suv-suits-city"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים: כ-₪191–509 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              191,
+              509
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se — Honda HR-V ('2026' guide prices, undated): brake fluid every third year, SEK 600–1,100 independent / 900–1,600 dealer; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-honda-hr-v"
             }
           }
         ]
