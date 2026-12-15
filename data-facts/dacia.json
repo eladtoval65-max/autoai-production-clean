@@ -748,6 +748,21 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Dacia Logan ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 4 שנים (המוקדם): כ-₪887–1,785 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 4,
+            "costIls": [
+              887,
+              1785
+            ],
+            "scope": "1.4 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Renault Logan 1.4 (the same car), 2004–2011, timing belt + water pump: £213 (independent, lowest) to £429 (franchise dealer, highest); interval: Haynes maintenance plans — Dacia Sandero I, same 1.4 MPi K7J engine: every 90,000 km/48 months; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/renault/logan/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },

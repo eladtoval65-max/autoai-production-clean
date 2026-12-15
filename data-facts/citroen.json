@@ -1720,6 +1720,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Citroen C5 full service: franchise-dealer estimate £211–282 (1.6–3.0 engines, model years 2001–2007 (excl. 2.7)); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/citroen/c5/full-service?p=2"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,486–2,759 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 10,
+            "costIls": [
+              1486,
+              2759
+            ],
+            "scope": "1.8 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Citroën C5 1.8, 2005–2008, timing belt + water pump: £357 (independent, lowest) to £663 (franchise dealer, highest); interval: Haynes maintenance plans — Citroën C5 2000–2008, 1.8 EW7J4: every 120,000 km/120 months (150,000 km on some later cars); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/citroen/c5/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [

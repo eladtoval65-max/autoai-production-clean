@@ -1217,6 +1217,21 @@
               "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kangoo 3-year plan (purchased 1.1.2018–30.6.2020) average AUD 349 (petrol) / 459 (diesel) per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,640–3,109 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 6,
+            "costIls": [
+              1640,
+              3109
+            ],
+            "scope": "1.6 16V בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Renault Kangoo 1.6, 2009–2012, timing belt + water pump: £394 (independent, lowest) to £747 (franchise dealer, highest); interval: Haynes maintenance plans — Renault Kangoo II, 1.6 16V K4M: every 120,000 km/72 months; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/kangoo/timing-belt-and-water-pump-replacement?p=1"
+            }
           }
         ]
       },
@@ -1349,6 +1364,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Kangoo full service: franchise-dealer estimate £206–245 (1.4/1.5/1.6/1.9 engines, model years 1999–2008); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/kangoo/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,736–3,101 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1736,
+              3101
+            ],
+            "scope": "1.6 16V בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Renault Kangoo 1.6, 2001–2008, timing belt + water pump: £417 (independent, lowest) to £745 (franchise dealer, highest); interval: Haynes maintenance plans — Renault Kangoo I, 1.6 16V K4M: every 120,000 km/60 months; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/kangoo/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],
@@ -2263,6 +2293,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Grand Scenic (long-wheelbase Scenic II) full service: franchise-dealer estimate £206–266 (1.4–2.0 engines, model years 2005–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/renault/grand-scenic/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,590–2,776 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1590,
+              2776
+            ],
+            "scope": "1.6 16V בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Renault Grand Scenic 1.6, 2004–2008, timing belt + water pump: £382 (independent, lowest) to £667 (franchise dealer, highest); interval: Haynes maintenance plans — Renault Megane II, same 1.6 16V K4M engine and platform: every 120,000 km/60 months (72 months from 10/2007; auto-abc.eu lists a shorter 60,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/renault/grand-scenic/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [
@@ -2358,6 +2403,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Renault Laguna full service, model years 2001–2002 (Laguna II; later years not priced) (1.6–3.0): franchise-dealer estimate £211–270; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/table/renault/laguna/full-service?p=2"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,498–2,535 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1498,
+              2535
+            ],
+            "scope": "1.8 16V בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Renault Laguna 1.8, 2003–2005, timing belt + water pump: £360 (independent, lowest) to £609 (franchise dealer, highest); interval: Haynes maintenance plans — Renault Laguna II, 1.8 16V F4P: every 120,000 km/60 months; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/renault/laguna/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],

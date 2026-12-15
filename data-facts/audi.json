@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "models": {
     "a3": {
       "8V": {
@@ -599,6 +599,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service: franchise-dealer estimate £291–348 (1.6/1.8/1.9/2.0 engines, model years 2001–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=2"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,261–2,913 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "costIls": [
+              1261,
+              2913
+            ],
+            "scope": "1.8 טורבו",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Audi A4 1.8, 2002–2004, timing belt + water pump: £303 (independent, lowest) to £700 (franchise dealer, highest); interval: Haynes maintenance plans — Audi A4 2001–2005, 1.8T AMB/AVJ/BEX: every 180,000 km (no month limit listed); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/timing-belt-and-water-pump-replacement?p=2"
+            }
           }
         ],
         "engines": [
@@ -713,6 +727,20 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service, model years 2006–2008 (B7) franchise-dealer estimate £293–411 (independent garage £137–227); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,294–3,754 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "costIls": [
+              1294,
+              3754
+            ],
+            "scope": "2.0 TFSI",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Audi A4 2.0, 2005–2008, timing belt + water pump: £311 (independent, lowest) to £902 (franchise dealer, highest); interval: Haynes maintenance plans — Audi A4 2005–2009, 2.0 TFSI BGB/BPG/BPJ: every 180,000 km (no month limit listed); the price page does not separate petrol from diesel 2.0; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],

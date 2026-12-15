@@ -2812,6 +2812,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Toyota Hi-Lux full service: franchise-dealer estimate £250–332 (2.5/3.0 diesel, model years 2005–2015; independent garage £152–219); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/toyota/hi-lux/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג), בלי משאבת מים — כל 150,000 ק\"מ: כ-₪479–1,057 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              479,
+              1057
+            ],
+            "scope": "2.5 / 3.0 D-4D",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Toyota Hi-Lux 2.5/3.0, 2005–2015, timing belt only: £115 (independent, lowest) to £254 (franchise dealer, highest); interval: Toyota New Zealand diesel service schedule: timing belt at 150,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/toyota/hi-lux/timing-belt-or-chain-replacement"
+            }
           }
         ]
       },

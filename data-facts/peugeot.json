@@ -1245,6 +1245,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Peugeot 407 full service: franchise-dealer estimate £226–322 (1.6–3.0 engines, model years 2004–2011); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/peugeot/407/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,656–3,205 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 240000,
+            "intervalYears": 10,
+            "costIls": [
+              1656,
+              3205
+            ],
+            "scope": "2.0 HDi דיזל",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Peugeot 407 2.0, 2004–2010, timing belt + water pump: £398 (independent, lowest) to £770 (franchise dealer, highest); interval: Haynes maintenance plans — Peugeot 407, 2.0 HDi DW10: every 240,000 km/120 months; the price page does not separate petrol from diesel 2.0; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/peugeot/407/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [
@@ -2550,6 +2565,21 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Peugeot service (viewed 29.11.2026), van group 'Partner': Eurorepar Minor £239 / Main £284 / Major £384, incl. parts, labour, oil and VAT (Major adds air filter and spark plugs or diesel filter); interval not stated on the page (one visit a year assumed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://stellantisandyou.co.uk/peugeot/service/fixed-price-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,249–2,360 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 240000,
+            "intervalYears": 10,
+            "costIls": [
+              1249,
+              2360
+            ],
+            "scope": "1.6 HDi דיזל",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Peugeot Partner 1.6, 2008–2013, timing belt + water pump: £300 (independent, lowest) to £567 (franchise dealer, highest); interval: Haynes maintenance plans — the same 1.6 HDi DV6TED4 engine (Peugeot 407 / Citroën C5 pages): every 240,000 km/120 months; Haynes’ Berlingo/Partner guide advises 120,000 km in heavy use; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/peugeot/partner/timing-belt-and-water-pump-replacement"
             }
           }
         ]

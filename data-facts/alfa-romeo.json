@@ -55,6 +55,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Alfa Romeo 147 full service: franchise-dealer estimate £251–306 (1.6/1.9/2.0 engines, model years 2001–2011, excl. 3.2 GTA); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/alfa-romeo/147/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,290–2,510 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 5,
+            "costIls": [
+              1290,
+              2510
+            ],
+            "scope": "1.6 / 2.0 T.Spark",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Alfa Romeo 147 1.6, 2001–2011, timing belt + water pump: £310 (independent, lowest) to £603 (franchise dealer, highest); interval: Haynes maintenance plans — Alfa 147, 1.6 TS AR32104/AR37203: every 60,000 km/60 months (48 months in severe use); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/147/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "engines": [
@@ -94,6 +109,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Alfa Romeo 156 INTERIM service (no full-service estimate published), model years 2001–2006: franchise-dealer £146–209 for 1.6/1.8/2.0/1.9 (GTA 3.2 up to £257); service every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/table/alfa-romeo/156/interim-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ או 5 שנים (המוקדם): כ-₪1,261–2,635 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 5,
+            "costIls": [
+              1261,
+              2635
+            ],
+            "scope": "1.6 / 1.8 / 2.0 T.Spark",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Alfa Romeo 156 1.6 / 1.8 / 2.0, 2001–2006, timing belt + water pump: £303 (independent, lowest) to £633 (franchise dealer, highest); interval: Haynes maintenance plans — Alfa 156, 1.6/1.8/2.0 TS: every 60,000 km/60 months (48 months in severe use); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/alfa-romeo/156/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],
@@ -200,6 +230,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Alfa Romeo 159 full service: franchise-dealer estimate £262–351 (1.8–3.2 engines, model years 2005–2011); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/159/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 140,000 ק\"מ או 5 שנים (המוקדם): כ-₪945–2,247 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 140000,
+            "intervalYears": 5,
+            "costIls": [
+              945,
+              2247
+            ],
+            "scope": "1.8 בנזין (140 כ״ס) / 1.9 JTDm",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Alfa Romeo 159 1.8 / 1.9, 2005–2010, timing belt + water pump: £227 (independent, lowest) to £540 (franchise dealer, highest); interval: Haynes maintenance plans — Alfa 159, 1.8 MPi and 1.9 JTDm: every 140,000 km/60 months (150,000 km up to 05/2008; 48 months in severe use); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/159/timing-belt-and-water-pump-replacement"
             }
           }
         ],

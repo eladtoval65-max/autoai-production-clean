@@ -820,6 +820,21 @@
               "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Vauxhall (Opel) Astra Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.kwik-fit.com/servicing/information/vehicles/vauxhall/astra"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,078–1,809 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              1078,
+              1809
+            ],
+            "scope": "1.6 / 1.8 16V בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Opel Astra G: timing-belt change €310–520; interval: same page and Haynes: 1.6/1.8 16V every 90,000 km/6 years from 2003 (60,000 km/4 years on cars to 2002; 1.6 8V 120,000 km/8 years); page does not say whether the water pump is in the range; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-opel-astra-g/"
+            }
           }
         ]
       }
@@ -2016,6 +2031,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Vauxhall (Opel) Zafira full service: franchise-dealer estimate £203–258 (1.6–2.2 engines, model years 1999–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/full-service?p=2"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪878–1,490 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              878,
+              1490
+            ],
+            "scope": "1.6 / 1.8 16V בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Zafira 1.6 / 1.8, 1999–2004, timing belt + water pump: £211 (independent, lowest) to £358 (franchise dealer, highest); interval: Haynes maintenance plans — Opel Zafira A 1.6 Z16XE and Astra G 1.8 Z18XE: every 90,000 km/72 months from 2003 (60,000 km/48 months on 2001–2002 cars); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/timing-belt-and-water-pump-replacement?p=2"
+            }
           }
         ],
         "engines": [
@@ -2121,6 +2151,21 @@
             "source": {
               "title": "AutoGuru Australia (viewed 12.12.2026) — Holden Vectra (ZC = Opel Vectra C) 90,000 km / 72 months logbook service, quotes for 2004 (AUD 278.93, 289.54) and 2006 (AUD 316.02) cars incl. GST; logbook every 15,000 km / 12 months per AutoGuru Holden Vectra service list; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
               "url": "https://www.autoguru.com.au/car-service/holden/vectra/90000-kms-72-months"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,670–2,331 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              1670,
+              2331
+            ],
+            "scope": "1.8 בנזין (Z18XE, עד 2005)",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Opel Vectra C, incl. water pump: timing-belt change €480–670; interval: Saab service bulletin 101-2701 and Haynes Astra G: the same Z18XE 1.8 engine every 90,000 km/6 years; repareo gives 90,000–150,000 km by engine and year; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-opel-vectra-c/"
             }
           }
         ],

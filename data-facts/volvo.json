@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "models": {
     "xc60": {
       "Gen1": {
@@ -760,6 +760,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volvo S60 full service: franchise-dealer estimate £264–320 (2.0–2.5 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/volvo/s60/full-service?p=1"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): כ-₪911–1,944 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              911,
+              1944
+            ],
+            "scope": "2.4 / 2.5T בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volvo S60 2.4, 2001–2009, timing belt + water pump: £219 (independent, lowest) to £467 (franchise dealer, highest); interval: Haynes maintenance plans — Volvo S60 2001–2009, 2.4 B5244S: every 160,000 km/120 months for 2002–2004 (150,000 km in 2001, 180,000 km from 2005); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/volvo/s60/timing-belt-and-water-pump-replacement?p=1"
+            }
           }
         ],
         "engines": [
@@ -1347,6 +1362,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volvo S40 full service: franchise-dealer estimate £253–327 (1.6–2.5 engines, model years 2004–2012); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/volvo/s40/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,203–2,272 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              1203,
+              2272
+            ],
+            "scope": "2.4 / T5 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volvo S40 2.4 / 2.5, 2004–2012, timing belt + water pump: £289 (independent, lowest) to £546 (franchise dealer, highest); interval: repareo.de — Volvo S40 II 2.4 and T5: every 180,000 km/10 years (auto-abc.eu lists a shorter 120,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/volvo/s40/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],

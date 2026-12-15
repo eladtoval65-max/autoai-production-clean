@@ -1278,6 +1278,21 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru Outback ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): כ-₪2,006–3,017 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              2006,
+              3017
+            ],
+            "scope": "2.5 (עד 2012)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Subaru Outback 2.5, 2010–2012, timing belt + water pump: £482 (independent, lowest) to £725 (franchise dealer, highest); interval: Subaru Canada maintenance poster (2012 and up): camshaft drive belts on naturally aspirated 4-cyl Legacy/Outback every 160,000 km/10 years; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/subaru/outback/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -1686,6 +1701,21 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Subaru B4 (Legacy sedan) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%95%D7%91%D7%90%D7%A8%D7%95"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): כ-₪2,006–2,984 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              2006,
+              2984
+            ],
+            "scope": "2.5 (עד 2012)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Subaru Legacy 2.5, 2010–2012, timing belt + water pump: £482 (independent, lowest) to £717 (franchise dealer, highest); interval: Subaru Canada maintenance poster (2012 and up): camshaft drive belts on naturally aspirated 4-cyl Legacy/Outback every 160,000 km/10 years; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/subaru/legacy/timing-belt-and-water-pump-replacement"
             }
           }
         ],

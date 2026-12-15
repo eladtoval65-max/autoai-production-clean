@@ -657,6 +657,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Golf' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%92%D7%95%D7%9C%D7%A3"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ: כ-₪731–1,322 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              731,
+              1322
+            ],
+            "scope": "1.4 16V / 1.6 בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — VW Golf 4: timing-belt change €210–380; interval: same page: every 90,000 km up to model year 2001, 120,000 km on cars registered to 2003; page does not say whether the water pump is in the total; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-vw-golf-4/"
+            }
           }
         ]
       }
@@ -1936,6 +1950,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Volkswagen Passat ₪649 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,170–2,493 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "costIls": [
+              1170,
+              2493
+            ],
+            "scope": "1.8 טורבו",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Passat 1.8, 2001–2005, timing belt + water pump: £281 (independent, lowest) to £599 (franchise dealer, highest); interval: Gates technical bulletin 020 (VAG timing intervals): Passat 1.8T AWT 180,000 km (no year limit listed); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/table/volkswagen/passat/timing-belt-and-water-pump-replacement?p=1"
             }
           }
         ],
@@ -3566,6 +3594,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Volkswagen Sharan full service, model years 1999–2003 (7M) (1.8T/1.9 TDI/2.0/2.8 VR6): franchise-dealer estimate £258–324; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/table/volkswagen/sharan/full-service?p=2"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,311–2,655 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "costIls": [
+              1311,
+              2655
+            ],
+            "scope": "1.8 טורבו",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Sharan 1.8, 1999–2010, timing belt + water pump: £315 (independent, lowest) to £638 (franchise dealer, highest); interval: Gates technical bulletin 020 (VAG timing intervals): Sharan 1.8T AJH/AWC 180,000 km (no year limit listed); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://clickmechanic.com/price-estimates/volkswagen/sharan/timing-belt-and-water-pump-replacement"
+            }
           }
         ],
         "issues": [
@@ -4392,6 +4434,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Volkswagen Beetle ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: כ-₪878–1,727 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              878,
+              1727
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Beetle 2.0, 1999–2003, timing belt + water pump: £211 (independent, lowest) to £415 (franchise dealer, highest); interval: blauparts.com (VW parts specialist): latest recommended interval for the 2.0 8V New Beetle 1998–2004 is 75,000 miles (≈120,000 km; older booklets said 105,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/table/volkswagen/beetle/timing-belt-and-water-pump-replacement?p=2"
             }
           }
         ],
