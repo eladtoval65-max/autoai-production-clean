@@ -96,6 +96,20 @@
               "title": "Auto Express (12.11.2025) — Used Suzuki Swift Mk7 (2017–2024) review: a big service costing £450 due in year six or at 75,000 miles (all filters and drive belts replaced; engines chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026). Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
               "url": "https://autoexpress.co.uk/suzuki/swift/362261/used-suzuki-swift-mk7-2017-2024-review-fun-pricey-supermini"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -324,6 +338,20 @@
             "source": {
               "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Suzuki Swift small service ₪537, large service ₪1089; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪552, computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]
@@ -727,6 +755,20 @@
             "source": {
               "title": "Auto Express (01.12.2021) — Used Suzuki Baleno review: fixed-price yearly services after year three, chain-driven engines, brake fluid every two years included: minor £129 / major £259, alternating. Cost here = major − minor (£130, computed); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/superminis/352921/used-suzuki-baleno-review"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]

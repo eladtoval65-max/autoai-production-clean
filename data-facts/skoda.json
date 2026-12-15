@@ -2680,6 +2680,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Skoda Citigo (petrol) ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A1%D7%A7%D7%95%D7%93%D7%94"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,340–2,234 (מחיר גרמני מומר לשקלים, לייחוס בלבד). אין מועד קבוע לכל הגרסאות — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1340,
+              2234
+            ],
+            "scope": "1.0 MPI בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Škoda Citigo timing-belt change €375–625; incl. water pump; visual check advised at 90,000 km. interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine); FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-skoda-citigo"
+            }
           }
         ]
       }

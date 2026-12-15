@@ -1908,18 +1908,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,658–2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 10 שנים או כ-180,000 ק״מ לפי המקור: ₪1,850–3,000 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). בקנייה: לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              1658,
-              2074
+              1850,
+              3000
             ],
             "scope": "1.2 PureTech (ב-1.6 בנזין שרשרת)",
             "source": {
-              "title": "Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: diesels and 1.2 petrol need a cambelt every 10 years or 112,000 miles, £499 OE / £399 pattern parts (1.6 petrol is chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/3008/355507/used-peugeot-3008-mk2-2017-2024-review"
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Peugeot 3008 2019 ₪1,850–3,000 (engine and water pump not stated); interval: Auto Express (12.07.2021), 3008 Mk2 1.2 petrol every 10 years or 112,000 miles; 1.6 petrol is chain-driven",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {

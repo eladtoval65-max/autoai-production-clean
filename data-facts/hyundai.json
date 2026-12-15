@@ -2357,6 +2357,20 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the Hyundai importer) — 'Hyundai Venue' service deal page (viewed 11/2026): periodic service ₪650, small service for model year 2021+ ₪600, incl. labour and VAT; air/cabin filters, brake fluid and plugs extra. Interval: Hyundai maker schedule once a year or every 15,000 km as quoted for Hyundai models in Walla Cars' importer service-cost comparison (cars.walla.co.il/item/3712321).",
               "url": "https://ad-raanana.co.il/%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-%d7%95%d7%95%d7%a0%d7%99%d7%95/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — היצרן: כל 90 אלף ק״מ בתנאי שימוש קשים (פקקים, חום): ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.6 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: maker manuals (Hyundai CN7, Kia SP2) — IVT fluid every 90,000 km under severe use (city traffic, heat); no scheduled change in normal use",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       }

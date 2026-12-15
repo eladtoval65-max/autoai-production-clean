@@ -118,6 +118,20 @@
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mitsubishi Outlander (4WD, not PHEV): oil in rear-axle coupling / 4WD unit, guideline every 4–6 years or 60,000–90,000 km, SEK 1,200–2,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
               "url": "https://minbilkoll.se/service-kostnader/mitsubishi/outlander/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "2.0 / 2.4 בנזין CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -680,6 +694,21 @@
               "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — לפי ספר הרכב כל 80 אלף ק״מ או 4 שנים: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "intervalYears": 4,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: owner's manual per carsforum.co.il (04/2022) — CVT fluid every 80,000 km or 4 years; one owner paid about ₪900 at an authorised garage",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       }
@@ -759,6 +788,21 @@
             "source": {
               "title": "auto.co.il (17.06.2020) — Mitsubishi Attrage used guide: small service ≈ ₪500, large ≈ ₪1,000 (2020 prices; garage type not stated); interval 15,000 km/12 months per Mitsubishi Mirage/Attrage maintenance schedule",
               "url": "https://www.auto.co.il/article/roadcartest/133744-pre-owned-auto-mitsubishi-attrage"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסך מורשה בישראל: כל 90 אלף ק״מ או 6 שנים: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Hilukh Shishi (Israeli authorised Mitsubishi garage, h-6.co.il Q&A) — 2014 Attrage gearbox oil every 90,000 km or 6 years",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]
@@ -965,6 +1009,21 @@
             "source": {
               "title": "Walla Cars (19.12.2013) — Mitsubishi Lancer 2007–2013 used guide: Hilukh Shishi service-network prices 15k–75k km incl. VAT (2013 prices)",
               "url": "https://cars.walla.co.il/item/2704021"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה האוטומטית / הרציפה — מוסך מורשה בישראל: כל 90 אלף ק״מ או 6 שנים: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "תיבה אוטומטית או CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Hilukh Shishi (Israeli authorised Mitsubishi garage, h-6.co.il Q&A) — Lancer gearbox oil every 90,000 km or 6 years (answer about the earlier automatic). Conventional automatic: ₪500–900 per ortzat.co.il garage, Jerusalem (updated 09.12.2026)",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]

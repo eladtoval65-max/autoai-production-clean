@@ -1961,6 +1961,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Volkswagen Passat' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; petrol; diesel ₪100 more; Passat up to model year 2021; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%90%D7%A1%D7%90%D7%98"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 150 אלף ק״מ (120–210 אלף לפי המנוע והשנתון): כ-₪1,353–2,860 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              1353,
+              2860
+            ],
+            "scope": "2.0 FSI / 2.0 TDI",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW Passat 2.0, timing belt + water pump, 2006–2010 (fuel not stated): £316 (independent, lowest) to £668 (franchise dealer, highest); interval: repareo.de — B6 2.0 TDI 120,000–210,000 km by engine code and year; same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/volkswagen/passat/timing-belt-and-water-pump-replacement"
+            }
           }
         ]
       },
@@ -2172,6 +2186,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Volkswagen Jetta ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 120–180 אלף ק״מ לפי המנוע: כ-₪1,267–2,783 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              1267,
+              2783
+            ],
+            "scope": "2.0 FSI / 2.0 TDI",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW Jetta 2.0, timing belt + water pump, 2005–2010 (fuel not stated): £296 (independent, lowest) to £650 (franchise dealer, highest); interval: auto-abc.eu — Jetta 2.0 TDI 120,000 km; repareo.de — same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/volkswagen/jetta/timing-belt-and-water-pump-replacement"
             }
           }
         ],
@@ -3318,6 +3346,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW up! ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,533–2,783 (מחיר בריטי מומר לשקלים, לייחוס בלבד). פולקסווגן לא קובעת מועד קבוע — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1533,
+              2783
+            ],
+            "scope": "1.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW up! 1.0, timing belt + water pump, 2011–2013: £358 (independent, lowest) to £650 (franchise dealer, highest); interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine); FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/volkswagen/up/timing-belt-and-water-pump-replacement"
             }
           }
         ]

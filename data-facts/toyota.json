@@ -241,6 +241,20 @@
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Toyota Corolla petrol: front brake pads and discs every 60,000–80,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
               "url": "https://minbilkoll.se/service-kostnader/toyota/corolla/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — טויוטה במלזיה: כל 80 אלף ק״מ; בישראל היבואן לא תמיד דורש החלפה: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.6 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Toyota Malaysia service price list (02/2023) — CVT fluid every 80,000 km on the Vios/Yaris 1.5 (another market and engine); Israeli owners report that the importer says no change is required (carsforum.co.il, 2019)",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -1120,6 +1134,20 @@
             "source": {
               "title": "Galgalim + CarDate (04.11.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota RAV4 small service ₪588, large service ₪1160; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪572, computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — טויוטה במלזיה: כל 80 אלף ק״מ; בישראל היבואן לא תמיד דורש החלפה: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "2.0 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Toyota Malaysia service price list (02/2023) — CVT fluid every 80,000 km on the Vios/Yaris 1.5 (another market and engine); Israeli owners report that the importer says no change is required (carsforum.co.il, 2019)",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]
@@ -2957,6 +2985,20 @@
               "title": "CarExpert Australia (07.07.2021) — 2021 LandCruiser Prado (150 Series, 2.8 diesel) capped-price servicing AUD 260 for each of the first six services, every 6 months/10,000 km (still AUD 260 in CarExpert's 29.05.2024 comparison); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2021-toyota-prado-pricing-and-specs"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ: כ-₪2,949–3,574 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              2949,
+              3574
+            ],
+            "scope": "3.0 טורבו דיזל",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Toyota Land Cruiser J15 timing-belt change €825–1000; 3.0 D-4D: belt, 150,000 km; one regional price (Siegen area) incl. water pump, coolant and tensioner; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-toyota-land-cruiser/"
+            }
           }
         ]
       },
@@ -3066,6 +3108,20 @@
             "source": {
               "title": "Trade Me Motors (NZ, undated, viewed 08.12.2026) — Toyota Land Cruiser Prado 2002–2009 used review: service every 12 months/15,000 km, petrol ~$280, diesel ~$315 (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (same rate used elsewhere in this file)",
               "url": "https://www.trademe.co.nz/c/motors/review/toyota-land-cruiser-prado-2002-2009-used-car-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ: כ-₪2,949–3,574 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              2949,
+              3574
+            ],
+            "scope": "3.0 טורבו דיזל",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Toyota Land Cruiser J15 (NEXT GENERATION, same 3.0 D-4D; no J12 price found) timing-belt change €825–1000; 3.0 D-4D: belt, 150,000 km; one regional price (Siegen area) incl. water pump, coolant and tensioner; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-toyota-land-cruiser/"
             }
           }
         ],
@@ -3665,6 +3721,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Toyota Avensis ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — טויוטה במלזיה: כל 80 אלף ק״מ; בישראל היבואן לא תמיד דורש החלפה: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.8 / 2.0 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Toyota Malaysia service price list (02/2023) — CVT fluid every 80,000 km on the Vios/Yaris 1.5 (another market and engine); Israeli owners report that the importer says no change is required (carsforum.co.il, 2019)",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -3822,6 +3892,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service 10,000/15,000' price list (viewed 28.11.2026; no model years stated): Toyota Verso ₪499 — engine oil + filters; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — טויוטה במלזיה: כל 80 אלף ק״מ; בישראל היבואן לא תמיד דורש החלפה: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.8 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Toyota Malaysia service price list (02/2023) — CVT fluid every 80,000 km on the Vios/Yaris 1.5 (another market and engine); Israeli owners report that the importer says no change is required (carsforum.co.il, 2019)",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]

@@ -115,6 +115,20 @@
               "title": "auto.co.il long-term test (10.02.2020) — Chevrolet Spark, 15,000/45,000 km service at UMI central garage: ₪489.65 incl. VAT (2020 price)",
               "url": "https://www.auto.co.il/articles/test-drives/road-tests/133312/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "1.4 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -132,6 +146,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Chevrolet Spark ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): כ-₪965–1,430 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              965,
+              1430
+            ],
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Chevrolet Matiz timing-belt change €270–400; incl. water pump; all Matiz engines have a belt: 90,000 km, at the latest after six years; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-chevrolet-matiz/"
             }
           }
         ],
@@ -900,6 +928,21 @@
             "source": {
               "title": "CarsGuide Australia (13.04.2017) — Holden Captiva LTZ 2.2 diesel review: service every 9 months/15,000 km, capped-price AUD 379 for the first services, AUD 439 for the fifth, AUD 960 at 120,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-reviews/holden-captiva-ltz-54291"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): כ-₪1,139–1,888 (מחיר בריטי מומר לשקלים, לייחוס בלבד). לרכבים מ-2009 המקור מציין 160,000 ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 6,
+            "costIls": [
+              1139,
+              1888
+            ],
+            "scope": "2.4 בנזין 136 כ\"ס (עד 2010)",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Captiva 2.4, timing belt + water pump, 2007–2010: £266 (independent, lowest) to £441 (franchise dealer, highest); interval: repareo.de — Captiva built before 2008: 90,000 km or 6 years, from 2009: 160,000 km; the 136 hp 2.4 is belt-driven per auto-abc.eu; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/captiva/timing-belt-and-water-pump-replacement"
             }
           }
         ]

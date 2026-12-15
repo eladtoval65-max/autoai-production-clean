@@ -125,6 +125,21 @@
               "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): SEAT Ibiza large service ₪1,497 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). המחיר של הארונה התאומה. אין מועד קבוע מהיצרן — בודקים את הרצועה בכל טיפול. בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.0 TSI",
+            "source": {
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 (SISTER MODEL, same 1.0 TSI and platform; no Ibiza quote) ₪1,800–3,600 (engine and water pump not stated); interval: minbilkoll.se — SEAT Arona 1.0/1.5 TSI: typically 120,000–210,000 km or 6–10 years by engine, midpoints used (SEAT UK sets no fixed interval, checked at each service, per Auto Express 29.11.2021)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
+            }
           }
         ]
       },
@@ -456,6 +471,21 @@
             "source": {
               "title": "auto.co.il (09.03.2022) — DSG mechatronic failure: new original unit ≈ ₪8,000 out of warranty (VW-group DSG, labour not stated)",
               "url": "https://www.auto.co.il/article/134994"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). אין מועד קבוע מהיצרן — בודקים את הרצועה בכל טיפול. בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.0 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (engine and water pump not stated); interval: minbilkoll.se — SEAT Arona 1.0/1.5 TSI: typically 120,000–210,000 km or 6–10 years by engine, midpoints used (SEAT UK sets no fixed interval, checked at each service, per Auto Express 29.11.2021)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -1019,6 +1049,20 @@
               "title": "Auto Express (used SEAT Ateca review): £49 every two years for brake fluid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
               "url": "https://www.autoexpress.co.uk/seat/ateca/352160/used-seat-ateca-review"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 210,000 ק״מ ברוב הגרסאות: כ-₪1,608–2,591 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 210000,
+            "costIls": [
+              1608,
+              2591
+            ],
+            "scope": "1.0 / 1.4 / 1.5 TSI",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — SEAT Ateca timing-belt change €450–725; incl. water pump; 210,000 km for many variants; 2.0 TSI excluded per Auto Express 28.04.2020 (cambelt about £400 on all engines except 2.0 TSI); FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-seat-ateca/"
+            }
           }
         ]
       }
@@ -1529,6 +1573,20 @@
             "source": {
               "title": "Wheel (17.10.2020) — used SEAT Mii 1.0 (2012–2016): service with oil, oil filter, air filter and brake check ₪640 at a non-importer garage (2020 price, VAT not stated); interval 15,000 km / 1 year per carwiki.de Seat Mii Inspektion",
               "url": "https://wheel.co.il/%D7%A8%D7%9B%D7%91-%D7%9E%D7%95%D7%9E%D7%9C%D7%A5-%D7%9C%D7%A0%D7%94%D7%92-%D7%97%D7%93%D7%A9-%D7%A2%D7%93-20000-%D7%A9%D7%A7%D7%9C-%D7%A1%D7%99%D7%90%D7%98-%D7%9E%D7%99%D7%99-%D7%99%D7%93-2/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,554–2,573 (מחיר בריטי מומר לשקלים, לייחוס בלבד). פולקסווגן לא קובעת מועד קבוע — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1554,
+              2573
+            ],
+            "scope": "1.0 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Mii 1.0, timing belt + water pump, 2012–2013: £363 (independent, lowest) to £601 (franchise dealer, highest); interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://clickmechanic.com/price-estimates/seat/mii/timing-belt-and-water-pump-replacement"
             }
           }
         ]

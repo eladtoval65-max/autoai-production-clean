@@ -1599,6 +1599,20 @@
               "title": "Walla Cars 'על הליפט' (09.01.2014) — Renault Fluence: timing belt lasts ~90,000 km, replacement ~₪2,500; 90k service + timing ₪3,398.40 (2014 prices)",
               "url": "https://cars.walla.co.il/item/2709638"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       }
@@ -2022,6 +2036,20 @@
               "title": "CarAdvice Australia — 2014 Renault Koleos 2.0 dCi review: capped-price servicing AUD 299 per year for the first three years, every 12 months/15,000 km (2014 price); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.caradvice.com.au/285578/2014-renault-koleos-review-bose-2wd-diesel/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "2.5 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -2132,6 +2160,20 @@
             "source": {
               "title": "CarExpert Australia (09.03.2022) — 2022 Renault Koleos capped-price servicing AUD 429 per service, AUD 999 at 120,000 km, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Cost here = the big service − a regular one (computed 15.12.2026), since it replaces a regular service",
               "url": "https://www.carexpert.com.au/car-news/2022-renault-koleos-price-and-specs-black-edition-joins-range"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — מוסכים ממליצים בערך כל 60 אלף ק״מ; לבדוק בספר הרכב: ₪500–1,000 (טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "scope": "2.5 CVT",
+            "source": {
+              "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
             }
           }
         ]

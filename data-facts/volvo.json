@@ -216,6 +216,21 @@
               "title": "CarExpert Australia (13.10.2020; no newer figure found) — 2021 Volvo XC40 3-year/45,000 km service plan AUD 1,595 (≈ AUD 532 per yearly visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2021-volvo-xc40-pricing-and-specs"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (בנזין) — בטיפול השמיני, בערך בשנה ה-8: תוספת של כ-₪3,254–4,903 מעבר לטיפול גדול רגיל (מחיר סוכנות בריטי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 230000,
+            "intervalYears": 8,
+            "costIls": [
+              3254,
+              4903
+            ],
+            "scope": "מנועי בנזין",
+            "source": {
+              "title": "Auto Express (16.11.2021) — Used Volvo XC40 Mk1 (2018–) review: yearly/18,000-mile services; petrol major services £300–£685, the eighth is £1,445 because of a new cambelt. Cost here = £1,445 − £685…£300 (computed), since it replaces a regular service; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.autoexpress.co.uk/used-cars/356581/used-volvo-xc40-mk1-2018-date-review"
+            }
           }
         ]
       },
@@ -1335,6 +1350,21 @@
             "source": {
               "title": "CarsGuide Australia (21.02.2018) — Volvo V40 T4 review: Volvo Smartcare capped-price plan AUD 1,600 for three years (≈ AUD 533 a year; interval not stated, one service a year assumed); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-reviews/volvo-v40-67437"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 240,000 ק״מ או 10 שנים (המוקדם): כ-₪1,587–2,831 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 240000,
+            "intervalYears": 10,
+            "costIls": [
+              1587,
+              2831
+            ],
+            "scope": "1.5 / 2.0 טורבו בנזין (בדיזל 5 צילינדרים ו-T5: כל 180,000 ק״מ)",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Volvo V40 (all versions) timing-belt change €444–792; water pump not mentioned; petrol 1.5/2.0 T2–T3 240,000 km or 10 years; T5 2.5 and D3/D4 five-cylinder 180,000 km or 10 years; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-volvo-v40"
             }
           }
         ]

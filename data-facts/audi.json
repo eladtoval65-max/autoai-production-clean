@@ -119,6 +119,20 @@
               "title": "Auto Express (22.10.2021) — Used Audi A3 Mk3 (2012–2020) review: fresh brake fluid after three years then every two years (£59); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
               "url": "https://www.autoexpress.co.uk/audi/a3/36947/used-audi-a3-mk3-2012-2020-review"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 210,000 ק״מ: כ-₪2,538–5,361 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 210000,
+            "costIls": [
+              2538,
+              5361
+            ],
+            "scope": "1.4 TFSI (ב-1.8/2.0 TFSI שרשרת)",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Audi A3 8V 1.4 TFSI from timing-belt change €710–1500; €1,500 = top of the page's general A3 range; water pump not stated; 8V mostly every 210,000 km; 1.8/2.0 TFSI have a chain; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-audi-a3/"
+            }
           }
         ]
       },
@@ -199,6 +213,20 @@
             "source": {
               "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: A3 AUD 2,250 (≈ AUD 450 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 210,000 ק״מ לפי המקור: כ-₪3,038–5,361 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 210000,
+            "costIls": [
+              3038,
+              5361
+            ],
+            "scope": "1.0 / 1.5 TFSI",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Audi A3 timing-belt change €850–1500; general A3 range, no 8Y-specific price; water pump not stated; 210,000 km for the 2020 8Y. Audi UK advises every five years (Auto Express 12.09.2024); FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-audi-a3/"
             }
           }
         ]
@@ -836,6 +864,21 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q3 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 210,000 ק״מ או 10 שנים (המוקדם): כ-₪3,038–5,004 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 210000,
+            "intervalYears": 10,
+            "costIls": [
+              3038,
+              5004
+            ],
+            "scope": "מנועים עם רצועת תזמון בלבד",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Audi Q3 timing-belt change €850–1400; incl. water pump; 210,000 km, at the latest after 10 years; some engines have a chain; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-audi-q3/"
+            }
           }
         ]
       },
@@ -1252,6 +1295,20 @@
             "source": {
               "title": "Auto Express (03.06.2020) — Used Audi Q2 review: brake fluid every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
               "url": "https://www.autoexpress.co.uk/audi/q2/352431/used-audi-q2-review"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 210,000 ק״מ ברוב הגרסאות: כ-₪2,680–3,931 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 210000,
+            "costIls": [
+              2680,
+              3931
+            ],
+            "scope": "מנועים עם רצועת תזמון בלבד",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Audi Q2 timing-belt change €750–1100; incl. water pump; 210,000 km for many variants; some engines have a chain; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-audi-q2/"
             }
           }
         ]

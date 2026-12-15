@@ -101,6 +101,21 @@
               "url": "https://www.autoexpress.co.uk/vauxhall/corsa/359294/used-vauxhall-corsa-mk5-2020-date-review"
             },
             "scope": "Corsa-e חשמלי"
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 180,000 ק״מ או 10 שנים לפי המקורות: ₪3,200–3,400 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). הרצועה טבולה בשמן ועלולה להתבלות מוקדם — לבדוק את מצבה בטיפולים. בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 180000,
+            "intervalYears": 10,
+            "costIls": [
+              3200,
+              3400
+            ],
+            "scope": "1.2 בנזין",
+            "source": {
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Opel Corsa 2021 ₪3,200–3,400 (engine and water pump not stated); interval: auto-abc.eu — Corsa 2019 1.2 petrol 180,000 km; Pentagon Vauxhall dealer (UK) — Corsa 10 years",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
+            }
           }
         ]
       },
@@ -1802,6 +1817,21 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Vauxhall (Opel) Zafira Tourer full service: franchise-dealer estimate £215–281 (1.4–2.0 engines, model years 2011–2016; independent garage £135–189); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/vauxhall/zafira-tourer/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ או 6 שנים (המוקדם): כ-₪882–1,349 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 6,
+            "costIls": [
+              882,
+              1349
+            ],
+            "scope": "1.8 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall/Opel Zafira Tourer 1.8, timing belt + water pump, 2011–2013: £206 (independent, lowest) to £315 (franchise dealer, highest); interval: repareo.de — same 1.8 (103 kW) in the Astra J GTC: belt, 150,000 km or 6 years; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/zafira-tourer/timing-belt-and-water-pump-replacement"
             }
           }
         ]

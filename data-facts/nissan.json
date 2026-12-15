@@ -256,6 +256,20 @@
               "title": "Auto Express (26.09.2017, 2017 prices) — Used Nissan Qashqai Mk1 (2007–2013) review: fresh coolant every five years at £65; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/nissan/qashqai/86843/used-nissan-qashqai-review/page/0/1"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ: ₪800–1,500 (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "2.0 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km (generic Nissan CVT; names Qashqai 2014–2017, X-Trail 2013–2020 and Juke, not this generation)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
+            }
           }
         ]
       },
@@ -696,6 +710,20 @@
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Micra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%9E%D7%99%D7%A7%D7%A8%D7%94"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ: ₪800–1,500 (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.0 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km (generic Nissan CVT; names Qashqai 2014–2017, X-Trail 2013–2020 and Juke, not this generation)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
+            }
           }
         ]
       },
@@ -824,6 +852,20 @@
             "source": {
               "title": "queenoftheroad.co.il service guide (09.09.2021; independent garages via the Autority price service, not the importer) — Nissan Micra 2011–2019: front brake-pad replacement ₪410–460 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ: ₪800–1,500 (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km (generic Nissan CVT; names Qashqai 2014–2017, X-Trail 2013–2020 and Juke, not this generation)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
             }
           }
         ]
@@ -1205,6 +1247,20 @@
               "title": "BilKoll / minbilkoll.se — Nissan X-Trail T31/T32 (updated 22.06.2026): All Mode 4x4 rear clutch oil every 4–5 years / about 60,000 km, SEK 1,200–2,200; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
               "url": "https://minbilkoll.se/service-kostnader/nissan/x-trail/"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ: ₪800–1,500 (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "2.0 / 2.5 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km (generic Nissan CVT; names Qashqai 2014–2017, X-Trail 2013–2020 and Juke, not this generation)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
+            }
           }
         ]
       },
@@ -1403,6 +1459,20 @@
             "source": {
               "title": "Auto Express (24.07.2018; no newer price found) — Used Nissan Note Mk2 (2013–2017): coolant every four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
               "url": "https://www.autoexpress.co.uk/nissan/note/104150/used-nissan-note-review"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ: ₪800–1,500 (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "1.2 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km (generic Nissan CVT; names Qashqai 2014–2017, X-Trail 2013–2020 and Juke, not this generation)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
             }
           }
         ]
