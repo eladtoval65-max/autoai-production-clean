@@ -1366,6 +1366,32 @@
               "title": "Al Ghandi Auto (Chevrolet dealer, UAE) — Traverse 2007–2015 and 2016–2017 maintenance schedule menu prices valid from 01.05.2024, incl. VAT: AED 580 (10,000 km) to AED 1,867 (80,000 km), service every 10,000 km or 12 months; FOREIGN price converted to ₪ at 1 AED = 0.8938 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://chevrolet.alghandi.com/complete-care/maintenance-schedule/traverse/"
             }
+          },
+          {
+            "he": "שרשראות תזמון: נשחקות לרוב אחרי כ-250–300 אלף ק״מ. החלפה מלאה (עם מותחנים, גלגלות, מובילים ואטמים) כ-₪13,000. בקנייה: להקשיב לרעש מהמנוע בהתנעה קרה ולבקש היסטוריית החלפות שמן.",
+            "kind": "risk",
+            "costIls": [
+              13000,
+              13000
+            ],
+            "scope": "3.6 V6",
+            "source": {
+              "title": "auto.co.il — used Chevrolet Traverse first-generation guide (2022 prices): timing chains with tensioners, guides and seals ≈ ₪13,000, typically after 250,000–300,000 km",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135185/"
+            }
+          },
+          {
+            "he": "תותבים (גומיות) אחוריים בזרועות המתלה נשחקים: החלפה בשני הצדדים כ-₪1,300 בחלפים תחליפיים, כולל עבודה וכיוון. בקנייה: לבדוק נקישות ושחיקת צמיגים לא אחידה.",
+            "kind": "risk",
+            "costIls": [
+              1300,
+              1300
+            ],
+            "scope": "3.6 V6",
+            "source": {
+              "title": "auto.co.il — used Chevrolet Traverse first-generation guide (2022 prices): rear control-arm bushings, both sides, aftermarket parts incl. labour and alignment ≈ ₪1,300",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135185/"
+            }
           }
         ]
       },

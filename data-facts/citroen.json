@@ -163,6 +163,21 @@
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) במנועים שיש בהם רצועה — כל 10 שנים או החל מכ-130 אלף ק\"מ, תלוי במנוע: כ-₪1,212–1,418 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 130000,
+            "intervalYears": 10,
+            "costIls": [
+              1212,
+              1418
+            ],
+            "scope": "מנועים עם רצועת תזמון בלבד",
+            "source": {
+              "title": "Auto Express (31.05.2017; no newer itemised price found) — Used Citroen C3 Mk2 (2010–2016): cambelt every 10 years or 80,000–150,000 miles by engine, £345 (£295 with pattern parts); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/citroen/c3/99612/used-citroen-c3-review"
+            }
           }
         ]
       },

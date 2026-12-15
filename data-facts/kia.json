@@ -930,6 +930,19 @@
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years, SEK 1,500–3,000 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
               "url": "https://minbilkoll.se/service-kostnader/kia/niro/"
             }
+          },
+          {
+            "he": "בלם חניה חשמלי: תקלה בצמת החיווט של המפעיל. צמה חדשה מחוץ לאחריות כ-₪1,500. בקנייה: להפעיל ולשחרר את בלם החניה כמה פעמים ולוודא שאין נורת אזהרה.",
+            "kind": "risk",
+            "costIls": [
+              1500,
+              1500
+            ],
+            "scope": "2019–2021",
+            "source": {
+              "title": "auto.co.il — used Kia Niro guide: parking-brake actuator wiring loom (2019–2021 cars) ≈ ₪1,500 out of warranty",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135280/"
+            }
           }
         ]
       },

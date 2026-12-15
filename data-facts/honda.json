@@ -1095,6 +1095,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Honda CR-V' page (viewed 28.11.2026; no model years stated): ₪499 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94crv"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-60 אלף ק\"מ: כ-₪226 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 3,
+            "costIls": [
+              226,
+              226
+            ],
+            "source": {
+              "title": "Auto Express (07.02.2018; no newer itemised price found) — Used Honda CR-V Mk3 (2006–2012): brake fluid every three years/37,500 miles £55; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/honda/cr-v/36830/used-honda-cr-v-mk3-review"
+            }
           }
         ]
       },

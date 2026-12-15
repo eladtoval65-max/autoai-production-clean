@@ -1884,6 +1884,20 @@
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Sentra' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A1%D7%A0%D7%98%D7%A8%D7%94"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבת ה-CVT — מוסך מומחה לתיבות ממליץ כל 60 אלף ק״מ, בשמן מקורי בלבד (הערכה כללית לתיבות CVT של ניסאן). בקנייה: לבקש קבלות.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              800,
+              1500
+            ],
+            "scope": "2.0 CVT",
+            "source": {
+              "title": "Geartronic (Israeli CVT-gearbox specialist garage, 07.12.2025) — Nissan CVT faults guide: CVT oil + filter change ₪800–1,500, recommended every 60,000 km with original NS-2/NS-3 fluid (generic Nissan CVT, not model-specific; Nissan’s own schedule may only require inspection)",
+              "url": "https://www.geartronic.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%92%D7%99%D7%A8-%D7%A8%D7%A6%D7%99%D7%A3-%D7%A0%D7%99%D7%A1%D7%90%D7%9F/"
+            }
           }
         ]
       },

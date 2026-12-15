@@ -1605,6 +1605,34 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): VW Passat (model years up to 2021; diesel +₪100) ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%90%D7%92%D7%9F%D7%A4%D7%90%D7%A1%D7%90%D7%98"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪242 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              242,
+              242
+            ],
+            "source": {
+              "title": "Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): brake fluid every two years £59; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/passat/102421/used-volkswagen-passat-review/page/0/1"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) במנועי הדיזל בלבד — כל 5 שנים או כ-209 אלף ק\"מ: כ-₪1,784 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 209000,
+            "intervalYears": 5,
+            "costIls": [
+              1784,
+              1784
+            ],
+            "scope": "דיזל",
+            "source": {
+              "title": "Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): cambelt on all diesels every five years or 130,000 miles £434; TSI petrols are chain-driven; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/volkswagen/passat/102421/used-volkswagen-passat-review/page/0/1"
+            }
           }
         ]
       },

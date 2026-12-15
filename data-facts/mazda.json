@@ -1948,18 +1948,17 @@
       "CR": {
         "maintenance": [
           {
-            "he": "טיפול שנתי במוסך סיכה פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪500 — שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול או במוסך היבואן יעלה יותר.",
+            "he": "טיפול תקופתי במרכז שירות מורשה מאזדה (רעים עפולה): קטן ₪600 (שמן ומסנן שמן), גדול ₪975 (כולל מסנן אוויר), כולל עבודה ומע״מ; נוזל בלמים כל שנתיים בתוספת תשלום. במוסך סיכה פרטי (מ.ק, חולון) כ-₪500 לטיפול שמן ומסננים",
             "kind": "service",
-            "intervalKm": 10000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              500,
-              500
+              600,
+              975
             ],
-            "scope": "2.0",
             "source": {
-              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 5' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval kept at 10,000 km per Trade Me Mazda5 review (previously cited)",
-              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%945"
+              "title": "Reim Afula — authorized Mazda service centre, 'Mazda 5 (up to 2014)' service page (modified 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices; page title says ₪550, body ₪600 — higher used). Interval 15,000 km / 12 months per Mazda owner's manual, as for the other Mazda entries",
+              "url": "https://reimafula.co.il/treatments/mazda/%D7%9E%D7%90%D7%96%D7%93%D7%94-5-%D7%A2%D7%93-%D7%A9%D7%A0%D7%AA-2014/"
             }
           }
         ],

@@ -406,6 +406,20 @@
               "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG HS 1.5L capped-price servicing AUD 282–819 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
             }
+          },
+          {
+            "he": "החלפת רצועות האביזרים בטיפול השישי (כ-6 שנים) — תוספת על טיפול רגיל: כ-₪1,151 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 145000,
+            "intervalYears": 6,
+            "costIls": [
+              1151,
+              1151
+            ],
+            "source": {
+              "title": "Auto Express (23.10.2025) — Used MG HS Mk1 (2019–2024): typical service £420, sixth service with auxiliary belts about £700 (difference £280; schedule 12 months/15,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/mg/hs/364270/used-mg-hs-mk1-2019-2024-buyers-guide-unrivalled-price-far-perfect"
+            }
           }
         ]
       },
@@ -549,6 +563,20 @@
             "source": {
               "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG3 (1.5) capped-price servicing AUD 243–330 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור בטיפול הרביעי (כ-4 שנים) — תוספת על טיפול גדול: כ-₪173 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "intervalYears": 4,
+            "costIls": [
+              173,
+              173
+            ],
+            "source": {
+              "title": "Auto Express (13.04.2020) — Used MG3: major service £405, fourth service £447 because fresh coolant is needed (difference £42; schedule 12 months/15,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
+              "url": "https://www.autoexpress.co.uk/mg/mg3/352044/used-mg3-review"
             }
           }
         ]
