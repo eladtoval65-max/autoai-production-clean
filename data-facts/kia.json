@@ -70,32 +70,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפולים לפי הוראות היצרן (שנה ראשונה ₪1,202; ממוצע 5 שנים ₪2,074 לשנה)",
+            "he": "טיפולים לפי שגרת הטיפולים המומלצת של היבואן, כולל הטיפולים הגדולים: ממוצע כ-₪1,620 לשנה ב-3 השנים הראשונות וכ-₪2,074 לשנה ב-5 שנים (הטיפול הראשון ₪1,202)",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1202,
+              1620,
               2074
             ],
             "source": {
-              "title": "auto.co.il (29.07.2026) — RAV4 vs Sportage vs Tucson cost comparison at 15,000 km/yr: Sportage manufacturer-schedule services ₪1,202 (1 yr), ₪4,859 (3 yrs), ₪10,370 (5 yrs); ₪ per visit = 1-year cost and 5-year total ÷ 5 (2026 prices)",
+              "title": "auto.co.il (29.07.2026) — RAV4 vs Sportage vs Tucson cost comparison at 15,000 km/yr, importer figures per the recommended service schedule: Sportage ₪1,202 (1 yr), ₪4,859 (3 yrs), ₪10,370 (5 yrs); ₪ per visit = 3-year total ÷ 3 to 5-year total ÷ 5, big services included (2026 prices)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/rav4-sportage-tucson-hybrid/"
-            }
-          },
-          {
-            "he": "טיפול גדול כל 4 שנים או כ-77 אלף ק\"מ: כ-₪1,928 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
-            "kind": "scheduled",
-            "intervalKm": 77000,
-            "intervalYears": 4,
-            "costIls": [
-              1928,
-              1928
-            ],
-            "scope": "1.6 טורבו / 1.6 טורבו היברידי",
-            "source": {
-              "title": "Auto Express (04.11.2025) — Used Kia Sportage Mk5 (2022–) buyer's guide: big service every four years or 48,000 miles, £464 for petrol and hybrid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/sportage/368219/used-kia-sportage-mk5-2022-date-buyers-guide-now-less-ps14k-owners-dont-rate-it"
             }
           },
           {
@@ -1029,7 +1014,7 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול תקופתי במרכז השירות של היבואן — ממוצע לביקור, כולל הטיפולים הגדולים",
             "kind": "service",
             "costIls": [
               1325,
@@ -1041,21 +1026,6 @@
             "source": {
               "title": "Walla Cars (12/2024) — importer main-garage service cost to 90,000 / 120,000 km at one service per year or 15,000 km; ₪ per visit = total ÷ 6 / ÷ 8 visits",
               "url": "https://cars.walla.co.il/item/3712321"
-            }
-          },
-          {
-            "he": "טיפול גדול בשנה הרביעית במחזור הטיפולים של ההיברידי: כ-₪3,030 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪2,182",
-            "kind": "scheduled",
-            "intervalKm": 64000,
-            "intervalYears": 4,
-            "costIls": [
-              2182,
-              2182
-            ],
-            "scope": "היברידי",
-            "source": {
-              "title": "Auto Express (10.09.2026) — Used Kia Niro Mk2 (2022–) buyer's guide: hybrids serviced every 12 months/10,000 miles on a four-year cycle (£204, £379, £204, £729); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026). Cost here = this service − a regular service (£204, same source; computed 15.12.2026), since it replaces a regular service",
-              "url": "https://www.autoexpress.co.uk/kia/niro/370401/used-kia-niro-mk2-2022-date-buyers-guide-something-everyone"
             }
           },
           {

@@ -1216,6 +1216,21 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Citroen Berlingo First (first-generation Berlingo) full service: franchise-dealer estimate £204–254 (1.4–2.0 engines, model years 1999–2008); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/citroen/berlingo-first/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 8 שנים: כ-₪1,720–2,687 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 8,
+            "costIls": [
+              1720,
+              2687
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Citroën Berlingo timing belt incl. water pump €480–750, all versions; interval 120,000–180,000 km or 8–10 years (shortest used; auto-abc.eu lists 80,000 km for the 2002 1.6 petrol); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-citroen-berlingo/"
+            }
           }
         ],
         "engines": [

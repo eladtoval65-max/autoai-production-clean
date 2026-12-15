@@ -129,6 +129,22 @@
               "url": "https://carnewschina.com/2026/02/09/geely-owned-zeekr-recalls-over-38000-units-of-the-001-liftback-in-china/"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי פעם בשנה או 20 אלף ק״מ. לדגם הזה לא נמצא מחיר — זה המחיר של הדגם האח 7X באוסטרליה, מומר לשקלים ולייחוס בלבד: כ-₪700 לטיפול קל, כ-₪1,020 בממוצע",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              706,
+              1020
+            ],
+            "source": {
+              "title": "CarExpert Australia (07.01.2026) — 2026 Zeekr 7X review (SISTER MODEL): 5-year capped-price total AUD 2,385, average AUD 477 per year, optional 3rd/5th services AUD 330 each. Interval for the 001 in Israel: 20,000 km or yearly per Electricar Modiin garage (06.06.2025); FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-reviews/2026-zeekr-7x-review"
+            }
+          }
         ]
       }
     },
@@ -285,5 +301,5 @@
       }
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-15"
 }

@@ -2402,6 +2402,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Mazda Premacy full service: franchise-dealer estimate £230–279 (1.8/2.0 engines, model years 1999–2005); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/mazda/premacy/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ: כ-₪2,400–3,260 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              2400,
+              3260
+            ],
+            "scope": "1.8 / 2.0 בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Mazda Premacy timing belt incl. water pump €670–910; interval 90,000–150,000 km by version (shortest used); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-mazda-premacy/"
+            }
           }
         ],
         "engines": [

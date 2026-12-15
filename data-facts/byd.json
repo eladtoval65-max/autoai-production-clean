@@ -339,17 +339,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪420 לטיפול קטן, עד כ-₪990 לטיפול הגדול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי כל שנתיים או 30 אלף ק״מ. למחיר אין נתון ישראלי לדגם הזה — זה מחירון היבואן לאטו 3 (2023): טיפול קטן ₪650–820, גדול ₪1,400–1,500; ייתכן שכאן המחיר שונה",
             "kind": "service",
-            "intervalKm": 20000,
-            "intervalYears": 1,
+            "intervalKm": 30000,
+            "intervalYears": 2,
             "costIls": [
-              417,
-              986
+              650,
+              1500
             ],
             "source": {
-              "title": "CarExpert Australia (20.12.2023) — BYD Seal capped-price servicing AUD 189–447 per visit, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2024-byd-seal-price-and-specs"
+              "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small ₪650–820, large ₪1,400–1,500 (SISTER MODEL, same importer; 2023 prices). Interval for this model: every 30,000 km or 24 months per Abira, authorised BYD service centre, Jerusalem (abira.co.il/byd, viewed 15.12.2026)",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           },
           {
@@ -447,18 +447,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי בגרסת הפלאג-אין DM-i (מחיר יבואן אוסטרלי ל-Sealion 6, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪890 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי כל שנתיים או 30 אלף ק״מ. למחיר אין נתון ישראלי לדגם הזה — זה מחירון היבואן לאטו 3 (2023): טיפול קטן ₪650–820, גדול ₪1,400–1,500; ייתכן שכאן המחיר שונה",
             "kind": "service",
-            "intervalKm": 20000,
-            "intervalYears": 1,
+            "intervalKm": 30000,
+            "intervalYears": 2,
             "costIls": [
-              889,
-              889
+              650,
+              1500
             ],
-            "scope": "פלאג-אין (אוסטרליה)",
             "source": {
-              "title": "CarExpert Australia (26.09.2025) — 2026 BYD Sealion 6 (= Seal U DM-i) PHEV: servicing every 12 months/20,000 km, 11-year capped-price total AUD 4,549 (= AUD 413.5 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2026-byd-sealion-6-review"
+              "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small ₪650–820, large ₪1,400–1,500 (SISTER MODEL, same importer; 2023 prices). Interval for this model: every 30,000 km or 24 months per Abira, authorised BYD service centre, Jerusalem (abira.co.il/byd, viewed 15.12.2026)",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           }
         ]
@@ -506,17 +505,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירי סוכנות BYD בפיליפינים, מומרים לשקלים, לייחוס בלבד — עבודה בישראל יקרה יותר): כ-₪145 לטיפול שנתי רגיל ועד כ-₪550 בטיפול הגדול של 80 אלף ק״מ",
+            "he": "טיפול תקופתי כל שנתיים או 30 אלף ק״מ. למחיר אין נתון ישראלי לדגם הזה — זה מחירון היבואן לאטו 3 (2023): טיפול קטן ₪650–820, גדול ₪1,400–1,500; ייתכן שכאן המחיר שונה",
             "kind": "service",
-            "intervalKm": 20000,
-            "intervalYears": 1,
+            "intervalKm": 30000,
+            "intervalYears": 2,
             "costIls": [
-              145,
-              550
+              650,
+              1500
             ],
             "source": {
-              "title": "CarGuide.PH (04/2025) — BYD Tang EV service costs from one Philippine BYD dealership (verified by ACMobility): 20,000 km/12-month visits PHP 2,800, 40,000 km PHP 6,596.59, 80,000 km PHP 10,601.80 (first check at 5,000 km PHP 2,400) (version/battery not stated); FOREIGN price converted to ₪ at 1 PHP = 0.05192 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://carguide.ph/2025/04/heres-how-much-it-costs-to-service-byd.html"
+              "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small ₪650–820, large ₪1,400–1,500 (SISTER MODEL, same importer; 2023 prices). Interval for this model: every 30,000 km or 24 months per Abira, authorised BYD service centre, Jerusalem (abira.co.il/byd, viewed 15.12.2026)",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           }
         ]
@@ -552,17 +551,17 @@
         "issues": [],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירי סוכנות BYD בפיליפינים, מומרים לשקלים, לייחוס בלבד — עבודה בישראל יקרה יותר): כ-₪145 לטיפול שנתי רגיל ועד כ-₪550 בטיפול הגדול של 80 אלף ק״מ",
+            "he": "טיפול תקופתי כל שנתיים או 30 אלף ק״מ. למחיר אין נתון ישראלי לדגם הזה — זה מחירון היבואן לאטו 3 (2023): טיפול קטן ₪650–820, גדול ₪1,400–1,500; ייתכן שכאן המחיר שונה",
             "kind": "service",
-            "intervalKm": 20000,
-            "intervalYears": 1,
+            "intervalKm": 30000,
+            "intervalYears": 2,
             "costIls": [
-              145,
-              550
+              650,
+              1500
             ],
             "source": {
-              "title": "CarGuide.PH (04/2025) — BYD Tang EV service costs from one Philippine BYD dealership (verified by ACMobility): 20,000 km/12-month visits PHP 2,800, 40,000 km PHP 6,596.59, 80,000 km PHP 10,601.80 (first check at 5,000 km PHP 2,400) (version/battery not stated; applied to the facelifted Tang of the same model); FOREIGN price converted to ₪ at 1 PHP = 0.05192 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://carguide.ph/2025/04/heres-how-much-it-costs-to-service-byd.html"
+              "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small ₪650–820, large ₪1,400–1,500 (SISTER MODEL, same importer; 2023 prices). Interval for this model: every 30,000 km or 24 months per Abira, authorised BYD service centre, Jerusalem (abira.co.il/byd, viewed 15.12.2026)",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           }
         ]

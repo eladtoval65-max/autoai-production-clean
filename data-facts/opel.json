@@ -549,18 +549,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן (טיפול 15,000 ק״מ, מחירי 2012)",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "costIls": [
-              387,
-              387
+              499,
+              499
             ],
-            "scope": "1.4 טורבו",
             "source": {
-              "title": "Walla Cars long-term test (10.01.2012) — Opel Astra Turbo 1.4: 15,000 km service ₪387 incl. labour, parts and oils (2012 prices)",
-              "url": "https://cars.walla.co.il/item/1892444"
-            }
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Opel Astra' page (viewed 15.12.2026; no model years or engines stated): ₪499 incl. VAT, oil + oil filter + air filter; replaces a 2012 price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%90%D7%95%D7%A4%D7%9C%D7%90%D7%A1%D7%98%D7%A8%D7%94"
+            },
+            "intervalYears": 1
           }
         ]
       },

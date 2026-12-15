@@ -314,6 +314,21 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' brand page (viewed 08.12.2026; no model years stated): Renault Clio ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A8%D7%A0%D7%95"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: כ-₪1,899–3,153 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "intervalYears": 5,
+            "costIls": [
+              1899,
+              3153
+            ],
+            "scope": "1.4 בנזין",
+            "source": {
+              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Renault Clio timing-belt change €530–880, all generations; general interval 120,000–160,000 km or 5–6 years (shortest used; auto-abc.eu lists 60,000 km for the 2001 1.4); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
+              "url": "https://www.repareo.de/zahnriemenwechsel-renault-clio/"
+            }
           }
         ],
         "issues": [

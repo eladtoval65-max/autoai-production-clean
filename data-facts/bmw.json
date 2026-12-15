@@ -3453,7 +3453,22 @@
             "title": "carzone (10.11.2026) — new BMW i3 in Israel from ₪369,900",
             "url": "https://www.carzone.co.il/news/2026-במוו-I3-החדשה-מחיר-החל-מ-369900-שח"
           }
-        }
+        },
+        "maintenance": [
+          {
+            "he": "טיפול לפי מצב (מחשב הרכב קובע מתי) — עלות ממוצעת לשנה; מחיר ה-iX3 התאום באוסטרליה, מומר לשקלים ולייחוס בלבד, כי ל-i3 החדשה עדיין לא נמצא מחיר",
+            "kind": "service",
+            "intervalYears": 1,
+            "costIls": [
+              863,
+              863
+            ],
+            "source": {
+              "title": "CarExpert Australia (04.08.2026) — 2026 BMW iX3 price and specs (SISTER MODEL, same Neue Klasse platform): BMW EVs use condition-based servicing; 4-year Service Inclusive AUD 1,614 (= AUD 403.5 per year), 6-year AUD 2,420; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
+              "url": "https://www.carexpert.com.au/car-news/2026-bmw-ix3-price-and-specs-1"
+            }
+          }
+        ]
       },
       "I01": {
         "issues": [

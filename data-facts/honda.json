@@ -1605,6 +1605,20 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Honda Stream full service, model years 2001–2006 (1.7/2.0): franchise-dealer estimate £228–274; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/honda/stream/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 120,000 ק״מ: כ-₪1,042–1,923 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              1042,
+              1923
+            ],
+            "scope": "1.7 בנזין",
+            "source": {
+              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Honda Stream 1.7, 2001–2006, timing belt: independent from £245, franchise dealer up to £452; interval: maker-recommended 120,000 km for the Honda 1.7 petrol (Civic 2001 / FR-V 2004) per auto-abc.eu; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "url": "https://www.clickmechanic.com/price-estimates/honda/stream/timing-belt-or-chain-replacement"
+            }
           }
         ],
         "engines": [

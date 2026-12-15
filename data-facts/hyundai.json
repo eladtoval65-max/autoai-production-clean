@@ -1523,6 +1523,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' model page (viewed 08.12.2026; no model years stated): Hyundai Elantra ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 96,000 ק״מ: כ-₪1,863–2,782 (מחיר אמריקאי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 96000,
+            "costIls": [
+              1863,
+              2782
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "RepairPal US (updated 03.09.2026) — 2008 Hyundai Elantra timing belt replacement $604–902 before tax; interval: most belts every 60,000–100,000 miles (shortest used, ≈96,000 km); FOREIGN price converted to ₪ at 1 USD = 3.084 ILS (Wise mid-market, viewed 05.12.2026); not the 1.6, which has a chain",
+              "url": "https://repairpal.com/estimator/hyundai/elantra/2008/timing-belt-replacement-cost"
+            }
           }
         ],
         "issues": [

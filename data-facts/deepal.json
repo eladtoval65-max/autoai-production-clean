@@ -105,6 +105,22 @@
               "url": "https://www.km77.com/coches/changan/deepal-s05/informacion/changan-deepal-s05-2024-impresiones-de-conduccion?amp=1"
             }
           }
+        ],
+        "maintenance": [
+          {
+            "he": "טיפול תקופתי פעם בשנה או 20 אלף ק״מ. לדגם הזה עדיין לא פורסם מחיר — זה מחירון הדגם האח S07 באוסטרליה, מומר לשקלים ולייחוס בלבד: כ-₪280–1,490 לטיפול",
+            "kind": "service",
+            "intervalKm": 20000,
+            "intervalYears": 1,
+            "costIls": [
+              280,
+              1494
+            ],
+            "source": {
+              "title": "Deepal Australia — capped price servicing program (viewed 15.12.2026), S07 (SISTER MODEL, S05 not listed): AUD 126.35 / 429.67 / 675.08 / 442.26 / 130.54 / 1,024.51 / 134.99, every 20,000 km/12 months; CarExpert S05 review (28.02.2025) expects the same interval. FOREIGN price converted to ₪ as in the S07 entry",
+              "url": "https://www.deepal.com.au/ownership/capped-price-servicing-program/"
+            }
+          }
         ]
       }
     }

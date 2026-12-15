@@ -349,20 +349,6 @@
             }
           },
           {
-            "he": "החלפת רפידות בלמים קדמיות — בבנזין בערך כל 23 אלף ק\"מ, בהיברידי (בלימה רגנרטיבית) בערך כל 45 אלף ק\"מ",
-            "kind": "wear",
-            "intervalKm": 23000,
-            "costIls": [
-              765,
-              765
-            ],
-            "scope": "בנזין",
-            "source": {
-              "title": "ynet (08.04.2020) — Corolla petrol vs hybrid service-cost comparison: front brake pads ₪765 per replacement at the importer, ~23,000 km average life (petrol) / ~45,000 km (hybrid) (2020 prices)",
-              "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html"
-            }
-          },
-          {
             "he": "החלפת רפידות בלמים קדמיות — בהיברידי הבלימה הרגנרטיבית מאריכה את חייהן לכ-45 אלף ק\"מ",
             "kind": "wear",
             "intervalKm": 45000,
@@ -4271,17 +4257,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לביקור; הנתון של התאומה סיטרואן ברלינגו — אותה פלטפורמה ואותו מנוע דיזל 1.5, אבל יבואן אחר: אצל יוניון מוטורס המחיר עשוי להיות שונה)",
+            "he": "טיפול תקופתי (ממוצע לביקור, לפי עלות אחזקה כוללת של ₪7,972 ל-90 אלף ק״מ)",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1489,
-              1489
+              1329,
+              1329
             ],
             "scope": "1.5 דיזל",
             "source": {
-              "title": "Walla Cars (27.09.2023) — importer-supplied service costs for the Citroën Berlingo 1.5 diesel (mechanical twin of the Toyota City, different importer): ₪8,934 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
+              "title": "Walla Cars (27.09.2023) — van service-cost comparison: Toyota City 1.5 diesel, total maintenance ₪7,972 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
               "url": "https://cars.walla.co.il/item/3612126"
             }
           }
@@ -4318,17 +4304,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לביקור; הנתון של התאומה סיטרואן ברלינגו — אותה פלטפורמה ואותו מנוע דיזל 1.5, אבל יבואן אחר: אצל יוניון מוטורס המחיר עשוי להיות שונה)",
+            "he": "טיפול תקופתי (ממוצע לביקור, לפי עלות אחזקה כוללת של ₪7,972 ל-90 אלף ק״מ)",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1489,
-              1489
+              1329,
+              1329
             ],
             "scope": "1.5 דיזל",
             "source": {
-              "title": "Walla Cars (27.09.2023) — importer-supplied service costs for the Citroën Berlingo 1.5 diesel (mechanical twin of the Toyota City, different importer): ₪8,934 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
+              "title": "Walla Cars (27.09.2023) — van service-cost comparison: Toyota City 1.5 diesel, total maintenance ₪7,972 to 90,000 km at 15,000 km/1 year (₪ per visit = total ÷ 6 visits; 2023 prices)",
               "url": "https://cars.walla.co.il/item/3612126"
             }
           }
