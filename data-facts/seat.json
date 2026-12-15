@@ -1,6 +1,6 @@
 {
   "make": "seat",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "ibiza": {
       "6F (KJ)": {
@@ -96,6 +96,21 @@
             "source": {
               "title": "mako / N12 (22.10.2026) — CarDate + Galgalim garage-quote averages Jan 2025–Jun 2026 (garages, not importer list): small service ₪534–588 across 20 popular models (i20 cheapest, RAV4 dearest), big service per model; SEAT Ibiza big service ₪1,497",
               "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm"
+            }
+          },
+          {
+            "he": "החלפת מצתים במנוע 1.0 TSI — כל 4 שנים או כ-60 אלף ק\"מ: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              251,
+              564
+            ],
+            "scope": "1.0 TSI",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 guide prices, Sweden) — Seat Ibiza petrol engines: spark plugs every 4 years or about 6,000 mil (60,000 km), SEK 800–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-seat-ibiza"
             }
           }
         ]

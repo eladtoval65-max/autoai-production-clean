@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "corolla": {
       "E150": {
@@ -213,6 +213,20 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the importer) — 'Toyota Corolla, all years' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪178 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בבנזין בערך כל 60–80 אלף ק\"מ: כ-₪784–1,410 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              784,
+              1410
+            ],
+            "scope": "1.6",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Toyota Corolla petrol: front brake pads and discs every 60,000–80,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/toyota/corolla/"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -494,6 +494,19 @@
               "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
             }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–50 אלף ק\"מ: כ-₪878–1,410 במוסך מורשה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 40000,
+            "costIls": [
+              878,
+              1410
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 prices, Swedish brand workshop) — Hyundai i20: front brake pads every 3,000–5,000 mil (30,000–50,000 km), SEK 2,800–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-hyundai-i20"
+            }
           }
         ]
       },
@@ -572,6 +585,19 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
+            }
+          },
+          {
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 30–50 אלף ק\"מ: כ-₪878–1,410 במוסך מורשה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 40000,
+            "costIls": [
+              878,
+              1410
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 prices, Swedish brand workshop) — Hyundai i20: front brake pads every 3,000–5,000 mil (30,000–50,000 km), SEK 2,800–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-hyundai-i20"
             }
           }
         ]

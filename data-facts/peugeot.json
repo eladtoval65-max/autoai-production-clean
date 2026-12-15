@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": {
     "107": {
       "Gen1": {
@@ -1864,6 +1864,35 @@
             "source": {
               "title": "Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: brake fluid replaced every two years at £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/peugeot/3008/355507/used-peugeot-3008-mk2-2017-2024-review"
+            }
+          },
+          {
+            "he": "החלפת מצתים (4 מצתי אירידיום) במנוע 1.2 טורבו — כל 80 אלף ק\"מ או 6 שנים: כ-₪689–1,066 אצל פיג'ו (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "intervalYears": 6,
+            "costIls": [
+              689,
+              1066
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 prices, Peugeot workshop) — Peugeot 3008 II 1.2 PureTech: spark plugs (4× NGK iridium) every 8,000 mil (80,000 km) / 6 years, SEK 2,200–3,400; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/peugeot/3008-1-2/"
+            }
+          },
+          {
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בערך כל 50–70 אלף ק\"מ: כ-₪1,316–1,943 אצל פיג'ו (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              1316,
+              1943
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026 prices, Peugeot workshop) — Peugeot 3008 II 1.2 PureTech: front brake pads + discs every 5,000–7,000 mil (50,000–70,000 km), SEK 4,200–6,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
+              "url": "https://minbilkoll.se/service-kostnader/peugeot/3008-1-2/"
             }
           }
         ]
