@@ -1,6 +1,6 @@
 {
   "make": "hyundai",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "tucson": {
       "ix35 (LM)": {
@@ -699,17 +699,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪534; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
-            "costIls": [
-              606,
-              1657
-            ],
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              534,
+              534
+            ],
             "source": {
-              "title": "auto.co.il + Engie (16.09.2016) — Hyundai i20 (1st gen 2008–2014): importer service price per service 15,000–95,000 km (2016 prices)",
-              "url": "https://www.auto.co.il/articles/car-news/127810/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Hyundai i20 small service (every 15,000 km or yearly) ₪534",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -723,6 +723,19 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent garage, not the Hyundai importer) — 'Hyundai i20' service page (viewed 05.12.2026, no model years stated): brake-fluid change ₪179 incl. labour and VAT, every two years",
               "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,045 במוסך פרטי — כ-₪511 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              511,
+              511
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Hyundai i20 small service ₪534, large service ₪1045; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪511, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -893,17 +906,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪537; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
-            "costIls": [
-              665,
-              1347
-            ],
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              537,
+              537
+            ],
             "source": {
-              "title": "auto.co.il + Engie (16.09.2016) — Hyundai i10 (2nd gen, 2013+): importer service price per service 15,000–95,000 km (2016 prices)",
-              "url": "https://www.auto.co.il/articles/car-news/127812/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Hyundai i10 small service (every 15,000 km or yearly) ₪537",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -917,6 +930,19 @@
             "source": {
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Hyundai i10 (1.0/1.2 Kappa): front brake discs + pads at wear, often around 40,000–60,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
               "url": "https://minbilkoll.se/service-kostnader/hyundai/i10/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,038 במוסך פרטי — כ-₪501 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              501,
+              501
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Hyundai i10 small service ₪537, large service ₪1038; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪501, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

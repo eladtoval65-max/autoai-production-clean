@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "swift": {
       "AZ": {
@@ -407,32 +407,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי ברשת המוסכים של אוטוריטי (לא מוסך היבואן): ₪380–510 לטיפול רגיל, כולל חלפים, עבודה ומע״מ (מחירי 2020)",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪537; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              380,
-              510
+              537,
+              537
             ],
-            "scope": "1.5, 2006–2010",
             "source": {
-              "title": "queenoftheroad.co.il with Autority price data (27.05.2020, 2020 prices; Autority network garage prices incl. VAT, not the importer list) — Suzuki Swift service guide, 2006–2010 1.5: service every year/15,000 km; regular services 15k–75k ₪380–510 (90k/105k with plugs ₪795–810)",
-              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%9c%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95/"
-            }
-          },
-          {
-            "he": "טיפול 105,000 ק״מ הכולל החלפת מצתי אירידיום — כ-₪810 (מחירי 2020, כולל מע״מ). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪300–430",
-            "kind": "scheduled",
-            "intervalKm": 105000,
-            "costIls": [
-              300,
-              430
-            ],
-            "scope": "1.5, 2006–2010",
-            "source": {
-              "title": "queenoftheroad.co.il with Autority price data (27.05.2020, 2020 prices; Autority network garage prices incl. VAT, not the importer list) — Suzuki Swift 2006–2010 1.5: 105,000 km service with iridium spark plugs ₪810. Cost here = this service − a regular service (regular services ₪380–510 in the same guide; computed 15.12.2026), since it replaces a regular service",
-              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%94%d7%9e%d7%9c%d7%90-%d7%9c%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99-%d7%a1%d7%95%d7%95%d7%99%d7%a4%d7%98-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Suzuki Swift small service (every 15,000 km or yearly) ₪537",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -459,6 +444,19 @@
             "source": {
               "title": "queenoftheroad.co.il service guide (27.05.2020; independent garages via the Autority price service, not the importer) — Suzuki Swift 2006–2016: front brake-pad replacement ₪350–400 (incl. labour, parts and VAT); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99-%D7%A1%D7%95%D7%95%D7%99%D7%A4%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,089 במוסך פרטי — כ-₪552 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              552,
+              552
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Suzuki Swift small service ₪537, large service ₪1089; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪552, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ],

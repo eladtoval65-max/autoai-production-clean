@@ -1,6 +1,6 @@
 {
   "make": "toyota",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "corolla": {
       "E150": {
@@ -63,18 +63,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירון לפי ק״מ, קורולה 1.6 שנים 2008–2012, כולל מע״מ; לא צוין אם מוסך היבואן): טיפול קטן ₪405; טיפול 90/180 אלף עם מצתי אירידיום ₪975–1,025",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪548; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              405,
-              1025
+              548,
+              548
             ],
-            "scope": "1.6",
             "source": {
-              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה: טבלת טיפולים 2008–2012 מנוע 1.6, ₪405–1,025 כולל מע״מ (מחירי 2021); הדף לא מציין שאלה מחירי היבואן (תוקן 13.12.2026 — קודם תואר כמחירון יבואן)",
-              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service (every 15,000 km or yearly) ₪548",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -129,6 +128,19 @@
             "source": {
               "title": "queenoftheroad.co.il service guide (06.01.2021; independent garages via the Autority price service, not the importer) — Toyota Corolla 1.6, 2003–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪585 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              585,
+              585
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service ₪548, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪585, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -201,18 +213,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירון לפי ק״מ, קורולה 1.6 שנים 2013–2017, כולל מע״מ; לא צוין אם מוסך היבואן): טיפול קטן ₪405; טיפול 90 אלף עם מצתי אירידיום ₪1,015",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪548; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              405,
-              1015
+              548,
+              548
             ],
-            "scope": "1.6",
             "source": {
-              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה: טבלת טיפולים 2013–2017 מנוע 1.6, ₪405–1,015 כולל מע״מ (מחירי 2021); הדף לא מציין שאלה מחירי היבואן (תוקן 13.12.2026 — קודם תואר כמחירון יבואן)",
-              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service (every 15,000 km or yearly) ₪548",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -254,6 +265,19 @@
             "source": {
               "title": "Michael Cars, Petah Tikva (Israeli dealer blog, 20.08.2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli market range, NOT model-specific; labour/VAT not stated. Interval: Toyota Malaysia service price list (02/2023) — CVT fluid every 80,000 km on the Vios/Yaris 1.5 (another market and engine); Israeli owners report that the importer says no change is required (carsforum.co.il, 2019)",
               "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪585 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              585,
+              585
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service ₪548, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪585, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]
@@ -444,18 +468,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירון מוסך לפי ק״מ, קורולה 1.6 שנים 2003–2007, כולל מע״מ): ₪385 לטיפול קטן עד ₪850 לטיפול הגדול ביותר; פעם בשנה או כל 15,000 ק״מ",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪548; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              385,
-              850
+              548,
+              548
             ],
-            "scope": "1.6",
             "source": {
-              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 06.01.2021 — המדריך לטויוטה קורולה: טבלת טיפולים 2003–2007 מנוע 1.6, ₪385–850 כולל מע״מ (מחירי 2021), פעם בשנה או 15,000 ק״מ; לא צוין אם מוסך יבואן",
-              "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service (every 15,000 km or yearly) ₪548",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -469,6 +492,19 @@
             "source": {
               "title": "queenoftheroad.co.il service guide (06.01.2021; independent garages via the Autority price service, not the importer) — Toyota Corolla 1.6, 2003–2017: front brake-pad replacement ₪350–400 (the page does not state whether labour/VAT are included; the sibling Swift guide in the same series states they are); interval 30,000–60,000 km for front pads, discs about every second pad change: autotimesisrael.com brake-pad guide (06.09.2026), midpoint used",
               "url": "https://www.queenoftheroad.co.il/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94-%d7%a7%d7%95%d7%a8%d7%95%d7%9c%d7%94-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%a9%d7%95%d7%98%d7%a4%d7%99%d7%9d/"
+            }
+          },
+          {
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,133 במוסך פרטי — כ-₪585 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              585,
+              585
+            ],
+            "source": {
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Corolla small service ₪548, large service ₪1133; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪585, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ],
@@ -550,18 +586,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך פרטי (מרכז שירות הבירה, ירושלים — לא מוסך היבואן): קטן ₪647 / גדול ₪938 כולל עבודה ומע״מ; מחירי 2020; במוסך היבואן לרוב יקר יותר",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪546; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              647,
-              938
+              546,
+              546
             ],
-            "scope": "1.33 בנזין",
             "source": {
-              "title": "Abira service centre, Jerusalem (authorized for Mazda/Ford/BYD/Tesla — NOT a Toyota importer garage) — 'Toyota Yaris 1.3 (all years)' service deal: small ₪647 / large ₪938 (adds air filter + spark plugs) incl. labour and VAT (page last updated 08/2020; 2020 prices). Interval: toyota.co.il service page — every 15,000 km or yearly for cars under 10 years (10,000 km for older cars).",
-              "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%A0%D7%A4%D7%97-1-3-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Yaris small service (every 15,000 km or yearly) ₪546",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {
@@ -604,16 +639,16 @@
             }
           },
           {
-            "he": "החלפת מצתים — בערך כל 100 אלף ק\"מ: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול גדול (מצתים ומסננים) בערך ב-90 או 120 אלף ק״מ: כ-₪1,074 במוסך פרטי — כ-₪528 יותר מטיפול רגיל (ממוצע הצעות מחיר ממוסכים 2025–26, לא מחירון היבואן)",
             "kind": "scheduled",
-            "intervalKm": 100000,
+            "intervalKm": 90000,
             "costIls": [
-              251,
-              564
+              528,
+              528
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Toyota Yaris 3rd/4th gen 2011– (1.0/1.5 VVT-i, 1.5 Hybrid): spark plugs about every 100,000 km (petrol and hybrid engine), SEK 800–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/toyota/yaris/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Toyota Yaris small service ₪546, large service ₪1074; large service at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (₪528, computed), since it replaces a regular service",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           }
         ]

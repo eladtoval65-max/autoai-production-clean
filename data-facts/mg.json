@@ -1,6 +1,6 @@
 {
   "make": "mg",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "zs": {
       "ZS (Gen1)": {
@@ -45,9 +45,9 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.5 (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–760 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי לגרסת 1.5 (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–760 לטיפול. מחירון היבואן בישראל עשוי להיות שונה. בישראל הטיפול כל 15,000 ק״מ או שנה (חוברת השירות של היבואן).",
             "kind": "service",
-            "intervalKm": 10000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               536,
@@ -55,7 +55,7 @@
             ],
             "scope": "1.5",
             "source": {
-              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG ZS 1.5L capped-price servicing AUD 243–343 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG ZS 1.5L capped-price servicing AUD 243–343 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Interval in Israel 15,000 km / 12 months per MG Israel petrol service booklet 2025 (mg-israel.co.il, Warranty-5Y-MG-BENZINE-2025)",
               "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
             }
           },
@@ -393,9 +393,9 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.5 טורבו (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול קטן, עד כ-₪1,800 בטיפול ה-60,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי לגרסת 1.5 טורבו (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪620 לטיפול קטן, עד כ-₪1,800 בטיפול ה-60,000. מחירון היבואן בישראל עשוי להיות שונה. בישראל הטיפול כל 15,000 ק״מ או שנה (חוברת השירות של היבואן).",
             "kind": "service",
-            "intervalKm": 10000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               622,
@@ -403,7 +403,7 @@
             ],
             "scope": "1.5 טורבו",
             "source": {
-              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG HS 1.5L capped-price servicing AUD 282–819 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG HS 1.5L capped-price servicing AUD 282–819 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Interval in Israel 15,000 km / 12 months per MG Israel petrol service booklet 2025 (mg-israel.co.il, Warranty-5Y-MG-BENZINE-2025)",
               "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
             }
           },
@@ -552,16 +552,16 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–730 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–730 לטיפול. מחירון היבואן בישראל עשוי להיות שונה. בישראל הטיפול כל 15,000 ק״מ או שנה (חוברת השירות של היבואן).",
             "kind": "service",
-            "intervalKm": 10000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               536,
               728
             ],
             "source": {
-              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG3 (1.5) capped-price servicing AUD 243–330 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
+              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG3 (1.5) capped-price servicing AUD 243–330 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Interval in Israel 15,000 km / 12 months per MG Israel petrol service booklet 2025 (mg-israel.co.il, Warranty-5Y-MG-BENZINE-2025)",
               "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
             }
           },
@@ -686,17 +686,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪399 לבדיקה הקטנה וכ-₪790 לטיפול הגדול (נוזל בלמים, מסנן מזגן), לסירוגין פעם בשנה או 24 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במרכז שירות מורשה של MG: הטיפול הראשון ₪350 כולל מע״מ, פעם בשנה או 24 אלף ק״מ. כל טיפול שני כולל גם נוזל בלמים ומסנן מזגן — כ-₪877 לפי מחירון היבואן ל-ZS EV (לדגם הזה ייתכן מחיר שונה).",
             "kind": "service",
             "intervalKm": 24000,
             "intervalYears": 1,
             "costIls": [
-              399,
-              790
+              350,
+              877
             ],
             "source": {
-              "title": "Auto Express (28.02.2025) — Used MG5 EV Mk1 (2020–) buyer's guide: service every 12 months/15,000 miles, alternating minor £96 / major £190; service five £240 (new coolant) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/mg/mg5/366064/used-mg5-mk1-2020-date-buyers-guide-electric-estate-great-value"
+              "title": "Pro Motors, authorized MG service centre, Be'er Tuvia (updated 10/2026) — MG EVs incl. MG4, ZS EV, MG5, Marvel R: first service ₪350 incl. VAT, every 24,000 km or yearly. Upper figure ₪877: MG Israel importer cost sheet for the sister ZS EV (20.02.2022), service with brake fluid and cabin filter",
+              "url": "https://pro-motors.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-mg/"
             }
           }
         ]
@@ -770,17 +770,17 @@
         ],
         "maintenance": [
           {
-            "he": "בדיקה שנתית במוסך (מחירי מוסכים בשוודיה, מומרים לשקלים, לייחוס בלבד): כ-₪615–1,230",
+            "he": "טיפול תקופתי במרכז שירות מורשה של MG: הטיפול הראשון ₪350 כולל מע״מ, פעם בשנה או 24 אלף ק״מ. נוזלים מוחלפים בנפרד.",
             "kind": "service",
-            "intervalKm": 15000,
+            "intervalKm": 24000,
             "intervalYears": 1,
             "costIls": [
-              615,
-              1229
+              350,
+              360
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R service costs: annual inspection SEK 2,000–4,000 every year/15,000 km (Swedish workshop price lists; not an official MG list); FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mg/marvel-r/"
+              "title": "Pro Motors, authorized MG service centre, Be'er Tuvia (updated 10/2026) — MG EVs incl. MG4, ZS EV, MG5, Marvel R: first service ₪350 incl. VAT, every 24,000 km or yearly. Upper figure ₪360: MG Israel importer cost sheet for the sister ZS EV (20.02.2022), basic service",
+              "url": "https://pro-motors.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-mg/"
             }
           },
           {

@@ -1,6 +1,6 @@
 {
   "make": "mitsubishi",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "outlander": {
       "GF/GG": {
@@ -80,16 +80,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן — טיפול 20,000 ק\"מ עלה ₪1,048 (שמן סינתטי, מסננים ועבודה, כולל מע\"מ)",
+            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪565; במוסך היבואן לרוב יקר יותר",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              1048,
-              1048
+              565,
+              565
             ],
             "source": {
-              "title": "Walla Cars long-term test (15.09.2013) — new Outlander 20,000 km service at the importer ₪1,047.74 incl. VAT (parts ₪437 + labour ₪450) (2013 price)",
-              "url": "https://cars.walla.co.il/item/2678456"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Mitsubishi Outlander small service (every 15,000 km or yearly) ₪565",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {

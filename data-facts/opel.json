@@ -1,6 +1,6 @@
 {
   "make": "opel",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "corsa": {
       "Corsa F": {
@@ -1267,6 +1267,19 @@
             "source": {
               "title": "Auto Express (04.12.2020) — Used Vauxhall Crossland X review: cambelt every 10 years / 112,000 miles (1.2 petrol), £499 at Vauxhall dealers with OE parts or £399 with pattern parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://www.autoexpress.co.uk/vauxhall/crossland/353794/used-vauxhall-crossland-x-review"
+            }
+          },
+          {
+            "he": "נזק למנוע 1.2 טורבו מרצועה שמתפוררת או מצריכת שמן: שיפוץ ₪14,900 במוסך מורשה, או ₪32,000 להחלפת מנוע (מקרה של רכב עם כ-87 אלף ק״מ). בקנייה: לבדוק לחץ וצריכת שמן, ולברר זכאות להארכת האחריות של היצרן.",
+            "kind": "risk",
+            "costIls": [
+              14900,
+              32000
+            ],
+            "scope": "1.2 PureTech טורבו",
+            "source": {
+              "title": "TheCar (18.06.2024) — PureTech engine failures in Israel, individual owner cases: Crossland X, ~87,000 km: overhaul ₪14,900 at an authorized garage vs ₪32,000 engine replacement offer",
+              "url": "https://thecar.co.il/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%A4%D7%99%D7%95%D7%A8%D7%98%D7%A7-%D7%9E%D7%AA%D7%A4%D7%92%D7%A8%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F/"
             }
           }
         ]

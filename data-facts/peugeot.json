@@ -1,6 +1,6 @@
 {
   "make": "peugeot",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "107": {
       "Gen1": {
@@ -975,17 +975,19 @@
         ],
         "maintenance": [
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
+            "he": "החלפת רצועת תזמון 'רטובה' במנוע 1.2 טורבו, כולל המותחן: היצרן קבע 180 אלף ק״מ או 10 שנים, אבל הרצועה מתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "scheduled",
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
+              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: TheCar (19.09.2024) — original PSA interval 180,000 km / 10 years; TheCar advises far earlier on used cars",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
+            },
+            "intervalKm": 180000,
+            "intervalYears": 10
           },
           {
             "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.2 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪840 עד כ-₪1,350 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
@@ -1000,6 +1002,19 @@
             "source": {
               "title": "CarExpert Australia (28.09.2020) — 2020 Peugeot 308 GT Line 1.2 turbo: servicing every 12 months/15,000 km, AUD 391 to 629 per service (5-year total AUD 2,504); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2020-peugeot-308-gt-line-review"
+            }
+          },
+          {
+            "he": "נזק למנוע 1.2 טורבו מרצועה שמתפוררת או מצריכת שמן: הצעת היבואן להחלפת מנוע הייתה ₪40,000 (מקרה של סטיישן 2018, כ-149 אלף ק״מ). בקנייה: לבדוק לחץ וצריכת שמן, ולברר זכאות להארכת האחריות של היצרן.",
+            "kind": "risk",
+            "costIls": [
+              40000,
+              40000
+            ],
+            "scope": "1.2 PureTech טורבו",
+            "source": {
+              "title": "TheCar (18.06.2024) — PureTech engine failures in Israel, individual owner cases: 308 SW from 2018, ~149,000 km: importer quote ₪40,000 for engine replacement",
+              "url": "https://thecar.co.il/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%A4%D7%99%D7%95%D7%A8%D7%98%D7%A7-%D7%9E%D7%AA%D7%A4%D7%92%D7%A8%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F/"
             }
           }
         ]
@@ -1652,17 +1667,19 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
+            "he": "החלפת רצועת תזמון 'רטובה' במנוע 1.2 טורבו, כולל המותחן: היצרן קבע 180 אלף ק״מ או 10 שנים, אבל הרצועה מתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "scheduled",
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
+              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: TheCar (19.09.2024) — original PSA interval 180,000 km / 10 years; TheCar advises far earlier on used cars",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
+            },
+            "intervalKm": 180000,
+            "intervalYears": 10
           },
           {
             "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
@@ -1770,17 +1787,19 @@
         },
         "maintenance": [
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
+            "he": "החלפת רצועת תזמון 'רטובה' במנוע 1.2 טורבו, כולל המותחן: היצרן קבע 180 אלף ק״מ או 10 שנים, אבל הרצועה מתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "scheduled",
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
+              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: TheCar (19.09.2024) — original PSA interval 180,000 km / 10 years; TheCar advises far earlier on used cars",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
+            },
+            "intervalKm": 180000,
+            "intervalYears": 10
           },
           {
             "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2017, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,170 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
@@ -1808,6 +1827,19 @@
             "source": {
               "title": "Auto Express (07.12.2021) — Used Peugeot 2008 Mk1 (2013–2019): brake fluid changed every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/peugeot/2008/97954/used-peugeot-2008-mk1-2013-2019-prices-economy-emissions"
+            }
+          },
+          {
+            "he": "נזק למנוע 1.2 טורבו מרצועה שמתפוררת או מצריכת שמן: שיפוץ כ-₪9,000 במוסך מורשה, או כ-₪25,000 להחלפת מנוע (מקרה של רכב 2017). בקנייה: לבדוק לחץ וצריכת שמן, ולברר זכאות להארכת האחריות של היצרן.",
+            "kind": "risk",
+            "costIls": [
+              9000,
+              25000
+            ],
+            "scope": "1.2 PureTech טורבו",
+            "source": {
+              "title": "TheCar (18.06.2024) — PureTech engine failures in Israel, individual owner cases: 2008 from 2017: overhaul ₪9,000 at an authorized garage vs ₪25,000 engine replacement offer",
+              "url": "https://thecar.co.il/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%A4%D7%99%D7%95%D7%A8%D7%98%D7%A7-%D7%9E%D7%AA%D7%A4%D7%92%D7%A8%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F/"
             }
           }
         ]
@@ -1893,18 +1925,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.6 טורבו, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,140–1,190 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 60,000 ק״מ / 4 שנים לדגם 2020: כ-₪799–849 לפי מחירון הטיפולים של אתר גלגלים (מוסכים, לא מחירון היבואן). טיפול קטן לרוב זול יותר, ובמוסך היבואן לרוב יקר יותר",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1135,
-              1190
+              799,
+              849
             ],
-            "scope": "1.6 טורבו (אוסטרליה)",
             "source": {
-              "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 3008 121kW petrol avg AUD 553.40 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km (same 5-year totals in CarExpert 2021 3008 review); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
+              "title": "Galgalim service price finder (viewed 19.12.2026) — Peugeot 3008, 2020, manual gearbox selected: 60,000 km / 4-year service ₪799–849 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1439&manufacturers=35&modle=888&year=2020&gear=2"
             }
           },
           {
