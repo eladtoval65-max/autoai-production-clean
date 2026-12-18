@@ -1,6 +1,6 @@
 {
   "make": "lexus",
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "models": {
     "nx": {
       "AZ10": {
@@ -56,6 +56,32 @@
               "title": "CarsGuide Australia (11.08.2022; 2022 prices, model years not stated) — Lexus capped-price servicing: NX AUD 495 per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/lexus-capped-price-servicing-cost-schedule-info-72110"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים: כ-₪252–441 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              252,
+              441
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus NX: brake fluid every 3 years regardless of mileage, SEK 800–1,400; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/nx/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה: כ-₪4,730–22,071 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור הארכת אחריות",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              22071
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus NX: hybrid battery replacement: remanufactured 15,000–30,000, new 35,000–70,000, SEK 15,000–70,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/nx/"
+            }
           }
         ]
       },
@@ -103,6 +129,32 @@
               1095,
               1095
             ]
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים: כ-₪252–441 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 3,
+            "costIls": [
+              252,
+              441
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus NX: brake fluid every 3 years regardless of mileage, SEK 800–1,400; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/nx/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה: כ-₪4,730–22,071 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור הארכת אחריות",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              22071
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus NX: hybrid battery replacement: remanufactured 15,000–30,000, new 35,000–70,000, SEK 15,000–70,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/nx/"
+            }
           }
         ]
       }
@@ -163,6 +215,47 @@
             "source": {
               "title": "Auto Express (21.07.2019) — Used Lexus RX Mk3 (2008–2015, RX450h) review: service every 12 months/10,000 miles, alternating minor £235 / major £435 once over five years old ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/lexus/rx/107476/used-lexus-rx-review"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: discs and pads all wheels every 4–6 years, all RX variants, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (מנוע ומערכת היברידית) — כל 10 שנים או 160 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid coolant circuits every 10 years or 160,000 km, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה: כ-₪3,784–17,342 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור הארכת אחריות",
+            "kind": "risk",
+            "costIls": [
+              3784,
+              17342
+            ],
+            "scope": "היברידי (400h / 450h)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid battery: refurbished/used 12,000–22,000, new OEM 25,000–55,000 (400h / 450h), SEK 12,000–55,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
             }
           }
         ]
@@ -230,6 +323,47 @@
               1316,
               1316
             ]
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: discs and pads all wheels every 4–6 years, all RX variants, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (מנוע ומערכת היברידית) — כל 10 שנים או 160 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid coolant circuits every 10 years or 160,000 km, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה: כ-₪3,784–17,342 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור הארכת אחריות",
+            "kind": "risk",
+            "costIls": [
+              3784,
+              17342
+            ],
+            "scope": "היברידי (400h / 450h)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid battery: refurbished/used 12,000–22,000, new OEM 25,000–55,000 (400h / 450h), SEK 12,000–55,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
           }
         ]
       },
@@ -315,6 +449,34 @@
               1538,
               1538
             ]
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: discs and pads all wheels every 4–6 years, all RX variants, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (מנוע ומערכת היברידית) — כל 10 שנים או 160 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid coolant circuits every 10 years or 160,000 km, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
           }
         ]
       },
@@ -372,6 +534,47 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Lexus RX full service, model years 2004–2008 (RX300/RX350/RX400h) (3.0/3.5; 3.3 hybrid not priced): franchise-dealer estimate £330–406; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://www.clickmechanic.com/price-estimates/lexus/rx/full-service"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: discs and pads all wheels every 4–6 years, all RX variants, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "החלפת נוזל קירור (מנוע ומערכת היברידית) — כל 10 שנים או 160 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 160000,
+            "intervalYears": 10,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid coolant circuits every 10 years or 160,000 km, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה: כ-₪3,784–17,342 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור הארכת אחריות",
+            "kind": "risk",
+            "costIls": [
+              3784,
+              17342
+            ],
+            "scope": "היברידי (400h / 450h)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus RX: hybrid battery: refurbished/used 12,000–22,000, new OEM 25,000–55,000 (400h / 450h), SEK 12,000–55,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/rx/"
             }
           }
         ],
@@ -713,6 +916,33 @@
             "source": {
               "title": "CarExpert Australia (27.08.2023) — 2023 Lexus UX capped-price servicing AUD 495 for each of the first three services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2023-lexus-ux-price-and-specs"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — בערך כל 60–80 אלף ק״מ: כ-₪1,104–2,049 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              2049
+            ],
+            "scope": "היברידי (250h)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus UX 250h: rear discs and pads every 60,000–80,000 km, SEK 3,500–6,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/ux/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה ההיברידית: משופצת עד חדשה. כשל נדיר ב-150–200 אלף הק״מ הראשונים: כ-₪4,730–18,918 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              18918
+            ],
+            "scope": "היברידי (250h)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Lexus UX 250h: hybrid battery: refurbished 15,000–25,000, new incl. labour 35,000–60,000; unusual within 150,000–200,000 km, SEK 15,000–60,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/lexus/ux/"
             }
           }
         ]

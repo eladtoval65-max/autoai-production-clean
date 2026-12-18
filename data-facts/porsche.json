@@ -1,6 +1,6 @@
 {
   "make": "porsche",
-  "updated": "2026-12-13",
+  "updated": "2026-12-18",
   "models": {
     "718": {
       "981": {
@@ -831,6 +831,59 @@
               1759,
               3319
             ]
+          },
+          {
+            "he": "טיפול גדול עם מצתים ונוזל בלמים — כל 4 שנים או 48–64 אלף ק״מ. העלות היא התוספת מעבר לטיפול רגיל: כ-₪946–1,577 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 56000,
+            "intervalYears": 4,
+            "costIls": [
+              946,
+              1577
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Porsche Macan: major service with spark plugs every 48,000–64,000 km or 4 years, SEK 7,000–12,000 minus the regular oil service SEK 4,000–7,000 (computed, since it replaces a regular service); FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/porsche/macan/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות (פלדה) — כל 40–70 אלף ק״מ: כ-₪3,784–6,937 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 55000,
+            "costIls": [
+              3784,
+              6937
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Porsche Macan: steel brake discs and pads every 40,000–70,000 km, SEK 12,000–22,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/porsche/macan/"
+            }
+          },
+          {
+            "he": "החלפת שמן במצמד ההנעה הכפולה — בערך כל 60–90 אלף ק״מ: כ-₪788–1,419 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 75000,
+            "costIls": [
+              788,
+              1419
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Porsche Macan: PTM / rear-axle coupling oil about every 60,000–90,000 km, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/porsche/macan/"
+            }
+          },
+          {
+            "he": "מתלה אוויר: החלפת כרית אחת, לרוב אחרי 80–120 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              1577,
+              2838
+            ],
+            "scope": "גרסאות עם מתלה אוויר",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Porsche Macan: air-suspension bellow per corner (compressor 8,000–15,000), typically after 80,000–120,000 km, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/porsche/macan/"
+            }
           }
         ]
       },

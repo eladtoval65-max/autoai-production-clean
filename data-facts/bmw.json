@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "3-series": {
       "E90": {
@@ -73,6 +73,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — BMW 3 Series full service: franchise-dealer estimate £332–481 (2.0–3.0 engines, model years 2006–2011 (first table page); independent garage £142–266); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/bmw/3-series/full-service"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 40–60 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 3 Series: discs and pads all round every 40,000–60,000 km depending on driving, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/3-serien/"
             }
           }
         ]
@@ -195,6 +208,33 @@
               "title": "auto.co.il (19.09.2022) — BMW 330e (F30) used buying guide: gearbox vibration in roughly 1 in 10 cars, only fix is a complete gearbox assembly ≈ ₪30,000",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135433/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–100 אלף ק״מ: כ-₪946–1,577 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              946,
+              1577
+            ],
+            "scope": "תיבת 8 הילוכים (ZF)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 3 Series: ZF 8HP gearbox oil every 60,000–100,000 km (workshop recommendation), SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/3-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 40–60 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 3 Series: discs and pads all round every 40,000–60,000 km depending on driving, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/3-serien/"
+            }
           }
         ],
         "launchPrice": {
@@ -295,6 +335,33 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 3 Series AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–100 אלף ק״מ: כ-₪946–1,577 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              946,
+              1577
+            ],
+            "scope": "תיבת 8 הילוכים (ZF)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 3 Series: ZF 8HP gearbox oil every 60,000–100,000 km (workshop recommendation), SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/3-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 40–60 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 3 Series: discs and pads all round every 40,000–60,000 km depending on driving, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/3-serien/"
             }
           }
         ],
@@ -862,6 +929,32 @@
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): iX3 AUD 2,300 for 6 years/unlimited km (≈ AUD 383 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪252–473 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              252,
+              473
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW iX3 (G08): brake fluid every 2 years regardless of mileage, SEK 800–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/ix3/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — לפי הצורך, לרוב אחרי 5–8 שנים בזכות הבלימה הרגנרטיבית: כ-₪1,261–2,522 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 6,
+            "costIls": [
+              1261,
+              2522
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW iX3 (G08): rear discs and pads when needed, often every 5–8 years, SEK 4,000–8,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/ix3/"
+            }
           }
         ]
       }
@@ -967,6 +1060,34 @@
               "title": "CarAdvice Australia ('2018 BMW X1 sweet spot' review, 2018 model year; 2018 prices) — X1 fixed service cost for five years/80,000 km AUD 1,395 (Basic) or AUD 4,150 (Plus); condition-based servicing (annual inspection or oil service when flagged); Basic ≈ AUD 279 per year; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (brief rate, 30.11.2026)",
               "url": "https://www.caradvice.com.au/reviews/2018-bmw-x1-sweet-spot/"
             }
+          },
+          {
+            "he": "החלפת שמן במצמד הסרן האחורי — כל 3 שנים או כ-60 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 3,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "xDrive (4X4)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: rear-axle clutch (HOC) oil every 3 years or about 60,000 km, xDrive F48/U11, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — בערך כל 4–6 שנים: כ-₪1,104–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1104,
+              2207
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: discs and pads per axle every 4–6 years depending on driving, SEK 3,500–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
           }
         ],
         "launchPrice": {
@@ -1032,6 +1153,32 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — BMW X1 full service: franchise-dealer estimate £363–413 (2.0 engines, model years 2009–2013; independent garage £168–208); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/bmw/x1/full-service"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — בערך כל 4–6 שנים: כ-₪1,104–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1104,
+              2207
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: discs and pads per axle every 4–6 years depending on driving, SEK 3,500–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון במנוע הדיזל: החלפה: כ-₪4,730–8,828 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרשרוש מאחורי המנוע בהתנעה קרה",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              8828
+            ],
+            "scope": "דיזל (N47)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: timing chain, mainly the E84 N47 diesel, SEK 15,000–28,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
             }
           }
         ]
@@ -1127,6 +1274,47 @@
               "title": "CarExpert Australia (23.07.2023) — 2023 BMW X1 (U11) five-year 'Basic' service plan AUD 1,800 (≈ AUD 360 per year), condition-based servicing every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2023-bmw-x1-price-and-specs"
             }
+          },
+          {
+            "he": "החלפת שמן במצמד הסרן האחורי — כל 3 שנים או כ-60 אלף ק״מ: כ-₪631–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 3,
+            "costIls": [
+              631,
+              1104
+            ],
+            "scope": "xDrive (4X4)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: rear-axle clutch (HOC) oil every 3 years or about 60,000 km, xDrive F48/U11, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — בערך כל 4–6 שנים: כ-₪1,104–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              1104,
+              2207
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: discs and pads per axle every 4–6 years depending on driving, SEK 3,500–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה בפלאג-אין: החלפה (נדירה): כ-₪25,224–44,142 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור יתרת האחריות",
+            "kind": "risk",
+            "costIls": [
+              25224,
+              44142
+            ],
+            "scope": "פלאג-אין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X1: plug-in battery replacement (rare), U11 xDrive25e/30e, SEK 80,000–140,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x1/"
+            }
           }
         ]
       }
@@ -1185,6 +1373,46 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X3 full service: franchise-dealer estimate £403–466 (2.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
+            }
+          },
+          {
+            "he": "החלפת שמן בדיפרנציאלים ובתיבת ההעברה — בערך כל 100 אלף ק״מ: כ-₪946–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              946,
+              1734
+            ],
+            "scope": "xDrive (4X4)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: xDrive differential and transfer-case oil, preventive change about every 100,000 km, SEK 3,000–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — רפידות בערך כל 40–80 אלף ק״מ, דיסקים לרוב בכל החלפה שנייה: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: brakes all four wheels; pads every 40,000–80,000 km, discs often every second pad change, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון שחוקה: החלפה: כ-₪4,730–9,459 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרעש מתכתי בהתנעה קרה ולבקש היסטוריית החלפות שמן",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              9459
+            ],
+            "scope": "28i בנזין (N20), בערך 2012–2016",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: timing-chain replacement; tensioner/guide problems on the N20 petrol (28i, about 2012–2016), SEK 15,000–30,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
             }
           }
         ]
@@ -1250,6 +1478,33 @@
             "source": {
               "title": "CarsGuide Australia (30.01.2018) — BMW X3 xDrive20d (G01) review: condition-based servicing; Basic service package AUD 1,495 for five years/80,000 km (≈ AUD 299 a year); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-reviews/bmw-x3-xdrive20d-59998"
+            }
+          },
+          {
+            "he": "החלפת שמן בדיפרנציאלים ובתיבת ההעברה — בערך כל 100 אלף ק״מ: כ-₪946–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              946,
+              1734
+            ],
+            "scope": "xDrive (4X4)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: xDrive differential and transfer-case oil, preventive change about every 100,000 km, SEK 3,000–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — רפידות בערך כל 40–80 אלף ק״מ, דיסקים לרוב בכל החלפה שנייה: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: brakes all four wheels; pads every 40,000–80,000 km, discs often every second pad change, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
             }
           }
         ],
@@ -1379,6 +1634,33 @@
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW X3 full service, model years 2003–2010 (E83) franchise-dealer estimate £339–440 (independent garage £147–232); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
               "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
             }
+          },
+          {
+            "he": "החלפת שמן בדיפרנציאלים ובתיבת ההעברה — בערך כל 100 אלף ק״מ: כ-₪946–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              946,
+              1734
+            ],
+            "scope": "xDrive (4X4)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: xDrive differential and transfer-case oil, preventive change about every 100,000 km, SEK 3,000–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — רפידות בערך כל 40–80 אלף ק״מ, דיסקים לרוב בכל החלפה שנייה: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 60000,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X3: brakes all four wheels; pads every 40,000–80,000 km, discs often every second pad change, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x3/"
+            }
           }
         ],
         "engines": [
@@ -1472,6 +1754,45 @@
               "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: ZF 8HP gearbox oil about every 60,000 km, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 50–80 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: discs and pads per axle; front every 50,000–80,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — בערך כל 80–120 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: discs and pads per axle; rear every 80,000–120,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
+            }
           }
         ]
       },
@@ -1532,6 +1853,45 @@
             "source": {
               "title": "Abira service centre, Jerusalem (independent, not BMW-authorised) — 'BMW 5 Series' deal page: brake fluid ₪187 every two years incl. labour & VAT (viewed 11/2026)",
               "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-bmw-%d7%a1%d7%93%d7%a8%d7%94-5/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: ZF 8HP gearbox oil about every 60,000 km, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 50–80 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: discs and pads per axle; front every 50,000–80,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — בערך כל 80–120 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW 5 Series: discs and pads per axle; rear every 80,000–120,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/5-serien/"
             }
           }
         ]
@@ -1790,6 +2150,46 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X5 full service: franchise-dealer estimate £404–495 (3.0/4.8 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/bmw/x5/full-service"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80–120 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "scope": "תיבת 8 הילוכים (ZF)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: ZF 8HP gearbox oil every 80,000–120,000 km, E70 and later with the 8-speed, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההעברה ובדיפרנציאלים — בערך כל 60–100 אלף ק״מ: כ-₪788–1,419 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              788,
+              1419
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: xDrive transfer-case and differential oil every 60,000–100,000 km or as needed, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪2,522–5,045 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              2522,
+              5045
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: discs and pads all wheels every 50,000–80,000 km, all generations, SEK 8,000–16,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
           }
         ]
       },
@@ -1831,6 +2231,46 @@
             "source": {
               "title": "Auto Express (08.12.2021) — Used BMW X5 Mk3 (2013–2018) review: longest gap between check-ups 24 months/18,000 miles; check-ups 25d £140–497, 30d £159–519, 40e plug-in hybrid £167–544 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/bmw/x5/20438/used-bmw-x5-mk3-2013-2018-review-prices-economy-emissions"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80–120 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "scope": "תיבת 8 הילוכים (ZF)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: ZF 8HP gearbox oil every 80,000–120,000 km, E70 and later with the 8-speed, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההעברה ובדיפרנציאלים — בערך כל 60–100 אלף ק״מ: כ-₪788–1,419 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              788,
+              1419
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: xDrive transfer-case and differential oil every 60,000–100,000 km or as needed, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪2,522–5,045 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              2522,
+              5045
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: discs and pads all wheels every 50,000–80,000 km, all generations, SEK 8,000–16,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
             }
           }
         ]
@@ -1897,6 +2337,46 @@
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): X5 AUD 3,275 for 5 years/80,000 km (≈ AUD 655 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80–120 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "scope": "תיבת 8 הילוכים (ZF)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: ZF 8HP gearbox oil every 80,000–120,000 km, E70 and later with the 8-speed, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההעברה ובדיפרנציאלים — בערך כל 60–100 אלף ק״מ: כ-₪788–1,419 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              788,
+              1419
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: xDrive transfer-case and differential oil every 60,000–100,000 km or as needed, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪2,522–5,045 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              2522,
+              5045
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: discs and pads all wheels every 50,000–80,000 km, all generations, SEK 8,000–16,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
+            }
           }
         ]
       },
@@ -1952,6 +2432,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW X5 full service: franchise-dealer estimate £352–448 (3.0–4.8 engines, model years 2000–2006); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/bmw/x5/full-service"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪2,522–5,045 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              2522,
+              5045
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X5: discs and pads all wheels every 50,000–80,000 km, all generations, SEK 8,000–16,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x5/"
             }
           }
         ],
@@ -2050,6 +2543,32 @@
             "source": {
               "title": "Auto Express (19.11.2021) — Used BMW X2 Mk1 (2017–2023) review: petrol service usually every two years/18,000 miles; oil and filter change £235–245, with air filter and spark plugs £410–450 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/bmw/x2/356611/used-bmw-x2-mk1-2017-2023-review"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X2 (F39): front brakes about every 40,000–60,000 km, SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x2/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — בערך כל 60–80 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW X2 (F39): rear brakes about every 60,000–80,000 km, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/x2/"
             }
           }
         ],
@@ -2242,6 +2761,21 @@
               "title": "Auto Express (21.02.2025) — Used BMW 2 Series Gran Coupe Mk1 buyer's guide: fresh brake fluid every two years £155 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/bmw/2-series/365973/used-bmw-2-series-gran-coupe-mk1-2020-date-buyers-guide-classy-flawed"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים או כ-60 אלף ק״מ: כ-₪504–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              504,
+              883
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: spark plugs about every 60,000 km / 4 years (B38/B48/B58), SEK 1,600–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
           }
         ]
       },
@@ -2296,6 +2830,34 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 2 Series AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים או כ-60 אלף ק״מ: כ-₪504–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              504,
+              883
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: spark plugs about every 60,000 km / 4 years (B38/B48/B58), SEK 1,600–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪284–473 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              284,
+              473
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: brake fluid every second year, all 2 Series, SEK 900–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
             }
           }
         ]
@@ -2534,6 +3096,47 @@
               "title": "Auto Express (09.02.2021) — Used BMW 2 Series Mk1 (2014–2021, incl. Coupe) review: variable servicing usually every 18,000 miles or two years; minor / intermediate / full check-ups for the 1.5 petrol £182 / £252 / £486 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/bmw/2-series/86131/used-bmw-2-series-mk1-2014-2021-review-prices-insurance-groups-economy-emissions"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים או כ-60 אלף ק״מ: כ-₪504–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              504,
+              883
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: spark plugs about every 60,000 km / 4 years (B38/B48/B58), SEK 1,600–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪284–473 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              284,
+              473
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: brake fluid every second year, all 2 Series, SEK 900–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80 אלף ק״מ: כ-₪1,198–1,640 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). היצרן לרוב מגדיר את השמן \"לכל החיים\"; ההחלפה היא המלצת מוסכים",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              1198,
+              1640
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: ZF 8HP gearbox oil about every 80,000 km, coupé/cabriolet, SEK 3,800–5,200; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
           }
         ]
       },
@@ -2574,6 +3177,47 @@
             "source": {
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 2 Series AUD 2,380 for 5 years/80,000 km (≈ AUD 476 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים או כ-60 אלף ק״מ: כ-₪504–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              504,
+              883
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: spark plugs about every 60,000 km / 4 years (B38/B48/B58), SEK 1,600–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪284–473 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              284,
+              473
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: brake fluid every second year, all 2 Series, SEK 900–1,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80 אלף ק״מ: כ-₪1,198–1,640 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). היצרן לרוב מגדיר את השמן \"לכל החיים\"; ההחלפה היא המלצת מוסכים",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              1198,
+              1640
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (2026, no exact date; Swedish workshop prices) — BMW 2 Series, independent-garage prices: ZF 8HP gearbox oil about every 80,000 km, coupé/cabriolet, SEK 3,800–5,200; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/guide/service-kostnader-bmw-2-serien"
             }
           }
         ]
@@ -3256,6 +3900,32 @@
               "title": "Carbuyer (03.01.2018) — Used BMW Z4 buying guide (2009–2016, Mk2/E89): condition-based servicing up to two years/20,000 miles; a dealer visit without a service package typically £400 or more; FOREIGN (UK, 2018) price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
               "url": "https://carbuyer.co.uk/tips-and-advice/161950/used-bmw-z4-buying-guide-2009-2016-mk2"
             }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW Z4: discs and pads per axle; front about every 40,000–60,000 km, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/z4/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון ומובילים: החלפה: כ-₪4,730–8,828 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרעש מתכתי בהתנעה קרה",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              8828
+            ],
+            "scope": "2.0 טורבו (N20)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW Z4: timing chain and guides on symptoms, often about 80,000–130,000 km on the N20, SEK 15,000–28,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/z4/"
+            }
           }
         ],
         "ncap": {
@@ -3308,6 +3978,32 @@
               "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): Z4 AUD 2,415 for 5 years/80,000 km (≈ AUD 483 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
             }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW Z4: discs and pads per axle; front about every 40,000–60,000 km, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/z4/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 80–100 אלף ק״מ: כ-₪1,104–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). היצרן לרוב מגדיר את השמן \"לכל החיים\"; ההחלפה היא המלצת מוסכים",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              1104,
+              1734
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW Z4: ZF 8HP gearbox oil about every 80,000–100,000 km (BMW states lifetime fill), SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/z4/"
+            }
           }
         ]
       },
@@ -3325,6 +4021,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — BMW Z4 full service, model years 2006–2008 (E85) (3.0/3.2; no priced rows for 2.0/2.5): franchise-dealer estimate £356–442; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/bmw/z4/full-service"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,892–3,468 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1892,
+              3468
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — BMW Z4: discs and pads per axle; front about every 40,000–60,000 km, SEK 6,000–11,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/bmw/z4/"
             }
           }
         ],

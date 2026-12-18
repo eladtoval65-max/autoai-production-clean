@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "a3": {
       "8V": {
@@ -1093,6 +1093,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת S tronic — כל 60 אלף ק״מ: כ-₪1,261–2,049 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1261,
+              2049
+            ],
+            "scope": "תיבת S tronic (7 הילוכים)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi Q5: 7-speed wet-clutch S tronic oil every 60,000 km, SEK 4,000–6,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/q5/"
+            }
           }
         ]
       },
@@ -1158,6 +1172,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi Q5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת S tronic — כל 60 אלף ק״מ: כ-₪1,261–2,049 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1261,
+              2049
+            ],
+            "scope": "תיבת S tronic (7 הילוכים)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi Q5: 7-speed wet-clutch S tronic oil every 60,000 km, SEK 4,000–6,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/q5/"
             }
           }
         ]
@@ -1377,6 +1405,47 @@
               "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: Q7 AUD 3,410 (≈ AUD 682 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 80 אלף ק״מ: כ-₪1,324–2,144 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              1324,
+              2144
+            ],
+            "scope": "3.0 TDI",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi Q7 4M 3.0 TDI, independent-garage prices: ZF 8-speed gearbox oil every 80,000 km, SEK 4,200–6,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/q7-3-0/"
+            }
+          },
+          {
+            "he": "החלפת שמן בדיפרנציאל המרכזי — כל 120 אלף ק״מ: כ-₪757–1,072 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              757,
+              1072
+            ],
+            "scope": "3.0 TDI",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi Q7 4M 3.0 TDI, independent-garage prices: Torsen centre-differential oil every 120,000 km, SEK 2,400–3,400; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/q7-3-0/"
+            }
+          },
+          {
+            "he": "מתלה אוויר דולף: החלפת כרית: כ-₪1,829–2,901 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              1829,
+              2901
+            ],
+            "scope": "גרסאות עם מתלה אוויר",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi Q7 4M 3.0 TDI, independent-garage prices: air-suspension bellow replacement on leakage, SEK 5,800–9,200; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/q7-3-0/"
+            }
           }
         ]
       },
@@ -1494,6 +1563,46 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — A6 full service: franchise-dealer estimate £316–435 (2.0–3.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/table/audi/a6/full-service?p=1"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת S tronic — כל 60 אלף ק״מ: כ-₪1,734–2,680 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1734,
+              2680
+            ],
+            "scope": "quattro עם תיבת S tronic",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: S tronic DL501 oil every 60,000 km (quattro), SEK 5,500–8,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪236–347 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              236,
+              347
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: brake fluid every second year, SEK 750–1,100; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 80–120 אלף ק״מ: כ-₪2,049–3,311 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              2049,
+              3311
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: front discs and pads every 80,000–120,000 km, SEK 6,500–10,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
+            }
           }
         ]
       },
@@ -1541,6 +1650,45 @@
             "source": {
               "title": "CarsGuide Australia (05.08.2022) — Audi 5-year/75,000 km service plan: A6 AUD 3,190 (≈ AUD 638 per service), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/audi-capped-price-servicing-cost-schedule-info-70040"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪236–347 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              236,
+              347
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: brake fluid every second year, SEK 750–1,100; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 80–120 אלף ק״מ: כ-₪2,049–3,311 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              2049,
+              3311
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: front discs and pads every 80,000–120,000 km, SEK 6,500–10,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
+            }
+          },
+          {
+            "he": "סוללת 48V של המערכת המיילד-היברידית: החלפה: כ-₪6,937–10,090 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לוודא שאין אזהרת מערכת חשמל ושהדומם-הנעה עובד",
+            "kind": "risk",
+            "costIls": [
+              6937,
+              10090
+            ],
+            "scope": "מיילד-היברידי 48V",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (undated, viewed 18.12.2026; Swedish workshop prices) — Audi A6, independent-garage prices: 48V mild-hybrid battery pack, said to last the first 5–7 years, SEK 22,000–32,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a6-sedan/"
             }
           }
         ]
@@ -1929,6 +2077,46 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת S tronic — כל 60 אלף ק״מ: כ-₪1,104–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1104,
+              1734
+            ],
+            "scope": "תיבת S tronic (7 הילוכים)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: 7-speed S tronic oil about every 60,000 km, SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 40–60 אלף ק״מ: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: discs and pads all four wheels, typically every 40,000–60,000 km, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪252–378 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              252,
+              378
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: brake fluid every second year, SEK 800–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
+            }
           }
         ]
       },
@@ -2017,6 +2205,46 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Audi A5 ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת S tronic — כל 60 אלף ק״מ: כ-₪1,104–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1104,
+              1734
+            ],
+            "scope": "תיבת S tronic (7 הילוכים)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: 7-speed S tronic oil about every 60,000 km, SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 40–60 אלף ק״מ: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: discs and pads all four wheels, typically every 40,000–60,000 km, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪252–378 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              252,
+              378
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Audi A5: brake fluid every second year, SEK 800–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/audi/a5/"
             }
           }
         ]

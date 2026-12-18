@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "xc60": {
       "Gen1": {
@@ -394,6 +394,48 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Volvo XC90 full service: franchise-dealer estimate £283–412 (2.4/2.9/3.2/4.4 engines, model years 2003–2013; independent garage £149–252); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/volvo/xc90/full-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 100–150 אלף ק״מ או 6–10 שנים: כ-₪2,522–4,730 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעה עלולה להרוס את המנוע — לבקש הוכחה להחלפה",
+            "kind": "scheduled",
+            "intervalKm": 125000,
+            "intervalYears": 8,
+            "costIls": [
+              2522,
+              4730
+            ],
+            "scope": "2.5T בנזין, D5 דיזל",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 Gen 1 timing belt (2.4D/D5/2.5T) every 100,000–150,000 km or 6–10 years, SEK 8,000–15,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 6–8 שנים או 80–120 אלף ק״מ: כ-₪1,104–2,049 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 7,
+            "costIls": [
+              1104,
+              2049
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 automatic-gearbox oil every 6–8 years or 80,000–120,000 km, SEK 3,500–6,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 3–5 שנים: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 4,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 brakes all wheels every 3–5 years, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
+            }
           }
         ]
       },
@@ -479,6 +521,48 @@
             "source": {
               "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: XC90 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון — כל 150 אלף ק״מ או 10 שנים: כ-₪2,522–4,730 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעה עלולה להרוס את המנוע — לבקש הוכחה להחלפה",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              2522,
+              4730
+            ],
+            "scope": "D5 דיזל",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 Gen 2 timing belt (D4/D5 2.0) about every 150,000 km or 10 years, SEK 8,000–15,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 6–8 שנים או 80–120 אלף ק״מ: כ-₪1,104–2,049 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "intervalYears": 7,
+            "costIls": [
+              1104,
+              2049
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 automatic-gearbox oil every 6–8 years or 80,000–120,000 km, SEK 3,500–6,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 3–5 שנים: כ-₪1,892–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 4,
+            "costIls": [
+              1892,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: XC90 brakes all wheels every 3–5 years, SEK 6,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
             }
           }
         ]
@@ -566,6 +650,19 @@
             "source": {
               "title": "Volvo Cars Australia — Volvo Electric Service Plan (viewed 30.11.2026): AUD 1,490 incl. GST for the first three scheduled services, \"applicable for all Electric models\" (≈ AUD 497 per service); interval from Volvo Car USA 2026 Fully Electric maintenance sheets (EX30/EX40/EX90): every 20,000 miles or 2 years; FOREIGN price converted to ₪ at 1 AUD = 2.1976 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://www.volvocars.com/au/l/service/bev-service-plans/"
+            }
+          },
+          {
+            "he": "ניקוי ושימון קליפרים של הבלמים — כל שנתיים: כ-₪473–946 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). חשוב ברכב חשמלי, כי הבלמים כמעט לא עובדים ועלולים להיתפס",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              473,
+              946
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: EX30 brake-calliper cleaning and lubrication every second year, SEK 1,500–3,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
             }
           }
         ]
@@ -745,6 +842,32 @@
             "source": {
               "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: S60 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Volvo S60: front discs and pads typically every 40,000–60,000 km, all generations, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/volvo/s60/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות אחוריים — בערך כל 60–90 אלף ק״מ: כ-₪946–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 75000,
+            "costIls": [
+              946,
+              1734
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Volvo S60: rear discs and pads every 60,000–90,000 km, all generations, SEK 3,000–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/volvo/s60/"
             }
           }
         ]
@@ -1114,6 +1237,19 @@
             "source": {
               "title": "Auto Express (25.01.2026) — Used Volvo C40 Mk1 (2021–) buyer's guide: service due every two years/18,000 miles, around £210 (brake fluid and pollen filter) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/volvo/ec40/368809/used-volvo-c40-mk1-2021-date-buyers-guide-second-hand-bargain-thats-cheap-reason"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — לרוב רק אחרי 6–10 שנים בזכות הבלימה הרגנרטיבית: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 8,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Volvo model-by-model table: C40 discs + pads per axle, often every 6–10 years, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service/volvo/xc90/"
             }
           }
         ]

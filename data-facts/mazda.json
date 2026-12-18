@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "mazda3": {
       "BL": {
@@ -1496,16 +1496,16 @@
           },
           {
             "kind": "service",
-            "he": "טיפול תקופתי רגיל — ממוצע הצעות מחיר ממוסכים 2025–26: כ-₪541; במוסך היבואן לרוב יקר יותר",
+            "he": "טיפול תקופתי: טיפול קטן כ-₪650 (12/2026); ממוצע הצעות מחיר ממוסכים ב-2025–26: כ-₪541. במוסך היבואן ייתכן יקר יותר",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
               541,
-              541
+              650
             ],
             "source": {
-              "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Mazda 2 small service (every 15,000 km or yearly) ₪541",
-              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
+              "title": "auto.co.il (02.12.2026) — used Mazda 2 (2022, 1.5 petrol) review: small service ≈ ₪650, every 15,000 km or yearly (garage type not stated). Low end ₪541: Galgalim + CarDate index (10/2026), average of garage quotes Jan 2025–Jun 2026",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/mazda-2-used/"
             }
           },
           {

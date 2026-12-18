@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "c-class": {
       "W204": {
@@ -82,6 +82,45 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mercedes-Benz C-Class full service: franchise-dealer estimate £310–474 (1.6–3.5 engines excl. AMG 6.2, model years 2008–2013 (first table page); independent garage £141–236); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/c-class/full-service"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). המלצה מונעת של מוסכים, לא חלק מלוח הזמנים של היצרן",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: 7G/9G-Tronic oil, preventive every 60,000–80,000 km (not a factory schedule), SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪2,522–4,414 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              2522,
+              4414
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: discs and pads all four wheels, often every 4–6 years, SEK 8,000–14,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון ומותחן: החלפה: כ-₪3,784–6,306 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרשרוש בהתנעה קרה",
+            "kind": "risk",
+            "costIls": [
+              3784,
+              6306
+            ],
+            "scope": "C180 / C200 עם מנוע 1.8 (M271)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: timing chain and tensioner, M271 (W204 C180/C200) known tensioner weakness, SEK 12,000–20,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
             }
           }
         ]
@@ -167,6 +206,32 @@
               "title": "CarsGuide Australia (28.09.2018) — 2019 Mercedes-Benz C-Class (W205 update) review: servicing every 12 months/25,000 km; C 200 capped-price AUD 396 / 792 / 792 (services 1–3); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-reviews/mercedes-benz-c-class-2019-71224"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). המלצה מונעת של מוסכים, לא חלק מלוח הזמנים של היצרן",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: 7G/9G-Tronic oil, preventive every 60,000–80,000 km (not a factory schedule), SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪2,522–4,414 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              2522,
+              4414
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: discs and pads all four wheels, often every 4–6 years, SEK 8,000–14,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
           }
         ],
         "launchPrice": {
@@ -249,6 +314,45 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: C-Class (W206, on sale in Australia at publication) average AUD 816.67 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). המלצה מונעת של מוסכים, לא חלק מלוח הזמנים של היצרן",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: 7G/9G-Tronic oil, preventive every 60,000–80,000 km (not a factory schedule), SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 4–6 שנים: כ-₪2,522–4,414 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              2522,
+              4414
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: discs and pads all four wheels, often every 4–6 years, SEK 8,000–14,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה בפלאג-אין: החלפה מחוץ לאחריות: כ-₪12,612–25,224 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור יתרת האחריות",
+            "kind": "risk",
+            "costIls": [
+              12612,
+              25224
+            ],
+            "scope": "C300e",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes C-Class: C300e hybrid battery outside warranty (warranty 8 years / 160,000 km), SEK 40,000–80,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/c-klass/"
             }
           }
         ]
@@ -422,6 +526,47 @@
               "title": "CarsGuide Australia (08.08.2016) — Mercedes-Benz A200 (W176) review: servicing every 12 months/25,000 km (whole range except A45 AMG); capped-price total AUD 1,980 for the first three services (≈ AUD 660 per service); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/luxury/mercedes-benz-a200-2016-review-road-test-44643"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הכפולה — כל 60 אלף ק״מ או 4–6 שנים: כ-₪946–1,577 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 5,
+            "costIls": [
+              946,
+              1577
+            ],
+            "scope": "תיבת 7G-DCT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes A-Class: 7G-DCT oil about every 60,000 km / every 4–6 years, SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/a-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪1,577–3,153 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              1577,
+              3153
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes A-Class: discs and pads all four wheels every 50,000–80,000 km, SEK 5,000–10,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/a-klass/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון: החלפה לפי תסמינים: כ-₪4,730–9,459 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרשרוש בהתנעה קרה",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              9459
+            ],
+            "scope": "בנזין (M270), בעיקר שנים ראשונות",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes A-Class: timing-chain replacement on symptoms, mainly early M270 petrol cars (W176), SEK 15,000–30,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/a-klass/"
+            }
           }
         ]
       },
@@ -515,6 +660,34 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: A-Class average AUD 800.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הכפולה — כל 60 אלף ק״מ או 4–6 שנים: כ-₪946–1,577 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 5,
+            "costIls": [
+              946,
+              1577
+            ],
+            "scope": "תיבת 7G-DCT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes A-Class: 7G-DCT oil about every 60,000 km / every 4–6 years, SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/a-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — בערך כל 50–80 אלף ק״מ: כ-₪1,577–3,153 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 65000,
+            "costIls": [
+              1577,
+              3153
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes A-Class: discs and pads all four wheels every 50,000–80,000 km, SEK 5,000–10,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/a-klass/"
             }
           }
         ],
@@ -798,6 +971,45 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — E-Class full service: franchise-dealer estimate £310–464 (1.8–3.5 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/e-class/full-service?p=1"
             }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–70 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 55000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes E-Class: discs and pads per axle; front about every 40,000–70,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/e-klass/"
+            }
+          },
+          {
+            "he": "שרשרת תזמון: החלפה לפי תסמינים (אין מועד קבוע): כ-₪4,730–7,883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: להקשיב לרשרוש בהתנעה קרה",
+            "kind": "risk",
+            "costIls": [
+              4730,
+              7883
+            ],
+            "scope": "בנזין (M274 / M276)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes E-Class: timing chain (M274/M276) has no fixed interval, checked on symptoms, SEK 15,000–25,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/e-klass/"
+            }
+          },
+          {
+            "he": "משאבת דלק בלחץ גבוה במנוע ה-V6: תקלה מוכרת ולא יקרה, כ-₪1,500 (חלק ביבוא אישי, לפני עבודה)",
+            "kind": "risk",
+            "costIls": [
+              1500,
+              1500
+            ],
+            "scope": "3.5 V6 בנזין (M276), 2011–2014",
+            "source": {
+              "title": "auto.co.il (19.01.2023) — recommended used luxury cars: Mercedes 3.5 V6 M276 (C/E/CLS/S-Class, about 2011–2014) high-pressure fuel pump ≈ ₪1,500 bought via eBay",
+              "url": "https://www.auto.co.il/articles/car-news/local-news/135806/"
+            }
           }
         ]
       },
@@ -863,6 +1075,32 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: E-Class average AUD 1000.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). המלצת מוסכים מתמחים",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes E-Class: 9G-Tronic oil about every 60,000–80,000 km (recommended by independent specialists), SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/e-klass/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–70 אלף ק״מ: כ-₪1,577–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 55000,
+            "costIls": [
+              1577,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes E-Class: discs and pads per axle; front about every 40,000–70,000 km, SEK 5,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/e-klass/"
             }
           }
         ]
@@ -1104,6 +1342,60 @@
               "title": "CarsGuide Australia (08.06.2018) — Mercedes-Benz GLA-Class (X156) review: servicing every 12 months/20,000 km; capped-price AUD 576 / 1,152 / 1,152 (3 years AUD 2,880); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/luxury/mercedes-benz-gla-class-69316"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבה הכפולה — מומלץ כל 60 אלף ק״מ: כ-₪1,829–2,775 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1829,
+              2775
+            ],
+            "scope": "GLA 200",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: 7G-DCT oil and filter every 60,000 km (recommended; Mercedes states lifetime), X156, SEK 5,800–8,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ: כ-₪568–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              568,
+              883
+            ],
+            "scope": "GLA 200 בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: 4 spark plugs every 60,000 km, SEK 1,800–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪347–568 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              347,
+              568
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: brake fluid every second year, SEK 1,100–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 80–120 אלף ק״מ: כ-₪2,144–3,090 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              2144,
+              3090
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: front discs + pads every 80,000–120,000 km, SEK 6,800–9,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
           }
         ],
         "launchPrice": {
@@ -1168,6 +1460,60 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLA average AUD 850.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבה הכפולה — מומלץ כל 60 אלף ק״מ: כ-₪1,734–2,680 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1734,
+              2680
+            ],
+            "scope": "GLA 200",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: DCT oil and filter every 60,000 km (recommended; Mercedes states lifetime), H247, SEK 5,500–8,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ: כ-₪568–883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              568,
+              883
+            ],
+            "scope": "GLA 200 בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: 4 spark plugs every 60,000 km, SEK 1,800–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪347–568 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              347,
+              568
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: brake fluid every second year, SEK 1,100–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 80–120 אלף ק״מ: כ-₪2,144–3,090 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 100000,
+            "costIls": [
+              2144,
+              3090
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (prices from 03–04/2026; Swedish workshop prices) — Mercedes GLA 200, independent-garage prices: front discs + pads every 80,000–120,000 km, SEK 6,800–9,800; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gla-200/"
             }
           }
         ]
@@ -1460,6 +1806,33 @@
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: CLA average AUD 850.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
+          },
+          {
+            "he": "החלפת שמן ומסנן בתיבה הכפולה — מומלץ כל 60 אלף ק״מ: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "scope": "תיבת 7G-DCT",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes CLA: 7G-DCT oil and filter recommended every 60,000 km, SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/cla/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק״מ: כ-₪1,104–2,365 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 50000,
+            "costIls": [
+              1104,
+              2365
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes CLA: pads and discs per axle; front often about 40,000–60,000 km, SEK 3,500–7,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/cla/"
+            }
           }
         ]
       },
@@ -1622,6 +1995,47 @@
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLB average AUD 883.33 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 4 שנים או כ-60 אלף ק״מ: כ-₪473–1,104 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              473,
+              1104
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLB (X247): spark plugs about every 60,000 km or 4 years (M282/M260), SEK 1,500–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/glb/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה הכפולה — מומלץ בערך כל 60 אלף ק״מ: כ-₪1,104–1,734 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              1104,
+              1734
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLB (X247): DCT oil, preventive about every 60,000 km, SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/glb/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — בערך כל 40–70 אלף ק״מ: כ-₪946–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 55000,
+            "costIls": [
+              946,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLB (X247): pads and discs per axle, pads about 40,000–70,000 km, SEK 3,000–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/glb/"
+            }
           }
         ]
       },
@@ -1740,6 +2154,32 @@
               1180,
               1180
             ]
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — לרוב רק אחרי 80–150 אלף ק״מ בזכות הבלימה הרגנרטיבית: כ-₪1,261–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 115000,
+            "costIls": [
+              1261,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: EQA pads and discs per axle, often first at 80,000–150,000 km, SEK 4,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "החלפת מצבר 12V — בערך כל 4–7 שנים: כ-₪788–1,419 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalYears": 5,
+            "costIls": [
+              788,
+              1419
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: EQA 12V battery typically every 4–7 years, SEK 2,500–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
           }
         ]
       }
@@ -1798,6 +2238,19 @@
               1198,
               1198
             ]
+          },
+          {
+            "he": "דיסקים ורפידות, לסרן אחד — לרוב רק אחרי 60–100 אלף ק״מ: כ-₪1,261–2,522 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 80000,
+            "costIls": [
+              1261,
+              2522
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: EQB discs and pads per axle, often first at 60,000–100,000 km, SEK 4,000–8,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
           }
         ]
       }
@@ -1884,6 +2337,35 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mercedes-Benz M-Class full service: franchise-dealer estimate £345–419 (2.1 / 3.0, model years 2012–2013 = W166), independent £173–232; full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/m-class/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ או 6–8 שנים: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "intervalYears": 7,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "scope": "תיבת 9 הילוכים (GLE, ‏2015 ואילך)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLE: 9G-Tronic oil every 60,000–80,000 km or about 6–8 years, SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gle/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — דיסקים בערך כל 60–100 אלף ק״מ: כ-₪3,784–6,306 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 80000,
+            "costIls": [
+              3784,
+              6306
+            ],
+            "scope": "GLE (2015 ואילך)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLE: discs and pads all round; discs every 60,000–100,000 km, SEK 12,000–20,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gle/"
             }
           }
         ]
@@ -1987,6 +2469,48 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLE average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ או 6–8 שנים: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "intervalYears": 7,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "scope": "תיבת 9 הילוכים (GLE, ‏2015 ואילך)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLE: 9G-Tronic oil every 60,000–80,000 km or about 6–8 years, SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gle/"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — דיסקים בערך כל 60–100 אלף ק״מ: כ-₪3,784–6,306 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 80000,
+            "costIls": [
+              3784,
+              6306
+            ],
+            "scope": "GLE (2015 ואילך)",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLE: discs and pads all round; discs every 60,000–100,000 km, SEK 12,000–20,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gle/"
+            }
+          },
+          {
+            "he": "סוללת ההנעה בפלאג-אין: החלפה, לרוב רק אחרי 10–15 שנים: כ-₪25,224–44,142 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: בדיקת תקינות סוללה ובירור יתרת האחריות",
+            "kind": "risk",
+            "costIls": [
+              25224,
+              44142
+            ],
+            "scope": "פלאג-אין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (updated 22.06.2026; Swedish workshop prices) — Mercedes GLE: new plug-in battery pack (GLE 350de / 580e), typically only after 10–15 years, SEK 80,000–140,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/gle/"
             }
           }
         ]
@@ -2203,6 +2727,32 @@
               "title": "Auto Express (12.03.2026) — Used Mercedes S-Class Mk6 (W222, 2013–2020) review: service every 12 months/15,500 miles; 3.0 diesel guide prices £370, £833, £645, £833, £645, £955 ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/mercedes/s-class/352619/used-mercedes-s-class-review"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 6–8 שנים או 80–100 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 7,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: S-Class 7G/9G gearbox oil every 6–8 years or 80,000–100,000 km, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "מתלה אוויר: כריות לסרן אחד, לרוב בגיל 8–15 שנים: כ-₪2,522–7,883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              2522,
+              7883
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: S-Class air-suspension bellows per axle (compressor SEK 15,000–30,000), typically after 8–15 years, SEK 8,000–25,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
           }
         ]
       },
@@ -2269,6 +2819,45 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — S-Class full service: franchise-dealer estimate £337–425 (3.0–4.7 engines, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/table/mercedes-benz/s-class/full-service?p=1"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 6–8 שנים או 80–100 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 7,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: S-Class 7G/9G gearbox oil every 6–8 years or 80,000–100,000 km, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "מתלה אוויר: כריות לסרן אחד, לרוב בגיל 8–15 שנים: כ-₪2,522–7,883 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              2522,
+              7883
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: S-Class air-suspension bellows per axle (compressor SEK 15,000–30,000), typically after 8–15 years, SEK 8,000–25,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "משאבת דלק בלחץ גבוה במנוע ה-V6: תקלה מוכרת ולא יקרה, כ-₪1,500 (חלק ביבוא אישי, לפני עבודה)",
+            "kind": "risk",
+            "costIls": [
+              1500,
+              1500
+            ],
+            "scope": "3.5 V6 בנזין (M276), 2011–2014",
+            "source": {
+              "title": "auto.co.il (19.01.2023) — recommended used luxury cars: Mercedes 3.5 V6 M276 (C/E/CLS/S-Class, about 2011–2014) high-pressure fuel pump ≈ ₪1,500 bought via eBay",
+              "url": "https://www.auto.co.il/articles/car-news/local-news/135806/"
             }
           }
         ]
@@ -2347,6 +2936,20 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: S-Class average AUD 1133.33 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — כל 6–8 שנים או 80–100 אלף ק״מ: כ-₪1,577–2,838 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 7,
+            "costIls": [
+              1577,
+              2838
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: S-Class 7G/9G gearbox oil every 6–8 years or 80,000–100,000 km, SEK 5,000–9,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
             }
           }
         ]
@@ -2512,6 +3115,32 @@
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — GL-Class full service: franchise-dealer estimate £353–498 (3.0–5.5 engines, model year 2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/mercedes-benz/gl-class/full-service"
             }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — כל 4–6 שנים או 60–100 אלף ק״מ: כ-₪3,153–6,306 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 80000,
+            "intervalYears": 5,
+            "costIls": [
+              3153,
+              6306
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: GLS discs and pads all four, every 4–6 years or 60,000–100,000 km, SEK 10,000–20,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "מתלה אוויר: החלפת כרית אחת, לרוב בגיל 10–15 שנים: כ-₪2,522–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              2522,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: GLS AIRMATIC bellow each (compressor SEK 12,000–20,000), typically at 10–15 years, SEK 8,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
           }
         ]
       },
@@ -2573,6 +3202,46 @@
             "source": {
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: GLS average AUD 1100.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+            }
+          },
+          {
+            "he": "דיסקים ורפידות בכל ארבעת הגלגלים — כל 4–6 שנים או 60–100 אלף ק״מ: כ-₪3,153–6,306 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "wear",
+            "intervalKm": 80000,
+            "intervalYears": 5,
+            "costIls": [
+              3153,
+              6306
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: GLS discs and pads all four, every 4–6 years or 60,000–100,000 km, SEK 10,000–20,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "מתלה אוויר: החלפת כרית אחת, לרוב בגיל 10–15 שנים: כ-₪2,522–3,784 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבדוק שהרכב לא שוקע אחרי לילה בחניה",
+            "kind": "risk",
+            "costIls": [
+              2522,
+              3784
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: GLS AIRMATIC bellow each (compressor SEK 12,000–20,000), typically at 10–15 years, SEK 8,000–12,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–80 אלף ק״מ או 4–6 שנים: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 70000,
+            "intervalYears": 5,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: GLS 9G-Tronic oil about every 60,000–80,000 km or 4–6 years, SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
             }
           }
         ]
@@ -2905,6 +3574,33 @@
               "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: G-Class average AUD 1,416.67 per service (3-year plan), every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההעברה ובשלושת הדיפרנציאלים — כל 40–60 אלף ק״מ או אחרי מעבר במים: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 50000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: G-Class transfer-case and differential oil every 40,000–60,000 km or after wading, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההילוכים האוטומטית — בערך כל 60–100 אלף ק״מ: כ-₪1,261–2,207 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 80000,
+            "costIls": [
+              1261,
+              2207
+            ],
+            "scope": "דיזל / בנזין",
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: G-Class 9G-Tronic oil every 60,000–100,000 km (recommended), SEK 4,000–7,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
+            }
           }
         ]
       },
@@ -3002,6 +3698,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — G Wagen full service: franchise-dealer estimate £400–450 (3.0 diesel engine, model years 2010–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.clickmechanic.com/price-estimates/mercedes-benz/g-wagen/full-service"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבת ההעברה ובשלושת הדיפרנציאלים — כל 40–60 אלף ק״מ או אחרי מעבר במים: כ-₪1,104–1,892 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "kind": "scheduled",
+            "intervalKm": 50000,
+            "costIls": [
+              1104,
+              1892
+            ],
+            "source": {
+              "title": "BilKoll / minbilkoll.se (page data 08/2026; Swedish workshop prices) — Mercedes-Benz model-by-model table: G-Class transfer-case and differential oil every 40,000–60,000 km or after wading, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3153 ILS (Wise mid-market, viewed 18.12.2026)",
+              "url": "https://minbilkoll.se/service-kostnader/mercedes-benz/"
             }
           }
         ]

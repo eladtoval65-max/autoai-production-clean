@@ -1,6 +1,6 @@
 {
   "make": "suzuki",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "swift": {
       "AZ": {
@@ -1510,32 +1510,6 @@
           "note": "4 כוכבים (Euro NCAP, 2007) — מבחן לדגם לפני מתיחות הפנים; מקור: Autoblog.it המצטט את Euro NCAP"
         },
         "maintenance": [
-          {
-            "he": "דיפרנציאל קדמי שחוק: החלפה בחדש יקרה. בנסיעת מבחן: להקשיב ליללות/רעשים מהסרן הקדמי ובפניות.",
-            "kind": "risk",
-            "costIls": [
-              10000,
-              10000
-            ],
-            "scope": "4x4",
-            "source": {
-              "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara (gen 3) used buying guide: worn front differential, new unit ≈ ₪10,000",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
-            }
-          },
-          {
-            "he": "יחידת תיבת ההעברה/דיפרנציאל (קומבו) נשחקת גם ברכבים שלא נסעו בשטח: שיפוץ כ-₪1,000, יחידה חדשה כ-₪3,000.",
-            "kind": "risk",
-            "costIls": [
-              1000,
-              3000
-            ],
-            "scope": "4x4",
-            "source": {
-              "title": "auto.co.il (24.01.2023) — Suzuki Grand Vitara (gen 3) used buying guide: transfer-case/differential combo unit wears; rebuild ≈ ₪1,000, new ≈ ₪3,000",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135821/"
-            }
-          },
           {
             "he": "סדק אפשרי בבלוק מנוע 2.4 (מנועים מסדרה 100–108, ייצור 6/2008–2/2010): סוזוקי נותנת בלוק חדש באחריות ל-20 שנה בתנאי היסטוריית טיפולים, אבל הרכבת המנוע עולה ₪6,000–7,000. בקנייה: לבדוק את מספר המנוע ותיעוד טיפולים.",
             "kind": "risk",

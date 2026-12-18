@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "models": {
     "golf": {
       "Mk7": {
@@ -110,19 +110,6 @@
             "source": {
               "title": "auto.co.il (25.06.2024) — three used family cars under ₪80,000: VW Golf 2018 water pump replacement ≈ ₪2,500",
               "url": "https://www.auto.co.il/articles/car-news/local-news/137236/"
-            }
-          },
-          {
-            "he": "מכטרוניק (מוח) בתיבת DSG7: ₪4,000–8,000. בנסיעת מבחן: זעזועים או נורת תקלה בתיבה.",
-            "kind": "risk",
-            "costIls": [
-              4000,
-              8000
-            ],
-            "scope": "DSG",
-            "source": {
-              "title": "ynet (01.11.2019) — used guide VW Golf 7th gen (2013–2019): DSG mechatronic unit ₪4,000–8,000; clutch pair ₪3,000–5,000",
-              "url": "https://www.ynet.co.il/articles/0,7340,L-5613756,00.html"
             }
           },
           {
