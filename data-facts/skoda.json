@@ -2514,17 +2514,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי כל שנתיים או 30,000 ק\"מ: כ-₪860 בחבילת טיפולים, כ-₪1,110 בתשלום לכל ביקור (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי (קטן) לפי מחירון היבואן: ₪650–820 — המחיר פורסם לפולקסווגן ID.4 ולסקודה אניאק, דגמים אחים על אותה פלטפורמה (מחירי 2023). לוודא מול מרכז השירות את המחיר והמרווח לדגם הזה.",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 2,
             "costIls": [
-              860,
-              1107
+              650,
+              820
             ],
             "source": {
-              "title": "CarExpert Australia (04.09.2025) — Skoda Elroq servicing every 2 years/30,000 km: 10-year service pack AUD 1,950 (5 visits ≈ AUD 390 each) or AUD 502 per visit pay-as-you-go; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2026-skoda-elroq-review"
+              "title": "iCar (12.11.2023) — EV small-service prices from the importers' price lists: VW ID.4 / Skoda Enyaq ₪650–820 (SISTER MODELS, not quoted for this model; 2023 prices). Interval: CarExpert Australia (04.09.2025), Elroq: 2 years/30,000 km",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           }
         ]

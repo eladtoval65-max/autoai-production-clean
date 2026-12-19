@@ -601,18 +601,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך מורשה של היבואן (טווח מחירים לביקור)",
+            "he": "טיפול קטן — ממוצע הצעות מחיר ממוסכים פרטיים בישראל (2025–2026, לא מחירון היבואן): כ-₪539. המחיר אינו מפורט לפי שנתון.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              418,
-              786
+              539,
+              539
             ],
-            "scope": "1.8 בנזין אוטומטית (סדאן)",
             "source": {
-              "title": "Wheel long-term test summary (08.05.2011, prices 2009–2011) — Honda Civic 2008 1.8: authorized-dealer services ₪418 (15,629 km), ₪660, ₪786 (excl. a ₪1,152 visit that included rear brake pads)",
-              "url": "https://wheel.co.il/%D7%94%D7%95%D7%A0%D7%93%D7%94-%D7%A1%D7%99%D7%95%D7%95%D7%99%D7%A7-%D7%9E%D7%91%D7%97%D7%9F-%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%A1%D7%99%D7%9B%D7%95/"
+              "title": "Galgalim + CarDate (04.11.2026, viewed 19.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Honda Civic small service (every 15,000 km or yearly) ₪539",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
           },
           {

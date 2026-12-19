@@ -863,17 +863,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי, מומר לשקלים, לייחוס בלבד): כ-₪440 לטיפול קטן, עד כ-₪1,090 לטיפול הגדול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במרכז שירות מורשה של MG: הטיפול הראשון לדגמים החשמליים ₪350 כולל מע״מ, פעם בשנה או 24 אלף ק״מ. טיפול עם נוזל בלמים ומסנן מזגן עולה יותר — כ-₪877 לפי מחירון היבואן ל-ZS EV (2022; לדגם הזה ייתכן מחיר שונה).",
             "kind": "service",
-            "intervalKm": 25000,
+            "intervalKm": 24000,
             "intervalYears": 1,
             "costIls": [
-              443,
-              1090
+              350,
+              877
             ],
             "source": {
-              "title": "CarExpert Australia (07.03.2026) — 2026 MG S5 EV review: capped-price servicing every 12 months/25,000 km, AUD 206 / 272 / 441 / 479 / 206 / 507 / 206 (7 years, total AUD 2,317); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2026-mg-s5-ev-review"
+              "title": "Pro Motors, authorized MG service centre, Be'er Tuvia (updated 10/2026) — all electric MG models (this model not named): first service ₪350 incl. VAT, every 24,000 km or yearly. Upper figure ₪877: MG Israel importer cost sheet for the sister ZS EV (20.02.2022), service with brake fluid and cabin filter",
+              "url": "https://pro-motors.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-mg/"
             }
           }
         ]
@@ -917,17 +917,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,110 לטיפול, פעם בשנה או 25 אלף ק\"מ. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי במרכז שירות מורשה של MG: הטיפול הראשון לדגמים החשמליים ₪350 כולל מע״מ, פעם בשנה או 24 אלף ק״מ. טיפול עם נוזל בלמים ומסנן מזגן עולה יותר — כ-₪877 לפי מחירון היבואן ל-ZS EV (2022; לדגם הזה ייתכן מחיר שונה).",
             "kind": "service",
-            "intervalKm": 25000,
+            "intervalKm": 24000,
             "intervalYears": 1,
             "costIls": [
-              1114,
-              1114
+              350,
+              877
             ],
             "source": {
-              "title": "CarExpert Australia (20.11.2024) — 2025 MG Cyberster review: servicing every 12 months/25,000 km, 10-year capped-price total AUD 5,034 (= AUD 503.4 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2025-mg-cyberster-review"
+              "title": "Pro Motors, authorized MG service centre, Be'er Tuvia (updated 10/2026) — all electric MG models (this model not named): first service ₪350 incl. VAT, every 24,000 km or yearly. Upper figure ₪877: MG Israel importer cost sheet for the sister ZS EV (20.02.2022), service with brake fluid and cabin filter",
+              "url": "https://pro-motors.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-mg/"
             }
           }
         ]
@@ -982,17 +982,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (חשמלי): כ-₪575 (הנעה אחורית) עד כ-₪605 (4X4) לטיפול בממוצע — מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה",
+            "he": "טיפול תקופתי במרכז שירות מורשה של MG: הטיפול הראשון לדגמים החשמליים ₪350 כולל מע״מ, פעם בשנה או 24 אלף ק״מ. טיפול עם נוזל בלמים ומסנן מזגן עולה יותר — כ-₪877 לפי מחירון היבואן ל-ZS EV (2022; לדגם הזה ייתכן מחיר שונה).",
             "kind": "service",
-            "intervalKm": 25000,
+            "intervalKm": 24000,
             "intervalYears": 1,
             "costIls": [
-              573,
-              605
+              350,
+              877
             ],
             "source": {
-              "title": "CarExpert Australia (04.06.2026) — 2026 MG S6 EV review: service every 12 months/25,000 km, average capped-price service AUD 268 (RWD) / AUD 283 (AWD) per visit; FOREIGN price converted to ₪ at 1 AUD = 2.138 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2026-mg-s6-ev-review"
+              "title": "Pro Motors, authorized MG service centre, Be'er Tuvia (updated 10/2026) — all electric MG models (this model not named): first service ₪350 incl. VAT, every 24,000 km or yearly. Upper figure ₪877: MG Israel importer cost sheet for the sister ZS EV (20.02.2022), service with brake fluid and cabin filter",
+              "url": "https://pro-motors.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-mg/"
             }
           }
         ]

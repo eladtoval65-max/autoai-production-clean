@@ -2444,16 +2444,16 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לרכב חשמלי (מחיר פולקסווגן בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪810–914 לטיפול, פעם בשנתיים ללא תלות בקילומטראז'. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול תקופתי (קטן) לפי מחירון היבואן: ₪650–820 — המחיר פורסם לפולקסווגן ID.4 ולסקודה אניאק, דגמים אחים על אותה פלטפורמה (מחירי 2023). לוודא מול מרכז השירות את המחיר והמרווח לדגם הזה.",
             "kind": "service",
             "intervalYears": 2,
             "costIls": [
-              810,
-              914
+              650,
+              820
             ],
             "source": {
-              "title": "Auto Express (06.06.2023) — Used VW ID.3 Mk1 (2020–) review: two-year service schedule with no mileage limit; standard service about £220 before the car is three, then £195 incl. pollen filter (brake fluid about £60 every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/id3/360359/used-volkswagen-id3-mk1-2020-date-review"
+              "title": "iCar (12.11.2023) — EV small-service prices from the importers' price lists: VW ID.4 / Skoda Enyaq ₪650–820 (SISTER MODELS, not quoted for this model; 2023 prices). Interval: Auto Express (06.06.2023), used ID.3 review: every two years, no mileage limit (UK)",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           },
           {
@@ -3935,17 +3935,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לרכב חשמלי (כל שנתיים, ממוצע לטיפול בתוכנית מחיר קבוע): ₪1,243–₪1,279 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול תקופתי (קטן) לפי מחירון היבואן: ₪650–820 — המחיר פורסם לפולקסווגן ID.4 ולסקודה אניאק, דגמים אחים על אותה פלטפורמה (מחירי 2023). לוודא מול מרכז השירות את המחיר והמרווח לדגם הזה.",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 2,
             "costIls": [
-              1243,
-              1279
+              650,
+              820
             ],
             "source": {
-              "title": "CarExpert Australia (10.04.2025) — 2025 VW ID.5 review: servicing every 2 years/30,000 km; capped-price totals AUD 1,785 for 6 years/90,000 km (AUD 595 per visit) and AUD 2,890 for 10 years/150,000 km (AUD 578 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2025-volkswagen-id-5-review"
+              "title": "iCar (12.11.2023) — EV small-service prices from the importers' price lists: VW ID.4 / Skoda Enyaq ₪650–820 (SISTER MODELS, not quoted for this model; 2023 prices). Interval: CarExpert Australia (10.04.2025), ID.5 review: 2 years/30,000 km",
+              "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
           },
           {

@@ -1490,18 +1490,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן (סה״כ ₪9,322 עד 120 אלף ק״מ)",
+            "he": "טיפול תקופתי במוסך פרטי ברעננה (לא מוסך היבואן): ₪650, ולשנתון 2021 ומעלה ₪600 — כולל עבודה ומע״מ. מסננים ונוזל בלמים בתוספת. אצל היבואן יקר יותר: כ-₪1,165–1,554 לביקור (מחירי 2020).",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1165,
-              1554
+              600,
+              650
             ],
-            "scope": "XCeed",
             "source": {
-              "title": "ynet (08.04.2020) — importer central-garage service cost to 120,000 km, Kia XCeed ₪9,322; ₪ per visit = total ÷ 8 / ÷ 6 (article counts both) (2020 prices)",
-              "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'Kia Ceed' periodic-service page (© 2026, viewed 19.12.2026; no model years stated): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs charged extra. ₪600 for model year 2021 on. Interval and importer comparison: ynet (08.04.2020) — Kia XCeed importer total ₪9,322 to 120,000 km",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%a7%d7%99%d7%94-%d7%a1%d7%99%d7%93/"
             }
           },
           {

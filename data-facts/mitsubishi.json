@@ -879,45 +879,44 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך מורשה",
+            "he": "טיפול תקופתי במוסך פרטי ברעננה (לא מוסך היבואן): ₪650 כולל עבודה ומע״מ — שמן, מסנן שמן ובדיקות. מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת. במוסך מורשה יקר יותר: ₪1,010 (מחירי 2019).",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1010,
-              1010
+              650,
+              650
             ],
-            "scope": "1.5 טורבו",
             "source": {
-              "title": "iCar long-term test (04/2019) — Mitsubishi Eclipse Cross 1.5T, 15,000 km/1-year service: ₪1,010 incl. VAT",
-              "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_מיצובישי_אקליפס_קרוס_במבחן_ארוך_טווח/"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'Mitsubishi Eclipse Cross' periodic-service page (© 2026, viewed 19.12.2026; no model years stated): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs charged extra. Interval and authorised-garage comparison: iCar long-term test (04/2019) — 15,000 km/1 year, ₪1,010",
+              "url": "https://ad-raanana.co.il/%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%A7%D7%9C%D7%99%D7%A4%D7%A1-%D7%A7%D7%A8%D7%95%D7%A1/"
             }
           },
           {
-            "he": "הטיפול הרביעי (שנה 4) כולל נוזל קירור ושמן גיר: כ-₪2,992 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,982",
+            "he": "הטיפול הרביעי (שנה 4) כולל נוזל קירור ושמן גיר: כ-₪2,992 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪2,342",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              1982,
-              1982
+              2342,
+              2342
             ],
             "scope": "1.5 טורבו",
             "source": {
-              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: annual servicing; the fourth service adds coolant and gearbox oil, £720; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: annual servicing; the fourth service adds coolant and gearbox oil, £720; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; recomputed 19.12.2026 after the service price changed), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
             }
           },
           {
-            "he": "הטיפול החמישי (שנה 5) כולל מסננים ומצתים: כ-₪2,003 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪993",
+            "he": "הטיפול החמישי (שנה 5) כולל מסננים ומצתים: כ-₪2,003 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). העלות כאן היא התוספת מעבר לטיפול רגיל: כ-₪1,353",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              993,
-              993
+              1353,
+              1353
             ],
             "scope": "1.5 טורבו",
             "source": {
-              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: fifth service £482 with new filters and spark plugs; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; computed 15.12.2026), since it replaces a regular service",
+              "title": "Auto Express (22.2.2023) — Used Mitsubishi Eclipse Cross Mk1 review: fifth service £482 with new filters and spark plugs; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS. Cost here = this service − a regular service (regular price = the service item of this generation; recomputed 19.12.2026 after the service price changed), since it replaces a regular service",
               "url": "https://www.autoexpress.co.uk/mitsubishi/eclipse-cross/359696/used-mitsubishi-eclipse-cross-mk1-2018-2021-review"
             }
           }
@@ -1000,17 +999,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (₪628 בטיפול קטן עד ₪1,184 בטיפול 60 אלף)",
+            "he": "טיפול תקופתי במוסך פרטי ברעננה (לא מוסך היבואן): ₪650 כולל עבודה ומע״מ — שמן, מסנן שמן ובדיקות. מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת. טיפולים גדולים עם מצתים ומסננים יקרים יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              628,
-              1184
+              650,
+              650
             ],
             "source": {
-              "title": "Walla Cars (19.12.2013) — Mitsubishi Lancer 2007–2013 used guide: Hilukh Shishi service-network prices 15k–75k km incl. VAT (2013 prices)",
-              "url": "https://cars.walla.co.il/item/2704021"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'Mitsubishi Lancer' periodic-service page (© 2026, viewed 19.12.2026; no model years stated): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs charged extra. Interval: Walla Cars (19.12.2013) — Lancer 2007–2013 used guide; replaces its 2013 prices",
+              "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9C%D7%A0%D7%A1%D7%A8/"
             }
           },
           {

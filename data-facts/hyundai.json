@@ -2281,17 +2281,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי לפי מחירון היבואן (כלמוביל, 2013): ₪666–1,146 לפני מע״מ — כ-₪779–1,341 כולל מע״מ 17%; כל 20,000 ק״מ או שנה. מחירי 2013.",
+            "he": "טיפול תקופתי במוסך פרטי ברעננה (לא מוסך היבואן): ₪650 כולל עבודה ומע״מ — שמן, מסנן שמן ובדיקות. מסנני אוויר ומזגן, נוזל בלמים ומצתים בתוספת. הדגם נמכר גם כדיזל, והמחיר הזה לבנזין בלבד.",
             "kind": "service",
             "intervalKm": 20000,
             "intervalYears": 1,
             "costIls": [
-              779,
-              1341
+              650,
+              650
             ],
             "source": {
-              "title": "Walla Cars (28.02.2013, 2013 prices) — used Hyundai i30 1st gen: importer (Kalmobil) service prices excl. VAT 20k ₪666, 40k ₪1,146, 60k ₪789, 80k ₪1,146, 100k ₪919; service every 20,000 km or yearly; 17% VAT (2013 rate) added by us",
-              "url": "https://cars.walla.co.il/item/2620609"
+              "title": "Ad Raanana service centre (independent for this make, not its importer) — 'Hyundai i30' periodic-service page (© 2026, viewed 19.12.2026; no model years stated): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs charged extra. Interval: Walla Cars (28.02.2013) — i30 1st gen, every 20,000 km or yearly; replaces its 2013 importer prices",
+              "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-i30/"
             }
           },
           {
@@ -3133,17 +3133,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן (טיפול 15,000: שמן, מסנן ובדיקה כללית)",
+            "he": "טיפול שנתי במוסך פרטי בחולון (לא מוסך היבואן): ₪599 — שמן, מסנן שמן ומסנן אוויר. המחיר אינו מפורט לפי שנתון או מנוע.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              527,
-              527
+              599,
+              599
             ],
-            "scope": "2.0 היברידי",
             "source": {
-              "title": "iCar long-term test (12/2016) — Hyundai Sonata Hybrid, 15,000 km service at Hyundai's central service centre, Petah Tikva: ₪527",
-              "url": "https://www.icar.co.il/%D7%9E%D7%91%D7%97%D7%A0%D7%99_%D7%A8%D7%9B%D7%91/Live_Blog:_%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_%D7%A1%D7%95%D7%A0%D7%98%D7%94_%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99%D7%AA_%D7%91%D7%9E%D7%91%D7%97%D7%9F_%D7%90%D7%A8%D7%95%D7%9A_%D7%98%D7%95%D7%95%D7%97/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' for Hyundai Sonata ₪599 (viewed 19.12.2026; no model years stated) — engine oil + oil filter + air filter; VAT not stated; usually every 15,000 km or a year. Replaces the 2016 importer price ₪527 (iCar long-term test)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A1%D7%95%D7%A0%D7%98%D7%94"
             }
           }
         ]
@@ -4278,18 +4278,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך פרטי (מרכז שירות הבירה, ירושלים — לא מוסך היבואן): קטן ₪682 / גדול ₪1,056 כולל עבודה ומע״מ; מחירי 2020; במוסך היבואן לרוב יקר יותר",
+            "he": "טיפול שנתי במוסך פרטי בחולון (לא מוסך היבואן): ₪499 — שמן, מסנן שמן ומסנן אוויר. טיפול גדול עם מצתים יקר יותר — ₪1,056 במוסך פרטי בירושלים (מחירי 2020).",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              682,
-              1056
+              499,
+              499
             ],
-            "scope": "1.6",
             "source": {
-              "title": "Abira service centre, Jerusalem (not a Hyundai importer garage) — 'Hyundai 1.6 (all years)' service deal: small ₪682 / large ₪1,056 (large adds air filter + original spark plugs) incl. labour and VAT; page last updated 18.08.2020 (2020 prices). Interval yearly / 15,000 km per Hyundai Israel.",
-              "url": "https://abira.co.il/deals/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99-1-6-%d7%9b%d7%9c-%d7%94%d7%a9%d7%a0%d7%99%d7%9d/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' for Hyundai Veloster ₪499 (viewed 19.12.2026; no model years stated) — engine oil + oil filter + air filter; VAT not stated; usually every 15,000 km or a year. Large-service comparison: Abira, Jerusalem (2020 prices, Hyundai 1.6)",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%95%D7%9C%D7%95%D7%A1%D7%98%D7%A8"
             }
           },
           {
