@@ -77,7 +77,7 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' במנוע 1.2 טורבו, כולל המותחן: היצרן קבע 180 אלף ק״מ או 10 שנים, אבל הרצועה מתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,000–4,000 (מחירי 2022). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
             "costIls": [
               3000,
@@ -85,11 +85,11 @@
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: TheCar (19.09.2024) — original PSA interval 180,000 km / 10 years; TheCar advises far earlier on used cars",
+              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             },
-            "intervalKm": 180000,
-            "intervalYears": 10
+            "intervalKm": 100000,
+            "intervalYears": 6
           }
         ]
       },
@@ -511,6 +511,20 @@
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=29&modle=527&year=2014&gear=1"
             },
             "intervalKm": 15000
+          },
+          {
+            "he": "החלפת מצתים — כל 40,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 40000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "1.6 VTi בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: auto-abc.eu — Citroën C4 2010 1.6 petrol 120 hp: every 40,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
           }
         ]
       },
@@ -888,17 +902,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) — כל 12 שנים או כ-206,000 ק״מ לפי המקור: ₪2,000–4,200 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). בקנייה: לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪2,000–4,200 (הצעות ממוסכים בישראל 2025–2026). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
-            "intervalKm": 206000,
-            "intervalYears": 12,
+            "intervalKm": 100000,
+            "intervalYears": 6,
             "costIls": [
               2000,
               4200
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Citroën C3 Aircross 2020 ₪2,000–4,200 (engine and water pump not stated); interval: Auto Express (19.02.2025), petrol cambelt every 12 years or 128,000 miles",
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Citroën C3 Aircross 2020 ₪2,000–4,200 (engine and water pump not stated). Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
@@ -1415,7 +1429,7 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' במנוע 1.2 טורבו, כולל המותחן: היצרן קבע 180 אלף ק״מ או 10 שנים, אבל הרצועה מתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,000–4,000 (מחירי 2022). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
             "costIls": [
               3000,
@@ -1423,11 +1437,11 @@
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: TheCar (19.09.2024) — original PSA interval 180,000 km / 10 years; TheCar advises far earlier on used cars",
+              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt). Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             },
-            "intervalKm": 180000,
-            "intervalYears": 10
+            "intervalKm": 100000,
+            "intervalYears": 6
           },
           {
             "he": "החלפה מונעת של סט התזמון אחרי כ-150 אלף ק\"מ. בקנייה של רכב עם קילומטראז׳ גבוה: לשאול אם בוצעה.",
@@ -1574,6 +1588,21 @@
             "source": {
               "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group 'C4, C5, C6, C5 Aircross, Berlingo' (C4 X not named separately; it is the C4 fastback): OE Year 1 £259 / OE Year 2 £304 ('from' prices); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 187,000 ק״מ או 10 שנים: ₪3,000–4,000 (מחירי 2022, לאותו מנוע בדגמים אחרים). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "scheduled",
+            "intervalKm": 187000,
+            "intervalYears": 10,
+            "costIls": [
+              3000,
+              4000
+            ],
+            "scope": "1.2 PureTech",
+            "source": {
+              "title": "auto.co.il (31.10.2022) — Peugeot/Citroën/DS 1.2 petrol, 2013 on: full belt replacement ≈ ₪3,000–4,000. Interval: Auto Express (21.09.2026) — used C4 X buyer's guide: PureTech cambelt every 10 years or 116,000 miles; on earlier 1.2 PureTech cars the maker cut it to 6 years/100,000 km (L'argus). Price not quoted for the C4 X itself",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
         ]

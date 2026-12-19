@@ -968,6 +968,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Honda CR-V' page (viewed 28.11.2026; no model years stated): ₪499 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%94%D7%95%D7%A0%D7%93%D7%94crv"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 120,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "2.0 בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: auto-abc.eu — Honda CR-V 2012 2.0 petrol 155 hp: every 120,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
           }
         ]
       },

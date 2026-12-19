@@ -3229,6 +3229,34 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Kia Soul ₪499 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%A7%D7%99%D7%94"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 45,000 ק״מ או 3 שנים: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "intervalYears": 3,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "1.6 בנזין, 2009–2011",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: Haynes maintenance plans, Kia Soul 2009–2014 — 1.6 CVVT 2009–2011: every 45,000 km/36 months (from 2012: 60,000 km nickel plugs, 150,000 km iridium)",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 (2021 price, general reference, VAT not stated for this line). Interval: Haynes maintenance plans, Kia Soul 2009–2014 — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },

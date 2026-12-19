@@ -2013,6 +2013,34 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Skoda Superb' page (viewed 12.12.2026): ₪649 — engine oil to maker spec + oil filter + air filter; VAT not stated; no model years; interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%95%D7%93%D7%94%D7%A1%D7%95%D7%A4%D7%A8%D7%91"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק״מ או 5 שנים: ₪1,080–2,160 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "intervalYears": 5,
+            "costIls": [
+              1080,
+              2160
+            ],
+            "scope": "1.8T",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — timing belt, regular car ₪1,080–2,160, parts and labour; VAT not stated; general range, not model-specific. Interval: carchecker.pro — Skoda Superb Mk1 1.8T (updated 05/2026): every 90,000 km or 5 years, with the water pump",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 (2021 price, general reference, VAT not stated for this line). Interval: Haynes maintenance plans, Skoda Superb — every 2 years, all models",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }

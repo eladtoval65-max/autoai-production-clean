@@ -1157,6 +1157,20 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 6' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; price for model years 2003–2012 (2013+ ₪100 more); interval yearly/15,000 km (page category \"annual service 10,000 / 15,000\"; Israeli norm)",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%946"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 120,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: Mazda6 2011 scheduled-maintenance booklet (mazdausa.com) — 2.5 petrol: every 120,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
           }
         ]
       },
@@ -1255,6 +1269,20 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Mazda 6' page (viewed 12.12.2026): ₪500 — engine oil to maker spec + oil filter + air filter; VAT not stated; price for model years 2003–2012 (2013+ ₪100 more); matches Walla Cars (29.09.2009) used Mazda6 2002–2008 small service ≈ ₪500 every 15,000 km or yearly",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%946"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 120,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: Mazda6 2005 scheduled-maintenance booklet (mazdausa.com) — every 120,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ],
@@ -1959,6 +1987,20 @@
               "title": "Reim Afula — authorized Mazda service centre, 'Mazda 5 (up to 2014)' service page (modified 04/2022): small service ₪600 / large service ₪975 incl. labour and VAT (2022 prices; page title says ₪550, body ₪600 — higher used). Interval 15,000 km / 12 months per Mazda owner's manual, as for the other Mazda entries",
               "url": "https://reimafula.co.il/treatments/mazda/%D7%9E%D7%90%D7%96%D7%93%D7%94-5-%D7%A2%D7%93-%D7%A9%D7%A0%D7%AA-2014/"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 120,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: Mazda5 2010 owner's manual, North America (manualsdir.com/manuals/117432, p.274) — every 120,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
           }
         ],
         "issues": [
@@ -2245,6 +2287,19 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Mazda MX-5 full service: franchise-dealer estimate £233–285 (1.8 / 2.0, model years 2005–2013 = NC), independent £134–178; annual service 'an absolute must' (MX5 Parts UK routine servicing page); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://clickmechanic.com/price-estimates/mazda/mx-5/full-service"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 120,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 120000,
+            "costIls": [
+              270,
+              648
+            ],
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: MX-5 2015 scheduled-maintenance booklet (mazdausa.com) — every 120,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]

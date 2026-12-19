@@ -1311,6 +1311,20 @@
               "title": "AutoGuru Australia (viewed 12.12.2026) — Mitsubishi Challenger (first gen = Pajero Sport K9) 15,000 km / 12 months logbook service, quotes for 1999/2001 cars: AUD 239.68–240.82 incl. GST; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026, as used elsewhere in these files)",
               "url": "https://www.autoguru.com.au/car-service/mitsubishi/challenger/15000-kms-12-months"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק״מ: ₪1,080–2,160 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              1080,
+              2160
+            ],
+            "scope": "2.5 TD",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — timing belt, regular car ₪1,080–2,160, parts and labour; VAT not stated; general range, not model-specific. Interval: auto-abc.eu — Mitsubishi Pajero 2000 2.5 diesel 100 hp: maker 90,000 km (SISTER MODEL; the site advises 60,000 km in practice)",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
           }
         ]
       }
@@ -1664,6 +1678,20 @@
             "source": {
               "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Mitsubishi Colt not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60,000 ק״מ: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "1.3 בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: auto-abc.eu — Mitsubishi Colt 2008 1.3 petrol: every 60,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]

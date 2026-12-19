@@ -103,17 +103,17 @@
             "scope": "Corsa-e חשמלי"
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) — כל 180,000 ק״מ או 10 שנים לפי המקורות: ₪3,200–3,400 כולל עבודה (הצעות אמיתיות ממוסכים בישראל, 2025–2026). הרצועה טבולה בשמן ועלולה להתבלות מוקדם — לבדוק את מצבה בטיפולים. בקנייה: לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,200–3,400 (הצעות ממוסכים בישראל 2025–2026). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
-            "intervalKm": 180000,
-            "intervalYears": 10,
+            "intervalKm": 100000,
+            "intervalYears": 6,
             "costIls": [
               3200,
               3400
             ],
             "scope": "1.2 בנזין",
             "source": {
-              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Opel Corsa 2021 ₪3,200–3,400 (engine and water pump not stated); interval: auto-abc.eu — Corsa 2019 1.2 petrol 180,000 km; Pentagon Vauxhall dealer (UK) — Corsa 10 years",
+              "title": "Galgalim (Israel, viewed 15.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: Opel Corsa 2021 ₪3,200–3,400 (engine and water pump not stated). Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
@@ -772,6 +772,21 @@
               "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 193,000 ק״מ או 8 שנים: ₪3,000–4,000 (מחירי 2022, לאותו מנוע בפיג׳ו וסיטרואן). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
+            "kind": "scheduled",
+            "intervalKm": 193000,
+            "intervalYears": 8,
+            "costIls": [
+              3000,
+              4000
+            ],
+            "scope": "1.2 טורבו בנזין",
+            "source": {
+              "title": "auto.co.il (31.10.2022) — Peugeot/Citroën/DS 1.2 petrol, 2013 on: full belt replacement ≈ ₪3,000–4,000. Interval: Auto Express (07.03.2025) — used Vauxhall Astra Mk8 buyer's guide: cambelt every 8 years or 120,000 miles. Price not quoted for the Astra itself",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
+            }
           }
         ]
       },
@@ -1053,17 +1068,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (במנוע 1.2; בפלאג-אין שרשרת): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,000–4,000 (מחירי 2022). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
-            "intervalKm": 180000,
-            "intervalYears": 10,
+            "intervalKm": 100000,
+            "intervalYears": 6,
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (03.12.2025) — Used Vauxhall Grandland Mk1 (2017–2024) buyer's guide: 1.2 petrol and 1.5 diesel have a cambelt, replace every 10 years or 112,000 miles, (PHEV 1.6 is chain-driven)",
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
@@ -1295,17 +1310,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' (באמבט שמן) — כל כ-160,000 ק\"מ או 10 שנים: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,000–4,000 (מחירי 2022). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
-            "intervalKm": 160000,
-            "intervalYears": 10,
+            "intervalKm": 100000,
+            "intervalYears": 6,
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Opel Mokka B ('2026' guide prices): 1.2 PureTech belt-in-oil about every 160,000 km / 10 years",
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
@@ -1377,17 +1392,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 — כל 100,000 ק״מ או 6 שנים (היצרן קיצר מ-175 אלף ק״מ / 10 שנים): ₪3,000–4,000 (מחירי 2022). הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
             "kind": "scheduled",
-            "intervalKm": 180000,
-            "intervalYears": 10,
+            "intervalKm": 100000,
+            "intervalYears": 6,
             "costIls": [
               3000,
               4000
             ],
             "scope": "1.2 טורבו",
             "source": {
-              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (04.12.2020) — Used Vauxhall Crossland X review: cambelt every 10 years / 112,000 miles (1.2 petrol) at Vauxhall parts or with pattern parts",
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: L'argus (updated 05.04.2024) — Peugeot/Citroën cut the 1.2 PureTech belt interval from 175,000 km/10 years to 100,000 km/6 years; NTN-SNR technical bulletin KD459.70 (06/2022) states the same and lists this model",
               "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
@@ -1825,6 +1840,34 @@
             "source": {
               "title": "CarsGuide Australia (10.08.2022) — Holden capped-price servicing: Commodore (ZB, the rebadged Opel Insignia B; 2.0 petrol/diesel, 3.6 petrol) average AUD 307.57 per service over 7 years, every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://carsguide.com.au/car-advice/holden-capped-price-servicing-69882"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60,000 ק״מ או 4 שנים: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "1.5 טורבו בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark plugs ₪270–648, parts and labour; VAT not stated; general range, not model-specific. Interval: Haynes maintenance plans, Opel Insignia B 2017–2022 — 1.5 petrol: every 60,000 km/48 months",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 (2021 price, general reference, VAT not stated for this line). Interval: Haynes maintenance plans, Opel Insignia B 2017–2022 — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]
