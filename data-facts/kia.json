@@ -84,16 +84,16 @@
             }
           },
           {
-            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 60000,
             "costIls": [
-              940,
-              1567
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           },
           {
@@ -220,16 +220,16 @@
             }
           },
           {
-            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 60000,
             "costIls": [
-              940,
-              1567
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           },
           {
@@ -327,16 +327,16 @@
             }
           },
           {
-            "he": "טיפול במערכת המיזוג — כל 2–3 שנים: כ-₪328 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול במערכת המיזוג — כל 2–3 שנים: ₪250–600 למילוי גז (מחירון ישראלי 6/2026, כולל עבודה ומע״מ)",
             "kind": "scheduled",
             "intervalYears": 3,
             "costIls": [
-              328,
-              328
+              250,
+              600
             ],
             "source": {
-              "title": "Auto Express (01.11.2025) — Used Kia Sportage Mk3 (2010–2016) buyer's guide: air-con should be maintained every two or three years, at £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 06.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/sportage/64636/used-kia-sportage-mk3-2010-2016-buyers-guide-join-suv-crowd-less-youd-think"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — air-conditioning gas refill ₪250–600 at a regular garage, incl. labour and 18% VAT; general range. Interval: autoexpress.co.uk — Auto Express (01.11.2025) — Used Kia Sportage Mk3 (2010–2016) buyer's guide: air-con should be maintained every two or three years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -353,16 +353,16 @@
             }
           },
           {
-            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: כ-₪940–1567 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות ודיסקים קדמיים — רפידות בערך כל 40–80 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 60000,
             "costIls": [
-              940,
-              1567
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads SEK 3,000–5,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/sportage/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Sportage (JE/SL/QL/NQ5): brake pads about every 40,000–80,000 km, front discs + pads",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           }
         ]
@@ -425,17 +425,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים במנוע 2.0 בנזין — לפי לוח הזמנים האירופי כל 60 אלף ק\"מ: כ-₪1,070–1,560 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "he": "החלפת רצועת תזמון ומשאבת מים במנוע 2.0 בנזין — לפי לוח הזמנים האירופי כל 60 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              1068,
-              1559
+              1000,
+              2500
             ],
             "scope": "2.0 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 12.12.2026) — Kia Sportage timing belt and water pump replacement, 2.0 model years 2005–2010: independent garage £257–375 (franchise £370–539); timing-belt interval 60,000 km for the Sportage 2.0 petrol (142 hp) per auto-abc.eu service data (viewed 12.12.2026); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/sportage/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 12.12.2026) — Kia Sportage timing belt and water pump replacement, 2.0 model years 2005–2010:; timing-belt interval 60,000 km for the Sportage 2.0 petrol (142 hp) per",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -540,16 +540,16 @@
             }
           },
           {
-            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: כ-₪627–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: ₪650–720 במוסך פרטי (מחיר לדור הקודם, 2011–2016; היום ייתכן יותר)",
             "kind": "wear",
             "intervalKm": 50000,
             "costIls": [
-              627,
-              1097
+              650,
+              720
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/picanto/"
+              "title": "queenoftheroad.co.il with Autority (31.05.2021, page updated 14.07.2025) — Kia Picanto 2011–2016 guide: front pads + discs ₪650–720 incl. VAT (previous generation; no quote for 2017 on). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving",
+              "url": "https://www.queenoftheroad.co.il/%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D/"
             }
           },
           {
@@ -644,16 +644,16 @@
             }
           },
           {
-            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: כ-₪627–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות ודיסקים קדמיים — כל 40–60 אלף ק\"מ לפי סגנון נהיגה: ₪650–720 במוסך פרטי (פיקנטו 2011–2016; היום ייתכן יותר)",
             "kind": "wear",
             "intervalKm": 50000,
             "costIls": [
-              627,
-              1097
+              650,
+              720
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving, SEK 2,000–3,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/picanto/"
+              "title": "queenoftheroad.co.il with Autority (31.05.2021, page updated 14.07.2025) — Kia Picanto 2011–2016 guide: front pads + discs ₪650–720 incl. VAT. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Picanto (TA 2011–2017, JA 2017–): front brake pads + discs every 40,000–60,000 km depending on driving",
+              "url": "https://www.queenoftheroad.co.il/%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D/"
             }
           },
           {
@@ -737,18 +737,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים): כ-₪773–889",
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל כ-96,000 ק״מ או 6 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 96000,
             "intervalYears": 6,
             "costIls": [
-              773,
-              889
+              1000,
+              2500
             ],
             "scope": "1.0 / 1.1",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Kia Picanto timing belt and water pump replacement, 1.0/1.1 2004–2011: independent £180–207 (franchise £265–304); interval 72 months / 60,000 miles as quoted by a Kia dealer in Honest John Ask HJ #70153; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/picanto/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 08.12.2026) — Kia Picanto timing belt and water pump replacement, 1.0/1.1 2004–2011:; interval 72 months / 60,000 miles as quoted by a Kia John Ask HJ #70153",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -917,16 +917,16 @@
             }
           },
           {
-            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: כ-₪470–940 כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: ₪450–750 כולל עבודה ומע״מ (מחירון ישראלי 6/2026, מצבר 46–60 אמפר)",
             "kind": "wear",
             "intervalYears": 5,
             "costIls": [
-              470,
-              940
+              450,
+              750
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years, SEK 1,500–3,000 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/niro/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — battery replacement (46–60 Ah) ₪450–750 at a regular garage, incl. labour and 18% VAT; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -1042,16 +1042,16 @@
             }
           },
           {
-            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: כ-₪470–940 כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצבר 12V — בערך כל 4–6 שנים: ₪450–750 כולל עבודה ומע״מ (מחירון ישראלי 6/2026, מצבר 46–60 אמפר)",
             "kind": "wear",
             "intervalYears": 5,
             "costIls": [
-              470,
-              940
+              450,
+              750
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years, SEK 1,500–3,000 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/niro/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — battery replacement (46–60 Ah) ₪450–750 at a regular garage, incl. labour and 18% VAT; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Kia Niro (HEV/PHEV/EV, generation not specified): 12V battery every 4–6 years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1136,17 +1136,17 @@
             }
           },
           {
-            "he": "החלפת מצתים — כל כ-45,000 ק\"מ: כ-₪254–636 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים — כל כ-45,000 ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 45000,
             "costIls": [
-              254,
-              636
+              270,
+              648
             ],
             "scope": "בנזין (ב-1.0 טורבו: כל כ-30,000 ק״מ)",
             "source": {
-              "title": "BilKoll / minbilkoll.se — Kia Rio ('2026' guide prices): spark plugs about every 45,000 km (1.0 T-GDI about every 30,000 km), SEK 800 (independent, lowest) to SEK 2,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-kia-rio"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Kia Rio ('2026' guide prices): spark plugs about every 45,000 km (1.0 T-GDI about every 30,000 km)",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]
@@ -1318,17 +1318,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90 אלף ק\"מ: כ-₪1,022–2,028 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעת רצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "costIls": [
-              1022,
-              2028
+              1000,
+              2500
             ],
             "scope": "1.4",
             "source": {
-              "title": "ClickMechanic UK (viewed 14.12.2026) — Kia Rio 1.4 (2005–2011) timing belt + water pump: independent £246–£322, franchise dealer £353–£488; interval 90,000 km = maker-recommended per auto-abc.eu (Rio 1.4 petrol 97 hp, 2005); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/rio/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 14.12.2026) — Kia Rio 1.4 (2005–2011) timing belt + water pump:; interval 90,000 km = maker-recommended per auto-abc.eu (Rio 1.4 petrol 97 hp, 2005)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1355,18 +1355,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,010–1,675 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              1010,
-              1675
+              1000,
+              2500
             ],
             "scope": "1.5 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Kia Rio 1.5, 2000–2005, timing belt + water pump: £243 (independent, lowest) to £403 (franchise dealer, highest); interval: Haynes maintenance plans — Kia Rio 2000–2005, 1.5 (A5D): every 90,000 km/72 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/rio/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Kia Rio 2000–2005, 1.5 (A5D): every 90,000 km/72 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1519,18 +1519,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 16 שנה או 257 אלף ק\"מ: כ-₪2,078 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 16 שנה או 257 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 257000,
             "intervalYears": 16,
             "costIls": [
-              2078,
-              2078
+              1000,
+              2500
             ],
             "scope": "1.6 דיזל",
             "source": {
-              "title": "Auto Express (03.09.2022) — Used Kia Ceed Mk3 (2018–) review: petrol engines chain-driven; the diesel's cambelt is replaced every 16 years or 160,000 miles, around £500; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/ceed/358717/used-kia-ceed-mk3-2018-date-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (03.09.2022) — Used Kia Ceed Mk3 (2018–) review: petrol engines chain-driven; the diesel's cambelt is replaced every 16 years or 160,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1623,16 +1623,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪213 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              213,
-              213
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (03.01.2019, 2019 prices) — Used Kia Cee'd Mk2 (2012–2018) review: fresh brake fluid every two years at £50; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/ceed/105603/used-kia-ceed-mk2-2012-2018-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (03.01.2019, 2019 prices) — Used Kia Cee'd Mk2 (2012–2018) review: fresh brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1815,16 +1815,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: כ-₪191–382 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              191,
-              382
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se — Kia Stonic (updated 22.06.2026): brake fluid every 24 months, SEK 600–1,200; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/stonic/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se — Kia Stonic (updated 22.06.2026): brake fluid every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1983,16 +1983,16 @@
             }
           },
           {
-            "he": "החלפת שמן בתיבה האוטומטית — המלצת מוסכים, בערך כל 60 אלף ק\"מ: כ-₪795–1,431 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת שמן בתיבה האוטומטית — המלצת מוסכים, בערך כל 60 אלף ק\"מ: ₪500–900 כולל מע״מ (מוסך בירושלים, 2026, לרוב הרכבים הפרטיים)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              795,
-              1431
+              500,
+              900
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se — Kia Sorento UM/MQ4: automatic gearbox oil about every 60,000 km (workshop recommendation), SEK 2,500–4,500; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/kia/"
+              "title": "Ortzat garage, Jerusalem (updated 09.12.2026) — automatic-gearbox oil change ₪500–900 incl. VAT for most private cars; not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Kia Sorento UM/MQ4: automatic gearbox oil about every 60,000 km recommendation)",
+              "url": "https://ortzat.co.il/blog/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98%D7%99-%D7%9E%D7%AA%D7%99-%D7%9C%D7%94%D7%97%D7%9C%D7%99%D7%A3/"
             }
           }
         ]
@@ -2080,17 +2080,17 @@
             }
           },
           {
-            "he": "החלפת שמן בתיבה האוטומטית — בערך כל 60 אלף ק\"מ: כ-₪615 במוסך עצמאי עד כ-₪1,170 אצל סוכן (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת שמן בתיבה האוטומטית — בערך כל 60 אלף ק\"מ: ₪500–900 כולל מע״מ (מוסך בירושלים, 2026, לרוב הרכבים הפרטיים)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              615,
-              1168
+              500,
+              900
             ],
             "scope": "תיבה אוטומטית 8 הילוכים (בנזין/דיזל)",
             "source": {
-              "title": "BilKoll / minbilkoll.se (viewed 12.12.2026, '2026 guide prices', page undated) — Kia Sorento MQ4 (2020–): automatic gearbox oil change at about 6,000 mil (60,000 km), SEK 2,800–3,800 dealer / 2,000–2,800 independent; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, page copy 22.09.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-kia-sorento"
+              "title": "Ortzat garage, Jerusalem (updated 09.12.2026) — automatic-gearbox oil change ₪500–900 incl. VAT for most private cars; not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (viewed 12.12.2026, '2026 guide prices', page undated) — Kia Sorento MQ4 (2020–): automatic gearbox oil change at about 6,000 mil (60,000 km),000–2,800",
+              "url": "https://ortzat.co.il/blog/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98%D7%99-%D7%9E%D7%AA%D7%99-%D7%9C%D7%94%D7%97%D7%9C%D7%99%D7%A3/"
             }
           }
         ]
@@ -2951,30 +2951,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): brake fluid every two years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/optima/352970/used-kia-optima-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או כ-160 אלף ק\"מ: כ-₪336 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או כ-160 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 10,
             "costIls": [
-              336,
-              336
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): coolant after 10 years/100,000 miles, about £79 (then every two years/20,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/optima/352970/used-kia-optima-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (13.08.2020; no newer price found) — Used Kia Optima Mk2 (2016–2020): coolant after 10 years/100,000 miles (then every two years/20,000 miles)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3264,16 +3264,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (01.08.2019; no newer price found) — Used Kia Soul Mk2 (2014–2019): brake fluid every two years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/soul/84698/kia-soul-used-buyers-guide"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (01.08.2019; no newer price found) — Used Kia Soul Mk2 (2014–2019): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3409,16 +3409,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪285 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              285,
-              285
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (24.09.2013; no newer price found) — Used buyer's guide: Kia Carens (2006–2013): fresh brake fluid every other year, around £67; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/kia/carens/66105/used-buyers-guide-kia-carens/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (24.09.2013; no newer price found) — Used buyer's guide: Kia Carens (2006–2013): fresh brake fluid every other year",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3860,17 +3860,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ: כ-₪954–1,578 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "costIls": [
-              954,
-              1578
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Kia Cerato 1.6, 2004–2007, timing belt + water pump incl. labour: from £232 (independent) to £384 (franchise dealer); interval: 90,000 km = maker-recommended per auto-abc.eu (Cerato 2004 1.6 petrol 105 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/kia/cerato/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: 90,000 km = maker-recommended per auto-abc.eu (Cerato 2004 1.6 petrol 105 hp)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

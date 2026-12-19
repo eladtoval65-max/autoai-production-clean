@@ -1,6 +1,6 @@
 {
   "make": "ford",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "focus": {
       "Mk3 (C346)": {
@@ -113,18 +113,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,488–2,470 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת ערכת רצועת תזמון — בטיפול 120,000 ק״מ, או 8 שנים (הטיפול כולו ₪1,800; תוספת הרצועה כ-₪1,015 מעל טיפול גדול רגיל; מחירי 2022 במוסך פרטי). בקנייה: לבקש הוכחה להחלפה.",
             "kind": "scheduled",
-            "intervalKm": 160000,
+            "intervalKm": 120000,
             "intervalYears": 8,
             "costIls": [
-              1488,
-              2470
+              1015,
+              1800
             ],
             "scope": "1.6 בנזין (לא EcoBoost)",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Focus 1.6, 2012–2013, timing belt + water pump incl. labour: from £362 (independent) to £601 (franchise dealer); interval: CompleteCar.ie Focus Mk3 buying guide, 1.6 Ti-VCT: 160,000 km or 8 years; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/focus/timing-belt-and-water-pump-replacement"
+              "title": "מלכת הכביש (queenoftheroad.co.il) עם Autority, 18.01.2022 — פורד פוקוס 1.6 2012–2017: טיפול 120,000 ק״מ כולל ערכת רצועת תזמון ₪1,800; טיפול 180,000 בלי רצועה ₪785 (ההפרש ≈ ₪1,015 מחושב); מחירי 2022 כולל מע״מ. Years limit: CompleteCar.ie Focus Mk3 buying guide, 1.6 Ti-VCT: 160,000 km or 8 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A2%D7%9C%D7%99-%D7%A4%D7%95%D7%A8%D7%93-%D7%A4%D7%95%D7%A7%D7%95%D7%A1-%D7%96%D7%9E%D7%A0%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/"
             }
           }
         ]
@@ -205,29 +205,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪165 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: fresh brake fluid every two years at £40; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/focus/356795/used-ford-focus-mk4-2018-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: fresh brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪190 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              187,
-              187
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: coolant replaced every 10 years at £45; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/focus/356795/used-ford-focus-mk4-2018-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (02.01.2022) — Used Ford Focus Mk4 (2018–) review: coolant replaced every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -415,18 +415,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,060–1,804 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 10,
             "costIls": [
-              1060,
-              1804
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Focus 1.6, 1999–2003, timing belt + water pump incl. labour: from £258 (independent) to £439 (franchise dealer); interval: Haynes Focus Mk I maintenance plans, 1.6 Zetec-SE (FYDA–FYDD): every 160,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/focus/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Focus Mk I maintenance plans, 1.6 Zetec-SE (FYDA–FYDD): every 160,000 km/120 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -512,18 +512,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,409–2,365 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 200000,
             "intervalYears": 10,
             "costIls": [
-              1409,
-              2365
+              1000,
+              2500
             ],
             "scope": "1.5 / 1.6 EcoBoost",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Kuga 1.6, 2013, timing belt + water pump: £339 (independent, lowest) to £569 (franchise dealer, highest); interval: Haynes maintenance plans — Ford Kuga 2013–2020, 1.5 EcoBoost, and S-Max 2006–2015, 1.6 EcoBoost (SCTi): every 200,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/kuga/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Ford Kuga 2013–2020, 1.5 EcoBoost, and S-Max 2006–2015, 1.6 EcoBoost (SCTi): every 200,000 km/120 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -626,29 +626,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪310 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              312,
-              312
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: brake fluid renewed every two years, about £75; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/kuga/358040/used-ford-kuga-mk3-2020-date-review-popular-and-desirable-mid-size-suv"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: brake fluid renewed every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪415 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              416,
-              416
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: coolant renewed every 10 years, about £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/kuga/358040/used-ford-kuga-mk3-2020-date-review-popular-and-desirable-mid-size-suv"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (27.02.2024) — Used Ford Kuga Mk3 (2020–) review: coolant renewed every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -700,18 +700,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,338–2,344 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 200,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 200000,
             "intervalYears": 10,
             "costIls": [
-              1338,
-              2344
+              1000,
+              2500
             ],
             "scope": "2.0 TDCi דיזל",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Kuga 2.0, 2008–2010, timing belt + water pump: £322 (independent, lowest) to £564 (franchise dealer, highest); interval: Haynes maintenance plans — Ford S-Max 2006–2015, 2.0 TDCi Duratorq (same engine family; no Kuga Mk1 plan read): every 200,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/kuga/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Ford S-Max 2006–2015, 2.0 TDCi Duratorq (same engine family; no Kuga Mk1 plan read): every 200,000 km/120 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -806,29 +806,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪210 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              208,
-              208
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (04.11.2023) — Used Ford Puma (2020–) review: brake fluid due every two years at about £50; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/puma/361416/used-ford-puma-2020-date-review-impressive-suv-thats-great-drive"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (04.11.2023) — Used Ford Puma (2020–) review: brake fluid due every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪415 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              416,
-              416
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (04.11.2023) — Used Ford Puma (2020–) review: coolant replaced every 10 years for around £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/puma/361416/used-ford-puma-2020-date-review-impressive-suv-thats-great-drive"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (04.11.2023) — Used Ford Puma (2020–) review: coolant replaced every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -952,18 +952,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,036–2,195 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 8,
             "costIls": [
-              1036,
-              2195
+              1000,
+              2500
             ],
             "scope": "1.25 / 1.4 / 1.6 בנזין (לא EcoBoost)",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Fiesta 1.25/1.4/1.6, 2009–2012, timing belt + water pump incl. labour: from £252 (independent) to £534 (franchise dealer); interval: Haynes Fiesta Mk VI maintenance plans, 1.25/1.4/1.6 Duratec: every 160,000 km/96 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/fiesta/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Fiesta Mk VI maintenance plans, 1.25/1.4/1.6 Duratec: every 160,000 km/96 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1024,16 +1024,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              332,
-              332
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (27.06.2026) — Used Ford Fiesta Mk7 (2017–2023) buyer's guide: brake fluid due every two years, £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/fiesta/61070/used-ford-fiesta-mk7-2017-2023-buyers-guide-solid-second-hand-supermini"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (27.06.2026) — Used Ford Fiesta Mk7 (2017–2023) buyer's guide: brake fluid due every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1068,18 +1068,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,003–2,047 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 8,
             "costIls": [
-              1003,
-              2047
+              1000,
+              2500
             ],
             "scope": "1.25 / 1.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford Fiesta 1.25/1.4, 2003–2008, timing belt + water pump incl. labour: from £244 (independent) to £498 (franchise dealer); interval: Haynes Fiesta Mk V maintenance plans, 1.25/1.4 Duratec: every 160,000 km/96 months (from 08/2005; 120 months on earlier cars); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/fiesta/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Fiesta Mk V maintenance plans, 1.25/1.4 Duratec: every 160,000 km/96 months (from 08/2005; 120 months on earlier cars)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1899,17 +1899,17 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 40000,
             "intervalYears": 2,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.03.2017; no newer price found) — Used Ford Mondeo Mk3 (2007–2014): brake fluid every two years/25,000 miles £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/mondeo/63098/used-buyers-guide-ford-mondeo"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.03.2017; no newer price found) — Used Ford Mondeo Mk3 (2007–2014): brake fluid every two years/25,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -2024,29 +2024,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              255,
-              255
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): brake fluid every two years, around £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/mondeo/360908/used-ford-mondeo-mk4-2014-2022-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              255,
-              255
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): coolant every 10 years, around £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/mondeo/360908/used-ford-mondeo-mk4-2014-2022-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (page undated, read 15.12.2026) — Used Ford Mondeo Mk4 (2014–2022): coolant every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2230,43 +2230,43 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-200 אלף ק\"מ (ב-1.6 אקובוסט: 8 שנים או כ-160 אלף): כ-₪1,915 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-200 אלף ק\"מ (ב-1.6 אקובוסט: 8 שנים או כ-160 אלף): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 200000,
             "intervalYears": 10,
             "costIls": [
-              1915,
-              1915
+              1000,
+              2500
             ],
             "source": {
-              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): all engines have a cambelt, every 125,000 miles/10 years (1.6 EcoBoost 100,000 miles/8 years), about £450; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): all engines have a cambelt, every 125,000 miles/10 years (1.6 EcoBoost 100,000 miles/8 years)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪128 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              128,
-              128
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): brake fluid every two years, about £30; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪255 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              255,
-              255
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): coolant every 10 years, about £60; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/c-max/95259/used-ford-c-max-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.04.2016; no newer price found) — Used Ford C-MAX Mk2 (2010–): coolant every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2315,18 +2315,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): כ-₪1,338–2,361 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160,000 ק\"מ או 8 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 8,
             "costIls": [
-              1338,
-              2361
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Ford C-MAX 1.6, 2007–2010, timing belt + water pump: £322 (independent, lowest) to £568 (franchise dealer, highest); interval: Haynes maintenance plans — Ford C-Max 2003–2011, 1.6 Duratec/Ti-VCT: every 160,000 km/96 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/ford/c-max/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Ford C-Max 2003–2011, 1.6 Duratec/Ti-VCT: every 160,000 km/96 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -2530,17 +2530,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (עם משאבת מים ביוקר) — מחיר בבריטניה מומר לשקלים, לייחוס בלבד: כ-₪1,658–2,074, כל 10 שנים או 232 אלף ק\"מ.",
+            "he": "החלפת רצועת תזמון (עם משאבת מים ביוקר) — כל כ-232,000 ק״מ או 10 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 232000,
             "intervalYears": 10,
             "costIls": [
-              1658,
-              2074
+              1000,
+              2500
             ],
             "source": {
-              "title": "Auto Express (25.09.2020) — Used Ford S-MAX (2015–2023) review: all engines have a cambelt, £399 to replace (£499 with water pump), due at 10 years or 144,000 miles ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/s-max/96533/used-ford-s-max-2015-2023-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (25.09.2020) — Used Ford S-MAX (2015–2023) review: all engines have a cambelt to replace with water pump), due at 10 years or 144,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -2696,17 +2696,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪1,787 בדיזל ועד כ-₪2,286 בבנזין, כל 10 שנים או 200 אלף ק\"מ.",
+            "he": "החלפת רצועת תזמון — כל כ-200,000 ק״מ או 10 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 200000,
             "intervalYears": 10,
             "costIls": [
-              1787,
-              2286
+              1000,
+              2500
             ],
             "source": {
-              "title": "Auto Express (07.05.2019) — Used Ford Galaxy (2015–) review: cambelt on all engines, every 10 years or 125,000 miles, about £430 diesel / £550 petrol ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (07.05.2019) — Used Ford Galaxy (2015–) review: cambelt on all engines, every 10 years or 125,000 miles diesel / petrol",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -2770,29 +2770,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): brake fluid every two years £39 (cars over four years old); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): brake fluid every two years (cars over four years old)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              166,
-              166
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): coolant every 10 years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/ford/galaxy/96036/used-ford-galaxy-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (07.05.2019; no newer price found) — Used Ford Galaxy Mk2 (2006–2015): coolant every 10 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ],

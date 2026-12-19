@@ -1,6 +1,6 @@
 {
   "make": "volkswagen",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "golf": {
       "Mk7": {
@@ -153,31 +153,31 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (ברוב המנועים) — כל 5 שנים או עד כ-225 אלף ק\"מ: כ-₪1,780, או כ-₪1,990 עם משאבת מים חדשה (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (ברוב המנועים) — כל 5 שנים או עד כ-225 אלף ק\"מ: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 225000,
             "intervalYears": 5,
             "costIls": [
-              1783,
-              1991
+              1800,
+              3600
             ],
             "scope": "1.0/1.2/1.4 TSI",
             "source": {
-              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: most engines feature a cambelt, replace every five years or up to 140,000 miles at £429 (£479 with a new water pump); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: most engines feature a cambelt, replace every five years or up to 140,000 miles with a new water pump)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: brake fluid renewed after three years, then every two years, at £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (07.01.2022) — Used VW Golf Mk7 (2013–2019) review: brake fluid renewed after three years, then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -307,16 +307,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (15.11.2016, 2016 prices — no newer itemised price found) — Used Volkswagen Golf Mk6 (2009–2013): brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (15.11.2016, 2016 prices — no newer itemised price found) — Used Volkswagen Golf Mk6 (2009–2013): brake fluid renewed after three years then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -413,30 +413,30 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — אין מרווח קבוע מהיצרן, פולקסווגן בריטניה ממליצה כל 5 שנים: כ-₪2,050 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — אין מרווח קבוע מהיצרן, פולקסווגן בריטניה ממליצה כל 5 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              2053,
-              2053
+              1800,
+              3600
             ],
             "scope": "1.0/1.5 eTSI",
             "source": {
-              "title": "Auto Express (17.07.2024) — Used VW Golf Mk8 (2020–) buyer's guide: all engines have a cambelt; no set interval but VW UK recommends a new belt every five years at £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (17.07.2024) — Used VW Golf Mk8 (2020–) buyer's guide: all engines have a cambelt; no set interval but VW UK recommends a new belt every five years",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -507,33 +507,33 @@
             }
           },
           {
-            "he": "החלפת שמן בתיבת DSG — כל 4 שנים או כ-64,000 ק\"מ: כ-₪769 (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת שמן בתיבת DSG — כל 4 שנים או כ-64,000 ק\"מ: ₪900–1,600 (טווח בישראל, 2026, לתיבה רטובה עם 6 הילוכים)",
             "kind": "scheduled",
             "intervalKm": 64000,
             "intervalYears": 4,
             "costIls": [
-              769,
-              769
+              900,
+              1600
             ],
             "scope": "DSG",
             "source": {
-              "title": "Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: DSG fresh oil every four years or 40,000 miles at £179; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/2"
+              "title": "MotorGear (Israeli gearbox supplier, guide updated 2026) — DSG oil and filter change ₪900–1,600, every 60,000 km; quoted for the wet DQ250 (DQ381 not priced separately); VAT not stated. Interval: autoexpress.co.uk — Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: DSG fresh oil every four years or 40,000 miles",
+              "url": "https://www.motorgear.co.il/guides/dsg-complete-guide"
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 2.0 FSI/TFSI — כל 4 שנים או כ-193,000 ק\"מ: כ-₪1,713 (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת רצועת תזמון במנוע 2.0 FSI/TFSI — כל 4 שנים או כ-193,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 193000,
             "intervalYears": 4,
             "costIls": [
-              1713,
-              1713
+              1000,
+              2500
             ],
             "scope": "2.0 FSI / 2.0 TFSI",
             "source": {
-              "title": "Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: 2.0 FSI/TFSI cambelt every four years or 120,000 miles at £399; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/2"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (15.11.2016) — used VW Golf Mk5 (2003–2009) review: 2.0 FSI/TFSI cambelt every four years or 120,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -646,17 +646,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ: כ-₪731–1,322 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "costIls": [
-              731,
-              1322
+              1000,
+              2500
             ],
             "scope": "1.4 16V / 1.6 בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — VW Golf 4: timing-belt change €210–380; interval: same page: every 90,000 km up to model year 2001, 120,000 km on cars registered to 2003; page does not say whether the water pump is in the total; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-vw-golf-4/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: same page: every 90,000 km up to model year 2001, 120,000 km on cars registered to 2003; page does not say whether the water pump is in the total",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -758,17 +758,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (במנוע 1.0 TSI) — כל 5 שנים לפי לוח הזמנים הבריטי, בלי מגבלת ק\"מ: כ-₪2,050 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (במנוע 1.0 TSI) — כל 5 שנים לפי לוח הזמנים הבריטי, בלי מגבלת ק\"מ: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              2053,
-              2053
+              1800,
+              3600
             ],
             "scope": "1.0 TSI",
             "source": {
-              "title": "Auto Express (28.12.2021) — Used VW Polo Mk6 (2018–) review: all Polo engines have a cambelt, renew every five years (no mileage limit), budget £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356857/used-volkswagen-polo-mk6-2018-date-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (28.12.2021) — Used VW Polo Mk6 (2018–) review: all Polo engines have a cambelt, renew every five years (no mileage limit), budget",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
@@ -787,16 +787,16 @@
             }
           },
           {
-            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 60–90 אלף ק\"מ: כ-₪878–1724 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רפידות בלמים קדמיות — בערך כל 20–50 אלף ק״מ לפי סגנון הנהיגה: ₪400–700 כולל עבודה (טווח לרכב מיני וסופר-מיני בישראל, 2026). דיסקים בתוספת.",
             "kind": "wear",
-            "intervalKm": 75000,
+            "intervalKm": 35000,
             "costIls": [
-              878,
-              1724
+              400,
+              700
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / VW-dealer prices) — VW Polo Mk6 (AW, 2017–): front brake pads and discs every 60,000–90,000 km, SEK 2,800–4,200 independent / 3,800–5,500 VW; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/volkswagen/polo-5-dorrar/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads, mini / super-mini cars ₪400–700 total (parts + labour; VAT not stated); pads last about 20,000–50,000 km, midpoint used; class range, not model-specific",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           }
         ]
@@ -905,29 +905,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪266 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              266,
-              266
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): brake fluid renewed after three years then every two years, £64; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356657/used-volkswagen-polo-mk5-2009-2017-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): brake fluid renewed after three years then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "מילוי גז למזגן — כל שנתיים: כ-₪328 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "מילוי גז למזגן — כל שנתיים: ₪250–600 למילוי גז (מחירון ישראלי 6/2026, כולל עבודה ומע״מ)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              328,
-              328
+              250,
+              600
             ],
             "source": {
-              "title": "Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): air-con regassed every two years, £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/polo/356657/used-volkswagen-polo-mk5-2009-2017-prices-economy-emissions"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — air-conditioning gas refill ₪250–600 at a regular garage, incl. labour and 18% VAT; general range. Interval: autoexpress.co.uk — Auto Express (24.11.2021) — Used Volkswagen Polo Mk5 (2009–2017): air-con regassed every two years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -969,17 +969,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים — כל 6 שנים או 120,000 ק״מ: כ-₪2,112 (מחיר ניו זילנדי מומר, לייחוס)",
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל 6 שנים או 120,000 ק״מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 6,
             "costIls": [
-              2112,
-              2112
+              1000,
+              2500
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Volkswagen Polo 2002–2009 used review: cambelt and water pump every six years or 120,000 km, around $1,200 (NZD); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-polo-2002-2009-used-car-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: trademe.co.nz — Trade Me Motors (NZ, undated) — Volkswagen Polo 2002–2009 used review: cambelt and water pump every six years or 120,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1119,6 +1119,21 @@
             "source": {
               "title": "CarExpert Australia (updated 06.02.2023) — 2023 VW T-Roc: servicing every 12 months/15,000 km; 5-year Care Plan AUD 2,250 (Style 1.4) / 2,600 (R-Line 2.0) = AUD 450 / 520 per visit (prepaid plan); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://carexpert.com.au/car-news/2023-volkswagen-t-roc-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.0 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -1318,6 +1333,21 @@
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — VW Tiguan 4Motion: Haldex oil every 3 years (VW recommendation, not mileage-based), SEK 1,500–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, page copy 22.09.2026)",
               "url": "https://minbilkoll.se/service-kostnader/volkswagen/tiguan/"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.4 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
+            }
           }
         ]
       },
@@ -1412,16 +1442,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: כ-₪272 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              272,
-              272
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (25.11.2021; no newer price found) — Used VW Tiguan Mk1 (2008–2016): brake fluid after three years, then every two, £64 (petrol engines have a timing chain, no belt); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/tiguan/356673/used-volkswagen-tiguan-mk1-2008-2016-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (25.11.2021; no newer price found) — Used VW Tiguan Mk1 (2008–2016): brake fluid after three years, then every two (petrol engines have a timing chain, no belt)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1594,31 +1624,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪242 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              242,
-              242
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): brake fluid every two years £59; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/passat/102421/used-volkswagen-passat-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) במנועי הדיזל בלבד — כל 5 שנים או כ-209 אלף ק\"מ: כ-₪1,784 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (טיימינג) במנועי הדיזל בלבד — כל 5 שנים או כ-209 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 209000,
             "intervalYears": 5,
             "costIls": [
-              1784,
-              1784
+              1000,
+              2500
             ],
             "scope": "דיזל",
             "source": {
-              "title": "Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): cambelt on all diesels every five years or 130,000 miles £434; TSI petrols are chain-driven; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/passat/102421/used-volkswagen-passat-review/page/0/1"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (12.09.2019; no newer itemised price found) — Used VW Passat Mk7 (2010–2014): cambelt on all diesels every five years or 130,000 miles; TSI petrols are chain-driven",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1736,31 +1766,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪294 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              294,
-              294
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (page undated, read 15.12.2026) — Used VW Passat Mk8: brake fluid every two years £69; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://autoexpress.co.uk/volkswagen/passat/102421/used-volkswagen-passat-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (page undated, read 15.12.2026) — Used VW Passat Mk8: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 210 אלף ק\"מ או 8 שנים: כ-₪2,537–5,391 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 210 אלף ק\"מ או 8 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 210000,
             "intervalYears": 8,
             "costIls": [
-              2537,
-              5391
+              1800,
+              3600
             ],
             "scope": "1.4 / 1.5 TSI, GTE",
             "source": {
-              "title": "BilKoll / minbilkoll.se ('2026' guide, page undated) — VW Passat Variant B8: 1.4/1.5 TSI (EA211) and GTE cambelt every 210,000 km/8 years, SEK 8,000–13,000 independent / 12,000–17,000 VW dealer (2.0 TSI has a chain); FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/volkswagen/passat-variant/"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se ('2026' guide, page undated) — VW Passat Variant B8: 1.4/1.5 TSI (EA211) and GTE cambelt every 210,000 km/8 years,000–17,000 VW (2.0 TSI has a chain)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -1950,17 +1980,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 150 אלף ק״מ (120–210 אלף לפי המנוע והשנתון): כ-₪1,353–2,860 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 150 אלף ק״מ (120–210 אלף לפי המנוע והשנתון): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1353,
-              2860
+              1000,
+              2500
             ],
             "scope": "2.0 FSI / 2.0 TDI",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW Passat 2.0, timing belt + water pump, 2006–2010 (fuel not stated): £316 (independent, lowest) to £668 (franchise dealer, highest); interval: repareo.de — B6 2.0 TDI 120,000–210,000 km by engine code and year; same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/volkswagen/passat/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — B6 2.0 TDI 120,000–210,000 km by engine code and year; same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1982,17 +2012,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,170–2,493 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 180000,
             "costIls": [
-              1170,
-              2493
+              1000,
+              2500
             ],
             "scope": "1.8 טורבו",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Passat 1.8, 2001–2005, timing belt + water pump: £281 (independent, lowest) to £599 (franchise dealer, highest); interval: Gates technical bulletin 020 (VAG timing intervals): Passat 1.8T AWT 180,000 km (no year limit listed); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/table/volkswagen/passat/timing-belt-and-water-pump-replacement?p=1"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Gates technical bulletin 020 (VAG timing intervals): Passat 1.8T AWT 180,000 km (no year limit listed)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -2176,17 +2206,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 120–180 אלף ק״מ לפי המנוע: כ-₪1,267–2,783 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — בערך כל 120–180 אלף ק״מ לפי המנוע: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1267,
-              2783
+              1000,
+              2500
             ],
             "scope": "2.0 FSI / 2.0 TDI",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW Jetta 2.0, timing belt + water pump, 2005–2010 (fuel not stated): £296 (independent, lowest) to £650 (franchise dealer, highest); interval: auto-abc.eu — Jetta 2.0 TDI 120,000 km; repareo.de — same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/volkswagen/jetta/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: auto-abc.eu — Jetta 2.0 TDI 120,000 km; repareo.de — same 2.0 FSI in the Audi A3 8P 180,000 km. Midpoint used",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -2319,29 +2349,29 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 5 שנים (אין מגבלת ק\"מ מומלצת): כ-₪3,325 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 5 שנים (אין מגבלת ק\"מ מומלצת): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              3325,
-              3325
+              1800,
+              3600
             ],
             "source": {
-              "title": "Auto Express (used VW T-Cross Mk1, 2019–, review): all T-Cross engines have a cambelt, renewed every five years, budget around £800; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/t-cross/359222/used-volkswagen-t-cross-mk1-2019-date-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (used VW T-Cross Mk1, 2019–, review): all T-Cross engines have a cambelt, renewed every five years, budget",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪332 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              332,
-              332
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (used VW T-Cross Mk1, 2019–, review): fresh brake fluid every two years, at £80; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/t-cross/359222/used-volkswagen-t-cross-mk1-2019-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (used VW T-Cross Mk1, 2019–, review): fresh brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2428,16 +2458,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪249 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              249,
-              249
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (6.6.2023) — Used Volkswagen ID.3 Mk1 review: around £60 every two years for the brake fluid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/volkswagen/id3/360359/used-volkswagen-id3-mk1-2020-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (6.6.2023) — Used Volkswagen ID.3 Mk1 review: around every two years for the brake fluid",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2527,16 +2557,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪262 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              262,
-              262
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (05.11.2024) — Used VW ID.4 Mk1 (2021–) buyer's guide: service every two years regardless of mileage, £248 plus £63 for fresh brake fluid at every visit; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/id4/364939/used-volkswagen-id4-mk1-2021-date-buyers-guide-low-prices-make-ev-attractive"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (05.11.2024) — Used VW ID.4 Mk1 (2021–) buyer's guide: service every two years regardless of mileage plus for fresh brake fluid at every visit",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2584,16 +2614,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: כ-₪251 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              251,
-              251
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (23.08.2016; no newer price found) — Used VW Touareg Mk2 (2010–): brake fluid after three years, then every two, £59; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/touareg/96792/used-volkswagen-touareg-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (23.08.2016; no newer price found) — Used VW Touareg Mk2 (2010–): brake fluid after three years, then every two",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3113,17 +3143,32 @@
             }
           },
           {
-            "he": "החלפת שמן לתיבת DSG (מחיר בבריטניה מומר לשקלים, לייחוס בלבד): כ-₪827, כל 64 אלף ק\"מ.",
+            "he": "החלפת שמן לתיבת DSG — כל כ-64,000 ק״מ: ₪900–1,600 (טווח בישראל, 2026, לתיבה רטובה עם 6 הילוכים)",
             "kind": "scheduled",
             "intervalKm": 64000,
             "scope": "תיבת DSG",
             "costIls": [
-              827,
-              827
+              900,
+              1600
             ],
             "source": {
-              "title": "Auto Express (01.05.2019) — Used VW Touran Mk2 (2015–) review: DSG transmission needs oil every 40,000 miles (£199) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/touran/106736/used-volkswagen-touran-review"
+              "title": "MotorGear (Israeli gearbox supplier, guide updated 2026) — DSG oil and filter change ₪900–1,600, every 60,000 km; quoted for the wet DQ250 (DQ381 not priced separately); VAT not stated. Interval: autoexpress.co.uk — Auto Express (01.05.2019) — Used VW Touran Mk2 (2015–) review: DSG transmission needs oil every 40,000 miles)",
+              "url": "https://www.motorgear.co.il/guides/dsg-complete-guide"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.4 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -3336,17 +3381,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,533–2,783 (מחיר בריטי מומר לשקלים, לייחוס בלבד). פולקסווגן לא קובעת מועד קבוע — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              1533,
-              2783
+              1000,
+              2500
             ],
             "scope": "1.0 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — VW up! 1.0, timing belt + water pump, 2011–2013: £358 (independent, lowest) to £650 (franchise dealer, highest); interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine); FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/volkswagen/up/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -3418,30 +3463,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (19.7.2021) — Used Volkswagen Arteon review: brake fluid after three years then every other year, £69; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/volkswagen/arteon/355585/used-volkswagen-arteon-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (19.7.2021) — Used Volkswagen Arteon review: brake fluid after three years then every other year",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון בדיזל 2.0 TDI כל כ-209,000 ק\"מ (BiTDI כל כ-119,000 ק\"מ; ב-1.5 TSI אין צורך): כ-₪2,053 אצל סוכן (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון בדיזל 2.0 TDI כל כ-209,000 ק\"מ (BiTDI כל כ-119,000 ק\"מ; ב-1.5 TSI אין צורך): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 209000,
             "costIls": [
-              2053,
-              2053
+              1000,
+              2500
             ],
             "scope": "2.0 TDI",
             "source": {
-              "title": "Auto Express (19.7.2021) — Used Volkswagen Arteon review: cambelt every 130,000 miles on TDI (74,000 on BiTDI), dealers charge £494; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/volkswagen/arteon/355585/used-volkswagen-arteon-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (19.7.2021) — Used Volkswagen Arteon review: cambelt every 130,000 miles on TDI (74,000 on BiTDI)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -3523,16 +3568,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: כ-₪294 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              294,
-              294
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (15.01.2026) — Used VW Beetle Mk2 (2011–2019): brake fluid after three years, then every two, £69; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/beetle?page=2"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (15.01.2026) — Used VW Beetle Mk2 (2011–2019): brake fluid after three years, then every two",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3622,16 +3667,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪272 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              272,
-              272
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (16.10.2017; no newer price found) — Used VW Sharan Mk2 (2010–): brake fluid every two years £64; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/sharan/101360/used-volkswagen-sharan-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (16.10.2017; no newer price found) — Used VW Sharan Mk2 (2010–): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -3653,17 +3698,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: כ-₪1,311–2,655 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 180,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 180000,
             "costIls": [
-              1311,
-              2655
+              1000,
+              2500
             ],
             "scope": "1.8 טורבו",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Sharan 1.8, 1999–2010, timing belt + water pump: £315 (independent, lowest) to £638 (franchise dealer, highest); interval: Gates technical bulletin 020 (VAG timing intervals): Sharan 1.8T AJH/AWC 180,000 km (no year limit listed); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/volkswagen/sharan/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Gates technical bulletin 020 (VAG timing intervals): Sharan 1.8T AJH/AWC 180,000 km (no year limit listed)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -3891,16 +3936,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪312 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              312,
-              312
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (19.04.2026) — Used VW ID.5 Mk1 (2022–) buyer's guide: service every two years regardless of mileage £250 (£320 with pollen filter); brake fluid £75, also due every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/id5/369406/used-volkswagen-id5-mk1-2022-date-buyers-guide-huge-depreciation-makes-ev"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (19.04.2026) — Used VW ID.5 Mk1 (2022–) buyer's guide: service every two years regardless of mileage with pollen filter); brake fluid also due every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -4044,16 +4089,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪245; לראשונה אחרי 3 שנים ואז כל שנתיים",
+            "he": "החלפת נוזל בלמים — כל 2 שנים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (undated used guide, viewed 30.11.2026) — Used VW Golf Mk6 review: brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (undated used guide, viewed 30.11.2026) — Used VW Golf Mk6 review: brake fluid renewed after three years then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ],
@@ -4156,16 +4201,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים (מחיר בבריטניה, מומר לשקלים): כ-₪245; לראשונה אחרי 3 שנים ואז כל שנתיים",
+            "he": "החלפת נוזל בלמים — כל 2 שנים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (07.01.2022) — Used VW Golf Mk7 review: brake fluid renewed after three years then every two years, £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/61003/used-volkswagen-golf-mk7-2013-2019-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (07.01.2022) — Used VW Golf Mk7 review: brake fluid renewed after three years then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -4240,16 +4285,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change £69, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/volkswagen/golf/358063/used-volkswagen-golf-mk8-2020-date-buyers-guide-family-car-no-real-weakness"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (17.07.2024) — Used Volkswagen Golf Mk8 (2020–) buyer’s guide: first brake fluid change then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -4271,18 +4316,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים — כל 100,000 ק״מ או 5 שנים: כ-₪2,112 (מחיר ניו זילנדי מומר, לייחוס)",
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל 100,000 ק״מ או 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 100000,
             "intervalYears": 5,
             "costIls": [
-              2112,
-              2112
+              1000,
+              2500
             ],
             "scope": "2.0 TFSI",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Volkswagen Golf GTi 2004–2008 used review: $1,200 every 100,000 km or five years to replace the cambelt and water pump (NZD); FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/volkswagen-golf-gti-2004-2008-used-car-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: trademe.co.nz — Trade Me Motors (NZ, undated) — Volkswagen Golf GTi 2004–2008 used review every 100,000 km or five years to replace the cambelt and water pump",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -4494,17 +4539,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: כ-₪878–1,727 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              878,
-              1727
+              1000,
+              2500
             ],
             "scope": "2.0 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Volkswagen Beetle 2.0, 1999–2003, timing belt + water pump: £211 (independent, lowest) to £415 (franchise dealer, highest); interval: blauparts.com (VW parts specialist): latest recommended interval for the 2.0 8V New Beetle 1998–2004 is 75,000 miles (≈120,000 km; older booklets said 105,000 miles); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/volkswagen/beetle/timing-belt-and-water-pump-replacement?p=2"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: blauparts.com (VW parts specialist): latest recommended interval for the 2.0 8V New Beetle 1998–2004 is 75,000 miles (≈120,000 km; older booklets said 105,000 miles)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

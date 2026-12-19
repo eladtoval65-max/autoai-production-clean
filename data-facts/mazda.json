@@ -1,6 +1,6 @@
 {
   "make": "mazda",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "mazda3": {
       "BL": {
@@ -84,17 +84,17 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים או 40 אלף ק\"מ: כ-₪234 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים או 40 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 40000,
             "intervalYears": 2,
             "costIls": [
-              234,
-              234
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (09.05.2017, 2017 prices — no newer itemised price found) — Used Mazda 3 Mk2 (2008–2013) review: fresh brake fluid every two years or 25,000 miles, at £55; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/mazda/3/96280/used-mazda-3-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (09.05.2017, 2017 prices — no newer itemised price found) — Used Mazda 3 Mk2 (2008–2013) review: fresh brake fluid every two years or 25,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -354,29 +354,29 @@
             }
           },
           {
-            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 50–70 אלף ק\"מ: כ-₪1097–1724 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 50–70 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 60000,
             "costIls": [
-              1097,
-              1724
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda3 BP (2019–, Skyactiv-G/X 2.0): front brake discs and pads about every 50,000–70,000 km, SEK 3,500–5,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mazda/3/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Mazda3 BP (2019–, Skyactiv-G/X 2.0): front brake discs and pads about every 50,000–70,000 km",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים בלי קשר לקילומטראז׳: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים בלי קשר לקילומטראז׳: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              188,
-              376
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda3 BP (2019–): brake fluid (DOT 4) every two years regardless of mileage, SEK 600–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mazda/3/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Mazda3 BP (2019–): brake fluid (DOT 4) every two years regardless of mileage",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -567,16 +567,16 @@
             }
           },
           {
-            "he": "החלפת בלמים קדמיים — בערך כל 40–60 אלף ק\"מ: כ-₪1097–1880 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת דיסקים ורפידות קדמיים — בערך כל 40–60 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 50000,
             "costIls": [
-              1097,
-              1880
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Mazda CX-5 (KF generation, 2017–): brake service front every 40,000–60,000 km, SEK 3,500–6,000; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mazda/cx-5/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Mazda CX-5 (KF generation, 2017–): brake service front every 40,000–60,000 km",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           }
         ]
@@ -737,30 +737,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪307 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              307,
-              307
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: brake fluid every two years at £72; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או 200 אלף ק\"מ, ואחר כך כל 5 שנים או 100 אלף ק\"מ: כ-₪356 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — לראשונה אחרי 10 שנים או 200 אלף ק\"מ, ואחר כך כל 5 שנים או 100 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 100000,
             "intervalYears": 5,
             "costIls": [
-              356,
-              356
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: coolant renewed after 10 years or 125,000 miles, then every five years or 62,500 miles, £83.40; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/mazda/cx-5/95434/used-mazda-cx-5-mk1-2012-2017-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (14.10.2021, 2021 prices) — Used Mazda CX-5 Mk1 (2012–2017) review: coolant renewed after 10 years or 125,000 miles, then every five years or 62,500 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1376,30 +1376,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪395 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              395,
-              395
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: brake fluid every two years £95; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/mazda/cx-3/90891/used-mazda-cx-3-mk1-2015-2020-review-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור כל 10 שנים / 200,000 ק\"מ (מנועי שרשרת, אין רצועת תזמון): כ-₪416 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור כל 10 שנים / 200,000 ק\"מ (מנועי שרשרת, אין רצועת תזמון): תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 200000,
             "intervalYears": 10,
             "costIls": [
-              416,
-              416
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: coolant every 10 years/125,000 miles for £100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/mazda/cx-3/90891/used-mazda-cx-3-mk1-2015-2020-review-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (16.1.2019) — Used Mazda CX-3 Mk1 review: coolant every 10 years/125,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1633,29 +1633,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪375 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              375,
-              375
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: brake fluid every two years at £88; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://autoexpress.co.uk/mazda/2/354290/used-mazda-2-review/used-mazda-2-mk2-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים: כ-₪682 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 10,
             "costIls": [
-              682,
-              682
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: fresh coolant every 10 years at £160 or so; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://autoexpress.co.uk/mazda/2/354290/used-mazda-2-review/used-mazda-2-mk2-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (26.05.2016, 2016 prices — no newer itemised price found) — Used Mazda 2 Mk2 (2007–2014) review: fresh coolant every 10 years or so",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1929,17 +1929,17 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: כ-₪298 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים או כ-40 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 40000,
             "intervalYears": 2,
             "costIls": [
-              298,
-              298
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (page undated, read 15.12.2026) — Used Mazda 5 Mk2 (2010–2015): brake fluid every two years/25,000 miles £70; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/mazda/5/96849/used-mazda-5-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (page undated, read 15.12.2026) — Used Mazda 5 Mk2 (2010–2015): brake fluid every two years/25,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2266,16 +2266,16 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: כ-₪1,101–2,169 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 96000,
             "costIls": [
-              1101,
-              2169
+              1000,
+              2500
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Mazda MX-5 1.6 / 1.8, 1999–2005, timing belt + water pump: £265 (independent, lowest) to £522 (franchise dealer, highest); interval: Gates timing-belt replacement guide, MX-5 Miata 1.8, 1999–2002: 60,000 miles (≈96,000 km); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/mazda/mx-5/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Gates timing-belt replacement guide, MX-5 Miata 1.8, 1999–2002: 60,000 miles (≈96,000 km)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

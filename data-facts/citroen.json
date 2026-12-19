@@ -167,18 +167,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) במנועים שיש בהם רצועה — כל 10 שנים או החל מכ-130 אלף ק\"מ, תלוי במנוע: כ-₪1,212–1,418 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (טיימינג) במנועים שיש בהם רצועה — כל 10 שנים או החל מכ-130 אלף ק\"מ, תלוי במנוע: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 130000,
             "intervalYears": 10,
             "costIls": [
-              1212,
-              1418
+              1000,
+              2500
             ],
             "scope": "מנועים עם רצועת תזמון בלבד",
             "source": {
-              "title": "Auto Express (31.05.2017; no newer itemised price found) — Used Citroen C3 Mk2 (2010–2016): cambelt every 10 years or 80,000–150,000 miles by engine, £345 (£295 with pattern parts); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c3/99612/used-citroen-c3-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (31.05.2017; no newer itemised price found) — Used Citroen C3 Mk2 (2010–2016): cambelt every 10 years or 80,000–150,000 miles by engine with pattern parts)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -419,31 +419,18 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022, updated 03.11.2022) — used cars ₪10,000–40,000: Peugeot/Citroën/DS 1.2 engine (2013–) timing belt runs in oil, rubber breaks up and can block oil passages; full belt replacement ≈ ₪3,000–4,000",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-187,000 ק\"מ לפי המקור: כ-₪2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-187,000 ק\"מ לפי המקור: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 187000,
             "intervalYears": 10,
             "costIls": [
-              2074,
-              2074
+              3000,
+              4000
             ],
             "scope": "1.2 טורבו",
             "source": {
-              "title": "Auto Express (02.05.2024) — Used Citroën C4 Mk3 (2020–) review: all engines have a cambelt, change every 10 years or 116,000 miles at £499; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c4/363050/used-citroen-c4-mk3-2020-date-review-comfortable-hatch-covers-all-bases"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (02.05.2024) — Used Citroën C4 Mk3 (2020–) review: all engines have a cambelt, change every 10 years or 116,000 miles",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
         ]
@@ -530,18 +517,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150 אלף ק\"מ או 10 שנים: כ-₪1,338–2,356 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150 אלף ק\"מ או 10 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 10,
             "costIls": [
-              1338,
-              2356
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 14.12.2026) — Citroen C4 1.6 (2004–2010) timing belt + water pump: independent £322–£376, franchise dealer £492–£567 (table does not state fuel type); interval: Haynes Citroen C4 I maintenance plans — 1.6 petrol TU5JP4 (NFU) 'renew the timing belt every 150,000 km/120 months'; FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
-              "url": "https://clickmechanic.com/price-estimates/citroen/c4/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Citroen C4 I maintenance plans — 1.6 petrol TU5JP4 (NFU) 'renew the timing belt every 150,000 km/120 months'",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -686,44 +673,31 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
-            "he": "החלפת רצועת תזמון — כל 6 שנים או כ-100,000 ק\"מ לפי המקור: כ-₪2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 6 שנים או כ-100,000 ק\"מ לפי המקור: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 100000,
             "intervalYears": 6,
             "costIls": [
-              2074,
-              2074
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "Auto Express (30.04.2023) — Used Citroën C5 Aircross Mk1 (2019–) review: PureTech cambelt every six years or 62,500–64,000 miles at £499; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c5-aircross/360116/used-citroen-c5-aircross-mk1-2019-date-review"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (30.04.2023) — Used Citroën C5 Aircross Mk1 (2019–) review: PureTech cambelt every six years or 62,500–64,000 miles",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              291,
-              291
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (30.04.2023) — Used Citroën C5 Aircross Mk1 (2019–) review: brake fluid every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c5-aircross/360116/used-citroen-c5-aircross-mk1-2019-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (30.04.2023) — Used Citroën C5 Aircross Mk1 (2019–) review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1050,31 +1024,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪251 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              251,
-              251
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): brake fluid every two years £59; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/berlingo/20441/used-citroen-berlingo-multispace-mk2-2008-2018-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 10 שנים או כ-180 אלף ק\"מ (ב-1.6 בנזין אין רצועה): כ-₪1,698–2,123 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון במנוע הדיזל — כל 10 שנים או כ-180 אלף ק\"מ (ב-1.6 בנזין אין רצועה): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              1698,
-              2123
+              1000,
+              2500
             ],
             "scope": "1.6 HDi / BlueHDi דיזל",
             "source": {
-              "title": "Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): all engines except the 1.6 petrol need a new cambelt every 10 years/112,000 miles, £399–£499; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/berlingo/20441/used-citroen-berlingo-multispace-mk2-2008-2018-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (28.04.2022) — Used Citroen Berlingo Multispace Mk2 (2008–2018): all engines except the 1.6 petrol need a new cambelt every 10 years/112,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -1163,16 +1137,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              277,
-              277
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (02.08.2022) — Used Citroen Berlingo Mk3 (2018–): brake fluid every two years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/berlingo/358552/used-citroen-berlingo-mk3-2018-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (02.08.2022) — Used Citroen Berlingo Mk3 (2018–): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1220,18 +1194,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 8 שנים: כ-₪1,720–2,687 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 8 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 8,
             "costIls": [
-              1720,
-              2687
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Citroën Berlingo timing belt incl. water pump €480–750, all versions; interval 120,000–180,000 km or 8–10 years (shortest used; auto-abc.eu lists 80,000 km for the 2002 1.6 petrol); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-citroen-berlingo/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — repareo.de (German, undated, viewed 15.12.2026) — Citroën Berlingo timing belt incl. water pump all versions; interval 120,000–180,000 km or 8–10 years (shortest used; auto-abc.eu lists 80,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1321,17 +1295,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ: כ-₪1,309–2,485 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 240000,
             "costIls": [
-              1309,
-              2485
+              1000,
+              2500
             ],
             "scope": "1.6 HDi דיזל",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Citroën C4 Picasso 1.6, 2006–2013, timing belt + water pump: £315 (independent, lowest) to £598 (franchise dealer, highest); interval: auto-abc.eu, Citroën C5 2008 1.6 diesel 110 hp (same 1.6 HDi engine): every 240,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/citroen/c4-picasso/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: auto-abc.eu, Citroën C5 2008 1.6 diesel 110 hp (same 1.6 HDi engine): every 240,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1783,18 +1757,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,486–2,759 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 10,
             "costIls": [
-              1486,
-              2759
+              1000,
+              2500
             ],
             "scope": "1.8 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Citroën C5 1.8, 2005–2008, timing belt + water pump: £357 (independent, lowest) to £663 (franchise dealer, highest); interval: Haynes maintenance plans — Citroën C5 2000–2008, 1.8 EW7J4: every 120,000 km/120 months (150,000 km on some later cars); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/citroen/c5/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Citroën C5 2000–2008, 1.8 EW7J4: every 120,000 km/120 months (150,000 km on some later cars)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1980,17 +1954,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 1.6 בנזין: כ-₪1,600–2,400 (מחיר צרפתי מומר לשקלים, לייחוס בלבד). היצרן ממליץ כל 120 אלף ק״מ — בקנייה לבקש הוכחת החלפה.",
+            "he": "החלפת רצועת תזמון במנוע 1.6 בנזין: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              1586,
-              2406
+              1000,
+              2500
             ],
             "scope": "1.6 VTi בנזין",
             "source": {
-              "title": "Mecazen France — Citroën C-Elysée maintenance booklet page (undated, viewed 30.11.2026): timing-belt replacement €412–625 (across C-Elysée engines); interval from auto-abc.eu: maker's recommended timing-belt interval for C-Elysée 1.6 petrol (115 hp) 120,000 km; FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
-              "url": "https://mecazen.fr/carnet-entretien-auto/citroen/c-elysee"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: maker's recommended timing-belt interval for C-Elysée 1.6 petrol (115 hp) 120,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -2227,29 +2201,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              208,
-              208
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c3-picasso/61747/used-citroen-c3-picasso-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 4 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 4 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              277,
-              277
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: fresh coolant every four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/citroen/c3-picasso/61747/used-citroen-c3-picasso-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (17.06.2016; no newer price found) — Used Citroen C3 Picasso: fresh coolant every four years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]

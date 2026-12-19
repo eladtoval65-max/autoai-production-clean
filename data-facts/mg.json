@@ -345,16 +345,16 @@
             }
           },
           {
-            "he": "החלפת מצבר 12V (עזר) — בדרך כלל אחרי 5–8 שנים: כ-₪470–1097 כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצבר 12V (עזר) — בדרך כלל אחרי 5–8 שנים: ₪450–750 כולל עבודה ומע״מ (מחירון ישראלי 6/2026, מצבר 46–60 אמפר)",
             "kind": "wear",
             "intervalYears": 6,
             "costIls": [
-              470,
-              1097
+              450,
+              750
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — MG4: 12V auxiliary battery typically replaced after 5–8 years, SEK 1,500–3,500 incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mg/mg4/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — battery replacement (46–60 Ah) ₪450–750 at a regular garage, incl. labour and 18% VAT; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — MG4: 12V auxiliary battery typically replaced after 5–8 years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -798,16 +798,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים (מחיר בשוודיה, מומר לשקלים): כ-₪245–460",
+            "he": "החלפת נוזל בלמים — כל 2 שנים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              246,
-              461
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R: brake fluid (DOT 4) SEK 800–1,500 every 2 years regardless of mileage; FOREIGN price converted to ₪ at 1 SEK = 0.3073 ILS (Wise mid-market, viewed 30.11.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/mg/marvel-r/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026) — MG Marvel R: brake fluid (DOT 4) every 2 years regardless of mileage",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]

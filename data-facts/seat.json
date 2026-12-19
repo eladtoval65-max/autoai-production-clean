@@ -99,18 +99,18 @@
             }
           },
           {
-            "he": "החלפת מצתים במנוע 1.0 TSI — כל 4 שנים או כ-60 אלף ק\"מ: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים במנוע 1.0 TSI — כל 4 שנים או כ-60 אלף ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "intervalYears": 4,
             "costIls": [
-              251,
-              564
+              270,
+              648
             ],
             "scope": "1.0 TSI",
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 guide prices, Sweden) — Seat Ibiza petrol engines: spark plugs every 4 years or about 6,000 mil (60,000 km), SEK 800–1,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-seat-ibiza"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 guide prices, Sweden) — Seat Ibiza petrol engines: spark plugs every 4 years or about 6,000 mil (60,000 km)",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
@@ -345,17 +345,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון, מותחנים וגלגלות במנועי 1.4/1.6 16V — כל 4 שנים (גלגלות הפלסטיק עלולות להישבר): כ-₪1,100–1,335 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד).",
+            "he": "החלפת רצועת תזמון, מותחנים וגלגלות במנועי 1.4/1.6 16V — כל 4 שנים (גלגלות הפלסטיק עלולות להישבר): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              1101,
-              1334
+              1000,
+              2500
             ],
             "scope": "1.4 / 1.6 16V",
             "source": {
-              "title": "ClickMechanic UK (viewed 12.12.2026) — SEAT Ibiza timing belt and water pump replacement, 1.4 model years 2003–2008: independent garage £265–321 (franchise £399–482); interval per Honest John SEAT Ibiza (2002–2009) review: belt, tensioners and pulleys every 4 years on the 1.4 and 1.6 16v; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
-              "url": "https://www.clickmechanic.com/price-estimates/seat/ibiza/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 12.12.2026) — SEAT Ibiza timing belt and water pump replacement, 1.4 model years 2003–2008:; interval per Honest John SEAT Ibiza (2002–2009) review: belt, tensioners and",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
@@ -600,30 +600,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪188–376 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              188,
-              376
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4): brake fluid every 2 years, SEK 600–1,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — SEAT Leon (Mk3 2012–2020 and Mk4): brake fluid every 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): כ-₪1,410–2,664 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1410,
-              2664
+              1800,
+              3600
             ],
             "scope": "1.0/1.2/1.4/1.5 TSI (EA211)",
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine — see service book), SEK 4,500–8,500; older EA111 1.4 TSI and EA888 2.0 TSI have chains; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
@@ -738,30 +738,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (19.08.2022) — Used SEAT Leon Mk4 (2020–) review: brake fluid replaced after three years, then every other year, at £69 each time; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/seat/leon/358641/used-seat-leon-mk4-2020-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (19.08.2022) — Used SEAT Leon Mk4 (2020–) review: brake fluid replaced after three years, then every other year each time",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): כ-₪1,410–2,664 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת רצועת תזמון (מנועי TSI מסדרת EA211) — לפי המדריך כל 120–180 אלף ק\"מ לפי המנוע (לבדוק בספר השירות): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1410,
-              2664
+              1800,
+              3600
             ],
             "scope": "1.0/1.2/1.4/1.5 TSI (EA211)",
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine — see service book), SEK 4,500–8,500; older EA111 1.4 TSI and EA888 2.0 TSI have chains; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/seat/leon/"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — SEAT Leon (Mk3 2012–2020 and Mk4 2020–): timing belt on 1.0/1.5 TSI (EA211) roughly every 12,000–18,000 mil (120,000–180,000 km, varies by engine",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -928,18 +928,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ או 4 שנים (המוקדם): כ-₪1,064–1,911 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 96,000 ק\"מ או 4 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 96000,
             "intervalYears": 4,
             "costIls": [
-              1064,
-              1911
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Leon 1.6, 1999–2003, timing belt + water pump incl. labour: from £259 (independent) to £465 (franchise dealer); interval: Honest John Classics guide to the SEAT Toledo 1999–2004 (sister car with the same engines): all engines, new belts and tensioners every 4 years or 60,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/seat/leon/timing-belt-and-water-pump-replacement?p=2"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Honest John Classics guide to the SEAT Toledo 1999–2004 (sister car with the same engines): all engines, new belts and tensioners every 4 years or 60,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1052,30 +1052,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪204 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              204,
-              204
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (used SEAT Ateca review): £49 every two years for brake fluid; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/seat/ateca/352160/used-seat-ateca-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (used SEAT Ateca review) every two years for brake fluid",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 210,000 ק״מ ברוב הגרסאות: כ-₪1,608–2,591 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 210,000 ק״מ ברוב הגרסאות: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 210000,
             "costIls": [
-              1608,
-              2591
+              1800,
+              3600
             ],
             "scope": "1.0 / 1.4 / 1.5 TSI",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — SEAT Ateca timing-belt change €450–725; incl. water pump; 210,000 km for many variants; 2.0 TSI excluded per Auto Express 28.04.2020 (cambelt about £400 on all engines except 2.0 TSI); FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-seat-ateca/"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: repareo.de — repareo.de (German, undated, viewed 15.12.2026) — SEAT Ateca timing-belt change; incl. water pump; 210,000 km for many variants; 2.0 TSI excluded per Auto Express 28.04.2020 (cambelt on all engines",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -1161,16 +1161,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (15.02.2023) — Used SEAT Tarraco review: brake fluid £69 after three years, then every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
-              "url": "https://www.autoexpress.co.uk/seat/tarraco/353722/used-seat-tarraco-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (15.02.2023) — Used SEAT Tarraco review: brake fluid after three years, then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1296,17 +1296,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: כ-₪923–1,658 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              923,
-              1658
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין 102 כ״ס",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Altea 1.6, 2004–2013, timing belt + water pump: £222 (independent, lowest) to £399 (franchise dealer, highest); interval: auto-abc.eu, SEAT Altea 2006 1.6 petrol 102 hp: every 120,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/seat/altea/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: auto-abc.eu, SEAT Altea 2006 1.6 petrol 102 hp: every 120,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1490,17 +1490,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים (מחיר מוסך פרטי בבריטניה, מומר לשקלים): כ-₪990–1,650 לפי המנוע.",
+            "he": "החלפת רצועת תזמון ומשאבת מים — כל כ-96,000 ק״מ או 4 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 96000,
             "intervalYears": 4,
             "costIls": [
-              989,
-              1654
+              1000,
+              2500
             ],
             "source": {
-              "title": "ClickMechanic UK (viewed 11.12.2026) — SEAT Toledo timing belt and water pump replacement, 2004–2009 (1.6/1.9/2.0): independent garage £238–398; interval 4 years/60,000 miles per Honest John; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
-              "url": "https://www.clickmechanic.com/price-estimates/seat/toledo/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 11.12.2026) — SEAT Toledo timing belt and water pump replacement, 2004–2009 (1.6/1.9/2.0):; interval 4 years/60,000 miles per Honest John",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1590,17 +1590,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,554–2,573 (מחיר בריטי מומר לשקלים, לייחוס בלבד). פולקסווגן לא קובעת מועד קבוע — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              1554,
-              2573
+              1000,
+              2500
             ],
             "scope": "1.0 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — SEAT Mii 1.0, timing belt + water pump, 2012–2013: £363 (independent, lowest) to £601 (franchise dealer, highest); interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://clickmechanic.com/price-estimates/seat/mii/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]

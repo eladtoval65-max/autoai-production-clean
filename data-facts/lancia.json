@@ -1,6 +1,6 @@
 {
   "make": "lancia",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "models": {
     "ypsilon": {
       "843": {
@@ -179,17 +179,17 @@
         },
         "maintenance": [
           {
-            "he": "החלפת רצועת תזמון כולל משאבת מים (מחיר מוסך בגרמניה, מומר לשקלים): כ-₪1,570–2,480. ב-1.8 המרווח 105 אלף ק\"מ.",
+            "he": "החלפת רצועת תזמון כולל משאבת מים — כל כ-120,000 ק״מ או 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              1565,
-              2475
+              1000,
+              2500
             ],
             "source": {
-              "title": "repareo.de (viewed 11.12.2026) — Zahnriemenwechsel Lancia Delta (844, 2008–2014): €430–680 incl. water pump; 120,000/140,000 km or 5–6 years (1.8: 105,000 km or 5 years); FOREIGN (DE) price converted to ₪ at 1 EUR = 3.639 ILS (Wise mid-market, 29.11.2026, as used elsewhere in these files)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-lancia-delta/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — repareo.de (viewed 11.12.2026) — Zahnriemenwechsel Lancia Delta (844, 2008–2014) incl. water pump; 120,000/140,000 km or 5–6 years (1.8: 105,000 km or 5 years)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {

@@ -1,6 +1,6 @@
 {
   "make": "renault",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "clio": {
       "Clio IV": {
@@ -106,17 +106,17 @@
             }
           },
           {
-            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: כ-₪254–477 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              254,
-              477
+              270,
+              648
             ],
             "scope": "מנועי TCe",
             "source": {
-              "title": "BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km, SEK 800–1,500 incl. labour at an independent garage; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-renault-clio"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km at an",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]
@@ -195,17 +195,17 @@
             }
           },
           {
-            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: כ-₪254–477 (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים במנועי הבנזין טורבו (TCe) — כל 60 אלף ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              254,
-              477
+              270,
+              648
             ],
             "scope": "מנועי TCe",
             "source": {
-              "title": "BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km, SEK 800–1,500 incl. labour at an independent garage; FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3181 ILS (Wise mid-market, 15.12.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-renault-clio"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Renault Clio Mk4/Mk5 ('2026' guide prices, undated): spark plugs on all TCe engines every 60,000 km at an",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]
@@ -482,31 +482,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל 3 שנים או 116 אלף ק\"מ: כ-₪162 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל 3 שנים או 116 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 116000,
             "intervalYears": 3,
             "costIls": [
-              162,
-              162
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: brake fluid every three years or 72,000 miles, £39; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/captur/356276/used-renault-captur-mk1-2013-2019-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: brake fluid every three years or 72,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: כ-₪411 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 145000,
             "intervalYears": 5,
             "costIls": [
-              411,
-              411
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: coolant every five years or 90,000 miles, £99; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/captur/356276/used-renault-captur-mk1-2013-2019-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (13.10.2021, 2021 prices) — Used Renault Captur Mk1 (2013–2019) review: coolant every five years or 90,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -577,17 +577,17 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-116 אלף ק\"מ: כ-₪355–425 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-116 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 116000,
             "intervalYears": 3,
             "costIls": [
-              353,
-              424
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (15.03.2024) — Used Renault Captur Mk2 (2020–) review: brake fluid renewed every three years or 72,000 miles at £85–£102 (engines have no cambelt); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/captur/357035/used-renault-captur-mk2-2020-date-review-popular-ford-puma-and-nissan-juke"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (15.03.2024) — Used Renault Captur Mk2 (2020–) review: brake fluid renewed every three years or 72,000 miles (engines have no cambelt)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1708,30 +1708,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואחר כך כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואחר כך כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: brake fluid after three years, then every 24 months, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: brake fluid after three years, then every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: כ-₪370 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 5 שנים או 145 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 145000,
             "intervalYears": 5,
             "costIls": [
-              370,
-              370
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: coolant every five years or 90,000 miles, £89; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: coolant every five years or 90,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1750,16 +1750,16 @@
             }
           },
           {
-            "he": "טיפול במערכת המיזוג — כל שנתיים: כ-₪623 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול במערכת המיזוג — כל שנתיים: ₪250–600 למילוי גז (מחירון ישראלי 6/2026, כולל עבודה ומע״מ)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              623,
-              623
+              250,
+              600
             ],
             "source": {
-              "title": "Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: air-con should be serviced every two years, £150; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/kadjar/104369/used-renault-kadjar-mk1-2015-date-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — air-conditioning gas refill ₪250–600 at a regular garage, incl. labour and 18% VAT; general range. Interval: autoexpress.co.uk — Auto Express (23.09.2022, 2022 prices) — Used Renault Kadjar Mk1 (2015–2022) review: air-con should be serviced every two years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1859,17 +1859,17 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל 4 שנים או 116 אלף ק\"מ: כ-₪162 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל 4 שנים או 116 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 116000,
             "intervalYears": 4,
             "costIls": [
-              162,
-              162
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (17.10.2016, 2016 prices — no newer itemised price found) — Used Renault ZOE review: brake fluid every four years or 72,000 miles, £39; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/zoe/97403/used-renault-zoe-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (17.10.2016, 2016 prices — no newer itemised price found) — Used Renault ZOE review: brake fluid every four years or 72,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2120,31 +2120,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-115 אלף ק\"מ: כ-₪294–459 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל 3 שנים או כ-115 אלף ק\"מ: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 115000,
             "intervalYears": 3,
             "costIls": [
-              294,
-              459
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): brake fluid every three years/72,000 miles £108 (£69 under the Essential programme); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/koleos/358106/used-renault-koleos-mk2-2017-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): brake fluid every three years/72,000 miles under the Essential programme)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 5 שנים או כ-145 אלף ק\"מ: כ-₪974 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 5 שנים או כ-145 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 145000,
             "intervalYears": 5,
             "costIls": [
-              974,
-              974
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): coolant every five years/90,000 miles £229; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/koleos/358106/used-renault-koleos-mk2-2017-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (03.06.2022) — Used Renault Koleos Mk2 (2017–): coolant every five years/90,000 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -2270,29 +2270,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל 4 שנים: כ-₪166 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל 4 שנים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              166,
-              166
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): brake fluid every four years £39; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/scenic/64110/used-buyers-guide-renault-scenic/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): brake fluid every four years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 4 שנים: כ-₪294 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 4 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              294,
-              294
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): coolant every four years £69; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/renault/scenic/64110/used-buyers-guide-renault-scenic/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (28.05.2013; no newer price found) — Used buyer's guide: Renault Scenic (2009– model): coolant every four years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]

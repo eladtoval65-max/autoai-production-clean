@@ -1,6 +1,6 @@
 {
   "make": "nissan",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "qashqai": {
       "J11": {
@@ -110,30 +110,30 @@
             }
           },
           {
-            "he": "החלפת מצתים (אירידיום) — כל 60 אלף ק\"מ: כ-₪564–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצתים (אירידיום) — כל 60 אלף ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "scope": "1.3 DIG-T טורבו",
             "intervalKm": 60000,
             "costIls": [
-              564,
-              1097
+              270,
+              648
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / Nissan-dealer prices) — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): iridium spark plugs every 60,000 km, SEK 1,800–2,700 independent / 2,400–3,500 dealer; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/nissan/qashqai-1-3/"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish Nissan- — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): iridium spark plugs every 60,000 km,400–3,500",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              251,
-              564
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / Nissan-dealer prices) — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): brake fluid every 2 years, SEK 800–1,200 independent / 1,200–1,800 dealer; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/nissan/qashqai-1-3/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish Nissan- — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): brake fluid every 2 years,200–1,800",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -245,16 +245,16 @@
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 5 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 5 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              277,
-              277
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (26.09.2017, 2017 prices) — Used Nissan Qashqai Mk1 (2007–2013) review: fresh coolant every five years at £65; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/nissan/qashqai/86843/used-nissan-qashqai-review/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (26.09.2017, 2017 prices) — Used Nissan Qashqai Mk1 (2007–2013) review: fresh coolant every five years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -366,17 +366,17 @@
             }
           },
           {
-            "he": "החלפת מצתים (אירידיום) — כל 60 אלף ק\"מ: כ-₪564–1097 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצתים (אירידיום) — כל 60 אלף ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "scope": "1.3 DIG-T טורבו",
             "intervalKm": 60000,
             "costIls": [
-              564,
-              1097
+              270,
+              648
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / Nissan-dealer prices) — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): iridium spark plugs every 60,000 km, SEK 1,800–2,700 independent / 2,400–3,500 dealer; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/nissan/qashqai-1-3/"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish Nissan- — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): iridium spark plugs every 60,000 km,400–3,500",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
@@ -394,30 +394,30 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪251–564 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              251,
-              564
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / Nissan-dealer prices) — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): brake fluid every 2 years, SEK 800–1,200 independent / 1,200–1,800 dealer; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/nissan/qashqai-1-3/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish Nissan- — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): brake fluid every 2 years,200–1,800",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 60 אלף ק\"מ: כ-₪439–846 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 60 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "scope": "1.3 DIG-T טורבו",
             "intervalKm": 60000,
             "costIls": [
-              439,
-              846
+              110,
+              150
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish independent / Nissan-dealer prices) — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): coolant every 60,000 km, SEK 1,400–2,000 independent / 1,900–2,700 dealer; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/nissan/qashqai-1-3/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 page, no update date shown; Swedish Nissan- — Nissan Qashqai 1.3 DIG-T (J11 facelift 2019–2021, J12 2021–): coolant every 60,000 km,900–2,700",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1436,29 +1436,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪213 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              213,
-              213
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (24.07.2018; no newer price found) — Used Nissan Note Mk2 (2013–2017): brake fluid every two years £50; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/nissan/note/104150/used-nissan-note-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (24.07.2018; no newer price found) — Used Nissan Note Mk2 (2013–2017): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 4 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 4 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              277,
-              277
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (24.07.2018; no newer price found) — Used Nissan Note Mk2 (2013–2017): coolant every four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/nissan/note/104150/used-nissan-note-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (24.07.2018; no newer price found) — Used Nissan Note Mk2 (2013–2017): coolant every four years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {

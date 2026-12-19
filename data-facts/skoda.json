@@ -1,6 +1,6 @@
 {
   "make": "skoda",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "octavia": {
       "Mk2 (1Z)": {
@@ -80,16 +80,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪187 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              187,
-              187
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (13.06.2018, 2018 prices — no newer itemised price found) — Used Skoda Octavia Mk2 (2004–2013): brake fluid £45 every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/octavia/351616/used-skoda-octavia-mk2-2004-2013-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (13.06.2018, 2018 prices — no newer itemised price found) — Used Skoda Octavia Mk2 (2004–2013): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -256,6 +256,21 @@
               "title": "Galgalim + CarDate (10/2026, viewed 15.12.2026) — used-car service cost index: weighted average of garage quotes Jan 2025–Jun 2026 (independent garages, not the importer list; no model years stated): Skoda Octavia large service ₪1,574 at 90,000 or 120,000 km incl. spark plugs and filters. Cost here = large − small (computed), since it replaces a regular service",
               "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026"
             }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,700–2,000 כולל עבודה (אוקטביה 2018, מחירי 2023; היום ייתכן יותר). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1700,
+              2000
+            ],
+            "scope": "1.0 / 1.2 / 1.4 / 1.5 TSI (לא 1.8 / 2.0)",
+            "source": {
+              "title": "Galgalim (Israel, 14.02.2023) — timing-belt replacement, parts + labour: Skoda Octavia 2018 ₪1,700–2,000 (2023 price). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92_92435"
+            }
           }
         ]
       },
@@ -387,18 +402,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 15 שנה או כ-300 אלף ק\"מ (בנזין): כ-₪3,120 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 15 שנה או כ-300 אלף ק\"מ (בנזין): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 300000,
             "intervalYears": 15,
             "costIls": [
-              3117,
-              3117
+              1800,
+              3600
             ],
             "scope": "1.0/1.5 TSI",
             "source": {
-              "title": "Auto Express (18.10.2024) — Used Skoda Octavia Mk4 (2020–) review: all engines have a cambelt, replace every 15 years or 186,000 miles (petrol) at £750; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/octavia/358530/used-skoda-octavia-mk4-2020-date-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (18.10.2024) — Used Skoda Octavia Mk4 (2020–) review: all engines have a cambelt, replace every 15 years or 186,000 miles (petrol)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
@@ -498,18 +513,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומותחנים — כל 4 שנים או כ-96,000 ק\"מ (המוקדם): כ-₪674–1,370 במוסך עצמאי (מחיר בריטי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת רצועת תזמון ומותחנים — כל 4 שנים או כ-96,000 ק\"מ (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 96000,
             "intervalYears": 4,
             "costIls": [
-              674,
-              1370
+              1000,
+              2500
             ],
             "scope": "1.6 / 1.9 TDI",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Skoda Octavia timing belt replacement, model years 2000–2004: 1.6 £157–200, 1.9 TDI £265–319 at an independent garage; interval per Honest John Classics Octavia (1U) buying guide: all engines need new timing belts and tensioners every 4 years or 60,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/skoda/octavia/timing-belt-or-chain-replacement?p=2"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (undated estimates, viewed 08.12.2026) — Skoda Octavia timing belt replacement, model years 2000–2004: 1.6 1.9 TDI at an; interval per Honest John Classics Octavia (1U) buying guide",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -621,30 +636,30 @@
             }
           },
           {
-            "he": "החלפת מצתים (מנועי בנזין) — כל 4 שנים: כ-₪440 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצתים (מנועי בנזין) — כל 4 שנים: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              436,
-              436
+              270,
+              648
             ],
             "scope": "TSI",
             "source": {
-              "title": "Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: every four years new pollen filter and spark plugs (petrol) required at £35 and £105; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/kodiaq/353680/used-skoda-kodiaq-mk1-2017-date-review"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: autoexpress.co.uk — Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: every four years new pollen filter and spark plugs (petrol) required and",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: fresh brake fluid every two years costs £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/kodiaq/353680/used-skoda-kodiaq-mk1-2017-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (14.01.2026) — Used Skoda Kodiaq Mk1 (2017–2024) review: fresh brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -660,6 +675,21 @@
             "source": {
               "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Kodiaq 4x4: Haldex oil every 3,000 mil (30,000 km) or 3 years, SEK 1,800–2,800; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
               "url": "https://minbilkoll.se/service-kostnader/skoda/kodiaq/"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.4 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -741,18 +771,18 @@
             }
           },
           {
-            "he": "החלפת שמן בתיבת DSG רטובה (7 הילוכים, DQ381) — כל 60 אלף ק\"מ או 6 שנים: כ-₪940–1,410 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת שמן בתיבת DSG רטובה (7 הילוכים, DQ381) — כל 60 אלף ק\"מ או 6 שנים: ₪900–1,600 (טווח בישראל, 2026, לתיבה רטובה עם 6 הילוכים)",
             "kind": "scheduled",
             "intervalKm": 60000,
             "intervalYears": 6,
             "costIls": [
-              940,
-              1410
+              900,
+              1600
             ],
             "scope": "2.0 TSI 4x4",
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Kodiaq: DSG oil change (DQ381 7-speed, 4x4 versions with 2.0 TSI / 2.0 TDI) every 6,000 mil (60,000 km) or 6 years, SEK 3,000–4,500; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/skoda/kodiaq/"
+              "title": "MotorGear (Israeli gearbox supplier, guide updated 2026) — DSG oil and filter change ₪900–1,600, every 60,000 km; quoted for the wet DQ250 (DQ381 not priced separately); VAT not stated. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Škoda Kodiaq: DSG oil change (DQ381 7-speed, 4x4 versions with 2.0 TSI / 2.0 TDI) every 6,000 mil (60,000 km) or 6 years",
+              "url": "https://www.motorgear.co.il/guides/dsg-complete-guide"
             }
           },
           {
@@ -879,17 +909,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (מנועי בנזין) — כל 5 שנים, בלי מגבלת ק\"מ: כ-₪1,990 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (מנועי בנזין) — כל 5 שנים, בלי מגבלת ק\"מ: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              1991,
-              1991
+              1800,
+              3600
             ],
             "scope": "1.0/1.5 TSI",
             "source": {
-              "title": "Auto Express (03.12.2020) — Used Skoda Karoq review: all Karoq engines have a cambelt, replace every five years at £479 for petrols (no mileage limit on petrol); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/karoq/353788/used-skoda-karoq-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (03.12.2020) — Used Skoda Karoq review: all Karoq engines have a cambelt, replace every five years for petrols (no mileage limit on petrol)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
@@ -908,16 +938,16 @@
             }
           },
           {
-            "he": "החלפת דיסקים ורפידות קדמיים — בדרך כלל כל 50–80 אלף ק\"מ: כ-₪940–1880 לציר כולל עבודה (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת דיסקים ורפידות קדמיים — בדרך כלל כל 50–80 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 65000,
             "costIls": [
-              940,
-              1880
+              800,
+              1800
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — Škoda Karoq (2017–): brake discs and pads typically 50,000–80,000 km at the front, SEK 3,000–6,000 per axle incl. labour; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/skoda/karoq/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — Škoda Karoq (2017–): brake discs and pads typically 50,000–80,000 km at the front per axle",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           }
         ]
@@ -996,29 +1026,29 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): כ-₪2,805 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              2805,
-              2805
+              1800,
+              3600
             ],
             "source": {
-              "title": "Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: all engines have a cambelt, renewed every five years, £675 for petrols; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/kamiq/361371/used-skoda-kamiq-mk1-2019-date-review-small-suv-has-it-all"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: all engines have a cambelt, renewed every five years for petrols",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪249 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              249,
-              249
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: brake fluid replaced after three years then every two years, at £60; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/kamiq/361371/used-skoda-kamiq-mk1-2019-date-review-small-suv-has-it-all"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (30.10.2023) — Used Skoda Kamiq Mk1 (2019–) review: brake fluid replaced after three years then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1124,17 +1154,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנועי הבנזין — כל 5 שנים (ללא מגבלת ק\"מ): כ-₪1,991 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון במנועי הבנזין — כל 5 שנים (ללא מגבלת ק\"מ): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              1991,
-              1991
+              1800,
+              3600
             ],
             "scope": "בנזין",
             "source": {
-              "title": "Auto Express (used Skoda Fabia Mk3, 2015–2021, buyer's guide): petrol engines need a new cambelt every five years, no mileage interval, dealer cost £479; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/36867/used-skoda-fabia-mk3-2015-2021-buyers-guide-cheap-and-painless-own"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (used Skoda Fabia Mk3, 2015–2021, buyer's guide): petrol engines need a new cambelt every five years, no mileage interval",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -1225,43 +1255,43 @@
             }
           },
           {
-            "he": "החלפת מצתים — כל 4 שנים: כ-₪670 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת מצתים — כל 4 שנים: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              673,
-              673
+              270,
+              648
             ],
             "source": {
-              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: spark plugs £162 every four years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: autoexpress.co.uk — Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: spark plugs every four years",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל כ-225 אלף ק\"מ: כ-₪4,340 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל כ-225 אלף ק\"מ: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 225000,
             "costIls": [
-              4339,
-              4339
+              1800,
+              3600
             ],
             "scope": "1.0/1.5 TSI",
             "source": {
-              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: all petrol engines have a cambelt, replace every 140,000 miles at £1,044; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: all petrol engines have a cambelt, replace every 140,000 miles",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪400 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              403,
-              403
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: brake fluid and pollen filter every two years at £97 and £76; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/366898/used-skoda-fabia-mk4-2021-date-buyers-guide-great-value-comfy-and-spacious"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (22.05.2025) — Used Skoda Fabia Mk4 (2021–) buyer's guide: brake fluid and pollen filter every two years and",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1373,31 +1403,31 @@
             "scope": "1.2 TSI, 2010–2012"
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 1.4 בנזין — כל 4 שנים או כ-120 אלף ק\"מ: כ-₪1247 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבקש הוכחת החלפה",
+            "he": "החלפת רצועת תזמון במנוע 1.4 בנזין — כל 4 שנים או כ-120 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). בקנייה: לבקש הוכחת החלפה",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 4,
             "costIls": [
-              1247,
-              1247
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין",
             "source": {
-              "title": "Auto Express (20.11.2013, 2013 prices — no newer itemised price found) — Skoda Fabia Mk2 (2007–2014) used buyer's guide: 1.4 petrol (and 1.4/1.9 diesels) need a new cambelt every four years or 75,000 miles, around £300; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (20.11.2013, 2013 prices — no newer itemised price found) — Skoda Fabia Mk2 (2007–2014) used buyer's guide: 1.4 petrol (and 1.4/1.9 diesels) need a new cambelt every four years or 75,000",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪187 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              187,
-              187
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.11.2013, 2013 prices — no newer itemised price found) — Skoda Fabia Mk2 (2007–2014) used buyer's guide: brake fluid renewed every two years at £45; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.11.2013, 2013 prices — no newer itemised price found) — Skoda Fabia Mk2 (2007–2014) used buyer's guide: brake fluid renewed every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1419,31 +1449,31 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 1.4 בנזין — כל 4 שנים או 120 אלף ק״מ: כ-₪1,289 (מחיר בריטי 2013 מומר, לייחוס). בקנייה בקשו הוכחת החלפה.",
+            "he": "החלפת רצועת תזמון במנוע 1.4 בנזין — כל 4 שנים או 120 אלף ק״מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 4,
             "costIls": [
-              1289,
-              1289
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין",
             "source": {
-              "title": "Auto Express (20.11.2013, 2013 prices) — Skoda Fabia Mk2 used buyer's guide: 1.4 petrol cambelt every four years or 75,000 miles, around £300; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
-              "url": "https://autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (20.11.2013, 2013 prices) — Skoda Fabia Mk2 used buyer's guide: 1.4 petrol cambelt every four years or 75,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪193 (מחיר בריטי 2013 מומר, לייחוס)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              193,
-              193
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.11.2013, 2013 prices) — Skoda Fabia Mk2 used buyer's guide: brake fluid every two years £45; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
-              "url": "https://autoexpress.co.uk/skoda/fabia/84583/skoda-fabia-used-buyers-guide"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.11.2013, 2013 prices) — Skoda Fabia Mk2 used buyer's guide: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ],
@@ -1587,18 +1617,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון, מותחנים ומשאבת מים — כל 4 שנים או כ-96 אלף ק\"מ (בכל המנועים מלבד 1.2 עם שרשרת): כ-₪1,130–1,435 (הערכת מוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד).",
+            "he": "החלפת רצועת תזמון, מותחנים ומשאבת מים — כל 4 שנים או כ-96 אלף ק\"מ (בכל המנועים מלבד 1.2 עם שרשרת): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 96000,
             "intervalYears": 4,
             "costIls": [
-              1130,
-              1434
+              1000,
+              2500
             ],
             "scope": "1.4 / 1.9 TDI",
             "source": {
-              "title": "ClickMechanic UK (viewed 12.12.2026) — Skoda Fabia timing belt and water pump replacement, model years 1999–2007: 1.4 independent £283–323, 1.9 TDI £272–345 (franchise £409–505); interval per Honest John Fabia (2000–2007) review: new timing belts and tensioners every 4 years or 60,000 miles, all engines except the chain-cam 1.2; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
-              "url": "https://www.clickmechanic.com/price-estimates/skoda/fabia/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 12.12.2026) — Skoda Fabia timing belt and water pump replacement, model years 1999–2007: 1.4; interval per Honest John Fabia (2000–2007) review: new timing belts and",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1741,6 +1771,21 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Skoda Superb ₪649 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%95%D7%93%D7%94%D7%A1%D7%95%D7%A4%D7%A8%D7%91"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בערך כל 120–210 אלף ק״מ או 6–10 שנים: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI). בקנייה: לבקש הוכחה להחלפה.",
+            "kind": "scheduled",
+            "intervalKm": 165000,
+            "intervalYears": 8,
+            "costIls": [
+              1800,
+              3600
+            ],
+            "scope": "1.4 / 1.5 TSI",
+            "source": {
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: minbilkoll.se via the SEAT Arona entry — 1.0/1.5 TSI typically 120,000–210,000 km or 6–10 years, midpoints used",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           }
         ]
@@ -2168,29 +2213,29 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): כ-₪3,242 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 5 שנים (במנועי הבנזין אין מגבלת ק\"מ): ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              3242,
-              3242
+              1800,
+              3600
             ],
             "source": {
-              "title": "Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: all engines have a cambelt, replaced every five years at £780 (no mileage limit on petrols); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/scala/359234/used-skoda-scala-mk1-2019-date-review"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: all engines have a cambelt, replaced every five years (no mileage limit on petrols)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: brake fluid on its own is £65 (included in the major service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/scala/359234/used-skoda-scala-mk1-2019-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (22.11.2022) — Used Skoda Scala Mk1 (2019–) review: brake fluid on its own is (included in the major service)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2375,16 +2420,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים, ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              208,
-              208
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (15.06.2016; no newer price found) — Used Skoda Yeti: brake fluid after three years, then every two, £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/skoda/yeti/62226/used-skoda-yeti-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (15.06.2016; no newer price found) — Used Skoda Yeti: brake fluid after three years, then every two",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2682,17 +2727,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: כ-₪1,340–2,234 (מחיר גרמני מומר לשקלים, לייחוס בלבד). אין מועד קבוע לכל הגרסאות — בודקים את הרצועה החל מ-90 אלף ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — עד כ-120 אלף ק״מ לפי המקור: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              1340,
-              2234
+              1000,
+              2500
             ],
             "scope": "1.0 MPI בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Škoda Citigo timing-belt change €375–625; incl. water pump; visual check advised at 90,000 km. interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine); FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-skoda-citigo"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — SEAT Mii 90,000–120,000 km (upper end used); for the VW up! it says VW sets no fixed interval, first check at about 90,000 km (same engine)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]

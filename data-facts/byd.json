@@ -1,6 +1,6 @@
 {
   "make": "byd",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "atto-3": {
       "Gen1": {
@@ -103,16 +103,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: כ-₪251–439 (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              251,
-              439
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026, Swedish workshop prices) — BYD Atto 3: brake-fluid change every second year regardless of mileage, SEK 800–1,400; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy viewed 14.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/byd/atto-3/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026, Swedish — BYD Atto 3: brake-fluid change every second year regardless of mileage",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -353,16 +353,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪254–476 (מחיר שוודי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              254,
-              476
+              135,
+              160
             ],
             "source": {
-              "title": "BilKoll / minbilkoll.se (updated 22.06.2026) — BYD Seal: brake fluid SEK 800–1,500 every two years regardless of mileage; FOREIGN price converted to ₪ at 1 SEK = 0.3171 ILS (Wise mid-market, viewed 15.12.2026)",
-              "url": "https://minbilkoll.se/service-kostnader/byd/seal/"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: minbilkoll.se — BilKoll / minbilkoll.se (updated 22.06.2026) — BYD Seal: brake fluid every two years regardless of mileage",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]

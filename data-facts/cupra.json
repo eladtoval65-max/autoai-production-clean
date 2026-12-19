@@ -1,6 +1,6 @@
 {
   "make": "cupra",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "models": {
     "formentor": {
       "KM7": {
@@ -104,31 +104,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: כ-₪287 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              287,
-              287
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: brake fluid replaced after three years, then every two years, at £69; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
-              "url": "https://www.autoexpress.co.uk/cupra/formentor/363691/used-cupra-formentor-mk1-2020-date-buyers-guide-stylish-and-family-friendly"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: brake fluid replaced after three years, then every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 1.5 TSI — כל 15 שנה או כ-300 אלף ק\"מ: כ-₪4,572 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון במנוע 1.5 TSI — כל 15 שנה או כ-300 אלף ק\"מ: ₪1,800–3,600 כולל עבודה (הצעות אמיתיות ממוסכים בישראל 2025–26 לסיאט ארונה 2021, מאותה משפחת מנועי TSI)",
             "kind": "scheduled",
             "intervalKm": 300000,
             "intervalYears": 15,
             "costIls": [
-              4572,
-              4572
+              1800,
+              3600
             ],
             "scope": "1.5 TSI",
             "source": {
-              "title": "Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: cambelt on the 1.5 TSI every 15 years or 186,000 miles at £1,100; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy fetched 12.12.2026)",
-              "url": "https://www.autoexpress.co.uk/cupra/formentor/363691/used-cupra-formentor-mk1-2020-date-buyers-guide-stylish-and-family-friendly"
+              "title": "Galgalim (Israel, updated 22.11.2026, viewed 19.12.2026) — real garage quotes 2025–2026 for timing-belt replacement incl. labour: SEAT Arona 2021 ₪1,800–3,600 (same VW-group TSI EA211 engine family; no quote for this model). Interval: autoexpress.co.uk — Auto Express (06.07.2024) — Used Cupra Formentor Mk1 (2020–) buyer's guide: cambelt on the 1.5 TSI every 15 years or 186,000 miles",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92"
             }
           },
           {
@@ -365,16 +365,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪241 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              241,
-              241
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (06.04.2026) — Used Cupra Born Mk1 (2021–) buyer's guide: every two years £58 for a brake fluid change (standard service £226); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://autoexpress.co.uk/cupra/born/369307/used-cupra-born-mk1-2021-date-buyers-guide-ev-vw-id3-wishes-it-was"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (06.04.2026) — Used Cupra Born Mk1 (2021–) buyer's guide: every two years for a brake fluid change (standard service)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]

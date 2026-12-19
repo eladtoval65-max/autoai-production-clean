@@ -263,16 +263,16 @@
             }
           },
           {
-            "he": "החלפת מצתים — כל 90,000 ק״מ: כ-₪440 (מחיר ניו זילנדי מומר, לייחוס)",
+            "he": "החלפת מצתים — כל 90,000 ק״מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 90000,
             "costIls": [
-              440,
-              440
+              270,
+              648
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: spark plugs every 90,000 km, $250 (NZD); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-outlander-2006-2012-used-car-review"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: trademe.co.nz — Trade Me Motors (NZ, undated) — Mitsubishi Outlander 2006–2012 used review: spark plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
@@ -505,17 +505,17 @@
             }
           },
           {
-            "he": "החלפת מצתים — כל כ-52,500 ק\"מ: כ-₪286–953 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים — כל כ-52,500 ק\"מ: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 52500,
             "costIls": [
-              286,
-              953
+              270,
+              648
             ],
             "scope": "1.6 / 2.0 בנזין",
             "source": {
-              "title": "BilKoll / minbilkoll.se — Mitsubishi ASX 2010–2022 ('2026' guide prices): spark plugs every 45,000–60,000 km (midpoint used), SEK 900 (independent, lowest) to SEK 3,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-mitsubishi-asx"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Mitsubishi ASX 2010–2022 ('2026' guide prices): spark plugs every 45,000–60,000 km (midpoint used)",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           }
         ]
@@ -815,7 +815,7 @@
           {
             "he": "ריקול: תוכנה שגויה ביחידת מצלמת בלימת החירום (FCM) עלולה לעבד תמונה לא נכון — לוודא שעדכון התוכנה בוצע.",
             "level": "recall",
-            "scope": "ייצור 2017–2021 (אירופה, 6.2021)",
+            "scope": "שנות דגם 2018–2021 (אירופה, 6.2021)",
             "source": {
               "title": "car-recalls.eu — Mitsubishi Eclipse Cross forward camera recall",
               "url": "https://car-recalls.eu/recall/mitsubishi-eclipse-cross-forward-camera/"
@@ -853,10 +853,10 @@
             "name": "1.5 טורבו בנזין",
             "pt": "petrol",
             "hp": 150,
-            "cons": 8.7,
+            "cons": 7.9,
             "unit": "L",
             "source": {
-              "title": "Cars.co.za — Eclipse Cross 1.5 Turbo GLS (2020) review, test average 8.7 L/100km (110 kW version)",
+              "title": "Cars.co.za — Eclipse Cross 1.5 Turbo GLS (2020) review: ≈7 L/100km open road, 8.7 L/100km average in urban commuting; mixed figure 7.9 = midpoint (computed)",
               "url": "https://www.cars.co.za/motoring-news/mitsubishi-eclipse-cross-15-turbo-gls-2020-review/20697/"
             }
           }
@@ -1085,16 +1085,16 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון, משאבת מים ומותחן — כל 100,000 ק״מ, החל מכ-₪1,056 (מחיר ניו זילנדי מומר, לייחוס)",
+            "he": "החלפת רצועת תזמון, משאבת מים ומותחן — כל 100,000 ק״מ, החל מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 100000,
             "costIls": [
-              1056,
-              1056
+              1000,
+              2500
             ],
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Mitsubishi Lancer 2002–2009 used review: cambelt, water pump and tensioner every 100,000 km, from NZ$600 (NZ-market 2.0/2.4 engines); FOREIGN price converted at 1 NZD = 1.760 ILS (Wise, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/mitsubishi-lancer-2002-2009-used-car-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: trademe.co.nz — Trade Me Motors (NZ, undated) — Mitsubishi Lancer 2002–2009 used review: cambelt, water pump and tensioner every 100,000 km (NZ-market 2.0/2.4 engines)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1687,18 +1687,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון ומשאבת מים (כל 100 אלף ק״מ או 6 שנים): כ-₪864–1,322 במוסך עצמאי (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "he": "החלפת רצועת תזמון ומשאבת מים (כל 100 אלף ק״מ או 6 שנים): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 100000,
             "intervalYears": 6,
             "costIls": [
-              864,
-              1322
+              1000,
+              2500
             ],
             "scope": "2.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 12.12.2026) — Mitsubishi Grandis 2.4 timing belt + water pump + coolant, independent garage ≈ £208–318 (franchise £333–464); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026); interval 100,000 km / 6 yrs per auto.co.il Grandis guide (14.07.2016)",
-              "url": "https://www.clickmechanic.com/price-estimates/mitsubishi/grandis/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (viewed 12.12.2026) — Mitsubishi Grandis 2.4 timing belt + water pump + coolant",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

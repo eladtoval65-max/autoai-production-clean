@@ -89,16 +89,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              291,
-              291
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (30.12.2022) — Used Vauxhall Corsa Mk5 (2020–) review: Corsa-e brake fluid every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/vauxhall/corsa/359294/used-vauxhall-corsa-mk5-2020-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (30.12.2022) — Used Vauxhall Corsa Mk5 (2020–) review: Corsa-e brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             },
             "scope": "Corsa-e חשמלי"
           },
@@ -724,18 +724,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160 אלף ק\"מ או 10 שנים: כ-₪769–1,450 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 160 אלף ק\"מ או 10 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 10,
             "costIls": [
-              769,
-              1450
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 14.12.2026) — Vauxhall Astra 1.6 (2006–2010) timing belt + water pump: independent £185–£255, franchise dealer £262–£349; interval: Haynes Astra H maintenance plans — Z16XEP/Z16XER 'renew the timing belt every 100,000 miles/120 months' (2006–2010 ECOService); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
-              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/astra/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Astra H maintenance plans — Z16XEP/Z16XER 'renew the timing belt every 100,000 miles/120 months' (2006–2010 ECOService)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -837,18 +837,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,078–1,809 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              1078,
-              1809
+              1000,
+              2500
             ],
             "scope": "1.6 / 1.8 16V בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Opel Astra G: timing-belt change €310–520; interval: same page and Haynes: 1.6/1.8 16V every 90,000 km/6 years from 2003 (60,000 km/4 years on cars to 2002; 1.6 8V 120,000 km/8 years); page does not say whether the water pump is in the range; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-opel-astra-g/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: same page and Haynes: 1.6/1.8 16V every 90,000 km/6 years from 2003 (60,000 km/4 years on cars to 2002; 1.6 8V 120,000 km/8 years); page does not say whether the water pump is in the range",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -931,18 +931,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (במנוע 1.2; בפלאג-אין שרשרת): כ-₪2,365 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (במנוע 1.2; בפלאג-אין שרשרת): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              2365,
-              2365
+              3000,
+              4000
             ],
             "scope": "1.2 טורבו",
             "source": {
-              "title": "Auto Express (03.12.2025) — Used Vauxhall Grandland Mk1 (2017–2024) buyer's guide: 1.2 petrol and 1.5 diesel have a cambelt, replace every 10 years or 112,000 miles, dealers charge £569 (PHEV 1.6 is chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/vauxhall/grandland/359406/used-vauxhall-grandland-mk1-2017-2024-buyers-guide-boring-drive-easy-live"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (03.12.2025) — Used Vauxhall Grandland Mk1 (2017–2024) buyer's guide: 1.2 petrol and 1.5 diesel have a cambelt, replace every 10 years or 112,000 miles, (PHEV 1.6 is chain-driven)",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
         ]
@@ -1160,31 +1160,31 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪291 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              291,
-              291
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (28.09.2024) — Used Vauxhall Mokka Mk2 (2021–) buyer's guide: brake fluid replaced every two years at £70 (1.2 turbo has a wet cambelt due at 6 years/100,000 miles, no price given); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://autoexpress.co.uk/vauxhall/mokka/364479/used-vauxhall-mokka-mk2-2021-date-buyers-guide-stylish-lags-behind-rivals"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (28.09.2024) — Used Vauxhall Mokka Mk2 (2021–) buyer's guide: brake fluid replaced every two years (1.2 turbo has a wet cambelt due at 6 years/100,000 miles, no price given)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת רצועת תזמון 'רטובה' (באמבט שמן) — כל כ-160,000 ק\"מ או 10 שנים: כ-₪2,225–4,767 ממוסך פרטי עד סוכנות (מחיר מוסכים בשוודיה מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה",
+            "he": "החלפת רצועת תזמון 'רטובה' (באמבט שמן) — כל כ-160,000 ק\"מ או 10 שנים: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 10,
             "costIls": [
-              2225,
-              4767
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech טורבו",
             "source": {
-              "title": "BilKoll / minbilkoll.se — Opel Mokka B ('2026' guide prices): 1.2 PureTech belt-in-oil about every 160,000 km / 10 years, SEK 7,000 (independent, lowest) to SEK 15,000 (dealer, highest); FOREIGN (Swedish workshop) price converted to ₪ at 1 SEK = 0.3178 ILS (Wise mid-market, viewed 15.12.2026)",
-              "url": "https://minbilkoll.se/guide/service-kostnader-opel-mokka"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: minbilkoll.se — BilKoll / minbilkoll.se — Opel Mokka B ('2026' guide prices): 1.2 PureTech belt-in-oil about every 160,000 km / 10 years",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
         ]
@@ -1255,18 +1255,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,658–2,074 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              1658,
-              2074
+              3000,
+              4000
             ],
             "scope": "1.2 טורבו",
             "source": {
-              "title": "Auto Express (04.12.2020) — Used Vauxhall Crossland X review: cambelt every 10 years / 112,000 miles (1.2 petrol), £499 at Vauxhall dealers with OE parts or £399 with pattern parts; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/vauxhall/crossland/353794/used-vauxhall-crossland-x-review"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (04.12.2020) — Used Vauxhall Crossland X review: cambelt every 10 years / 112,000 miles (1.2 petrol) at Vauxhall parts or with pattern parts",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
@@ -1460,18 +1460,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪764–1,623 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 10,
             "costIls": [
-              764,
-              1623
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Meriva 1.6, 2006–2010, timing belt + water pump incl. labour: from £186 (independent) to £395 (franchise dealer); interval: Haynes Opel Meriva A maintenance plans, Z16XEP: every 150,000 km/120 months (older Z16XE: 90,000 km/72 months); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/meriva/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Opel Meriva A maintenance plans, Z16XEP: every 150,000 km/120 months (older Z16XE: 90,000 km/72 months)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1609,17 +1609,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ: כ-₪898–1,401 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "costIls": [
-              898,
-              1401
+              1000,
+              2500
             ],
             "scope": "1.6 טורבו",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Insignia 1.6, 2008–2013, timing belt + water pump: £216 (independent, lowest) to £337 (franchise dealer, highest); interval: auto-abc.eu, Opel Insignia 2009 1.6 petrol 180 hp: every 90,000 km; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/insignia/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: auto-abc.eu, Opel Insignia 2009 1.6 petrol 180 hp: every 90,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1833,18 +1833,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ או 6 שנים (המוקדם): כ-₪882–1,349 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 6,
             "costIls": [
-              882,
-              1349
+              1000,
+              2500
             ],
             "scope": "1.8 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall/Opel Zafira Tourer 1.8, timing belt + water pump, 2011–2013: £206 (independent, lowest) to £315 (franchise dealer, highest); interval: repareo.de — same 1.8 (103 kW) in the Astra J GTC: belt, 150,000 km or 6 years; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/zafira-tourer/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — same 1.8 (103 kW) in the Astra J GTC: belt, 150,000 km or 6 years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -2011,18 +2011,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪830–1,303 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 10,
             "costIls": [
-              830,
-              1303
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Zafira 1.6, 2006–2010, timing belt + water pump incl. labour: from £202 (independent) to £317 (franchise dealer); interval: Haynes Opel Zafira B maintenance plans, Z16XE1: every 150,000 km/120 months; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/vauxhall/zafira/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Opel Zafira B maintenance plans, Z16XE1: every 150,000 km/120 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -2119,18 +2119,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪878–1,490 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק\"מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              878,
-              1490
+              1000,
+              2500
             ],
             "scope": "1.6 / 1.8 16V בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Vauxhall Zafira 1.6 / 1.8, 1999–2004, timing belt + water pump: £211 (independent, lowest) to £358 (franchise dealer, highest); interval: Haynes maintenance plans — Opel Zafira A 1.6 Z16XE and Astra G 1.8 Z18XE: every 90,000 km/72 months from 2003 (60,000 km/48 months on 2001–2002 cars); FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/vauxhall/zafira/timing-belt-and-water-pump-replacement?p=2"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Opel Zafira A 1.6 Z16XE and Astra G 1.8 Z18XE: every 90,000 km/72 months from 2003 (60,000 km/48 months on 2001–2002 cars)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -2240,18 +2240,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): כ-₪1,670–2,331 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) — כל 90,000 ק\"מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              1670,
-              2331
+              1000,
+              2500
             ],
             "scope": "1.8 בנזין (Z18XE, עד 2005)",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Opel Vectra C, incl. water pump: timing-belt change €480–670; interval: Saab service bulletin 101-2701 and Haynes Astra G: the same Z18XE 1.8 engine every 90,000 km/6 years; repareo gives 90,000–150,000 km by engine and year; FOREIGN price converted to ₪ at 1 EUR = 3.479 ILS (Wise mid-market, page copy 24.10.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-opel-vectra-c/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Saab service bulletin 101-2701 and Haynes Astra G: the same Z18XE 1.8 engine every 90,000 km/6 years; repareo gives 90,000–150,000 km by engine and year",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

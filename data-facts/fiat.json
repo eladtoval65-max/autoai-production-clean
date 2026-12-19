@@ -1,6 +1,6 @@
 {
   "make": "fiat",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "500": {
       "312": {
@@ -97,18 +97,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪769–1,770 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              769,
-              1770
+              1000,
+              2500
             ],
             "scope": "1.2 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Panda 1.2, 2007–2012 (same 1.2 8V engine; no Fiat 500 estimate found), timing belt + water pump: £185 (independent, lowest) to £426 (franchise dealer, highest); interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/panda/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -255,18 +255,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: כ-₪1,505–2,472 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              1505,
-              2472
+              1000,
+              2500
             ],
             "scope": "1.4 / 1.6 בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Fiat Doblo timing belt incl. water pump €420–690; interval 120,000–150,000 km or 5 years (all versions, not per engine; lower km used); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-fiat-doblo/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — repareo.de (German, undated, viewed 15.12.2026) — Fiat Doblo timing belt incl. water pump; interval 120,000–150,000 km or 5 years (all versions, not per engine; lower km used)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -402,18 +402,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: כ-₪1,505–2,472 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              1505,
-              2472
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Fiat Doblo timing belt incl. water pump €420–690; interval 120,000–150,000 km or 5 years (all versions, not per engine; lower km used); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-fiat-doblo/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — repareo.de (German, undated, viewed 15.12.2026) — Fiat Doblo timing belt incl. water pump; interval 120,000–150,000 km or 5 years (all versions, not per engine; lower km used)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -706,31 +706,31 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 4 שנים (בדרך כלל עד כ-116 אלף ק\"מ): כ-₪875 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון — כל 4 שנים (בדרך כלל עד כ-116 אלף ק\"מ): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 116000,
             "intervalYears": 4,
             "costIls": [
-              877,
-              877
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין / 1.6 MultiJet (עד 2020)",
             "source": {
-              "title": "Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: every engine except the 1.3 Multijet has a cambelt, replace every four years (most Fiats capped at 72,000 miles), £211; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/fiat/tipo/353862/used-fiat-tipo-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: every engine except the 1.3 Multijet has a cambelt, replace every four years (most Fiats capped at 72,000 miles)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪265 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              265,
-              265
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: brake fluid every two years at £63.72; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/fiat/tipo/353862/used-fiat-tipo-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (11.12.2020) — Used Fiat Tipo (2016–) review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -857,18 +857,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪785–1,291 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              785,
-              1291
+              1000,
+              2500
             ],
             "scope": "1.2",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Grande Punto 1.2, 2005–2012, timing belt + water pump incl. labour: from £191 (independent) to £314 (franchise dealer); interval: Haynes Grande Punto maintenance plans, 1.2 8V: every 120,000 km/60 months (48 months in severe use); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/grande-punto/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes Grande Punto maintenance plans, 1.2 8V: every 120,000 km/60 months (48 months in severe use)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -949,17 +949,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 5 שנים: כ-₪825–1,315 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              825,
-              1315
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Punto Evo 1.4, 2009–2012, timing belt + water pump: independent from £194, franchise dealer up to £309; interval: at least every 5 years regardless of distance (4 in demanding use) per Fiat Punto Evo owner manual (manualsdir.com); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/punto-evo/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: at least every 5 years regardless of distance (4 in demanding use) per Fiat Punto Evo owner manual (manualsdir.com)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1057,18 +1057,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: כ-₪983–1,761 (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק״מ או 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              983,
-              1761
+              1000,
+              2500
             ],
             "scope": "1.2 / 1.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Punto 1.2/1.4, 1999–2006, timing belt + water pump: independent from £231, franchise dealer up to £414; interval 120,000 km or 5 years for the Punto 188 1.2 per repareo.de; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/punto/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: clickmechanic.com — ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Punto 1.2/1.4, 1999–2006, timing belt + water pump:; interval 120,000 km or 5 years for the Punto 188 1.2 per repareo.de",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1193,18 +1193,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): כ-₪769–1,770 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 120,000 ק\"מ או 5 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 120000,
             "intervalYears": 5,
             "costIls": [
-              769,
-              1770
+              1000,
+              2500
             ],
             "scope": "1.2 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Panda 1.2, 2003–2012, timing belt + water pump: £185 (independent, lowest) to £426 (franchise dealer, highest); interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months (the 1.2 8V of the late Panda 169); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/panda/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Fiat 500, 1.2 8V 70 (169A4000): every 120,000 km/60 months (the 1.2 8V of the late Panda 169)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1296,17 +1296,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 5 שנים: כ-₪870–1,856 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 5 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalYears": 5,
             "costIls": [
-              870,
-              1856
+              1000,
+              2500
             ],
             "scope": "1.2 בנזין (לא TwinAir)",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Fiat Panda 1.2, 2012–2013, timing belt + water pump: £209 (independent, lowest) to £446 (franchise dealer, highest); interval: Fiat Panda owner’s manual (manualsdir.com, p.175): at least every five years regardless of distance, four years in demanding use; not the 0.9 TwinAir; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/fiat/panda/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Fiat Panda owner’s manual (manualsdir.com, p.175): at least every five years regardless of distance, four years in demanding use; not the 0.9 TwinAir",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]

@@ -170,31 +170,31 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון במנוע 1.2 כל 6 שנים / כ-103,000 ק\"מ (ה-1.0 עם שרשרת): כ-₪1,658 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן במנוע 1.2 כל 6 שנים / כ-103,000 ק\"מ (ה-1.0 עם שרשרת): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 103000,
             "intervalYears": 6,
             "costIls": [
-              1658,
-              1658
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "Auto Express (26.9.2018) — Used Peugeot 108 review: 1.2 cambelt at six years or 64,000 miles for £399; 1.0 chain-driven; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/peugeot/108/104416/used-peugeot-108-review"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (26.9.2018) — Used Peugeot 108 review: 1.2 cambelt at six years or 64,000 miles; 1.0 chain-driven",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (26.9.2018) — Used Peugeot 108 review: brake fluid £59 every two years; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.autoexpress.co.uk/peugeot/108/104416/used-peugeot-108-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (26.9.2018) — Used Peugeot 108 review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -259,17 +259,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל כ-129 אלף ק\"מ: כ-₪835–1,841 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). קריעת רצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל כ-129 אלף ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 129000,
             "costIls": [
-              835,
-              1841
+              1000,
+              2500
             ],
             "scope": "1.4 בנזין",
             "source": {
-              "title": "ClickMechanic UK (viewed 14.12.2026) — Peugeot 206 1.4 (2000–2009) timing belt + water pump: independent £201–£287, franchise dealer £320–£443; interval: Haynes 206 routine maintenance guide — normal timing-belt renewal 80,000 miles (≈129,000 km); FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
-              "url": "https://clickmechanic.com/price-estimates/table/peugeot/206/timing-belt-and-water-pump-replacement?p=1"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes 206 routine maintenance guide — normal timing-belt renewal 80,000 miles (≈129,000 km)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -386,29 +386,29 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              208,
-              208
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/207/66026/used-buyers-guide-peugeot-207/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — אחרי 4 שנים: כ-₪277 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — אחרי 4 שנים: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 4,
             "costIls": [
-              277,
-              277
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: coolant after four years £65; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/207/66026/used-buyers-guide-peugeot-207/page/0/1"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (12.09.2013; no newer price found) — Used Buyer's Guide: Peugeot 207: coolant after four years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -489,44 +489,31 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
-            "he": "החלפת רצועת תזמון (1.2 PureTech) — כל 6 שנים או כ-100 אלף ק\"מ: כ-₪2,070–2,410 (חלפים חליפיים/מקוריים) (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן (1.2 PureTech) — כל 6 שנים או כ-100 אלף ק\"מ: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 100000,
             "intervalYears": 6,
             "costIls": [
-              2074,
-              2406
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: all engines have a cambelt, replace every six years or 62,500 miles at £579 with OE parts, £499 with pattern parts for the PureTech; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/208/361807/used-peugeot-208-mk2-2020-date-review-versatile-and-stylish-supermini"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: all engines have a cambelt, replace every six years or 62,500 miles with OE parts with pattern parts for the PureTech",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪290 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              291,
-              291
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: brake fluid replaced every two years at £70; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/208/361807/used-peugeot-208-mk2-2020-date-review-versatile-and-stylish-supermini"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (30.12.2023) — Used Peugeot 208 Mk2 (2020–) review: brake fluid replaced every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -621,43 +608,30 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-181 אלף ק\"מ: כ-₪1866–2365 (חלפים חליפיים/מקוריים) (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה). בקנייה: לבקש הוכחת החלפה",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-181 אלף ק\"מ: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך. בקנייה: לבקש הוכחת החלפה",
             "kind": "scheduled",
             "intervalKm": 181000,
             "intervalYears": 10,
             "costIls": [
-              1866,
-              2365
+              3000,
+              4000
             ],
             "source": {
-              "title": "Auto Express (06.12.2021) — Used Peugeot 208 Mk1 (2012–2019): all Mk1 models need a timing belt every 10 years or 112,500 miles, £569 (£449 with pattern parts); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/208/99371/used-peugeot-208-mk1-2012-2019-prices-economy-emissions"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (06.12.2021) — Used Peugeot 208 Mk1 (2012–2019): all Mk1 models need a timing belt every 10 years or 112,500 miles with pattern parts)",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (06.12.2021) — Used Peugeot 208 Mk1 (2012–2019): brake fluid changed every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/208/99371/used-peugeot-208-mk1-2012-2019-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (06.12.2021) — Used Peugeot 208 Mk1 (2012–2019): brake fluid changed every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -774,17 +748,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (ערכה מלאה) במנוע 1.6 בנזין: כ-₪2,100 (מחיר צרפתי ממוצע מומר לשקלים, לייחוס בלבד). היצרן ממליץ כל 120 אלף ק״מ — בקנייה לבקש הוכחת החלפה.",
+            "he": "החלפת רצועת תזמון (ערכה מלאה) במנוע 1.6 בנזין: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 120000,
             "costIls": [
-              2118,
-              2118
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "idGarages France — Peugeot 301 average price for a complete timing-belt kit replacement €550 (average across versions, undated, viewed 30.11.2026); interval: auto-abc.eu says maker's recommended timing-belt interval for Peugeot 301 1.6 petrol is 120,000 km; FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
-              "url": "https://www.idgarages.com/fr-fr/vehicules/peugeot/peugeot-301"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: auto-abc.eu says maker's recommended timing-belt interval for Peugeot 301 1.6 petrol is 120,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -881,18 +855,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150 אלף ק\"מ או 10 שנים: כ-₪1,039–1,804 במוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה).",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150 אלף ק\"מ או 10 שנים: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 10,
             "costIls": [
-              1039,
-              1804
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין 16V",
             "source": {
-              "title": "ClickMechanic UK (viewed 14.12.2026) — Peugeot 307 1.6 (2001–2008) timing belt + water pump (incl. kit and coolant): independent £250–£293, franchise dealer £375–£434; interval: Haynes 307 maintenance plans — TU5JP4 1.6 petrol 'renew the timing belt every 150,000 km/120 months'; FOREIGN price converted to ₪ at Wise mid-market 1 GBP = 4.156 ILS, viewed 14.12.2026",
-              "url": "https://clickmechanic.com/price-estimates/peugeot/307/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes 307 maintenance plans — TU5JP4 1.6 petrol 'renew the timing belt every 150,000 km/120 months'",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1093,31 +1067,18 @@
             }
           },
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022, updated 03.11.2022) — used cars ₪10,000–40,000: Peugeot/Citroën/DS 1.2 engine (2013–) timing belt runs in oil, rubber breaks up and can block oil passages; full belt replacement ≈ ₪3,000–4,000",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
-            "he": "החלפת רצועת תזמון — כל 6 שנים או כ-97,000 ק\"מ לפי המקור: כ-₪3,154 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 6 שנים או כ-97,000 ק\"מ לפי המקור: ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 97000,
             "intervalYears": 6,
             "costIls": [
-              3154,
-              3154
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "Auto Express (04.11.2026) — Used Peugeot 308 Mk3 (2021–) buyer's guide: 1.2 PureTech cambelt replaced every six years or 60,000 miles, £759; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/308/370833/used-peugeot-308-mk3-2021-date-buyers-guide-versatile-hatch-great-buy"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (04.11.2026) — Used Peugeot 308 Mk3 (2021–) buyer's guide: 1.2 PureTech cambelt replaced every six years or 60,000 miles",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           }
         ]
@@ -1275,18 +1236,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,656–3,205 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 240000,
             "intervalYears": 10,
             "costIls": [
-              1656,
-              3205
+              1000,
+              2500
             ],
             "scope": "2.0 HDi דיזל",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Peugeot 407 2.0, 2004–2010, timing belt + water pump: £398 (independent, lowest) to £770 (franchise dealer, highest); interval: Haynes maintenance plans — Peugeot 407, 2.0 HDi DW10: every 240,000 km/120 months; the price page does not separate petrol from diesel 2.0; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/peugeot/407/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — Peugeot 407, 2.0 HDi DW10: every 240,000 km/120 months; the price page does not separate petrol from diesel 2.0",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -1489,18 +1450,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) במנועי הדיזל — כל 10 שנים או כ-160 אלף ק\"מ (180 אלף ב-1.6): כ-₪1,640 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון (טיימינג) במנועי הדיזל — כל 10 שנים או כ-160 אלף ק\"מ (180 אלף ב-1.6): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
             "kind": "scheduled",
             "intervalKm": 160000,
             "intervalYears": 10,
             "costIls": [
-              1640,
-              1640
+              1000,
+              2500
             ],
             "scope": "1.6 / 2.0 HDi דיזל",
             "source": {
-              "title": "Auto Express (10.07.2020) — Used Peugeot 508 Mk1 (2011–2018): cambelt £399, 1.6 HDi every 10 years/112,000 miles, 2.0 diesel 10 years/100,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/508/352719/used-peugeot-508-review"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: autoexpress.co.uk — Auto Express (10.07.2020) — Used Peugeot 508 Mk1 (2011–2018): cambelt 1.6 HDi every 10 years/112,000 miles, 2.0 diesel 10 years/100,000 miles",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1577,16 +1538,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (02.01.2023) — Used Peugeot 508 Mk2 (2019–) review: brake fluid changed every two years, £65 on its own (petrol engines are chain-driven; only the 1.5 HDi has a cambelt); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/508/359329/used-peugeot-508-mk2-2019-2025-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (02.01.2023) — Used Peugeot 508 Mk2 (2019–) review: brake fluid changed every two years on its own (petrol engines are chain-driven; only the 1.5 HDi has a cambelt)",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1682,30 +1643,30 @@
             "intervalYears": 10
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪330 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              328,
-              328
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: fresh brake fluid on all models every two years at £79; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/2008/363218/used-peugeot-2008-mk2-2020-date-stylish-small-suv-second-hand-bargain"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: fresh brake fluid on all models every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת נוזל קירור — כל 10 שנים או כ-180 אלף ק\"מ: כ-₪395 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל קירור — כל 10 שנים או כ-180 אלף ק\"מ: תוספת של כ-₪110–150 לטיפול במוסך פרטי (מחירי 2021–22 לפיג׳ו 208 ולטויוטה קורולה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              395,
-              395
+              110,
+              150
             ],
             "source": {
-              "title": "Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: coolant replaced every 10 years or 112,500 miles at £95; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/2008/363218/used-peugeot-2008-mk2-2020-date-stylish-small-suv-second-hand-bargain"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 06.01.2021 Toyota Corolla 1.6) — coolant as an add-on to a service: ₪1,047 vs ₪937 (208) and ₪555 vs ₪405 (Corolla), so ≈ ₪110–150 (computed; 2021–22 prices incl. VAT, independent garages; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.05.2024) — Used Peugeot 2008 Mk2 (2020–) buyer's guide: coolant replaced every 10 years or 112,500 miles",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -1817,16 +1778,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "wear",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (07.12.2021) — Used Peugeot 2008 Mk1 (2013–2019): brake fluid changed every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/2008/97954/used-peugeot-2008-mk1-2013-2019-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (07.12.2021) — Used Peugeot 2008 Mk1 (2013–2019): brake fluid changed every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
@@ -1954,45 +1915,45 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪245 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              245,
-              245
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: brake fluid replaced every two years at £59; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/3008/355507/used-peugeot-3008-mk2-2017-2024-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (12.07.2021) — Used Peugeot 3008 Mk2 (2017–) review: brake fluid replaced every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           },
           {
-            "he": "החלפת מצתים (4 מצתי אירידיום) במנוע 1.2 טורבו — כל 80 אלף ק\"מ או 6 שנים: כ-₪689–1,066 אצל פיג'ו (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת מצתים (4 מצתי אירידיום) במנוע 1.2 טורבו — כל 80 אלף ק\"מ או 6 שנים: ₪270–648 במוסך, כולל עבודה (מחירון ישראלי כללי, סט רגיל; מצתי אירידיום עשויים לעלות יותר)",
             "kind": "scheduled",
             "intervalKm": 80000,
             "intervalYears": 6,
             "costIls": [
-              689,
-              1066
+              270,
+              648
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 prices, Peugeot workshop) — Peugeot 3008 II 1.2 PureTech: spark plugs (4× NGK iridium) every 8,000 mil (80,000 km) / 6 years, SEK 2,200–3,400; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/peugeot/3008-1-2/"
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 19.12.2026, undated) — spark-plug replacement ₪270–648 incl. a simple plug set and labour; VAT not stated; general range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 prices, Peugeot — Peugeot 3008 II 1.2 PureTech: spark plugs (4× NGK iridium) every 8,000 mil (80,000 km) / 6 years",
+              "url": "https://www.d.co.il/priceList-28275/"
             }
           },
           {
-            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בערך כל 50–70 אלף ק\"מ: כ-₪1,316–1,943 אצל פיג'ו (מחיר שוודי מומר לשקלים, לייחוס בלבד)",
+            "he": "החלפת דיסקים ורפידות בלמים קדמיים — בערך כל 50–70 אלף ק\"מ: ₪800–1,800 כולל עבודה (טווח לרכב רגיל בישראל, 2026)",
             "kind": "wear",
             "intervalKm": 60000,
             "costIls": [
-              1316,
-              1943
+              800,
+              1800
             ],
             "scope": "1.2 PureTech",
             "source": {
-              "title": "BilKoll / minbilkoll.se (2026 prices, Peugeot workshop) — Peugeot 3008 II 1.2 PureTech: front brake pads + discs every 5,000–7,000 mil (50,000–70,000 km), SEK 4,200–6,200; FOREIGN price converted to ₪ at 1 SEK = 0.3134 ILS (Wise mid-market, page copy 10/2026)",
-              "url": "https://minbilkoll.se/service-kostnader/peugeot/3008-1-2/"
+              "title": "Galgalim (Israel, 24.05.2026, viewed 19.12.2026) — brake price guide: front pads + discs ₪800–1,800 for a standard car (parts + labour; VAT not stated); class range, not model-specific. Interval: minbilkoll.se — BilKoll / minbilkoll.se (2026 prices, Peugeot — Peugeot 3008 II 1.2 PureTech: front brake pads + discs every 5,000–7,000 mil (50,000–70,000 km)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9B%D7%9E%D7%94_%D7%A2%D7%95%D7%9C%D7%94_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%91%D7%9C%D7%9E%D7%99%D7%9D_%D7%9C%D7%A8%D7%9B%D7%91"
             }
           }
         ]
@@ -2080,16 +2041,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪209 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              209,
-              209
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (undated page) — Used Peugeot 3008 (Mk1, 2008–2016) review: brake fluid changed every two years at £49; FOREIGN price converted to ₪ at 1 GBP = 4.263 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://auth.autoexpress.co.uk/peugeot/3008/20671/2008-2016-4x4"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: auth.autoexpress.co.uk — Auto Express (undated page) — Used Peugeot 3008 (Mk1, 2008–2016) review: brake fluid changed every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2248,19 +2209,6 @@
         },
         "maintenance": [
           {
-            "he": "רצועת תזמון 'רטובה' במנוע 1.2 טורבו: מתבלה מוקדם ומחייבת החלפה עם המותחן. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך.",
-            "kind": "risk",
-            "costIls": [
-              3000,
-              4000
-            ],
-            "scope": "1.2 PureTech טורבו",
-            "source": {
-              "title": "auto.co.il (31.10.2022) — used cars ₪10,000–40,000: known costly repairs (Fiesta/Focus PowerShift, Mégane/Fluence dCi, Space Star CVT, PSA 1.2 turbo belt)",
-              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
-            }
-          },
-          {
             "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.6 טורבו, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,140–1,210 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
             "kind": "service",
             "intervalKm": 20000,
@@ -2276,31 +2224,31 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): כ-₪1,866–2,365 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת רצועת תזמון 'רטובה' ומותחן — כל 10 שנים או כ-180,000 ק\"מ לפי המקור (חלפים חליפיים/מקוריים): ₪3,000–4,000 (מחירי 2022). במנוע 1.2 הרצועה עובדת בתוך השמן ומתבלה מוקדם. בקנייה: לבקש הוכחה להחלפה או בדיקה במוסך",
             "kind": "scheduled",
             "intervalKm": 180000,
             "intervalYears": 10,
             "costIls": [
-              1866,
-              2365
+              3000,
+              4000
             ],
             "scope": "1.2 PureTech (ב-1.6 THP שרשרת)",
             "source": {
-              "title": "Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: 1.2 PureTech, 1.6 and 2.0 BlueHDi cambelt every 10 years or 112,000 miles, £569 OE / £449 Eurorepar (1.6 THP and 1.5 BlueHDi chain-driven); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://autoexpress.co.uk/peugeot/5008/357856/used-peugeot-5008-mk2-2017-date-review"
+              "title": "auto.co.il (31.10.2022, viewed 19.12.2026) — Peugeot/Citroën/DS 1.2 petrol, 82 hp and turbo, 2013 on: belt runs in oil and crumbles; full belt + tensioner replacement ≈ ₪3,000–4,000. Interval: autoexpress.co.uk — Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: 1.2 PureTech, 1.6 and 2.0 BlueHDi cambelt every 10 years or 112,000 miles OE / Eurorepar (1.6 THP and 1.5 BlueHDi chain-driven)",
+              "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135535/"
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪270 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              270,
-              270
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: brake fluid every two years, £65; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://autoexpress.co.uk/peugeot/5008/357856/used-peugeot-5008-mk2-2017-date-review"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (27.11.2025) — Used Peugeot 5008 Mk2 (2017–) review: brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2366,16 +2314,16 @@
             }
           },
           {
-            "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪208 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחירי 2022 לפיג׳ו 208 ולפורד פיאסטה; היום ייתכן יותר)",
             "kind": "scheduled",
             "intervalYears": 2,
             "costIls": [
-              208,
-              208
+              135,
+              160
             ],
             "source": {
-              "title": "Auto Express (20.01.2022) — Used Peugeot 5008 Mk1 (2008–2017): brake fluid every two years £49; FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
-              "url": "https://www.autoexpress.co.uk/peugeot/5008/357141/used-peugeot-5008-mk1-2008-2017-review-prices-economy-emissions"
+              "title": "queenoftheroad.co.il service guides with Autority (15.03.2022 Peugeot 208; 05.01.2022 Ford Fiesta) — brake-fluid replacement ₪135–160 at an independent garage, same price in both guides (2022 prices; not quoted for this model). Interval: autoexpress.co.uk — Auto Express (20.01.2022) — Used Peugeot 5008 Mk1 (2008–2017): brake fluid every two years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ]
@@ -2627,18 +2575,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): כ-₪1,249–2,360 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 240,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 240000,
             "intervalYears": 10,
             "costIls": [
-              1249,
-              2360
+              1000,
+              2500
             ],
             "scope": "1.6 HDi דיזל",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Peugeot Partner 1.6, 2008–2013, timing belt + water pump: £300 (independent, lowest) to £567 (franchise dealer, highest); interval: Haynes maintenance plans — the same 1.6 HDi DV6TED4 engine (Peugeot 407 / Citroën C5 pages): every 240,000 km/120 months; Haynes’ Berlingo/Partner guide advises 120,000 km in heavy use; FOREIGN price converted to ₪ at 1 GBP = 4.162 ILS (Wise mid-market, page copy 23.10.2026)",
-              "url": "https://clickmechanic.com/price-estimates/peugeot/partner/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: Haynes maintenance plans — the same 1.6 HDi DV6TED4 engine (Peugeot 407 / Citroën C5 pages): every 240,000 km/120 months; Haynes’ Berlingo/Partner guide advises 120,000 km in heavy use",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]

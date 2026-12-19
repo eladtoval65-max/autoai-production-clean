@@ -1,6 +1,6 @@
 {
   "make": "chevrolet",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "spark": {
       "M300": {
@@ -149,17 +149,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): כ-₪965–1,430 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              965,
-              1430
+              1000,
+              2500
             ],
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Chevrolet Matiz timing-belt change €270–400; incl. water pump; all Matiz engines have a belt: 90,000 km, at the latest after six years; FOREIGN price converted to ₪ at 1 EUR = 3.574 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-chevrolet-matiz/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — repareo.de (German, undated, viewed 15.12.2026) — Chevrolet Matiz timing-belt change; incl. water pump; all Matiz engines have a belt: 90,000 km, at the latest after six years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
@@ -270,17 +270,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ: כ-₪1,827–2,615 (מחיר גרמני מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק״מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1827,
-              2615
+              1000,
+              2500
             ],
             "scope": "1.6 בנזין",
             "source": {
-              "title": "repareo.de (German workshop portal, undated, viewed 15.12.2026) — Chevrolet Aveo timing-belt change €510–730, all versions; interval: maker-recommended 150,000 km for the 2011–2015 1.6 petrol per auto-abc.eu (which advises 120,000 km in practice); FOREIGN price converted to ₪ at 1 EUR = 3.5825 ILS (exchange-rates.org, 14.12.2026)",
-              "url": "https://www.repareo.de/zahnriemenwechsel-chevrolet-aveo/"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: maker-recommended 150,000 km for the 2011–2015 1.6 petrol per auto-abc.eu (which advises 120,000 km in practice)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -345,17 +345,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: כ-₪1,085–1,907 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              1085,
-              1907
+              1000,
+              2500
             ],
             "scope": "1.4",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Aveo 1.4, 2008–2011, timing belt + water pump incl. labour: from £264 (independent) to £464 (franchise dealer); interval: 150,000 km = maker-recommended per auto-abc.eu (Aveo 2008 1.4 petrol 101 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/aveo/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: 150,000 km = maker-recommended per auto-abc.eu (Aveo 2008 1.4 petrol 101 hp)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -466,17 +466,17 @@
             "intervalYears": 1
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: כ-₪801–2,010 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "costIls": [
-              801,
-              2010
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Cruze 1.6, 2009–2012, timing belt + water pump incl. labour: from £195 (independent) to £489 (franchise dealer); interval: 150,000 km = maker-recommended per auto-abc.eu (Cruze 1.6 petrol 113/124 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/cruze/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: 150,000 km = maker-recommended per auto-abc.eu (Cruze 1.6 petrol 113/124 hp)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -931,18 +931,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): כ-₪1,139–1,888 (מחיר בריטי מומר לשקלים, לייחוס בלבד). לרכבים מ-2009 המקור מציין 160,000 ק״מ. קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 90,000 ק״מ או 6 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 90000,
             "intervalYears": 6,
             "costIls": [
-              1139,
-              1888
+              1000,
+              2500
             ],
             "scope": "2.4 בנזין 136 כ\"ס (עד 2010)",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Captiva 2.4, timing belt + water pump, 2007–2010: £266 (independent, lowest) to £441 (franchise dealer, highest); interval: repareo.de — Captiva built before 2008: 90,000 km or 6 years, from 2009: 160,000 km; the 136 hp 2.4 is belt-driven per auto-abc.eu; FOREIGN price converted to ₪ at 1 GBP = 4.282 ILS (OFX mid-market, 14.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/captiva/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de — Captiva built before 2008: 90,000 km or 6 years, from 2009: 160,000 km; the 136 hp 2.4 is belt-driven per auto-abc.eu",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -1261,18 +1261,18 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): כ-₪860–1,359 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 150,000 ק\"מ או 10 שנים (המוקדם): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 150000,
             "intervalYears": 10,
             "costIls": [
-              860,
-              1359
+              1000,
+              2500
             ],
             "scope": "1.8 בנזין",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Orlando 1.8, 2011–2013, timing belt + water pump: £207 (independent, lowest) to £327 (franchise dealer, highest); interval: repareo.de, Chevrolet Orlando: 150,000 km or ten years; the 1.8 (2H0) is belt-driven per cochesconcadena.com; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, page copy 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/orlando/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: repareo.de, Chevrolet Orlando: 150,000 km or ten years; the 1.8 (2H0) is belt-driven per cochesconcadena.com",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]
@@ -2163,17 +2163,17 @@
             }
           },
           {
-            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ: כ-₪1,060–1,833 ממוסך פרטי עד סוכנות (מחיר בריטי מומר לשקלים, לייחוס בלבד). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
+            "he": "החלפת רצועת תזמון (טיימינג) ומשאבת מים — כל 60,000 ק\"מ: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה). קריעת הרצועה עלולה להרוס את המנוע — לבקש הוכחה להחלפה.",
             "kind": "scheduled",
             "intervalKm": 60000,
             "costIls": [
-              1060,
-              1833
+              1000,
+              2500
             ],
             "scope": "1.6",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 15.12.2026) — Chevrolet Lacetti 1.6, 2004–2010, timing belt + water pump incl. labour: from £258 (independent) to £446 (franchise dealer); interval: 60,000 km = maker-recommended per auto-abc.eu (Lacetti 2005 1.6 petrol 109 hp); FOREIGN price converted to ₪ at 1 GBP = 4.11 ILS (Wise mid-market, 26.10.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/chevrolet/lacetti/timing-belt-and-water-pump-replacement"
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage (importer ₪1,800–5,000), parts, labour and 18% VAT included; general range, not model-specific; a market review of Israeli public price sources. Dapei Zahav's list is similar (private car ₪1,080–2,160). Interval: 60,000 km = maker-recommended per auto-abc.eu (Lacetti 2005 1.6 petrol 109 hp)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],
