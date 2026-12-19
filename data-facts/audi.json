@@ -1,6 +1,6 @@
 {
   "make": "audi",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "a3": {
       "8V": {
@@ -331,17 +331,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,193–1,384 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1193,
-              1384
+              599,
+              599
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A3 full service, model years 1999–2002 (8L; 2003 rows excluded as they mix in the 8P) franchise-dealer estimate £287–333 (independent garage £130–169); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a3/full-service?p=2"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Audi A3 ₪599 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/servicea3"
             }
           },
           {
@@ -629,18 +629,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,238–1,481 לטיפול. במוסך פרטי זול יותר; מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1238,
-              1481
+              599,
+              599
             ],
-            "scope": "1.6 / 1.8T / 2.0 / 1.9 TDI",
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service: franchise-dealer estimate £291–348 (1.6/1.8/1.9/2.0 engines, model years 2001–2004); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=2"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Audi A4 ₪599 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/servicea4"
             }
           },
           {
@@ -759,17 +758,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,218–1,708 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1218,
-              1708
+              599,
+              599
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Audi A4 full service, model years 2006–2008 (B7) franchise-dealer estimate £293–411 (independent garage £137–227); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in this file)",
-              "url": "https://www.clickmechanic.com/price-estimates/table/audi/a4/full-service?p=1"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Audi A4 ₪599 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/servicea4"
             }
           },
           {

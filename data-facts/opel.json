@@ -393,17 +393,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1060,
-              1060
+              499,
+              499
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Vauxhall (Opel) Corsa Full Service from £246.95 (0–1400cc engine band); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/vauxhall/corsa"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Opel Corsa ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%90%D7%95%D7%A4%D7%9C%D7%A7%D7%95%D7%A8%D7%A1%D7%94"
             }
           }
         ]
@@ -711,17 +711,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול מלא (הערכת מחיר במוסך עצמאי בבריטניה, מומרת לשקלים, לייחוס בלבד): כ-₪606–1,018 לטיפול. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 32000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              606,
-              1018
+              499,
+              499
             ],
-            "scope": "1.6 / 1.8",
             "source": {
-              "title": "ClickMechanic UK (viewed 08.12.2026) — Vauxhall Astra full service, 1.6/1.8 model years 2004–2008: independent garage £141–237 (franchise £223–338); interval every 20,000 miles per Honest John Astra 2004–2009 review; FOREIGN price converted to ₪ at 1 GBP = 4.296 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/vauxhall/astra/full-service?p=2"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Opel Astra ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%90%D7%95%D7%A4%D7%9C%D7%90%D7%A1%D7%98%D7%A8%D7%94"
             }
           },
           {
@@ -837,17 +837,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1060,
-              1168
+              499,
+              499
             ],
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Vauxhall (Opel) Astra Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/vauxhall/astra"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Opel Astra ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%90%D7%95%D7%A4%D7%9C%D7%90%D7%A1%D7%98%D7%A8%D7%94"
             }
           },
           {

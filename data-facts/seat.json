@@ -572,18 +572,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪649 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              612,
-              612
+              649,
+              649
             ],
-            "scope": "1.0 TSI",
             "source": {
-              "title": "iCar long-term test (02/2018) — SEAT Leon 1.0 TSI, first 15,000 km/1-year service at an authorised garage: ₪611.90 incl. VAT",
-              "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_סיאט_לאון_במבחן_ארוך_טווח/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): SEAT Leon ₪649 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: iCar 02/2018 importer price ₪612",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%99%D7%90%D7%98%D7%9C%D7%90%D7%95%D7%9F"
             }
           },
           {
@@ -1576,17 +1575,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (שמן, מסנן שמן, מסנן אוויר ובדיקת בלמים) — מחיר במוסך שאינו של היבואן",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              640,
-              640
+              499,
+              499
             ],
             "source": {
-              "title": "Wheel (17.10.2020) — used SEAT Mii 1.0 (2012–2016): service with oil, oil filter, air filter and brake check ₪640 at a non-importer garage (2020 price, VAT not stated); interval 15,000 km / 1 year per carwiki.de Seat Mii Inspektion",
-              "url": "https://wheel.co.il/%D7%A8%D7%9B%D7%91-%D7%9E%D7%95%D7%9E%D7%9C%D7%A5-%D7%9C%D7%A0%D7%94%D7%92-%D7%97%D7%93%D7%A9-%D7%A2%D7%93-20000-%D7%A9%D7%A7%D7%9C-%D7%A1%D7%99%D7%90%D7%98-%D7%9E%D7%99%D7%99-%D7%99%D7%93-2/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): SEAT Mii ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Wheel 10/2020 non-importer price ₪640",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%99%D7%90%D7%98%D7%9E%D7%99"
             }
           },
           {

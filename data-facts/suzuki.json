@@ -1694,17 +1694,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לביקור: כ-₪4,100 לארבעת הטיפולים עד 60 אלף ק״מ). שרשרת תזמון — אין החלפה יזומה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪449 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר. במוסך מורשה הממוצע היה כ-₪1,025 לטיפול ב-2017, כולל טיפולים גדולים. שרשרת תזמון — אין החלפה יזומה.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1025,
-              1025
+              449,
+              449
             ],
             "source": {
-              "title": "auto.co.il (23.11.2017) — Suzuki Alto (sold from 2009) used guide: service cost to 60,000 km ≈ ₪4,100 at every 15,000 km / 1 year; ₪ per visit = total ÷ 4 (2017 prices; no newer source found; article quotes an authorised Suzuki garage adviser)",
-              "url": "https://www.auto.co.il/articles/car-news/129594/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Suzuki Alto ₪449 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: auto.co.il 23.11.2017 average ₪1,025 per visit incl. large services",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%95%D7%96%D7%95%D7%A7%D7%99%D7%90%D7%9C%D7%98%D7%95"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "make": "skywell",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "et5": {
       "Gen1": {
@@ -44,15 +44,15 @@
         "maintenance": [
           {
             "kind": "service",
-            "he": "טיפול לרכב חשמלי כל שנתיים או 32,000 ק״מ — בדיקה מלאה, מסנן מזגן, נוזל בלמים ואיזון גלגלים: כ-₪970 (מחיר רשת מוסכים בבריטניה מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
-            "intervalKm": 32000,
+            "he": "טיפול לרכב חשמלי כל שנתיים או 40,000 ק״מ — בדיקה מלאה, מסנן מזגן, נוזל בלמים ואיזון גלגלים: כ-₪970 (מחיר רשת מוסכים בבריטניה מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "intervalKm": 40000,
             "intervalYears": 2,
             "costIls": [
               970,
               970
             ],
             "source": {
-              "title": "Kwik Fit UK (viewed 15.12.2026) — Skywell BE11 (UK name of the ET5) electric-vehicle service £227.95 incl. parts and VAT, every 24 months or 20,000 miles (chain price, same for all EVs; not the importer); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026)",
+              "title": "Kwik Fit UK (viewed 15.12.2026) — Skywell BE11 (UK name of the ET5) electric-vehicle service £227.95 incl. parts and VAT, every 24 months or 20,000 miles (chain price, same for all EVs; not the importer); FOREIGN price converted to ₪ at 1 GBP = 4.2545 ILS (valutafx.com, 14.12.2026). Interval in Israel: every 2 years or 40,000 km per auto.co.il (11.07.2024) — used family EVs up to ₪165,000 (auto.co.il/articles/test-drives/pre-owned-auto/137287)",
               "url": "https://www.kwik-fit.com/servicing/information/vehicles/skywell/be11"
             }
           }

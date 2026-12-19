@@ -2431,16 +2431,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר. במרכז השירות של היבואן טיפול כזה עלה ₪600 ב-2017.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              600,
-              600
+              499,
+              499
             ],
             "source": {
-              "title": "iCar long-term test (07/2017) — Toyota Prius 4th gen, 15,000 km service at a Toyota service centre: written quote ₪600 incl. VAT",
-              "url": "https://www.icar.co.il/מבחני_רכב/_Live_Blog:_טויוטה_פריוס_במבחן_ארוך_טווח/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Toyota Prius ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: iCar 07/2017 importer price ₪600",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           },
           {
@@ -2546,16 +2547,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן (דור 3): טיפול 15/45/75 אלף ₪426, 30 אלף ₪576, 60 אלף ₪743",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              426,
-              743
+              499,
+              499
             ],
             "source": {
-              "title": "Walla Cars 'על הליפט' (15.08.2013) — Toyota Prius gen 3 (2009+) service prices: 15k ₪426, 30k ₪576, 60k ₪743 (VAT status not stated) (2013 prices)",
-              "url": "https://cars.walla.co.il/item/2669837"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Toyota Prius ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Walla 08/2013 importer prices ₪426–743",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
           }
         ]

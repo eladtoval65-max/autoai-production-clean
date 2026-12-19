@@ -84,16 +84,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪790–₪1,470 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              785,
-              1471
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              499,
+              499
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Fiat service (viewed 29.11.2026), group \"500, Panda\": Eurorepar Minor £189 / Major £354 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/fiat/service/fixed-price-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Fiat 500 ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%90%D7%98500"
             }
           },
           {

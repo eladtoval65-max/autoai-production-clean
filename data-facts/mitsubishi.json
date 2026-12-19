@@ -671,16 +671,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך מורשה של היבואן",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 כולל מע״מ — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר. במוסך היבואן טיפול כזה עלה ₪745 ב-2015.",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              745,
-              745
+              499,
+              499
             ],
             "source": {
-              "title": "iCar long-term test (06/2015) — Mitsubishi Space Star CVT, 20,000 km service at the importer's authorised garage: ₪745",
-              "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_מיצובישי_ספייס_סטאר_במבחן_ארוך_טווח/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Mitsubishi Space Star ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: iCar 06/2015 importer-garage price ₪745 per 20,000 km",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99%D7%A1%D7%A4%D7%99%D7%99%D7%A1%D7%A1%D7%98%D7%90%D7%A8"
             }
           },
           {

@@ -1114,17 +1114,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר. במוסך היבואן טיפול כזה עלה ₪754–820 ב-2016.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              754,
-              820
+              499,
+              499
             ],
-            "scope": "1.0/1.2 TSI",
             "source": {
-              "title": "iCar long-term test (12/2016) — Skoda Fabia 3rd gen, 15,000 km service at Champion Motors' central garage: ₪754 (₪820 with original filter); the article notes the printed quote's 'final' prices exclude VAT and does not say whether these two figures do",
-              "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_סקודה_פאביה_במבחן_ארוך_טווח/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Skoda Fabia ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: iCar 12/2016 importer price ₪754–820",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%A7%D7%95%D7%93%D7%94%D7%A4%D7%90%D7%91%D7%99%D7%94"
             }
           },
           {
@@ -2595,17 +2595,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך מורשה (מחירי 2008–2010: טיפול קטן כ-₪530, גדול כ-₪1,500)",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              533,
-              1561
+              499,
+              499
             ],
-            "scope": "1.6 בנזין אוטומטית",
             "source": {
-              "title": "Wheel long-term test (01.06.2011, prices 2008–2010) — Skoda Roomster 1.6 auto 2008: authorized-garage services 15k–90k km ₪533–₪1,561 incl. VAT",
-              "url": "https://wheel.co.il/%D7%9E%D7%91%D7%97%D7%9F-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%A8%D7%95%D7%9E%D7%A1%D7%98%D7%A8-2008/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Skoda Roomster ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Wheel 2011 article with 2008–2010 prices ₪533–1,561",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%A7%D7%95%D7%93%D7%94%D7%A8%D7%95%D7%9E%D7%A1%D7%98%D7%A8"
             }
           }
         ]

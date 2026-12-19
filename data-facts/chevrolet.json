@@ -104,16 +104,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במרכז השירות של היבואן (טיפול 15,000 ק״מ: שמן, מסנן שמן ועבודה)",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 כולל מע״מ — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              490,
-              490
+              499,
+              499
             ],
             "source": {
-              "title": "auto.co.il long-term test (10.02.2020) — Chevrolet Spark, 15,000/45,000 km service at UMI central garage: ₪489.65 incl. VAT (2020 price)",
-              "url": "https://www.auto.co.il/articles/test-drives/road-tests/133312/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Chevrolet Spark ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: auto.co.il 02/2020 importer price ₪490",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98%D7%A1%D7%A4%D7%90%D7%A8%D7%A7"
             }
           },
           {
@@ -256,17 +257,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪923–1,164 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 כולל מע״מ — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              923,
-              1164
+              499,
+              499
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Chevrolet Aveo full service: franchise-dealer estimate £222–280 (1.2–1.4 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://clickmechanic.com/price-estimates/chevrolet/aveo/full-service"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Chevrolet Sonic ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98%D7%A1%D7%95%D7%A0%D7%99%D7%A7"
             }
           },
           {
@@ -602,16 +603,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (החלפת שמן סינתטי ומסנן בסוכנות שברולט בארה״ב, מומר לשקלים, לייחוס בלבד): כ-₪210–400 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 כולל מע״מ — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 12000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              213,
-              397
+              499,
+              499
             ],
             "source": {
-              "title": "Coggin Chevrolet (US dealer, viewed 05.12.2026) — 2024 Chevrolet Trax oil change: typical synthetic service $69–129; many modern cars 7,500–10,000 miles per oil change (follow the oil-life monitor); FOREIGN price converted to ₪ at 1 USD = 3.08 ILS (Wise mid-market, viewed 05.12.2026)",
-              "url": "https://www.cogginchevrolet.com/2024-chevrolet-trax-oil-change.htm"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Chevrolet Trax ₪499 incl. VAT — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: US dealer oil-change price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98-%D7%98%D7%A8%D7%90%D7%A7%D7%A1"
             }
           }
         ]

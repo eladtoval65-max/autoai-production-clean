@@ -73,17 +73,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי אצל היבואן — בממוצע כ-₪1,190 לטיפול (₪4,760 מצטבר עד 60 אלף ק\"מ)",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר. אצל היבואן הממוצע היה כ-₪1,190 לטיפול ב-2018, כולל טיפולים גדולים.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1190,
-              1190
+              499,
+              499
             ],
+            "scope": "בנזין (דיזל: ₪100 יותר)",
             "source": {
-              "title": "auto.co.il (14.02.2018) — Ford Focus 3rd gen used guide: service every 15,000 km/1 year; cumulative importer service cost to 60,000 km ₪4,760 (≈₪1,190 per service, 2018 prices)",
-              "url": "https://www.auto.co.il/articles/general-articles/129757/"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Ford Focus, petrol up to model year 2018 (diesel or newer +₪100) ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: auto.co.il 14.02.2018 importer average ₪1,190 per visit incl. large services",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%A8%D7%93%D7%A4%D7%95%D7%A7%D7%95%D7%A1"
             }
           },
           {
@@ -401,17 +402,18 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא ברשת מוסכים בבריטניה (Kwik-Fit, מחיר \"החל מ-\" מומר לשקלים, לייחוס בלבד): כ-₪1,060–1,168. במוסך בישראל המחיר עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1060,
-              1168
+              499,
+              499
             ],
+            "scope": "בנזין (דיזל: ₪100 יותר)",
             "source": {
-              "title": "Kwik-Fit UK (viewed 08.12.2026; 'from' prices, not year-specific) — Ford (incl. Focus) Full Service from £246.95–£271.95 (0–1400cc / 1401–2000cc engine bands); full service recommended every 12 months / 12,000 miles; FOREIGN price converted to ₪ at 1 GBP = 4.294 ILS (Wise mid-market, viewed 08.12.2026)",
-              "url": "https://www.kwik-fit.com/servicing/information/vehicles/ford"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Ford Focus, petrol up to model year 2018 (diesel or newer +₪100) ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: UK Kwik-Fit price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%A8%D7%93%D7%A4%D7%95%D7%A7%D7%95%D7%A1"
             }
           },
           {
@@ -484,18 +486,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול 15,000 ק\"מ במוסך היבואן (שמן ומסנן + בדיקות): ₪381 בחלפים תחליפיים / ₪431 מקוריים; הטיפולים הגדולים יקרים יותר",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪599 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              381,
-              431
+              599,
+              599
             ],
-            "scope": "1.5 טורבו",
             "source": {
-              "title": "Walla Cars long-term test (18.06.2018) — Ford Kuga 1.5T facelift, first 15,000 km service at the importer incl. VAT: ₪381 (aftermarket) / ₪431 (original) (2018 prices)",
-              "url": "https://cars.walla.co.il/item/3166319"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Ford Kuga ₪599 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Walla 06/2018 first-service price ₪381–431",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%A8%D7%93%D7%A7%D7%95%D7%92%D7%94"
             }
           },
           {
@@ -1054,17 +1055,17 @@
       "JH1/JD3": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר בניו זילנד, מומר לשקלים, לייחוס בלבד): כ-₪396 לטיפול; פעם בשנה. מחירון בישראל עשוי להיות שונה.",
+            "he": "טיפול שנתי במוסך פרטי (מ.ק, חולון — לא מוסך היבואן): כ-₪499 — החלפת שמן מנוע, מסנן שמן ומסנן אוויר. טיפול גדול/במוסך היבואן יעלה יותר.",
             "kind": "service",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              396,
-              396
+              499,
+              499
             ],
-            "scope": "1.6",
             "source": {
-              "title": "Trade Me Motors (NZ, undated) — Ford Fiesta 2004–2008 used review: Ford recommends servicing every year; the standard service is $225 (NZD); cambelt every 150,000 km or ten years; FOREIGN price converted to ₪ at 1 NZD = 1.760 ILS (Wise mid-market, stored copy 18.10.2026)",
-              "url": "https://www.trademe.co.nz/c/motors/review/ford-fiesta-2004-2008-used-car-review"
+              "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Ford Fiesta ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: New Zealand price",
+              "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%95%D7%A8%D7%93%D7%A4%D7%99%D7%90%D7%A1%D7%98%D7%94"
             }
           },
           {

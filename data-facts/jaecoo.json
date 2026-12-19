@@ -1,6 +1,6 @@
 {
   "make": "jaecoo",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "models": {
     "jaecoo-7": {
       "J7": {
@@ -336,19 +336,19 @@
         ],
         "maintenance": [
           {
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת. הטיפולים הגדולים (60 ו-75 אלף ק״מ) יקרים יותר.",
             "kind": "service",
-            "he": "טיפול תקופתי (פלאג-אין, מחיר מרבי ל-5 הטיפולים הראשונים): ₪660–1,480 לטיפול (היקרים — ב-60 ו-75 אלף ק״מ) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              750,
+              750
+            ],
             "scope": "SHS (PHEV)",
             "source": {
-              "title": "Omoda Jaecoo Australia — capped price service (viewed 29.11.2026): Jaecoo J8 SHS AUD 299 / 339 / 339 / 669 / 669 for services A–E (then 477.85 / 320.84 / 767.89), every 15,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
-            },
-            "costIls": [
-              662,
-              1480
-            ]
+              "title": "Ad Raanana service centre (Mazda-authorised, not the Jaecoo importer) — 'Jaecoo petrol/hybrid' periodic-service deal page, no model or years named (viewed 19.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval: 15,000 km / 12 months per Omoda Jaecoo Australia capped-price service (viewed 29.11.2026). Replaces the converted Australian price",
+              "url": "https://ad-raanana.co.il/%D7%92%D7%B3%D7%90%D7%A7%D7%95-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
           }
         ]
       }
@@ -390,19 +390,19 @@
         },
         "maintenance": [
           {
+            "he": "טיפול תקופתי בסיסי במוסך פרטי (מרכז שירות עד רעננה — לא מוסך היבואן): ₪750, כולל עבודה ומע״מ — שמן ומסנן שמן ובדיקות; מסנני אוויר ומזגן ונוזל בלמים בתוספת. לגרסה החשמלית אין כאן מחיר.",
             "kind": "service",
-            "he": "טיפול תקופתי (היברידי, מחיר מרבי ל-5 הטיפולים הראשונים): ₪660–795 לטיפול; בגרסה החשמלית ₪340–500 כל 20 אלף ק״מ (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
             "intervalKm": 15000,
             "intervalYears": 1,
-            "scope": "היברידי (SHS-H)",
-            "source": {
-              "title": "Omoda Jaecoo Australia — capped price service (viewed 29.11.2026): Jaecoo J5 SHS-H hybrid AUD 299 / 359 / 359 / 359 / 299 for services A–E (F at 90,000 km AUD 793.15), every 15,000 km/12 months; J5 EV AUD 155 / 225 alternating every 20,000 km/12 months; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.omodajaecoo.com.au/owners/capped-price-service"
-            },
             "costIls": [
-              662,
-              794
-            ]
+              750,
+              750
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Ad Raanana service centre (Mazda-authorised, not the Jaecoo importer) — 'Jaecoo petrol/hybrid' periodic-service deal page, no model or years named (viewed 19.12.2026): ₪750 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters and brake fluid extra. Interval: 15,000 km / 12 months per Omoda Jaecoo Australia capped-price service (viewed 29.11.2026). Replaces the converted Australian price",
+              "url": "https://ad-raanana.co.il/%D7%92%D7%B3%D7%90%D7%A7%D7%95-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/"
+            }
           }
         ],
         "ncap": {
