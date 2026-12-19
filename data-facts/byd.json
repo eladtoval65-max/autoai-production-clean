@@ -177,6 +177,19 @@
               "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small service ₪650–820, every second service ₪1,400–1,500 (pre-facelift Atto 3, 2023 prices; applied to the EVO facelift of the same model and importer). Interval: in Israel every 2 years or 30,000 km since 2025 (previously yearly or 20,000 km) per Walla Cars (updated 09.08.2025) — 10 used-EV deals (cars.walla.co.il/item/3768429); per-visit price is from the older 20,000 km schedule",
               "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: BYD Cyprus service intervals for electric models (bydauto.com.cy, 06/2025: ATTO 3, Dolphin, SEAL U EV, SEALION) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -258,6 +271,19 @@
             "source": {
               "title": "CarExpert Australia (21.06.2024) — BYD Dolphin capped-price servicing AUD 189–447 per visit, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2024-byd-dolphin-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: BYD Cyprus service intervals for electric models (bydauto.com.cy, 06/2025: ATTO 3, Dolphin, SEAL U EV, SEALION) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]
@@ -459,6 +485,20 @@
               "title": "iCar (12.11.2023) — EV service prices from the importers’ price lists: BYD Atto 3 small ₪650–820, large ₪1,400–1,500 (SISTER MODEL, same importer; 2023 prices). Interval for this model: every 30,000 km or 24 months per Abira, authorised BYD service centre, Jerusalem (abira.co.il/byd, viewed 15.12.2026)",
               "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: BYD Cyprus service intervals for electric models (bydauto.com.cy, 06/2025: ATTO 3, Dolphin, SEAL U EV, SEALION) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            },
+            "scope": "חשמלי"
           }
         ]
       }
@@ -797,6 +837,19 @@
             "source": {
               "title": "CarExpert Australia (23.12.2025) — 2026 BYD Sealion 7 review: servicing every 12 months/20,000 km, 10-year capped-price total AUD 4,538 (= AUD 453.8 per visit); FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.carexpert.com.au/car-reviews/2026-byd-sealion-7-review"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: BYD Cyprus service intervals for electric models (bydauto.com.cy, 06/2025: ATTO 3, Dolphin, SEAL U EV, SEALION) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]

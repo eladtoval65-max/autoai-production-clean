@@ -847,6 +847,33 @@
               "url": "https://www.ynet.co.il/articles/0,7340,L-5363446,00.html"
             },
             "scope": "1.2 TSI / 1.8 TSI, 2010–2012"
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ או 4 שנים: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Seat Leon II 2006–2013 1.2/1.4 TSI (https://uk.haynes.com/de/pages/maintenance-plans-car-seat-leon-ii-2006-2013) — every 60,000 km / 48 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Seat Leon II 2006–2013 1.2/1.4 TSI (https://uk.haynes.com/de/pages/maintenance-plans-car-seat-leon-ii-2006-2013) — first at 36 months, then every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -1405,6 +1432,33 @@
             "source": {
               "title": "Auto Express (17.09.2021) — Used SEAT Toledo Mk4 (2012–2019) review: fixed regime every 12 months/9,300 miles alternating minor £189 / major £319 (flexible regime: major £319 every two years/18,600 miles) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://www.autoexpress.co.uk/seat/toledo/64492/used-seat-toledo-review"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ או 4 שנים: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Skoda Rapid 2013–2018 petrol, the Toledo IV sister car (https://uk.haynes.com/pages/maintenance-plans-car-skoda-rapid-2013-2018) — every 60,000 km / 48 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — לראשונה אחרי 3 שנים ואז כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Skoda Rapid 2013–2018 petrol, the Toledo IV sister car (https://uk.haynes.com/pages/maintenance-plans-car-skoda-rapid-2013-2018) — first at 36 months, then every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]

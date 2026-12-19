@@ -832,6 +832,20 @@
               "title": "iCar (11/2023) — EV service prices from the importers' price lists (Ioniq 6: ₪1,750 per 30,000 km service, large service under ₪2,000)",
               "url": "https://www.icar.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%A8%D7%9B%D7%91/h1vvzkvka/"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 30 אלף ק״מ או שנה לפי יונדאי ניו זילנד; בישראל לבדוק את המועד בספר הרכב: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Hyundai New Zealand battery-electric service requirements, IONIQ 5 / 5 N / 6 (go.hyundai.co.nz) — every 30,000 km / 12 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -3317,6 +3331,33 @@
               "title": "Walla Cars (26.01.2023) — importer service costs incl. VAT: Sonata Hybrid ₪12,638 to 105,000 km (7 services) and ₪4,915 for 3 years; ₪ per visit = total ÷ 7 / ÷ 3 (2023 prices)",
               "url": "https://cars.walla.co.il/item/3554226"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 150 אלף ק״מ לפי היצרן: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "costIls": [
+              270,
+              648
+            ],
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Hyundai Sonata (DN8) owner's manual, general edition (ownersmanual.hyundai.com/full_webhelp/DN8/2025/en_GN) — every 150,000 km with unleaded fuel",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 3 שנים או 45 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "intervalYears": 3,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Hyundai Sonata (DN8) owner's manual, general edition (ownersmanual.hyundai.com/full_webhelp/DN8/2025/en_GN) — every 45,000 km / 36 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -4423,6 +4464,20 @@
             "source": {
               "title": "CarExpert Australia (23.02.2024) — Hyundai Ioniq 5 N capped-price servicing AUD 625 for each of the first three services, every 24 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2024-hyundai-ioniq-5-n-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 30 אלף ק״מ או שנה לפי יונדאי ניו זילנד; בישראל לבדוק את המועד בספר הרכב: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 1,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Hyundai New Zealand battery-electric service requirements, IONIQ 5 / 5 N / 6 (go.hyundai.co.nz) — every 30,000 km / 12 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]

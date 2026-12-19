@@ -1901,6 +1901,34 @@
               "title": "Ad Raanana service centre (Mazda-authorised, not the importer) — 'Kia Seltos' periodic-service deal page, no model years stated (viewed 11/2026): ₪650 incl. labour and VAT; oil + original oil filter + inspections; air/cabin filters, brake fluid and spark plugs extra. Interval: Kia Israel schedule once a year or every 15,000 km (as in the Walla Cars 12/2024 and ynet 08.04.2020 importer service-cost comparisons used for other Kia entries)",
               "url": "https://ad-raanana.co.il/%d7%a7%d7%99%d7%94-%d7%a1%d7%9c%d7%98%d7%95%d7%a1/"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 78 אלף ק״מ לפי היצרן (מהדורת ארה״ב): ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 78000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "1.6 טורבו",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Kia Seltos (SP2) owner's manual, North-American edition (ownersmanual.kia.com/full_webhelp/SP2/2026/en_US) — 1.6 T-GDi every 78,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 4 שנים או 78 אלף ק״מ לפי היצרן (מהדורת ארה״ב): ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 78000,
+            "intervalYears": 4,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Kia Seltos (SP2) owner's manual, North-American edition (ownersmanual.kia.com/full_webhelp/SP2/2026/en_US) — every 78,000 km / 48 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -3361,6 +3389,19 @@
               "title": "Auto Express (12.04.2026) — Used Kia Soul EV Mk3 (2019–2025) buyer's guide: service every 12 months/10,000 miles; second service £243, next five £430 / £243 / £112 / £563 / £112 (incl. brake fluid every two years) ; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://autoexpress.co.uk/kia/soul/369345/used-kia-soul-ev-mk3-2019-2025-buyers-guide-compelling-all-round-electric-car"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 2–3 שנים לפי היצרן: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Kia electric owner's manual, SK3 EV (e-Soul) (ownersmanual.kia.com/full_webhelp/SK3KV/2023/en_GB) — every 24 months in Europe, 36 months elsewhere",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -3497,6 +3538,35 @@
             "source": {
               "title": "Ad Raanana service centre (independent for this make, not its importer) — 'service for a Japanese or Korean car ₪650' (14.10.2026, viewed 15.12.2026): incl. VAT and labour; any Japanese/Korean private car or small SUV, petrol only (Kia Carens not named individually, suitability to be confirmed with the garage). Interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91-%d7%99%d7%a4%d7%a0%d7%99-%d7%90%d7%95-%d7%a7%d7%95%d7%a8%d7%99%d7%90%d7%a0%d7%99-%d7%91%d6%be650-%e2%82%aa/"
+            }
+          },
+          {
+            "he": "החלפת מצתים — מצתי אירידיום כל 150 אלף ק״מ או 10 שנים (מצתים רגילים: כל 60 אלף): ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "בנזין",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Kia Carens 2013–2019 1.6/2.0 GDi (https://uk.haynes.com/pages/maintenance-plans-car-kia-carens-2013-2019) — iridium plugs 150,000 km / 120 months",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Kia Carens 2013–2019 1.6/2.0 GDi (https://uk.haynes.com/pages/maintenance-plans-car-kia-carens-2013-2019) — every 30,000 km / 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]

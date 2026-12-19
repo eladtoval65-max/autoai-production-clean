@@ -82,6 +82,33 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Peugeot 107 ₪449 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Walla 06/2012 prices ₪867–1,317",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A4%D7%99%D7%96-%D7%95107"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ או 4 שנים: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Citroen C1 2005–2013 1.0 petrol (1KR-FE; Aygo, 107 and C1 share the car and engine) (https://uk.haynes.com/pages/maintenance-plans-car-citroen-c1-2005-2013) — every 60,000 km / 48 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Citroen C1 2005–2013 1.0 petrol (1KR-FE; Aygo, 107 and C1 share the car and engine) (https://uk.haynes.com/pages/maintenance-plans-car-citroen-c1-2005-2013) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }

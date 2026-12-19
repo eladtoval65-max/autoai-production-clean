@@ -1502,6 +1502,47 @@
               "title": "auto.co.il (29.07.2026) — RAV4 (new 6th gen, launched in Israel 13.05.2026) vs Sportage vs Tucson cost comparison at 15,000 km/yr, figures requested from the importers: RAV4 manufacturer-schedule services ₪1,110 (1 yr), ₪3,728 (3 yrs), ₪7,618 (5 yrs); ₪ per visit = 1-year cost and 5-year total ÷ 5 (2026 prices)",
               "url": "https://www.auto.co.il/articles/car-news/local-news/rav4-sportage-tucson-hybrid/"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -2183,6 +2224,47 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service' price list (viewed 29.11.2026; no model years stated unless noted): Toyota Camry ₪599 — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -2311,6 +2393,47 @@
             "source": {
               "title": "CarExpert Australia (19.09.2024) — 2025 Toyota Camry hybrid service pricing AUD 255 per visit for the first five services, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://carexpert.com.au/car-news/2025-toyota-camry-price-and-specs"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]
@@ -2469,6 +2592,47 @@
               "title": "Walla Cars (03/2024) — hybrid battery prices as received from the importers (2024)",
               "url": "https://cars.walla.co.il/item/3651117"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -2572,6 +2736,47 @@
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — annual service page (viewed 19.12.2026; generation not stated): Toyota Prius ₪499 (VAT not stated) — engine oil + oil filter + air filter; usually every 15,000 km or a year; cars under importer warranty not accepted. Replaces: Walla 08/2013 importer prices ₪426–743",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA%D7%99-10-000-15-000"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       },
@@ -2627,6 +2832,47 @@
             "source": {
               "title": "Toyota UK — service pricing (viewed 29.11.2026), group \"Family Car & SUV (Corolla, Prius, C-HR, RAV4, Highlander)\": Intermediate £330 / Full £500 incl. VAT; interval every 12 months or 10,000 miles (≈16,000 km) per toyota.co.uk servicing page; FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
               "url": "https://toyota.co.uk/owners/servicing-and-aftercare/service-pricing"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 90 אלף ק״מ לפי טויוטה ניו זילנד: ₪270–648 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה; מצתי אירידיום עשויים לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              270,
+              648
+            ],
+            "scope": "היברידי",
+            "source": {
+              "title": "Dapei Zahav (d.co.il) garage price list (viewed 12/2026) — spark plugs ₪270–648; general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — iridium plugs every 90,000 km",
+              "url": "https://www.d.co.il/priceList-28275/"
+            }
+          },
+          {
+            "he": "החלפת שמן בתיבה ההיברידית (e-CVT) — כל 90 אלף ק״מ לפי טויוטה ניו זילנד; בישראל היבואן לא תמיד דורש החלפה: ₪400–1,200 (טווח כללי בישראל לתיבה אוטומטית)",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              400,
+              1200
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — automatic-gearbox oil change ₪400–1,200, general Israeli range, not quoted for this model. Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — eCVT fluid every 90,000 km",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים או 30 אלף ק״מ: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר ובהיברידי העבודה עשויה לעלות יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Toyota New Zealand petrol-hybrid service requirements (toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]
@@ -4081,6 +4327,33 @@
             "source": {
               "title": "M.K. car agencies service centre, Holon (independent lubrication garage, not the importer) — 'annual service for Toyota Aygo' page (viewed 28.11.2026; no model years stated): ₪449 — engine oil per maker spec, original oil filter, air filter, system checks; usually every 15,000 km or a year; VAT not stated; cars under importer warranty not accepted",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%90%D7%99%D7%99%D7%92%D7%95"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 60 אלף ק״מ או 4 שנים: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "intervalYears": 4,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Citroen C1 2005–2013 1.0 petrol (1KR-FE; Aygo, 107 and C1 share the car and engine) (https://uk.haynes.com/pages/maintenance-plans-car-citroen-c1-2005-2013) — every 60,000 km / 48 months",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Citroen C1 2005–2013 1.0 petrol (1KR-FE; Aygo, 107 and C1 share the car and engine) (https://uk.haynes.com/pages/maintenance-plans-car-citroen-c1-2005-2013) — every 24 months",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
             }
           }
         ]

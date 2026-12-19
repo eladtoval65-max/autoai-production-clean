@@ -951,6 +951,32 @@
               "title": "Honest John — Nissan Micra (2003–2010) review: ABS/ESP module failures from 3–4 years, replacement about £400 to £3,000; FOREIGN price converted at 1 GBP = 4.296 ILS (Wise, viewed 08.12.2026)",
               "url": "https://honestjohn.co.uk/nissan/micra/2003"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 30–60 אלף ק״מ לפי סוג המצת: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Nissan Micra range, typical values (https://uk.haynes.com/pages/maintenance-plans-car-nissan-micra) — every 30,000–60,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Nissan Micra range, typical values (https://uk.haynes.com/pages/maintenance-plans-car-nissan-micra) — every 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -1545,6 +1571,32 @@
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Note' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%A0%D7%95%D7%98"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 30–60 אלף ק״מ לפי סוג המצת: ₪120–450 במוסך (מחירון ישראלי כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              120,
+              450
+            ],
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage (importer ₪250–700); general Israeli range, not quoted for this model. Interval: Haynes maintenance plan — Nissan Note range, typical values (https://uk.haynes.com/pages/maintenance-plans-car-nissan-note) — every 30,000–60,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים: ₪135–160 במוסך פרטי (מחיר 2021 שפורסם לניסאן מיקרה; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il Nissan Micra service guide (09.09.2021) — brake-fluid replacement ₪135–160 incl. VAT (2021 price, general reference). Interval: Haynes maintenance plan — Nissan Note range, typical values (https://uk.haynes.com/pages/maintenance-plans-car-nissan-note) — every 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A0%D7%99%D7%A1%D7%90%D7%9F-%D7%9E%D7%99%D7%A7%D7%A8%D7%94-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C/"
+            }
           }
         ]
       }
@@ -2036,6 +2088,19 @@
               "title": "Nissan Canada — service pricing plans (viewed 30.11.2026): 2026 Sentra maintenance service CAD 309 / 329 (two price tables), every 12 months/16,000 km, oil change + tire rotation + cabin filter, excl. taxes (2026 prices); FOREIGN price converted to ₪ at 1 CAD = 2.201 ILS (Wise mid-market, viewed 30.11.2026)",
               "url": "https://www.nissan.ca/service/pricing-plans.html"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — המלצה כללית בישראל: כל 60 אלף ק״מ, ₪500–1,000 (לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli range, not quoted for this model",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            }
           }
         ]
       },
@@ -2325,6 +2390,20 @@
               "title": "M.K. car agencies service centre, Holon (independent, not the Nissan importer) — 'annual service for Nissan Tiida' page (© 2026, viewed 28.11.2026; no model years stated): ₪499 incl. VAT — synthetic oil per maker spec, original Nissan oil filter, air filter; labour not itemised; described as an annual service",
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A0%D7%99%D7%A1%D7%90%D7%9F%D7%98%D7%99%D7%93%D7%94"
             }
+          },
+          {
+            "he": "החלפת שמן בתיבה הרציפה (CVT) — המלצה כללית בישראל: כל 60 אלף ק״מ, ₪500–1,000 (לא מחיר לדגם הזה). בקנייה: לבקש קבלה על החלפה.",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              500,
+              1000
+            ],
+            "source": {
+              "title": "mcars.co.il (2026) — CVT oil change ₪500–1,000, recommended about every 60,000 km; general Israeli range, not quoted for this model",
+              "url": "https://mcars.co.il/blog/gir-robotic-cvt-dual-clutch-hevdelim-tachzuka"
+            },
+            "scope": "גרסאות CVT"
           }
         ]
       }
