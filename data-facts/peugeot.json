@@ -761,17 +761,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי במוסך פרטי בצרפת (טיפול ביניים / טיפול כללי): כ-₪470–750 לטיפול (מחיר צרפתי ממוצע מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2016: ₪290–950 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              470,
-              747
+              290,
+              950
             ],
             "source": {
-              "title": "idGarages France — Peugeot 301 average garage prices across all versions (undated, viewed 30.11.2026): révision intermédiaire €122, révision générale (diesel) €194 (independent-garage comparison averages, not the importer); interval 20,000 km or 1 year per auto-abc.eu (Peugeot 301 1.6 petrol); FOREIGN price converted to ₪ at 1 EUR = 3.85 ILS (brief rate, 30.11.2026)",
-              "url": "https://www.idgarages.com/fr-fr/vehicules/peugeot/peugeot-301"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Peugeot 301, 2016, automatic gearbox selected: 15,000 km / yearly service ₪290–950 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=35&modle=915&year=2016&gear=1"
             }
           },
           {
@@ -991,18 +991,17 @@
             "intervalYears": 6
           },
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.2 טורבו, מומר לשקלים, לייחוס בלבד): כ-₪840 עד כ-₪1,350 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2016: ₪280–650 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              841,
-              1352
+              280,
+              650
             ],
-            "scope": "1.2 PureTech (אוסטרליה)",
             "source": {
-              "title": "CarExpert Australia (28.09.2020) — 2020 Peugeot 308 GT Line 1.2 turbo: servicing every 12 months/15,000 km, AUD 391 to 629 per service (5-year total AUD 2,504); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2020-peugeot-308-gt-line-review"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Peugeot 308, 2016, automatic gearbox selected: 15,000 km / yearly service ₪280–650 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=35&modle=641&year=2016&gear=1"
             }
           },
           {
@@ -2052,18 +2051,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2016, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,330 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2013: ₪299–650 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1329,
-              1329
+              299,
+              650
             ],
-            "scope": "1.6 בנזין / 2.0 HDi (אוסטרליה)",
             "source": {
-              "title": "CarsGuide Australia (08.07.2016) — Peugeot 3008 (2016) review: service interval 12 months/15,000 km, capped servicing AUD 1,855 over three years (= AUD 618 per visit; 2016 prices); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://carsguide.com.au/car-reviews/peugeot-3008-2016-review-road-test-43426"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Peugeot 3008, 2013, automatic gearbox selected: 15,000 km / yearly service ₪299–650 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=35&modle=888&year=2013&gear=1"
             }
           },
           {

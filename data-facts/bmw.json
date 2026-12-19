@@ -1,6 +1,6 @@
 {
   "make": "bmw",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "3-series": {
       "E90": {
@@ -62,17 +62,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,380–1,999 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2008 (320): ₪339–1,200 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1380,
-              1999
+              339,
+              1200
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — BMW 3 Series full service: franchise-dealer estimate £332–481 (2.0–3.0 engines, model years 2006–2011 (first table page); independent garage £142–266); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/bmw/3-series/full-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — BMW 320, 2008, automatic gearbox selected: 15,000 km / yearly service ₪339–1,200 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=16&modle=70&year=2008&gear=1"
             }
           },
           {
@@ -325,16 +325,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (חבילת טיפולים בסיסית ל-5 שנים, ממוצע לשנה; מועד הטיפול נקבע ע״י הרכב): כ-₪1,064 לשנה (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2020 (320): ₪799 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1064,
-              1064
+              799,
+              799
             ],
             "source": {
-              "title": "CarsGuide Australia (18.03.2025) — BMW Service Inclusive (Basic): 3 Series AUD 2,475 for 5 years/80,000 km (≈ AUD 495 per year; condition-based servicing, no fixed interval); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/bmw-capped-price-servicing-cost-schedule-info-71482"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — BMW 320, 2020, automatic gearbox selected: 15,000 km / yearly service ₪799 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=16&modle=70&year=2020&gear=1"
             }
           },
           {
@@ -1362,17 +1363,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,675–1,937 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2013 (דיזל): ₪389–1,900 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1675,
-              1937
+              389,
+              1900
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — X3 full service: franchise-dealer estimate £403–466 (2.0 engines, model years 2011–2013); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://clickmechanic.com/price-estimates/bmw/x3/full-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — BMW X3 diesel, 2013, automatic gearbox selected: 15,000 km / yearly service ₪389–1,900 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=16&modle=103&year=2013&gear=1"
             }
           },
           {

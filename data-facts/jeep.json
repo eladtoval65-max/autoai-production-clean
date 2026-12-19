@@ -1,6 +1,6 @@
 {
   "make": "jeep",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "models": {
     "compass": {
       "Gen2": {
@@ -53,19 +53,18 @@
         },
         "maintenance": [
           {
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2018: ₪549 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "he": "טיפול תקופתי (מחיר מרבי לכל אחד מ-5 הטיפולים הראשונים, מנוע 2.4 בנזין): כ-₪772 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
-            "intervalKm": 12000,
+            "intervalKm": 15000,
             "intervalYears": 1,
-            "scope": "2.4 בנזין (אוסטרליה)",
-            "source": {
-              "title": "Jeep Australia — capped price servicing for vehicles purchased after 1 July 2026: Compass (M6) 2.4L petrol AUD 349 max per service (services 1–5), every 12 months/12,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.2124 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.jeep.com.au/capped-price-servicing/after-1-july-2026.html"
-            },
             "costIls": [
-              772,
-              772
-            ]
+              549,
+              549
+            ],
+            "source": {
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Jeep Compass, 2018, automatic gearbox selected: 15,000 km / yearly service ₪549 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=46&modle=782&year=2018&gear=1"
+            }
           },
           {
             "he": "החלפת נוזל בלמים — כל שנתיים: כ-₪235 (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסך בישראל המחיר עשוי להיות שונה)",

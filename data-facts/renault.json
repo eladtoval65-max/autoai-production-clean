@@ -1277,17 +1277,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי: בנזין כ-₪750, דיזל כ-₪987 לטיפול (ממוצע בתוכנית מחיר קבוע ל-3 שנים) (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2013: ₪350–499 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              750,
-              987
+              350,
+              499
             ],
             "source": {
-              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kangoo 3-year plan (purchased 1.1.2018–30.6.2020) average AUD 349 (petrol) / 459 (diesel) per service, every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Renault Kangoo, 2013, automatic gearbox selected: 15,000 km / yearly service ₪350–499 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=40&modle=741&year=2013&gear=1"
             }
           },
           {

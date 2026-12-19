@@ -1,6 +1,6 @@
 {
   "make": "volvo",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "xc60": {
       "Gen1": {
@@ -123,17 +123,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2018: ₪289–1,190 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1254,
-              1290
+              289,
+              1190
             ],
             "source": {
-              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: XC60 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo XC60, 2018, automatic gearbox selected: 15,000 km / yearly service ₪289–1,190 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=236&year=2018&gear=1"
             }
           }
         ]
@@ -204,17 +204,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 שנים, ממוצע לביקור, מחירון 2020): כ-₪1,170 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2019: ₪349–1,190 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1173,
-              1173
+              349,
+              1190
             ],
             "source": {
-              "title": "CarExpert Australia (13.10.2020; no newer figure found) — 2021 Volvo XC40 3-year/45,000 km service plan AUD 1,595 (≈ AUD 532 per yearly visit); FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2021-volvo-xc40-pricing-and-specs"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo XC40, 2019, automatic gearbox selected: 15,000 km / yearly service ₪349–1,190 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=1187&year=2019&gear=1"
             }
           },
           {
@@ -510,17 +510,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2017: ₪490–1,000 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1254,
-              1290
+              490,
+              1000
             ],
             "source": {
-              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: XC90 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo XC90, 2017, automatic gearbox selected: 15,000 km / yearly service ₪490–1,000 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=237&year=2017&gear=1"
             }
           },
           {
@@ -727,17 +727,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,139–1,471 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2013: ₪289–1,190 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1139,
-              1471
+              289,
+              1190
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — S60 full service: franchise-dealer estimate £274–354 (1.6–2.4 engines, model years 2010–2015); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://clickmechanic.com/price-estimates/table/volvo/s60/full-service?p=1"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo S60, 2013, automatic gearbox selected: 15,000 km / yearly service ₪289–1,190 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=231&year=2013&gear=1"
             }
           },
           {
@@ -831,17 +831,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (תוכנית טיפולים ל-3 או 5 שנים, ממוצע לטיפול): ₪1,254–₪1,290 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2019: ₪550 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1254,
-              1290
+              550,
+              550
             ],
             "source": {
-              "title": "CarsGuide Australia (17.08.2022) — Volvo SmartCare servicing plans: S60 3-year/45,000 km AUD 1,750 (≈ AUD 583 per service), 5-year/75,000 km AUD 3,000 (AUD 600 per service) — one service a year/15,000 km implied; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/volvo-capped-price-servicing-cost-schedule-info-70050"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo S60, 2019, automatic gearbox selected: 15,000 km / yearly service ₪550 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=231&year=2019&gear=1"
             }
           },
           {
@@ -1475,17 +1475,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (תוכנית שירות של היבואן האוסטרלי, מומרת לשקלים, לייחוס בלבד): כ-₪1,150 לשנה בממוצע. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2016: ₪299–1,190 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1147,
-              1147
+              299,
+              1190
             ],
-            "scope": "T4 2.0 טורבו",
             "source": {
-              "title": "CarsGuide Australia (21.02.2018) — Volvo V40 T4 review: Volvo Smartcare capped-price plan AUD 1,600 for three years (≈ AUD 533 a year; interval not stated, one service a year assumed); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-reviews/volvo-v40-67437"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Volvo V40, 2016, automatic gearbox selected: 15,000 km / yearly service ₪299–1,190 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=20&modle=988&year=2016&gear=1"
             }
           },
           {

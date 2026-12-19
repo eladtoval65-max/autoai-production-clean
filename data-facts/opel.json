@@ -1054,17 +1054,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2019: ₪350–800 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪1,080–₪1,260 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              1076,
-              1263
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
-            "scope": "בנזין/דיזל",
+            "costIls": [
+              350,
+              800
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": OE Year 1 £259 / OE Year 2 £304 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Opel Grandland X, 2019, automatic gearbox selected: 15,000 km / yearly service ₪350–800 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=3&modle=1149&year=2019&gear=1"
             }
           },
           {
@@ -1379,16 +1379,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2019: ₪289–700 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול שנה 1 / שנה 2) ברשת המוסכים של סטלנטיס בבריטניה: ₪950–₪1,200 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              952,
-              1201
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              289,
+              700
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Viva, Corsa, Adam, Mokka, Frontera, Crossland\": OE Year 1 £229 / OE Year 2 £289 (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Opel Crossland X, 2019, automatic gearbox selected: 15,000 km / yearly service ₪289–700 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=3&modle=1170&year=2019&gear=1"
             }
           },
           {
@@ -1733,16 +1734,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2012: ₪320–777 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              931,
-              1534
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              320,
+              777
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Vauxhall (Opel) service (viewed 29.11.2026), group \"Astra, Insignia, Grandland\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/vauxhall/service/fixed-price-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Opel Insignia, 2012, automatic gearbox selected: 15,000 km / yearly service ₪320–777 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=3&modle=822&year=2012&gear=1"
             }
           },
           {

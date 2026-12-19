@@ -1401,18 +1401,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי בדיזל 3.2 (מחיר יבואן אוסטרלי לדגמי 2017 ואילך, מומר לשקלים, לייחוס בלבד): כ-₪1,030 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2012: ₪500 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1030,
-              1030
+              500,
+              500
             ],
-            "scope": "3.2 DI-D (אוסטרליה)",
             "source": {
-              "title": "CarExpert Australia (23.03.2020) — 2020 Mitsubishi Pajero 3.2 diesel: servicing every 12 months/15,000 km; capped-price servicing since 2017, first three services AUD 479 each; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2020-mitsubishi-pajero-pricing-and-specs"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Mitsubishi Pajero, 2012, automatic gearbox selected: 15,000 km / yearly service ₪500 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=23&modle=349&year=2012&gear=1"
             }
           }
         ]

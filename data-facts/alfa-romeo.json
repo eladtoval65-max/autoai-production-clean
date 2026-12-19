@@ -628,17 +628,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול שנתי מלא (הערכת מחיר בבריטניה במוסך מורשה של המותג, מומרת לשקלים, לייחוס בלבד): כ-₪1,122–1,396 לטיפול. במוסך פרטי זול בערך בחצי; מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2013: ₪299–1,400 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 19000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1122,
-              1396
+              299,
+              1400
             ],
             "source": {
-              "title": "ClickMechanic UK (undated estimates, viewed 29.11.2026) — Alfa Romeo Giulietta full service: franchise-dealer estimate £270–336 (1.4/1.6/2.0 engines, model years 2010–2016; independent garage £144–195); full service recommended every 12 months/12,000 miles (RAC); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.clickmechanic.com/price-estimates/alfa-romeo/giulietta/full-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Alfa Romeo Giulietta, 2013, automatic gearbox selected: 15,000 km / yearly service ₪299–1,400 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=15&modle=902&year=2013&gear=1"
             }
           },
           {
@@ -792,16 +792,17 @@
       "955": {
         "maintenance": [
           {
-            "he": "טיפול תקופתי כל 29,000 ק״מ (מחירון מוסך מומחה אלפא בבריטניה, מומר לשקלים, לייחוס בלבד): כ-₪730–1,476 לטיפול, לפי מנוע וסוג הטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2012: ₪329–990 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 29000,
+            "intervalKm": 15000,
+            "intervalYears": 1,
             "costIls": [
-              730,
-              1476
+              329,
+              990
             ],
             "source": {
-              "title": "Alfaworkshop UK (independent Alfa Romeo specialist, undated price list, viewed 08.12.2026) — MiTo servicing every 18,000 miles: £175.60–£355.10 incl. VAT across 1.4 / MultiAir / TB / 0.9 TwinAir / 1.3 JTDm services (excluding the 72,000-mile cambelt service); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS",
-              "url": "https://www.alfaworkshop.co.uk/alfa_mito_giulietta_servicing.shtml"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Alfa Romeo MiTo, 2012, automatic gearbox selected: 15,000 km / yearly service ₪329–990 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=15&modle=63&year=2012&gear=1"
             }
           },
           {
@@ -881,5 +882,5 @@
       }
     }
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-19"
 }

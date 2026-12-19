@@ -1039,16 +1039,17 @@
         },
         "maintenance": [
           {
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2015: ₪390–650 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
-            "costIls": [
-              931,
-              1534
-            ],
+            "intervalKm": 15000,
             "intervalYears": 1,
+            "costIls": [
+              390,
+              650
+            ],
             "source": {
-              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Citroen Berlingo, 2015, automatic gearbox selected: 15,000 km / yearly service ₪390–650 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=29&modle=534&year=2015&gear=1"
             }
           },
           {

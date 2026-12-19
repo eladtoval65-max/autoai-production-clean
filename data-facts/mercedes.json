@@ -1,6 +1,6 @@
 {
   "make": "mercedes",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "models": {
     "c-class": {
       "W204": {
@@ -514,17 +514,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,420 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2014 (A180): ₪399–1,300 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 25000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1419,
-              1419
+              399,
+              1300
             ],
             "source": {
-              "title": "CarsGuide Australia (08.08.2016) — Mercedes-Benz A200 (W176) review: servicing every 12 months/25,000 km (whole range except A45 AMG); capped-price total AUD 1,980 for the first three services (≈ AUD 660 per service); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/luxury/mercedes-benz-a200-2016-review-road-test-44643"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Mercedes A180, 2014, automatic gearbox selected: 15,000 km / yearly service ₪399–1,300 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=24&modle=357&year=2014&gear=1"
             }
           },
           {
@@ -649,17 +649,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים): כ-₪1,720 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2020 (A180): ₪280–1,490 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 25000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1720,
-              1720
+              280,
+              1490
             ],
             "source": {
-              "title": "CarsGuide Australia (11.08.2022) — Mercedes-Benz capped-price servicing: A-Class average AUD 800.00 per service (3-year plan), every 12 months/25,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/mercedes-benz-capped-price-servicing-cost-schedule-info-70039"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Mercedes A180, 2020, automatic gearbox selected: 15,000 km / yearly service ₪280–1,490 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=24&modle=357&year=2020&gear=1"
             }
           },
           {
@@ -1330,17 +1330,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד): כ-₪1,240 לטיפול הראשון, כ-₪2,480 לטיפול השני והשלישי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2018 (GLA 200): ₪370–1,490 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
-            "intervalKm": 20000,
+            "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1238,
-              2477
+              370,
+              1490
             ],
             "source": {
-              "title": "CarsGuide Australia (08.06.2018) — Mercedes-Benz GLA-Class (X156) review: servicing every 12 months/20,000 km; capped-price AUD 576 / 1,152 / 1,152 (3 years AUD 2,880); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/luxury/mercedes-benz-gla-class-69316"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Mercedes GLA 200, 2018, automatic gearbox selected: 15,000 km / yearly service ₪370–1,490 (garage range, not the importer list; labour/VAT not stated). Yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=24&modle=1048&year=2018&gear=1"
             }
           },
           {
