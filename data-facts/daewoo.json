@@ -1,6 +1,6 @@
 {
   "make": "daewoo",
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "models": {
     "matiz": {
       "M100": {
@@ -64,6 +64,20 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Daewoo Matiz full service: franchise-dealer estimate £208–240 (0.8/1.0 engines, model years 1999–2005); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/daewoo/matiz/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — במנוע 0.8 כל 90,000 ק״מ לפי היצרן (יש הממליצים כבר ב-60–70 אלף): ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 90000,
+            "costIls": [
+              1000,
+              2500
+            ],
+            "scope": "0.8 בנזין",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: atlib.info (viewed 19.12.2026) — Daewoo Matiz 0.8: maker replaces at 90,000 km and checks every 30,000; the author advises 60,000–70,000",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ]

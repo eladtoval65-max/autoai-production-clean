@@ -1,6 +1,6 @@
 {
   "make": "chrysler",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "models": {
     "pt-cruiser": {
       "PT": {
@@ -45,6 +45,34 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Chrysler PT Cruiser full service: franchise-dealer estimate £249–315 (2.0/2.2/2.4 engines, model years 2000–2009); full service recommended every 12 months/12,000 miles (RAC car service cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.2553 ILS (Wise mid-market, viewed 08.12.2026)",
               "url": "https://clickmechanic.com/price-estimates/chrysler/pt-cruiser/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — במנוע 2.4: היצרן קובע 140,000 ק״מ, ובפועל מומלץ כבר ב-100,000: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 100000,
+            "costIls": [
+              1000,
+              2500
+            ],
+            "scope": "2.4 בנזין",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: auto-abc.eu (viewed 19.12.2026) — Chrysler PT Cruiser 2004–2006 2.4 petrol: maker 140,000 km, the site advises 100,000 km in practice (used here)",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת מצתים — כל 45,000 ק״מ: ₪120–450 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 45000,
+            "costIls": [
+              120,
+              450
+            ],
+            "scope": "2.4 בנזין",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: auto-abc.eu (viewed 19.12.2026) — Chrysler PT Cruiser 2004–2006 2.4 petrol: spark plugs every 45,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
             }
           }
         ],

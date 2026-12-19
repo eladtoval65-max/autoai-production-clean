@@ -576,6 +576,20 @@
               "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%90%D7%95%D7%A4%D7%9C%D7%90%D7%A1%D7%98%D7%A8%D7%94"
             },
             "intervalYears": 1
+          },
+          {
+            "he": "החלפת מצתים — כל 60,000 ק״מ: ₪120–450 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              120,
+              450
+            ],
+            "scope": "1.4 טורבו בנזין",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: auto-abc.eu (viewed 19.12.2026) — Opel Astra 2012 1.4 turbo petrol (140 hp): spark plugs every 60,000 km; timing chain, no set interval",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
           }
         ]
       },

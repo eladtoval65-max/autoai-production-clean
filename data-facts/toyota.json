@@ -2789,6 +2789,19 @@
               "title": "CarExpert Australia (12.08.2021; no newer per-visit list found) — 2022 Toyota HiLux capped-price servicing AUD 220–250 per visit (first four), every 6 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
               "url": "https://www.carexpert.com.au/car-news/2022-toyota-hilux-price-and-specs"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 30,000 ק״מ (בגרירה או עומס: בחצי מהמרחק): ₪135–160 במוסך פרטי (מחיר 2022 לפיג׳ו 208; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide, Peugeot 208 (15.03.2022) — brake-fluid replacement ₪135–160 at an independent garage (2022 price; not quoted for this model). Interval: Toyota New Zealand diesel service schedule, version Jan 2022 (Toyota diesels built from 01/2012; Hilux not named) — brake fluid every 30,000 km, half that when towing",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
+            }
           }
         ]
       },
@@ -2891,6 +2904,35 @@
             "source": {
               "title": "ClickMechanic UK (undated estimates, viewed 08.12.2026) — Toyota Hi-Lux full service, model years 1999–2005 (2.4/2.5 diesel): franchise-dealer estimate £237–303; full service recommended every 12 months/12,000 miles (RAC cost guide); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, as used elsewhere in these files)",
               "url": "https://clickmechanic.com/price-estimates/toyota/hi-lux/full-service"
+            }
+          },
+          {
+            "he": "החלפת רצועת תזמון (טיימינג) — בדיזל כל 150,000 ק״מ או 10 שנים לפי טויוטה: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה). בקנייה: לבקש קבלה על ההחלפה האחרונה.",
+            "kind": "scheduled",
+            "intervalKm": 150000,
+            "intervalYears": 10,
+            "costIls": [
+              1000,
+              2500
+            ],
+            "scope": "דיזל",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — timing-belt replacement ₪1,000–2,500 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: Toyota New Zealand diesel service schedule (undated PDF, viewed 19.12.2026) — Hilux diesel: timing belt at 150,000 km / 10 years",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל 30,000 ק״מ או שנתיים: ₪135–160 במוסך פרטי (מחיר 2022 לפיג׳ו 208; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalKm": 30000,
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide, Peugeot 208 (15.03.2022) — brake-fluid replacement ₪135–160 at an independent garage (2022 price; not quoted for this model). Interval: Toyota New Zealand diesel service schedule (undated PDF, viewed 19.12.2026) — brake fluid every 30,000 km / 2 years",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
             }
           }
         ],

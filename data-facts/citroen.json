@@ -318,6 +318,19 @@
               "title": "Kwik-Fit UK (viewed 12.12.2026; 'from' prices, not year-specific) — Citroen C3 Full Service from £246.95 (0–1400cc) / £271.95 (1401–2000cc); full service \"should happen once every year\"; FOREIGN price converted to ₪ at 1 GBP = 4.289 ILS (Wise mid-market, viewed 12.12.2026)",
               "url": "https://www.kwik-fit.com/servicing/information/vehicles/citroen/c3"
             }
+          },
+          {
+            "he": "החלפת נוזל בלמים — כל שנתיים, בלי קשר לקילומטראז׳: ₪135–160 במוסך פרטי (מחיר 2022 לפיג׳ו 208; היום ייתכן יותר)",
+            "kind": "scheduled",
+            "intervalYears": 2,
+            "costIls": [
+              135,
+              160
+            ],
+            "source": {
+              "title": "queenoftheroad.co.il service guide, Peugeot 208 (15.03.2022) — brake-fluid replacement ₪135–160 at an independent garage (2022 price; not quoted for this model). Interval: Haynes UK — Citroen C3 maintenance plans (viewed 19.12.2026): brake fluid every 2 years for all models regardless of mileage",
+              "url": "https://www.queenoftheroad.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%92%D7%95-208-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%9B%D7%9C%D7%9C%D7%99%D7%9D-%D7%9C%D7%A9%D7%9E/"
+            }
           }
         ],
         "engines": [

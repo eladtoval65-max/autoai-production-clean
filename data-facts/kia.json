@@ -1727,6 +1727,20 @@
               "title": "Ad Raanana service centre (Mazda/Ford/VW/Dongfeng-authorised; independent for this make, not its importer) — 'Kia Ceed' periodic-service page (viewed 12.12.2026, © 2026, no model years stated): ₪650 incl. labour and VAT — engine oil + original oil filter + inspections; air/cabin filter, brake fluid and plugs extra; petrol cars only; ₪600 applies only to 2021+ models; interval yearly/15,000 km (Israeli norm)",
               "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%99%D7%93/"
             }
+          },
+          {
+            "he": "החלפת מצתים — כל 60,000 ק״מ: ₪120–450 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; טווח כללי, לא מחיר לדגם הזה)",
+            "kind": "scheduled",
+            "intervalKm": 60000,
+            "costIls": [
+              120,
+              450
+            ],
+            "scope": "1.6 בנזין",
+            "source": {
+              "title": "bdokcar.com price guide (Israel, updated 06/2026) — spark plugs ₪120–450 at a regular garage, parts, labour and 18% VAT included; general range, not model-specific. Interval: auto-abc.eu (viewed 19.12.2026) — Kia Ceed 2007–2009 1.6 petrol (122 hp): spark plugs every 60,000 km",
+              "url": "https://bdokcar.com/mechiron-tipulim"
+            }
           }
         ]
       }
