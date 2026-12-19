@@ -1763,18 +1763,17 @@
             "intervalYears": 10
           },
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2017, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,170 לטיפול שנתי. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2017: ₪300–1,500 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1170,
-              1170
+              300,
+              1500
             ],
-            "scope": "1.2 PureTech (אוסטרליה)",
             "source": {
-              "title": "CarsGuide Australia (29.05.2017) — Peugeot 2008 Allure 1.2 PureTech review: servicing every 12 months/15,000 km, average AUD 544.20 per year over five years (2017 prices); FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-reviews/peugeot-2008-allure-52946"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Peugeot 2008, 2017, automatic gearbox selected: 30,000 km / 2-year service ₪300–1,500 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 15,000 km per CarsGuide Australia (29.05.2017)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=35&modle=974&year=2017&gear=1"
             }
           },
           {
@@ -2209,18 +2208,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לגרסת 1.6 טורבו, מומר לשקלים, לייחוס בלבד): ממוצע כ-₪1,140–1,210 לטיפול. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2019: ₪299–1,000 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 20000,
             "intervalYears": 1,
             "costIls": [
-              1135,
-              1205
+              299,
+              1000
             ],
-            "scope": "1.6 טורבו (אוסטרליה)",
             "source": {
-              "title": "CarsGuide Australia (11.08.2022) — Peugeot capped-price servicing: 5008 121kW petrol avg AUD 560.60 / 133kW petrol AUD 527.80 per service, every 12 months/20,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/peugeot-capped-price-servicing-cost-schedule-info-70049"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Peugeot 5008, 2019, automatic gearbox selected: 30,000 km / 2-year service ₪299–1,000 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 20,000 km per CarsGuide Australia (11.08.2022)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=35&modle=869&year=2019&gear=1"
             }
           },
           {

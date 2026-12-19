@@ -468,17 +468,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים, רכבים שנרכשו 2018–2020): כ-₪750 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2017: ₪320–1,690 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
-              750,
-              750
+              320,
+              1690
             ],
             "source": {
-              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Captur 3-year plan (purchased 1.1.2018–30.6.2020, first-gen Captur in Australia) average AUD 349 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Renault Captur, 2017, automatic gearbox selected: 30,000 km / 2-year service ₪320–1,690 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 30,000 km per CarsGuide Australia (12.08.2022)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=40&modle=990&year=2017&gear=1"
             }
           },
           {
@@ -562,18 +562,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.3 טורבו: כ-₪880 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2021: ₪349–899 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
-              880,
-              880
+              349,
+              899
             ],
-            "scope": "1.3 טורבו",
             "source": {
-              "title": "CarExpert Australia (09.02.2023) — 2023 Renault Captur 1.3T capped-price servicing AUD 399 (years 1–3 and 5), AUD 789 (year 4), every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2023-renault-captur-price-and-specs"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Renault Captur, 2021, automatic gearbox selected: 30,000 km / 2-year service ₪349–899 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 30,000 km per CarExpert Australia (09.02.2023)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=40&modle=990&year=2021&gear=1"
             }
           },
           {
@@ -784,17 +783,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-3 שנים, רכבים שנרכשו 2018–2020): כ-₪750 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2018: ₪450–490 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
-              750,
-              750
+              450,
+              490
             ],
             "source": {
-              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Megane hatch/sedan 3-year plan (purchased 1.1.2018–30.6.2020) average AUD 349 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Renault Megane, 2018, automatic gearbox selected: 30,000 km / 2-year service ₪450–490 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 30,000 km per CarsGuide Australia (12.08.2022)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=40&modle=732&year=2018&gear=1"
             }
           },
           {
@@ -1694,17 +1693,17 @@
         ],
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,026 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2018: ₪299–1,556 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 30000,
             "intervalYears": 1,
             "costIls": [
-              1026,
-              1026
+              299,
+              1556
             ],
             "source": {
-              "title": "CarsGuide Australia (12.08.2022) — Renault capped-price servicing: Kadjar 5-year plan average AUD 477 per service, every 12 months/30,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/renault-capped-price-servicing-cost-schedule-info-70048"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Renault Kadjar, 2018, automatic gearbox selected: 30,000 km / 2-year service ₪299–1,556 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 30,000 km per CarsGuide Australia (12.08.2022)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=40&modle=1082&year=2018&gear=1"
             }
           },
           {

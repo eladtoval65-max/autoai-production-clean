@@ -63,17 +63,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי (ממוצע לטיפול בתוכנית מחיר קבוע ל-5 שנים): כ-₪1,017 לטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2018: ₪289–1,500 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              1017,
-              1017
+              289,
+              1500
             ],
             "source": {
-              "title": "CarsGuide Australia (05.08.2022) — Citroën capped-price servicing: C3 average AUD 472.80 per service (AUD 2,364 over 5 years), every 12 months/15,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carsguide.com.au/car-advice/citroen-capped-price-servicing-cost-schedule-info-70051"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Citroen C3, 2018, automatic gearbox selected: 30,000 km / 2-year service ₪289–1,500 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 15,000 km per CarsGuide Australia (05.08.2022)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=29&modle=526&year=2018&gear=1"
             }
           },
           {
@@ -155,16 +155,17 @@
         "maintenance": [
           {
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪810–₪1,490 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2013: ₪340–500 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "costIls": [
-              806,
-              1492
+              340,
+              500
             ],
             "intervalYears": 1,
             "source": {
-              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C1, C2, C3, C3 Picasso, C3 Aircross\": Eurorepar Minor £194 / Major £359 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
-            }
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Citroen C3, 2013, automatic gearbox selected: 30,000 km / 2-year service ₪340–500 (garage range, not the importer list; labour/VAT not stated). Interval: yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=29&modle=526&year=2013&gear=1"
+            },
+            "intervalKm": 15000
           },
           {
             "he": "החלפת רצועת תזמון (טיימינג) במנועים שיש בהם רצועה — כל 10 שנים או החל מכ-130 אלף ק\"מ, תלוי במנוע: ₪1,000–2,500 במוסך רגיל, כולל חלקים, עבודה ומע״מ (מחירון ישראלי 6/2026; המחיר הוא טווח כללי בישראל, לא מחיר לדגם הזה)",
@@ -417,18 +418,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי: ₪922–₪1,286 לטיפול לפי מספר הטיפול (מחיר יבואן אוסטרלי מומר לשקלים, לייחוס בלבד; מחירון היבואן בישראל עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2022: ₪379–790 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              922,
-              1286
+              379,
+              790
             ],
-            "scope": "1.2 טורבו",
             "source": {
-              "title": "CarExpert Australia (29.11.2021) — 2022 Citroën C4 review: servicing every 12 months/15,000 km, first five services capped at AUD 429, 585, 429, 598, 443 (AUD 2,485 total); FOREIGN price converted to ₪ at 1 AUD = 2.150 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-reviews/2022-citroen-c4-review"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Citroen C4, 2022, automatic gearbox selected: 15,000 km / 1-year service ₪379–790 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 15,000 km per CarExpert Australia (29.11.2021)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=29&modle=527&year=2022&gear=1"
             }
           },
           {
@@ -500,16 +500,17 @@
         "maintenance": [
           {
             "kind": "service",
-            "he": "טיפול שנתי (טיפול קטן / גדול לרכב ותיק) ברשת המוסכים של סטלנטיס בבריטניה: ₪930–₪1,530 לטיפול, מחיר \"החל מ-\" (מחיר בריטי מומר לשקלים, לייחוס בלבד; במוסכי היבואן בישראל המחיר עשוי להיות שונה)",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2014: ₪350–888 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "costIls": [
-              931,
-              1534
+              350,
+              888
             ],
             "intervalYears": 1,
             "source": {
-              "title": "Stellantis &You UK — fixed price Citroën service (viewed 29.11.2026), group \"C4, C5, C6, C5 Aircross, Berlingo\": Eurorepar Minor £224 / Major £369 (for older cars) (\"from\" prices, incl. VAT); FOREIGN price converted to ₪ at 1 GBP = 4.156 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.stellantisandyou.co.uk/citroen/service/fixed-price-service"
-            }
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — Citroen C4, 2014, automatic gearbox selected: 15,000 km / 1-year service ₪350–888 (garage range, not the importer list; labour/VAT not stated). Interval: yearly / 15,000 km step as on the same site's service list",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=29&modle=527&year=2014&gear=1"
+            },
+            "intervalKm": 15000
           }
         ]
       },

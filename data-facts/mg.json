@@ -45,18 +45,17 @@
         },
         "maintenance": [
           {
-            "he": "טיפול תקופתי לגרסת 1.5 (מחירון יבואן אוסטרלי 2021, מומר לשקלים, לייחוס בלבד): כ-₪540–760 לטיפול. מחירון היבואן בישראל עשוי להיות שונה. בישראל הטיפול כל 15,000 ק״מ או שנה (חוברת השירות של היבואן).",
+            "he": "טיפול 30,000 ק״מ / שנתיים לדגם 2020: ₪390–890 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              536,
-              757
+              390,
+              890
             ],
-            "scope": "1.5",
             "source": {
-              "title": "CarExpert Australia (08/2021; no newer per-visit list found) — MG ZS 1.5L capped-price servicing AUD 243–343 per visit, every 12 months/10,000 km; FOREIGN price converted to ₪ at 1 AUD = 2.206 ILS (OFX mid-market, 25.11.2026). Interval in Israel 15,000 km / 12 months per MG Israel petrol service booklet 2025 (mg-israel.co.il, Warranty-5Y-MG-BENZINE-2025)",
-              "url": "https://www.carexpert.com.au/car-news/mg-announced-capped-price-servicing-for-australia"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — MG ZS, 2020, automatic gearbox selected: 30,000 km / 2-year service ₪390–890 (garage range, not the importer list; labour/VAT not stated). Interval: 15,000 km / 12 months per MG Israel petrol service booklet 2025 (mg-israel.co.il, Warranty-5Y-MG-BENZINE-2025)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=64&modle=1169&year=2020&gear=1"
             }
           },
           {

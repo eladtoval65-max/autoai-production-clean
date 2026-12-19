@@ -2334,18 +2334,17 @@
             }
           },
           {
-            "he": "טיפול תקופתי (מחיר יבואן אוסטרלי לדגם 2024, מומר לשקלים, לייחוס בלבד): כ-₪950 לטיפול קטן, עד כ-₪2,220 בטיפול ה-60,000. מחירון היבואן בישראל עשוי להיות שונה.",
+            "he": "טיפול 15,000 ק״מ / שנה לדגם 2021: ₪350–850 לפי מחירון הטיפולים של אתר גלגלים (מוסכים בישראל, לא מחירון היבואן). במרכז השירות של היבואן ובטיפולים גדולים המחיר לרוב גבוה יותר",
             "kind": "service",
             "intervalKm": 15000,
             "intervalYears": 1,
             "costIls": [
-              950,
-              2219
+              350,
+              850
             ],
-            "scope": "1.0 TSI (אוסטרליה)",
             "source": {
-              "title": "CarExpert Australia (21.08.2024) — VW T-Cross 1.0 TSI (MY2024) capped-price servicing every 12 months/15,000 km: AUD 442 / 647 / 550 / 1,032 / 550; FOREIGN price converted to ₪ at 1 AUD = 2.15 ILS (Wise mid-market, viewed 29.11.2026)",
-              "url": "https://www.carexpert.com.au/car-news/2025-volkswagen-t-cross-price-and-specs"
+              "title": "Galgalim service price finder (Israel, viewed 19.12.2026, price date not stated) — VW T-Cross, 2021, automatic gearbox selected: 15,000 km / 1-year service ₪350–850 (garage range, not the importer list; labour/VAT not stated). Interval: every 12 months / 15,000 km per CarExpert Australia (21.08.2024)",
+              "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=31&modle=1224&year=2021&gear=1"
             }
           },
           {
